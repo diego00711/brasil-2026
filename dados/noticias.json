@@ -1,54 +1,333 @@
 {
- "atualizado": "2026-11-28T09:53:11.431887-03:00",
- "total": 67,
+ "atualizado": "2026-11-28T17:52:01.629791-03:00",
+ "total": 66,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
   {
-   "id": "69a0f737f036",
-   "titulo": "Sociedade do desperdício estimula indiferença aos impactos ambientais",
-   "resumo": "Consumo desenfreado e busca constante por novos produtos intensificam a exploração de recursos naturais e a geração de resíduos",
-   "link": "https://www.poder360.com.br/poder-sustentavel/sociedade-do-desperdicio-estimula-indiferenca-aos-impactos-ambientais/",
+   "id": "097a5869a112",
+   "titulo": "Quem é o espião russo que pode ser trocado por atleta brasileira",
+   "resumo": "Sergei Cherkasov foi condenado no Brasil por uso de documentos falsos; Letícia Villar cumpre pena por posse de drogas",
+   "link": "https://www.poder360.com.br/poder-internacional/quem-e-o-espiao-russo-que-pode-ser-trocado-por-atleta-brasileira/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-11-28T09:50:04-03:00"
+   "data": "2026-11-28T17:43:33-03:00"
   },
   {
-   "id": "b72f46166341",
-   "titulo": "Marinha investiga denúncia de estupro a bordo de Navio-Escola",
-   "resumo": "Uma primeiro-tenente afirmou ter sido vítima de violência sexual por parte de um capitão-tenente; ambos foram repatriados",
-   "link": "https://www.poder360.com.br/poder-brasil/marinha-investiga-denuncia-de-estupro-a-bordo-de-navio-escola/",
+   "id": "21fc74808e1c",
+   "titulo": "Argentina perde disputa judicial por exploração de petróleo nas Malvinas",
+   "resumo": "Decisão foi tomada por 18 votos a 3; projeto apoiado pelo Reino Unido tem recursos recuperáveis estimados em 500 milhões de barris",
+   "link": "https://www.poder360.com.br/poder-internacional/argentina-perde-disputa-judicial-por-exploracao-de-petroleo-nas-malvinas/",
    "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-28T09:42:45-03:00"
+   "imagem": "https://static.poder360.com.br/uploads/2026/11/comunicado-milei-malvinas-28.nov_.2026.png",
+   "data": "2026-11-28T17:32:24-03:00"
   },
   {
-   "id": "6bc5c3ad5ac1",
-   "titulo": "Comissão da Marinha aprova 37 ações contra plástico nos oceanos",
-   "resumo": "Novo plano de gerenciamento costeiro busca se adequar às demandas atuais de proteção ambiental",
-   "link": "https://www.poder360.com.br/poder-sustentavel/comissao-da-marinha-aprova-37-acoes-contra-plastico-nos-oceanos/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-28T09:40:08-03:00"
+   "id": "f0b614a9961e",
+   "titulo": "STF marca para dia 11 votação que pode barrar “pautas-bomba” e ajudar Lula",
+   "resumo": "STF começa a votar em 11 de dezembro proposta de Gilmar Mendes contra pautas-bomba que pode ajudar o governo Lula",
+   "link": "https://www.gazetadopovo.com.br/republica/stf-votacao-pautas-bomba/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/28173108/EFEEPACLEMENS-BILAN-4-2-960x540.jpg",
+   "data": "2026-11-28T17:32:05-03:00"
   },
   {
-   "id": "9a46776a80c5",
-   "titulo": "Prefeito de NY é operado após romper o tendão de Aquiles",
-   "resumo": "Zohran Mamdani jogava futebol com jornalistas locais em 19 de novembro quando teve o rompimento; procedimento foi bem sucedido",
-   "link": "https://www.poder360.com.br/poder-internacional/prefeito-de-ny-e-operado-apos-romper-o-tendao-de-aquiles/",
+   "id": "1e0612795d70",
+   "titulo": "Gilmar enaltece FHC depois de Lula chamá-lo de “morto-vivo”",
+   "resumo": "Ministro do STF não citou a declaração nem o nome do petista, que pediu desculpas neste sábado (28.nov) pela \"gafe\"",
+   "link": "https://www.poder360.com.br/poder-justica/gilmar-enaltece-fhc-depois-de-lula-chama-lo-de-morto-vivo/",
    "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-28T09:37:01-03:00"
+   "imagem": "https://static.poder360.com.br/uploads/2026/11/declaracao-gilmar-mendes-fhc-28.nov_.2026.png",
+   "data": "2026-11-28T17:29:36-03:00"
   },
   {
-   "id": "acd0029669d2",
-   "titulo": "Cover do Elvis, futuro secretário do RS tem museu dedicado ao ídolo",
-   "resumo": "Ex-prefeito de Farroupilha, Fabiano Feltrin diz já ter feito mais de 1.500 apresentações nos 20 anos de carreira como cantor",
-   "link": "https://www.poder360.com.br/poder-gente/cover-do-elvis-futuro-secretario-do-rs-tem-museu-dedicado-ao-idolo/",
+   "id": "a2dbd474cd75",
+   "titulo": "Alckmin na Segurança Pública é boa escolha, diz Tarso Genro",
+   "resumo": "Para ex-ministro da Justiça, vice-presidente é \"gestor experiente, pessoa de muita responsabilidade e honestidade\"",
+   "link": "https://www.poder360.com.br/poder-governo/alckmin-na-seguranca-publica-e-boa-escolha-diz-tarso-genro/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/z62f8c4aLBA/hqdefault.jpg",
+   "data": "2026-11-28T17:21:52-03:00"
+  },
+  {
+   "id": "9dfc360036f7",
+   "titulo": "Valdemar confirma encontro com Lula",
+   "resumo": "O presidente nacional do PL, Valdemar Costa Neto (foto), se reunirá com Lula (PT) na próxima terça-feira, 1º, às 16h, no Palácio do Planalto. Segundo o dirigente, o objetivo principal do encontro é pedir a concessão de indulto aos condenado…",
+   "link": "https://oantagonista.com.br/brasil/valdemar-confirma-encontro-com-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/07/Valdemar-costa.jpg",
+   "data": "2026-11-28T17:12:10-03:00"
+  },
+  {
+   "id": "f8110c786b43",
+   "titulo": "Valdemar diz que encontrará Lula com aval de Bolsonaro para discutir 8/1",
+   "resumo": "À coluna, Valdemar Costa Neto disse que principal pauta do encontro com Lula será pedir soltura de Jair Bolsonaro e de outros presos do 8/1",
+   "link": "https://www.metropoles.com/colunas/igor-gadelha/valdemar-diz-que-encontrara-lula-com-aval-de-bolsonaro-para-discutir-8-1",
+   "fonte": "Metrópoles",
+   "imagem": "https://images.metroimg.com/2026/07/presidente-do-pl-valdemar-costa-neto-fala-com-a-imprensa-apos-se-reunir-com-michelle-bolsonaro-metropoles-1-scaled.jpg",
+   "data": "2026-11-28T16:59:51-03:00"
+  },
+  {
+   "id": "8823584562b1",
+   "titulo": "Milei diz não ter interesse em ser convidado para posse de Lula",
+   "resumo": "Presidente argentino volta a criticar o petista, mas afirma que as relações comerciais entre Brasil e Argentina estão intactas",
+   "link": "https://www.poder360.com.br/poder-internacional/milei-diz-nao-ter-interesse-em-ser-convidado-para-posse-de-lula/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-11-28T09:31:03-03:00"
+   "data": "2026-11-28T16:56:41-03:00"
+  },
+  {
+   "id": "1a349972d662",
+   "titulo": "Nikolas quer proibir voos da FAB para ministros do STF",
+   "resumo": "O deputado Nikolas Ferreira (PL-MG) anunciou que apresentará um projeto de lei para proibir ministros do Supremo Tribunal Federal (STF) de viajar em aeronaves da Força Aérea Brasileira (FAB). A proposta também prevê que o presidente da Cort…",
+   "link": "https://oantagonista.com.br/brasil/nikolas-quer-proibir-voos-da-fab-para-ministros-do-stf/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/nikolas-melhor-1.jpg",
+   "data": "2026-11-28T16:32:13-03:00"
+  },
+  {
+   "id": "469f4bd70a19",
+   "titulo": "Ex-presidente esquerdista do Equador rebate Carlos e diz que Bolsonaro é tratado com “decência”",
+   "resumo": "Rafael Correa, aliado de Lula, alfinetou Carlos Bolsonaro em resposta a uma publicação em que senador eleito comemorou recuperação do pai",
+   "link": "https://www.gazetadopovo.com.br/mundo/ex-presidente-esquerdista-equador-rebate-carlos-diz-bolsonaro-tratado-decencia/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/28162702/correa.carlos-960x540.jpg",
+   "data": "2026-11-28T16:27:50-03:00"
+  },
+  {
+   "id": "5f6dc77ef53a",
+   "titulo": "Anvisa diz que 48% compram caneta emagrecedora sem receita",
+   "resumo": "Agência discute manutenção da norma que obriga farmácias a reter prescrições médicas na venda dos medicamentos",
+   "link": "https://www.poder360.com.br/poder-saude/anvisa-diz-que-48-compram-caneta-emagrecedora-sem-receita/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-28T16:22:12-03:00"
+  },
+  {
+   "id": "04c543b64102",
+   "titulo": "Os pitacos de Gilmar sobre a escolha de Trabuco",
+   "resumo": "Ninguém perguntou, mas o decano do Supremo Tribunal Federal (STF), Gilmar Mendes (foto), deu seus pitacos sobre a escolha do banqueiro Luiz Carlos Trabuco para comandar a economia do quarto mandato de Lula. “A escolha de Luiz Carlos Trabuco…",
+   "link": "https://oantagonista.com.br/brasil/pitacos-de-gilmar-sobre-a-escolha-de-trabuco/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55605973423_fd0a11f519_4k-1-scaled-e1795893341310.jpg",
+   "data": "2026-11-28T16:17:05-03:00"
+  },
+  {
+   "id": "d365b42a2f8c",
+   "titulo": "Javier Milei diz não ter interesse em ser convidado para a cerimônia de posse de Lula",
+   "resumo": "",
+   "link": "https://g1.globo.com/mundo/noticia/2026/11/28/javier-milei-diz-nao-ter-interesse-em-ser-convidado-para-a-cerimonia-de-posse-de-lula.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/smSJjXhcEvHzNFjEngMg6UnasnU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/s/CeBaUETceaOSdtXHVY5g/2026-10-21t122117z-865763534-rc2m7oaofiyp-rtrmadp-3-spain-argentina.jpg",
+   "data": "2026-11-28T16:15:51-03:00"
+  },
+  {
+   "id": "870dcfc398f5",
+   "titulo": "Cleitinho canta em abertura do show de Zezé Di Camargo",
+   "resumo": "Governador eleito de MG participou da 7ª Recepção Sertaneja, em Nova Serrana (MG); segundo ele, sua presença no show não envolveu dinheiro público",
+   "link": "https://www.poder360.com.br/poder-gente/cleitinho-canta-em-abertura-do-show-de-zeze-di-camargo/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/11/Show-cleitinho-zeze-de-camargo.png",
+   "data": "2026-11-28T16:13:03-03:00"
+  },
+  {
+   "id": "9832dcc9964f",
+   "titulo": "Presidente do PL diz que vai se reunir com Lula na terça-feira",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/28/encontro-presidente-pl-valdemar-lula.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/lqM-__QXGx1owfOsQSFPdd9_Q3Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/h/stWLHkTaKtdr1CCbAYAw/pl-imprensa-mcajr-abr-2311222328.jpg",
+   "data": "2026-11-28T16:06:54-03:00"
+  },
+  {
+   "id": "2401fdaf1090",
+   "titulo": "Bolsonaro apresenta novos sinais de recuperação na UTI",
+   "resumo": "O ex-presidente Jair Bolsonaro (foto) apresentou novos sinais de recuperação e já começou a fazer fisioterapia. Segundo o cardiologista Brasil Caiado, ele voltou a evacuar e passou a aceitar alimentos pastosos. A possibilidade de cirurgia d…",
+   "link": "https://oantagonista.com.br/brasil/bolsonaro-apresenta-novos-sinais-de-recuperacao-na-uti/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/01/14092025-pzzb3235-1-scaled.jpg",
+   "data": "2026-11-28T15:59:37-03:00"
+  },
+  {
+   "id": "5b53e103cddf",
+   "titulo": "Talibã proíbe uso de nomes de mulheres em documentos, diz jornal",
+   "resumo": "Determinação vale para a província de Balkh, no Afeganistão; mulheres também enfrentam restrições no acesso à saúde",
+   "link": "https://www.poder360.com.br/poder-internacional/taliba-proibe-uso-de-nomes-de-mulheres-em-documentos-diz-jornal/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-28T15:54:17-03:00"
+  },
+  {
+   "id": "7cd70e965440",
+   "titulo": "Roberto Reis na Crusoé: O avião é nosso, o piloto é deles",
+   "resumo": "O Brasil desenvolveu uma curiosa modalidade de eleição presidencial: dois turnos para escolher quem governa e quatro anos para tentar provar que o país escolheu errado. Imagine um avião lotado de brasileiros saindo do aeroporto internaciona…",
+   "link": "https://oantagonista.com.br/brasil/roberto-reis-na-crusoe-o-aviao-e-nosso-o-piloto-e-deles/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/aviao-scaled-1.jpg",
+   "data": "2026-11-28T15:38:08-03:00"
+  },
+  {
+   "id": "f3ba524d1616",
+   "titulo": "STJ pode barrar diplomação de deputado condenado por corrupção",
+   "resumo": "Sexta Turma do STJ julgará habeas corpus que suspendeu os efeitos da condenação de Jean Oliveira (PRD-RO); MPF pede revogação da liminar antes da diplomação",
+   "link": "https://www.poder360.com.br/poder-justica/stj-pode-barrar-diplomacao-de-deputado-condenado-por-corrupcao/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-28T15:36:11-03:00"
+  },
+  {
+   "id": "32004d7cbbb9",
+   "titulo": "Gilmar Mendes defende modernização nas relações de trabalho",
+   "resumo": "Em palestra para juízes do trabalho, ministro lembrou que o STF já reconheceu a “licitude da terceirização” e disse que a pejotização “não é um conceito jurídico de contornos fechados”",
+   "link": "https://www.poder360.com.br/poder-justica/gilmar-mendes-defende-modernizacao-nas-relacoes-de-trabalho/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-28T15:28:14-03:00"
+  },
+  {
+   "id": "72778a4d829a",
+   "titulo": "Gakiya se coloca à disposição de Alckmin para novo ministério",
+   "resumo": "Lincoln Gakiya (foto), integrante do Ministério Público de São Paulo e um dos principais investigadores do PCC, disse que aceitará conversar com Geraldo Alckmin (PSB) caso seja procurado para integrar a equipe do futuro Ministério da Segura…",
+   "link": "https://oantagonista.com.br/brasil/gakiya-se-coloca-a-disposicao-de-alckmin-para-novo-ministerio/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/03/55156311937_bcd3dd54f7_k.jpg",
+   "data": "2026-11-28T15:13:40-03:00"
+  },
+  {
+   "id": "7e092e8a3e3d",
+   "titulo": "TRE-SP recomenda rejeitar contas da campanha de Derrite",
+   "resumo": "A área técnica do Tribunal Regional Eleitoral de São Paulo (TRE-SP) e o Ministério Público Eleitoral recomendaram a desaprovação das contas da campanha de Guilherme Derrite (PP), eleito senador pelo estado. Os pareceres apontam atraso no re…",
+   "link": "https://oantagonista.com.br/brasil/tre-sp-recomenda-rejeitar-contas-da-campanha-de-derrite/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2025/11/img20240320175521034-scaled.jpg",
+   "data": "2026-11-28T14:49:34-03:00"
+  },
+  {
+   "id": "b4a680cba6e7",
+   "titulo": "Lula minimiza críticas de aliados e diz que escolheu Trabuco para gerar confiança no mercado",
+   "resumo": "Presidente minimiza resistência de aliados à indicação e afirma que futuro ministro ajudará a fortalecer a economia no quarto mandato. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-minimiza-criticas-aliados-escolheu-trabuco-gerar-confianca-mercado/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/26204744/5RE55AQHEJEO7LN5LC2U6NHEC4-1-1-960x540.jpg",
+   "data": "2026-11-28T14:44:28-03:00"
+  },
+  {
+   "id": "ebc0e53a0f41",
+   "titulo": "Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-eb…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-11-28T13:19:00-03:00"
+  },
+  {
+   "id": "821722744031",
+   "titulo": "Lula defende escolha do “companheiro” Trabuco para Fazenda",
+   "resumo": "Lula (PT) defendeu neste sábado, 28, a escolha de Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, para comandar o Ministério da Fazenda a partir de 2027. Em transmissão ao vivo com o deputado André Janones (Rede-MG…",
+   "link": "https://oantagonista.com.br/brasil/lula-defende-escolha-do-companheiro-trabuco-para-fazenda/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/foto-canva-2026-11-27T123756.161.png",
+   "data": "2026-11-28T13:09:36-03:00"
+  },
+  {
+   "id": "00328d8bbbe4",
+   "titulo": "'Preciso trazer um top', diz Lula sobre escolha de Trabuco para Fazenda",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/AfhIw1hoOeBzEldzGssE9BEI7Ic=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/x/lwYgxJS9OcsAWUnX0ymQ/54075991548-7feeea8a25-k.jpg",
+   "data": "2026-11-28T12:58:04-03:00"
+  },
+  {
+   "id": "3c6e6f4c95eb",
+   "titulo": "Ao custo de R$ 4,6 bilhões, Pé-de-Meia Universitário começa em março",
+   "resumo": "Programa do governo Lula prevê bolsa mensal de R$ 700 e poupança de R$ 250 para universitários de baixa renda. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/ao-custo-4-6-bilhoes-pe-de-meia-universitario-comeca-marco/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/28125715/lula-foto-andre-borges-efe-27-960x540.jpg",
+   "data": "2026-11-28T12:57:32-03:00"
+  },
+  {
+   "id": "b274444caafc",
+   "titulo": "Associação de Alzheimer critica fala de Lula sobre FHC",
+   "resumo": "A Associação Brasileira de Alzheimer e Condições Relacionadas (ABRAz) divulgou neste sábado, 28, uma carta aberta para condenar a declaração de Lula (PT) sobre o estado de saúde do ex-presidente Fernando Henrique Cardoso. A entidade conside…",
+   "link": "https://oantagonista.com.br/brasil/associacao-de-alzheimer-critica-fala-de-lula-sobre-fhc/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2021/05/fhc.jpg",
+   "data": "2026-11-28T12:31:01-03:00"
+  },
+  {
+   "id": "99da0c206f2d",
+   "titulo": "Lula pede desculpas após chamar FHC de “morto-vivo” e admite gafe",
+   "resumo": "Presidente reconheceu que errou ao comentar o estado de saúde de Fernando Henrique Cardoso, diagnosticado com Alzheimer avançado. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-desculpas-chamar-fhc-morto-vivo-admite-gafe/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/28115847/lula-foto-marcelo-camargo-agencia-brasil-9-960x540.jpg",
+   "data": "2026-11-28T12:18:14-03:00"
+  },
+  {
+   "id": "021471b5aafa",
+   "titulo": "“Cometi uma gafe muito ruim”, diz Lula após chamar FHC de “morto-vivo”",
+   "resumo": "Lula (PT) pediu desculpas neste sábado, 28, por ter chamado o ex-presidente Fernando Henrique Cardoso de “morto-vivo”. Em transmissão ao vivo com o deputado federal André Janones, o petista disse ter reconhecido que errou ao comentar o esta…",
+   "link": "https://oantagonista.com.br/brasil/cometi-uma-gafe-muito-ruim-diz-lula-apos-chamar-fhc-de-morto-vivo/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Captura-de-Tela-2026-11-28-as-12.05.33-e1795878480297.png",
+   "data": "2026-11-28T12:17:58-03:00"
+  },
+  {
+   "id": "dd7b12524ddc",
+   "titulo": "Ministro da Educação diz que Pé-de-Meia Universitário começa em março",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/11/28/ministro-da-educacao-diz-que-pe-de-meia-universitario-comeca-em-marco.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/hevGr5p8O74qqihCCWPqTXjP81g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/X/wtpawBQCqRshNAFBKgIw/55677007514-1efdff5fae-o.jpg",
+   "data": "2026-11-28T12:01:40-03:00"
+  },
+  {
+   "id": "7c9c6135aa21",
+   "titulo": "PGR se opõe a pedido do DF para obrigar União a socorrer o BRB",
+   "resumo": "A Procuradoria-Geral da República (PGR) se manifestou contra a tentativa do governo do Distrito Federal de obrigar a União e o Fundo Garantidor de Créditos (FGC) a viabilizar um empréstimo para socorrer o Banco de Brasília (BRB). Em parecer…",
+   "link": "https://oantagonista.com.br/brasil/pgr-se-opoe-a-pedido-do-df-para-obrigar-uniao-a-socorrer-o-brb/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/01/0d4a9209-scaled.jpg",
+   "data": "2026-11-28T11:47:13-03:00"
+  },
+  {
+   "id": "96c0321b0072",
+   "titulo": "Lula se desculpa por fala sobre estado de saúde de FHC: 'Cometi uma gafe muito ruim'",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/11/28/lula-se-desculpa-por-fala-sobre-fhc-cometi-uma-gafe-muito-ruim.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/8DBBxTGIialXUXmQ2t_c4wEMlEM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/6/2/eCRFAOS8ieyHBCzJwaAQ/imagem-do-whatsapp-de-2024-06-24-a-s-15.20.39-2d02e216.jpg",
+   "data": "2026-11-28T11:27:47-03:00"
+  },
+  {
+   "id": "edcaebf3cd80",
+   "titulo": "Lula sanciona crédito para juízes aposentados compulsoriamente",
+   "resumo": "Lula sancionou uma lei que libera R$ 21 milhões para cobrir despesas com aposentadorias compulsórias de juízes. O crédito especial, publicado nesta sexta-feira, 27, no Diário Oficial da União, atende à Justiça do Trabalho e à Justiça Federa…",
+   "link": "https://oantagonista.com.br/brasil/lula-sanciona-credito-para-juizes-aposentados-compulsoriamente/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55662398133_45f6574588_6k-scaled.jpg",
+   "data": "2026-11-28T11:11:26-03:00"
+  },
+  {
+   "id": "e93c3ad833b5",
+   "titulo": "PT ataca direita em manifesto sobre Lula 4",
+   "resumo": "Documento do partido classifica oposição como extrema direita, defende ampliação do Estado e mudanças na economia. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/manifesto-pt-ataca-direita-manifesto-lula-4/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/28104415/lula-foto-isaac-fontana-efe-2-960x540.jpg",
+   "data": "2026-11-28T10:44:34-03:00"
+  },
+  {
+   "id": "de9ef2653153",
+   "titulo": "PF muda relatórios sobre ministros do STF e esconde nomes de agentes",
+   "resumo": "Documentos sobre quatro ministros foram refeitos por ordem da direção da PF e deixaram de incluir informações. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/pf-muda-relatorios-ministros-stf-esconde-nomes-agentes/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/28095327/stf-sessao-30-09-2026-foto-reproducao-youtube-tv-justica-960x540.jpg",
+   "data": "2026-11-28T09:53:51-03:00"
   },
   {
    "id": "427b0b842e9c",
@@ -58,78 +337,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/11/27182531/thumb-gazeta-agora_cortes-34-960x540.jpg",
    "data": "2026-11-28T09:31:00-03:00"
-  },
-  {
-   "id": "0d8c2ee4c848",
-   "titulo": "Aviões da American Airlines batem nos EUA antes da decolagem",
-   "resumo": "Ninguém se feriu e as autoridades norte-americanas disseram que vão investigar o caso",
-   "link": "https://www.poder360.com.br/poder-internacional/avioes-da-american-airlines-batem-nos-eua-antes-da-decolagem/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/11/tweet-FAA.png",
-   "data": "2026-11-28T09:29:04-03:00"
-  },
-  {
-   "id": "69be41565d98",
-   "titulo": "Carlos Bolsonaro usa foto de internação anterior de Jair em vídeo de IA",
-   "resumo": "O filho do ex-presidente publicou o vídeo nas redes sociais e citou \"perseverança” ao comentar recuperação do pai",
-   "link": "https://www.poder360.com.br/poder-brasil/carlos-bolsonaro-usa-foto-de-internacao-anterior-de-jair-em-video-de-ia/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/l8aEL7cyhYE/hqdefault.jpg",
-   "data": "2026-11-28T09:21:54-03:00"
-  },
-  {
-   "id": "a3553cb97868",
-   "titulo": "Projeto dá salário 25% maior para professor com ensino superior",
-   "resumo": "Pela proposta, a adequação das tabelas salariais será feita de forma gradual ao longo de 3 anos",
-   "link": "https://www.poder360.com.br/poder-congresso/projeto-da-salario-25-maior-para-professor-com-ensino-superior/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-28T09:20:05-03:00"
-  },
-  {
-   "id": "e11fcfde63fd",
-   "titulo": "Jogadora brasileira presa na Rússia pede ajuda a Lula",
-   "resumo": "A defesa da jogadora brasileira de futebol de areia Letícia Villar (foto), presa na Rússia desde julho de 2025, teme que ela morra antes de conseguir voltar ao Brasil. A atleta cumpre pena de cinco anos e dois meses por entrar no país com s…",
-   "link": "https://oantagonista.com.br/brasil/jogadora-brasileira-presa-na-russia-pede-ajuda-a-lula/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Leticia-Villar.png",
-   "data": "2026-11-28T09:19:38-03:00"
-  },
-  {
-   "id": "9708f74a35dd",
-   "titulo": "“Malandragem jurídica”, diz Flávio Bolsonaro após Dino suspender emendas",
-   "resumo": "O senador Flávio Bolsonaro (PL-RJ) acusou o ministro Flávio Dino, do Supremo Tribunal Federal (STF), de perseguição política após a suspensão de 14 emendas de sua autoria, que somam R$ 79,3 milhões. Em vídeo publicado nas redes sociais, o p…",
-   "link": "https://oantagonista.com.br/brasil/malandragem-juridica-diz-flavio-bolsonaro-apos-dino-suspender-emendas/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Captura-de-Tela-2026-11-20-as-08.15.12-e1795176297380.png",
-   "data": "2026-11-28T09:01:40-03:00"
-  },
-  {
-   "id": "06841a53f14e",
-   "titulo": "Projeto obriga empresas de segurança a custear cursos de vigilantes",
-   "resumo": "Proposta em análise na Câmara proíbe o repasse de despesas aos trabalhadores e estabelece pagamento de horas extras por treinamentos fora da jornada",
-   "link": "https://www.poder360.com.br/poder-congresso/projeto-obriga-empresas-de-seguranca-a-custear-cursos-de-vigilantes/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-28T09:00:01-03:00"
-  },
-  {
-   "id": "f81d95b91904",
-   "titulo": "SP oferece livros gratuitos para ensinar como funcionam os impostos",
-   "resumo": "Acervo digital reúne cartilhas e histórias em quadrinhos sobre arrecadação, orçamento e gastos públicos; materiais são destinados a crianças e adultos",
-   "link": "https://www.poder360.com.br/poder-cultura/sp-oferece-livros-gratuitos-para-ensinar-como-funcionam-os-impostos/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-28T08:30:36-03:00"
-  },
-  {
-   "id": "0d20f4b4983c",
-   "titulo": "“Eu também não gostei”, diz Nunes sobre enfeites de Natal na Paulista",
-   "resumo": "O prefeito de São Paulo, Ricardo Nunes (MDB), reconheceu nesta sexta-feira, 27, que não gostou dos enfeites de Natal instalados nos postes da Avenida Paulista e afirmou ter pedido a substituição das peças. A decoração foi alvo de críticas n…",
-   "link": "https://oantagonista.com.br/brasil/eu-tambem-nao-gostei-diz-nunes-sobre-enfeites-de-natal-da-paulista/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Ricardo-Nunes.jpg",
-   "data": "2026-11-28T08:11:21-03:00"
   },
   {
    "id": "ad685b937a86",
@@ -150,15 +357,6 @@
    "data": "2026-11-28T08:07:00-03:00"
   },
   {
-   "id": "c35a2f87d4f6",
-   "titulo": "Vorcaro depõe à PF sobre Jaques Wagner",
-   "resumo": "Daniel Vorcaro, dono do Banco Master, prestará novo depoimento à Polícia Federal em 15 de dezembro. Desta vez, será ouvido no inquérito que investiga o senador Jaques Wagner (PT-BA) por suspeitas de corrupção passiva, corrupção ativa e lava…",
-   "link": "https://oantagonista.com.br/brasil/vorcaro-depoe-a-pf-sobre-jaques-wagner/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/jaques-wagner-poste-lula-eleicoes-e1519651083289-628x353-1.jpg",
-   "data": "2026-11-28T07:49:54-03:00"
-  },
-  {
    "id": "26918c92a846",
    "titulo": "Nas escolas, 1 em cada 8 meninos admite ter criado nudes com IA; alunas e professoras são as vítimas",
    "resumo": "",
@@ -166,42 +364,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/n41dc1F_VnG_lFn-c6zObtOSZZM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/S/UBxsaxStGBjlFB1V3SBQ/20875.jpg",
    "data": "2026-11-28T07:42:35-03:00"
-  },
-  {
-   "id": "32251ac504f3",
-   "titulo": "Fundação FHC desmente Lula sobre visita recente",
-   "resumo": "A Fundação Fernando Henrique Cardoso contestou nesta sexta-feira, 27, o relato de Lula sobre uma suposta visita recente do petista ao ex-presidente. Em nota, a entidade afirmou que os dois não se encontram desde as comemorações dos 30 anos …",
-   "link": "https://oantagonista.com.br/brasil/fundacao-fhc-desmente-lula-sobre-visita-recente/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/fhc-foto-1_easy-resize.com_.jpg",
-   "data": "2026-11-28T07:34:39-03:00"
-  },
-  {
-   "id": "5a7a115a2f48",
-   "titulo": "DVD do Vasco planejou assassinato de empresário, diz polícia",
-   "resumo": "O atacante David Corrêa da Fonseca (foto), o DVD, do Vasco, é suspeito de planejar o assassinato de um empresário após desconfiar que ele havia desviado R$ 700 mil de seu patrimônio. Segundo a Polícia Civil do Espírito Santo, o jogador arti…",
-   "link": "https://oantagonista.com.br/brasil/dvd-do-vasco-planejou-assassinato-de-empresario-diz-policia/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/08/David-Correa-Vasco.jpg",
-   "data": "2026-11-28T07:14:37-03:00"
-  },
-  {
-   "id": "0aad50d4503f",
-   "titulo": "Wilson Pedroso na Crusoé: O grande fiel de Lula no Congresso",
-   "resumo": "A Câmara dos Deputados aprovou o pacote fiscal do governo na noite de segunda, 23. Foram 353 votos a favor e 128 contra. O texto passou do jeito que veio do Senado, sem mexer numa vírgula, e agora só falta a sanção do Lula, que tem 15 dias …",
-   "link": "https://oantagonista.com.br/brasil/wilson-pedroso-na-crusoe-o-grande-fiel-de-lula-no-congresso/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/motta-Vinicius-Loures.jpg",
-   "data": "2026-11-28T07:06:00-03:00"
-  },
-  {
-   "id": "aae8a301782d",
-   "titulo": "Relatórios da PF sobre ministros do STF omitem nomes de agentes responsáveis",
-   "resumo": "Os relatórios da Polícia Federal (PF) sobre as relações entre ministros do Supremo Tribunal Federal (STF) e Daniel Vorcaro foram assinados por agentes que não participaram da investigação do Banco Master, diz O Globo. Em vez dos nomes dos r…",
-   "link": "https://oantagonista.com.br/brasil/relatorios-da-pf-sobre-ministros-do-stf-omitem-nomes-de-agentes-responsaveis/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55660730936_4d33194e2d_o-e1795778951405.jpg",
-   "data": "2026-11-28T07:05:15-03:00"
   },
   {
    "id": "d0afa47489b3",
@@ -220,15 +382,6 @@
    "fonte": "Metrópoles",
    "imagem": "https://images.metroimg.com/2026/11/presidente-lula-participa-da-cerimonia-da-sancao-do-projeto-de-lei-que-institui-o-exame-nacional-de-avaliacao-da-formacao-medica-enamed-metropoles-5-scaled.jpg",
    "data": "2026-11-28T05:00:04-03:00"
-  },
-  {
-   "id": "40d035e67c59",
-   "titulo": "Lula chama FHC de “morto-vivo” em discurso para idosos no Rio",
-   "resumo": "Lula afirmou que FHC, diagnosticado com Alzheimer em estágio avançado, \"não vive, na verdade é um morto-vivo\".",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-chama-fhc-de-morto-vivo-em-discurso-para-idosos-no-rio/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/06/27195718/lula-rio-1-960x540.jpg",
-   "data": "2026-11-28T00:22:14-03:00"
   },
   {
    "id": "6aec621d6aac",
@@ -267,33 +420,6 @@
    "data": "2026-11-27T22:03:20-03:00"
   },
   {
-   "id": "41c1439e4ef8",
-   "titulo": "Prefeitura de SP transfere R$ 100 milhões de ônibus e ciclovias para pontes e vias",
-   "resumo": "O prefeito de São Paulo, Ricardo Nunes (MDB), assinou um decreto que desloca R$ 100 milhões do Orçamento municipal de projetos de transporte coletivo e ciclovias para obras de infraestrutura viária, como a recuperação de pontes e viadutos. …",
-   "link": "https://oantagonista.com.br/brasil/prefeitura-de-sp-transfere-r-100-milhoes-de-onibus-e-ciclovias-para-pontes-e-via/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2025/08/Ricardo-Nunes-scaled.jpg",
-   "data": "2026-11-27T22:01:04-03:00"
-  },
-  {
-   "id": "87ce3ff7eefb",
-   "titulo": "Dólar despenca após confirmação de Trabuco na Fazenda",
-   "resumo": "Recuo do dólar foi impulsionado pela confirmação de Luiz Carlos Trabuco no comando do Ministério da Fazenda a partir de 2027.",
-   "link": "https://www.gazetadopovo.com.br/economia/dolar-despenca-apos-confirmacao-de-trabuco-na-fazenda-ibovespa-tem-leve-alta/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/16162945/dolar-real-dinheiro-960x540.jpg",
-   "data": "2026-11-27T21:44:35-03:00"
-  },
-  {
-   "id": "1d6f53dc4cb3",
-   "titulo": "Técnico de enfermagem é preso após três mortes em UTI de Araraquara",
-   "resumo": "A Justiça de São Paulo decretou nesta sexta-feira, 27, a prisão preventiva do técnico de enfermagem Flávio Gilberto Antônio da Silva Simão, de 43 anos. Ele é investigado por envolvimento na morte de três pacientes da UTI da Santa Casa de Mi…",
-   "link": "https://oantagonista.com.br/brasil/tecnico-de-enfermagem-e-preso-apos-tres-mortes-em-uti-de-araraquar/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Opera-Instantaneo_2026-11-27_213130_www.estadao.com_.br-1.png",
-   "data": "2026-11-27T21:32:53-03:00"
-  },
-  {
    "id": "c60cb3f9ff20",
    "titulo": "Fachin libera R$ 316 milhões do Master ao BRB, mas mantém bloqueio de outros valores",
    "resumo": "Decisão atende parcialmente ao pleito do BRB; valores com disputa de titularidade seguem bloqueados. Leia na Gazeta do Povo.",
@@ -301,24 +427,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/11/27212601/fachin-1-960x540.jpg",
    "data": "2026-11-27T21:32:31-03:00"
-  },
-  {
-   "id": "7da98905b014",
-   "titulo": "Fachin autoriza devolução de R$ 316,4 milhões do Master ao BRB",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, autorizou a devolução de R$ 316,4 milhões do Banco Master ao Banco de Brasília (BRB). Em decisão proferida nesta sexta-feira, 27, o magistrado também determinou a retoma…",
-   "link": "https://oantagonista.com.br/brasil/fachin-autoriza-devolucao-de-r-3164-milhoes-do-master-ao-brb/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/0d4a8940-scaled.jpg",
-   "data": "2026-11-27T20:56:31-03:00"
-  },
-  {
-   "id": "51c358765957",
-   "titulo": "Zucco anuncia Daniella Marques e Adolfo Sachsida em conselho econômico",
-   "resumo": "O governador eleito do Rio Grande do Sul, Luciano Zucco (PL), escolheu a ex-presidente da Caixa Econômica Federal Daniella Marques (foto) e o ex-ministro de Minas e Energia Adolfo Sachsida para integrar o Conselho de Desenvolvimento Econômi…",
-   "link": "https://oantagonista.com.br/brasil/zucco-anuncia-daniella-marques-e-adolfo-sachsida-em-conselho-economico/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Daniella-Marques.jpg",
-   "data": "2026-11-27T20:04:58-03:00"
   },
   {
    "id": "1df0b31a93ec",
@@ -330,15 +438,6 @@
    "data": "2026-11-27T19:52:49-03:00"
   },
   {
-   "id": "052fb46557ad",
-   "titulo": "Dino suspende R$ 79,3 milhões em emendas de Flávio Bolsonaro",
-   "resumo": "Dino bloqueou emendas de Flávio ao Orçamento de 2027 e destacou que o mandato parlamentar não comporta \"teletrabalho integral transnacional\".",
-   "link": "https://www.gazetadopovo.com.br/republica/dino-suspende-r-793-milhoes-em-emendas-de-flavio-bolsonaro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/27163059/dino-stf-960x540.jpg",
-   "data": "2026-11-27T18:58:34-03:00"
-  },
-  {
    "id": "1bf32c0cf8aa",
    "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/a…",
@@ -346,33 +445,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-11-27T17:41:00-03:00"
-  },
-  {
-   "id": "36054ea3f39c",
-   "titulo": "Governo Lula mira 86 mil sites e perfis de apostas após proibição das bets",
-   "resumo": "Fiscalização federal alcançou mais de 74 milhões de usuários em sites, redes sociais, aplicativos e influenciadores. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/governo-lula-mira-86-mil-sites-perfis-apostas-apos-proibicao-bets/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/27171142/bets-online-3-Gazeta-do-Povo-com-Dall-E-960x540.jpg",
-   "data": "2026-11-27T17:27:35-03:00"
-  },
-  {
-   "id": "73ee68726c87",
-   "titulo": "Bolsonaro tem “boa evolução” do tratamento, mas segue na UTI sem previsão de alta",
-   "resumo": "Ex-presidente está internado há uma semana para o tratamento de uma suboclusão intestinal e pneumonia nos dois pulmões. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/bolsonaro-boa-evolucao-tratamento-segue-uti-sem-previsao-alta/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/21103354/image-1-1-660x372.jpg",
-   "data": "2026-11-27T17:12:24-03:00"
-  },
-  {
-   "id": "456bfd1edab4",
-   "titulo": "PT teme “efeito Levy” enquanto Lula tenta reeditar política econômica do 1º mandato",
-   "resumo": "Petistas temem que indicação de Luiz Carlos Trabuco por Lula repita experiência de Joaquim Levy, ministro de Dilma",
-   "link": "https://www.gazetadopovo.com.br/economia/trabuco-pt-teme-efeito-levy-lula-tenta-reeditar-politica-economica-1-mandato/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/27154829/dilma-lula-levy-trabuco-960x540.jpg",
-   "data": "2026-11-27T17:00:00-03:00"
   },
   {
    "id": "d389673201c6",
@@ -420,42 +492,6 @@
    "data": "2026-11-27T16:16:55-03:00"
   },
   {
-   "id": "daf4ad3eb738",
-   "titulo": "Oposição não presidir Senado é ameaça à vida e à família, diz Bia Kicis",
-   "resumo": "No Fórum da Liberdade e Liderança, promovido pelo IFL Brasília, Bia Kicis disse que presidir Senado é crucial para defender vida e família.",
-   "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/oposicao-nao-presidir-senado-e-ameaca-a-vida-e-a-familia-diz-bia-kicis/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/27154434/biakicis-960x540.jpg",
-   "data": "2026-11-27T15:55:45-03:00"
-  },
-  {
-   "id": "4a29d32de453",
-   "titulo": "Do fim dos supersalários à previdência de militares: o que Durigan pensou para 2027 e agora deixa para Trabuco",
-   "resumo": "",
-   "link": "https://g1.globo.com/economia/noticia/2026/11/27/durigan-deixa-agenda-fiscal-para-2027.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/vmfddH4_jeBS_iqEQUkDxrOovdc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/A/epnS0VTAaB4bWD4Xgivw/fotojet-21-.jpg",
-   "data": "2026-11-27T15:50:34-03:00"
-  },
-  {
-   "id": "d3fce370a9cc",
-   "titulo": "Meirelles defende que Trabuco anuncie medidas de ajuste fiscal logo no início da gestão",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/27/meirelles-defende-que-trabuco-anuncie-ajuste-fiscal-no-inicio-da-gestao-e-enfrente-eventual-resistencia-de-aliados.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/LclzLz5Sai2Q2dsOQeqxSXYmb4k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/q/g4doPyQBGNcB0HFnvG9w/55658423199-5342f3f888-b.jpg",
-   "data": "2026-11-27T14:55:56-03:00"
-  },
-  {
-   "id": "0f6509e47ff4",
-   "titulo": "Manutenção de Moretti no Ministério do Planejamento é vista como praticamente certa, em um aceno de Lula ao PT",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/11/27/manutencao-de-moretti-no-ministerio-do-planejamento-e-vista-como-praticamente-certa-em-um-aceno-de-lula-ao-pt.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/Po7nuyLhz0m7jX9gpJ_RUnTPpjQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/Y/2Ofwy1SUeB8AhSWFTKGw/54841143876-e5619e96d1-b.jpg",
-   "data": "2026-11-27T14:30:48-03:00"
-  },
-  {
    "id": "dc3b6707d05b",
    "titulo": "Lula garante benefícios em novo governo, mas defende revisão",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-garante-beneficios-em-novo-governo-mas-defende-revisao\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/a…",
@@ -472,24 +508,6 @@
    "fonte": "Metrópoles",
    "imagem": "https://images.metroimg.com/2026/11/img-003-jpg-2.jpeg",
    "data": "2026-11-27T13:57:44-03:00"
-  },
-  {
-   "id": "45f7eaf1bc25",
-   "titulo": "Ministério da Justiça tirou do ar 86 mil sites e perfis com publicidade ilegal de bets desde proibição",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/11/27/ministerio-da-justica-tirou-do-ar-86-mil-sites-e-perfis-com-publicidade-ilegal-de-bets-desde-proibicao.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/1Z4PpB7sq90u0DfmooVLfOp0gzA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/j/A15LXkRK2IA5i4CCV7AA/thumb-fotos-2026-08-10t130151.958.jpg",
-   "data": "2026-11-27T13:51:19-03:00"
-  },
-  {
-   "id": "5f6e5201fe2f",
-   "titulo": "Quem é Letícia Villar, jogadora da seleção brasileira presa na Rússia que pediu ajuda a Lula",
-   "resumo": "",
-   "link": "https://g1.globo.com/mundo/noticia/2026/11/27/quem-e-leticia-villar-jogadora-da-selecao-brasileira-presa-na-russia-que-pediu-ajuda-a-lula.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/z00KsgR8VljEPKCMG8wqfw2ZlGM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/D/42oGsXR7Kql7PX9gsPAQ/fotojet-2026-11-27t123642.877.jpg",
-   "data": "2026-11-27T13:32:08-03:00"
   },
   {
    "id": "fd8a9d3bcefb",
@@ -580,33 +598,6 @@
    "fonte": "Metrópoles",
    "imagem": "https://images.metroimg.com/2026/07/presidente-do-pl-valdemar-costa-neto-fala-com-a-imprensa-apos-se-reunir-com-michelle-bolsonaro-metropoles-8-scaled.jpg",
    "data": "2026-11-26T02:00:08-03:00"
-  },
-  {
-   "id": "89c73e936683",
-   "titulo": "A influência de Joesley Batista na indicação de Trabuco para a Fazenda",
-   "resumo": "Empresário Joesley Batista foi um dos que defendeu junto a Lula o nome do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda",
-   "link": "https://www.metropoles.com/colunas/igor-gadelha/a-influencia-de-joesley-batista-na-indicacao-de-trabuco-para-a-fazenda",
-   "fonte": "Metrópoles",
-   "imagem": "https://images.metroimg.com/2024/05/28104218/Joesley-Batista-e-Lula.jpg",
-   "data": "2026-11-25T18:55:49-03:00"
-  },
-  {
-   "id": "bf885e06480e",
-   "titulo": "CCJ do Senado aprova PEC sobre papel da União no financiamento do DF",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/ccj-do-senado-aprova-pec-sobre-papel-da-uniao-no-financiamento-do-df\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-eb…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/ccj-do-senado-aprova-pec-sobre-papel-da-uniao-no-financiamento-do-df",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-11-25T13:09:00-03:00"
-  },
-  {
-   "id": "2e8422f675ec",
-   "titulo": "Efeito Americanas: CCJ do Senado tipifica crime de fraude contábil",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/efeito-americanas-ccj-do-senado-tipifica-crime-de-fraude-contabil\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/efeito-americanas-ccj-do-senado-tipifica-crime-de-fraude-contabil",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-11-25T10:39:00-03:00"
   }
  ]
 }
