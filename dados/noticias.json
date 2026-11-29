@@ -1,27 +1,207 @@
 {
- "atualizado": "2026-11-28T17:52:01.629791-03:00",
+ "atualizado": "2026-11-28T22:58:28.260018-03:00",
  "total": 66,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
   {
-   "id": "097a5869a112",
-   "titulo": "Quem é o espião russo que pode ser trocado por atleta brasileira",
-   "resumo": "Sergei Cherkasov foi condenado no Brasil por uso de documentos falsos; Letícia Villar cumpre pena por posse de drogas",
-   "link": "https://www.poder360.com.br/poder-internacional/quem-e-o-espiao-russo-que-pode-ser-trocado-por-atleta-brasileira/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-28T17:43:33-03:00"
+   "id": "da76b1dc7c4c",
+   "titulo": "Ex-sócio de Vorcaro ligado ao PT da Bahia volta à prisão",
+   "resumo": "A PF voltou a prender Augusto Lima, ex-sócio de Vorcaro no Banco Master, e investiga a ligação dele com o senador Jaques Wagner (PT-BA)",
+   "link": "https://www.gazetadopovo.com.br/republica/caso-master-augusto-lima-preso-novamente/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/28222709/EFEEPACLEMENS-BILAN-9-960x540.jpg",
+   "data": "2026-11-28T22:15:58-03:00"
   },
   {
-   "id": "21fc74808e1c",
-   "titulo": "Argentina perde disputa judicial por exploração de petróleo nas Malvinas",
-   "resumo": "Decisão foi tomada por 18 votos a 3; projeto apoiado pelo Reino Unido tem recursos recuperáveis estimados em 500 milhões de barris",
-   "link": "https://www.poder360.com.br/poder-internacional/argentina-perde-disputa-judicial-por-exploracao-de-petroleo-nas-malvinas/",
+   "id": "7ee035db830e",
+   "titulo": "Avião interrompe pouso no momento de terremoto nos EUA; assista",
+   "resumo": "Aeronave da Delta Air Lines aterrissou em Los Angeles cerca de 30 minutos depois do tremor de magnitude 5",
+   "link": "https://www.poder360.com.br/poder-internacional/aviao-interrompe-pouso-no-momento-de-terremoto-nos-eua-assista/",
    "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/11/comunicado-milei-malvinas-28.nov_.2026.png",
-   "data": "2026-11-28T17:32:24-03:00"
+   "imagem": "",
+   "data": "2026-11-28T22:12:59-03:00"
+  },
+  {
+   "id": "75f7e484563f",
+   "titulo": "Fumaça de queimadas leva 172 pessoas a buscar atendimento no Pará",
+   "resumo": "Prefeitura de Santarém decreta emergência em saúde pública por 180 dias; qualidade do ar no município paraense é classificada como muito ruim",
+   "link": "https://www.poder360.com.br/poder-saude/fumaca-de-queimadas-leva-172-pessoas-a-buscar-atendimento-no-para/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-28T21:27:01-03:00"
+  },
+  {
+   "id": "d9e8ecf69c47",
+   "titulo": "Justiça mantém prisão preventiva do jogador DVD",
+   "resumo": "O vascaíno David Corrêa da Fonseca foi detido na 5ª feira (26.nov) por possível interferência no andamento de uma investigação",
+   "link": "https://www.poder360.com.br/poder-justica/justica-mantem-prisao-preventiva-do-jogador-dvd/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-28T21:22:50-03:00"
+  },
+  {
+   "id": "613c23353e32",
+   "titulo": "Amazonas pede ao STF que Pará intensifique combate às queimadas",
+   "resumo": "Governo amazonense cita aumento de 281% na concentração de poluentes em Manaus e pede que Estado vizinho apresente medidas emergenciais em até 48 horas",
+   "link": "https://www.poder360.com.br/poder-justica/amazonas-pede-ao-stf-que-para-intensifique-combate-as-queimadas/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-28T21:21:05-03:00"
+  },
+  {
+   "id": "954fd6ea1830",
+   "titulo": "Valdemar vai se reunir com Lula para discutir indulto aos condenados do 8 de Janeiro",
+   "resumo": "Reunião de Valdemar com Lula está prevista para terça (1º). O presidente do PL quer discutir indulto aos condenados pelo 8 de Janeiro",
+   "link": "https://www.gazetadopovo.com.br/republica/reuniao-de-valdemar-com-lula/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/28210551/EFEEPACLEMENS-BILAN-7-960x540.jpg",
+   "data": "2026-11-28T21:08:34-03:00"
+  },
+  {
+   "id": "7293b00931fe",
+   "titulo": "Saiba quem é Augusto Lima, ex-sócio de Vorcaro ligado ao PT da Bahia",
+   "resumo": "Empresário comprou estatal privatizada pelo governo baiano em 2018; voltou a ser preso pela Polícia Federal neste sábado (28.nov)",
+   "link": "https://www.poder360.com.br/poder-economia/saiba-quem-e-augusto-lima-ex-socio-de-vorcaro-ligado-ao-pt-da-bahia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-28T20:45:46-03:00"
+  },
+  {
+   "id": "7d9cb18d1d50",
+   "titulo": "MSF manifesta indignação pela morte de 2 funcionários em Gaza",
+   "resumo": "Em comunicado publicado nas redes sociais, Médicos Sem Fronteiras cobra a responsabilização pelas mortes de 2 funcionários em Gaza",
+   "link": "https://www.poder360.com.br/poder-internacional/msf-manifesta-indignacao-pela-morte-de-2-funcionarios-em-gaza/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/11/post-msf.png",
+   "data": "2026-11-28T20:41:20-03:00"
+  },
+  {
+   "id": "8e39b6051278",
+   "titulo": "Michelle será decisiva na escolha de candidatura da direita à chefia do Senado",
+   "resumo": "Declaração pública de apoio de Michelle Bolsonaro a um dos nomes da direita na briga pela presidência do Senado poderá ter impacto decisivo.",
+   "link": "https://www.gazetadopovo.com.br/republica/michelle-sera-decisiva-na-escolha-de-candidatura-da-direita-a-chefia-do-senado/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/10/27234902/valdemar-michelle-bolsonaro-960x540.jpg",
+   "data": "2026-11-28T20:31:08-03:00"
+  },
+  {
+   "id": "e8dc4ca25160",
+   "titulo": "Caixa restabelece sistemas e aplicativos depois de instabilidade",
+   "resumo": "A instituição financeira confirmou que houve instabilidade pela manhã; pico de reclamações registrou 1.134 relatos de falhas técnicas",
+   "link": "https://www.poder360.com.br/poder-economia/caixa-restabelece-sistemas-e-aplicativos-depois-de-instabilidade/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/11/post-instabilidade-caixa-1.png",
+   "data": "2026-11-28T20:26:49-03:00"
+  },
+  {
+   "id": "f5a1a79896f0",
+   "titulo": "Desfile de Ação de Graças é realizado fora da data pela 1ª vez nos EUA",
+   "resumo": "Previsão de ventos fortes levou ao adiamento da 100ª edição do evento da Macy’s, que reuniu multidões em Nova York",
+   "link": "https://www.poder360.com.br/poder-internacional/desfile-de-acao-de-gracas-e-realizado-fora-da-data-pela-1a-vez-nos-eua/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-28T20:15:23-03:00"
+  },
+  {
+   "id": "45a32bf32e14",
+   "titulo": "Augusto Lima, que voltou a ser preso pela PF, é ligado a petistas da Bahia",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/viZhNw68U00x-bonaG-Fq-izXuc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/Q/g0MHKZQWaDvLRI5yPQLQ/banco-pleno.jpg",
+   "data": "2026-11-28T19:58:51-03:00"
+  },
+  {
+   "id": "dad7cfda952b",
+   "titulo": "Bolsonaro tem melhora clínica e avança para dieta cremosa, diz boletim",
+   "resumo": "Ex-presidente continua em tratamento contra suboclusão intestinal e broncopneumonia; internado desde 20 de novembro, segue sem previsão de alta",
+   "link": "https://www.poder360.com.br/poder-saude/bolsonaro-tem-melhora-clinica-e-avanca-para-dieta-cremosa-diz-boletim/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/11/boletim-medico-bolsonaro-28.nov_.2026.png",
+   "data": "2026-11-28T19:53:07-03:00"
+  },
+  {
+   "id": "3f7eba1699a4",
+   "titulo": "PF prende Augusto Lima, ex-sócio de Vorcaro no Banco Master",
+   "resumo": "Medida foi determinada pelo presidente do STF, Edson Fachin; mandado de prisão integra a 11ª fase da operação Compliance Zero",
+   "link": "https://www.poder360.com.br/poder-justica/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-28T19:40:36-03:00"
+  },
+  {
+   "id": "fd9896642540",
+   "titulo": "Ministro Waldez Góes passa por cirurgia de urgência",
+   "resumo": "O ministro da Integração e do Desenvolvimento Regional, Waldez Góes (PDT), foi submetido neste sábado, 28, a uma cirurgia de urgência em Macapá (AP) para retirar um cálculo renal que obstruía o ureter. O procedimento foi realizado no Hospit…",
+   "link": "https://oantagonista.com.br/brasil/ministro-waldez-goes-passa-por-cirurgia-de-urgencia/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2023/06/Lula-e-Waldez-Goes.jpg",
+   "data": "2026-11-28T19:24:39-03:00"
+  },
+  {
+   "id": "66bd4bbf027d",
+   "titulo": "PF prende ex-sócio de Vorcaro em nova fase de operação no caso Master",
+   "resumo": "A Polícia Federal prendeu preventivamente neste sábado, 28, Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master. A prisão, autorizada pelo presidente do Supremo Tribunal Federal (STF), Edson Fachin, ocorreu em Brasília e integra a 11ª …",
+   "link": "https://oantagonista.com.br/brasil/pf-prende-ex-socio-de-vorcaro-em-nova-fase-de-operacao-no-caso-master/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/Augusto-Lima.png",
+   "data": "2026-11-28T19:16:16-03:00"
+  },
+  {
+   "id": "4b2d5be47a5e",
+   "titulo": "Trabuco e Durigan se reúnem na terça; futuro ministro ainda não definiu nomes de sua equipe para transição",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/noticia/2026/11/28/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe-para-transicao.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/LclzLz5Sai2Q2dsOQeqxSXYmb4k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/q/g4doPyQBGNcB0HFnvG9w/55658423199-5342f3f888-b.jpg",
+   "data": "2026-11-28T19:05:17-03:00"
+  },
+  {
+   "id": "e6951717fc0f",
+   "titulo": "Presidente afastado do TCE-MT é transferido para a Papudinha",
+   "resumo": "O conselheiro Sérgio Ricardo de Almeida, presidente afastado do Tribunal de Contas de Mato Grosso (TCE-MT), foi transferido neste sábado, 28, para a Papudinha, no complexo penitenciário da Papuda, em Brasília. A mudança foi determinada pelo…",
+   "link": "https://oantagonista.com.br/brasil/presidente-afastado-do-tce-mt-e-transferido-para-a-papudinha/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Sergio-Ricardo-TCE-MT.jpg",
+   "data": "2026-11-28T19:02:25-03:00"
+  },
+  {
+   "id": "488ae8e2dffb",
+   "titulo": "Gilmar Mendes exalta legado de FHC após Lula chamá-lo de “morto-vivo”",
+   "resumo": "O ministro Gilmar Mendes (foto), do Supremo Tribunal Federal (STF), saiu em defesa do legado de Fernando Henrique Cardoso neste sábado, 28, após Lula (PT) ter chamado o ex-presidente de “morto-vivo”. Sem citar o petista, o magistrado destac…",
+   "link": "https://oantagonista.com.br/brasil/gilmar-mendes-exalta-legado-de-fhc-apos-lula-chama-lo-de-morto-vivo/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/05/55255512173_1864319236_k-e1778258911264.jpg",
+   "data": "2026-11-28T18:43:36-03:00"
+  },
+  {
+   "id": "024b3e64c07e",
+   "titulo": "Flávio acusa Dino de “malandragem jurídica” por suspender suas emendas",
+   "resumo": "Flávio Bolsonaro chama de “malandragem jurídica” a decisão de Dino que suspendeu a análise de R$ 79,3 milhões em emendas",
+   "link": "https://www.gazetadopovo.com.br/republica/emendas-de-flavio-bolsonaro-dino/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/28182846/EFEEPACLEMENS-BILAN-6-960x540.jpg",
+   "data": "2026-11-28T18:29:53-03:00"
+  },
+  {
+   "id": "378acb242730",
+   "titulo": "Milei volta a chamar Lula de ladrão e diz não ter interesse em ir à posse do petista",
+   "resumo": "Milei alegou que não insultou Lula e acusou novamente o petista de interferir na política da Argentina. Leia na Gazeta do Povo",
+   "link": "https://www.gazetadopovo.com.br/mundo/milei-volta-chamar-lula-ladrao-diz-nao-ter-interesse-ir-posse-petista/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/10/28110316/lula.milei_-960x540.jpg",
+   "data": "2026-11-28T18:21:35-03:00"
+  },
+  {
+   "id": "f1f8a82cc089",
+   "titulo": "Amazonas aciona STF por causa de queimadas no Pará",
+   "resumo": "O governo do Amazonas pediu ao Supremo Tribunal Federal (STF) que determine o reforço imediato das ações de combate aos incêndios florestais no Pará. Segundo o governo amazonense, a fumaça das queimadas pode estar contribuindo para a piora …",
+   "link": "https://oantagonista.com.br/brasil/amazonas-aciona-stf-por-causa-de-queimadas-no-para/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Captura-de-Tela-2026-10-11-as-10.24.06.png",
+   "data": "2026-11-28T18:14:50-03:00"
   },
   {
    "id": "f0b614a9961e",
@@ -31,24 +211,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/11/28173108/EFEEPACLEMENS-BILAN-4-2-960x540.jpg",
    "data": "2026-11-28T17:32:05-03:00"
-  },
-  {
-   "id": "1e0612795d70",
-   "titulo": "Gilmar enaltece FHC depois de Lula chamá-lo de “morto-vivo”",
-   "resumo": "Ministro do STF não citou a declaração nem o nome do petista, que pediu desculpas neste sábado (28.nov) pela \"gafe\"",
-   "link": "https://www.poder360.com.br/poder-justica/gilmar-enaltece-fhc-depois-de-lula-chama-lo-de-morto-vivo/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/11/declaracao-gilmar-mendes-fhc-28.nov_.2026.png",
-   "data": "2026-11-28T17:29:36-03:00"
-  },
-  {
-   "id": "a2dbd474cd75",
-   "titulo": "Alckmin na Segurança Pública é boa escolha, diz Tarso Genro",
-   "resumo": "Para ex-ministro da Justiça, vice-presidente é \"gestor experiente, pessoa de muita responsabilidade e honestidade\"",
-   "link": "https://www.poder360.com.br/poder-governo/alckmin-na-seguranca-publica-e-boa-escolha-diz-tarso-genro/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/z62f8c4aLBA/hqdefault.jpg",
-   "data": "2026-11-28T17:21:52-03:00"
   },
   {
    "id": "9dfc360036f7",
@@ -69,15 +231,6 @@
    "data": "2026-11-28T16:59:51-03:00"
   },
   {
-   "id": "8823584562b1",
-   "titulo": "Milei diz não ter interesse em ser convidado para posse de Lula",
-   "resumo": "Presidente argentino volta a criticar o petista, mas afirma que as relações comerciais entre Brasil e Argentina estão intactas",
-   "link": "https://www.poder360.com.br/poder-internacional/milei-diz-nao-ter-interesse-em-ser-convidado-para-posse-de-lula/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-28T16:56:41-03:00"
-  },
-  {
    "id": "1a349972d662",
    "titulo": "Nikolas quer proibir voos da FAB para ministros do STF",
    "resumo": "O deputado Nikolas Ferreira (PL-MG) anunciou que apresentará um projeto de lei para proibir ministros do Supremo Tribunal Federal (STF) de viajar em aeronaves da Força Aérea Brasileira (FAB). A proposta também prevê que o presidente da Cort…",
@@ -94,15 +247,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/11/28162702/correa.carlos-960x540.jpg",
    "data": "2026-11-28T16:27:50-03:00"
-  },
-  {
-   "id": "5f6dc77ef53a",
-   "titulo": "Anvisa diz que 48% compram caneta emagrecedora sem receita",
-   "resumo": "Agência discute manutenção da norma que obriga farmácias a reter prescrições médicas na venda dos medicamentos",
-   "link": "https://www.poder360.com.br/poder-saude/anvisa-diz-que-48-compram-caneta-emagrecedora-sem-receita/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-28T16:22:12-03:00"
   },
   {
    "id": "04c543b64102",
@@ -123,15 +267,6 @@
    "data": "2026-11-28T16:15:51-03:00"
   },
   {
-   "id": "870dcfc398f5",
-   "titulo": "Cleitinho canta em abertura do show de Zezé Di Camargo",
-   "resumo": "Governador eleito de MG participou da 7ª Recepção Sertaneja, em Nova Serrana (MG); segundo ele, sua presença no show não envolveu dinheiro público",
-   "link": "https://www.poder360.com.br/poder-gente/cleitinho-canta-em-abertura-do-show-de-zeze-di-camargo/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/11/Show-cleitinho-zeze-de-camargo.png",
-   "data": "2026-11-28T16:13:03-03:00"
-  },
-  {
    "id": "9832dcc9964f",
    "titulo": "Presidente do PL diz que vai se reunir com Lula na terça-feira",
    "resumo": "",
@@ -150,15 +285,6 @@
    "data": "2026-11-28T15:59:37-03:00"
   },
   {
-   "id": "5b53e103cddf",
-   "titulo": "Talibã proíbe uso de nomes de mulheres em documentos, diz jornal",
-   "resumo": "Determinação vale para a província de Balkh, no Afeganistão; mulheres também enfrentam restrições no acesso à saúde",
-   "link": "https://www.poder360.com.br/poder-internacional/taliba-proibe-uso-de-nomes-de-mulheres-em-documentos-diz-jornal/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-28T15:54:17-03:00"
-  },
-  {
    "id": "7cd70e965440",
    "titulo": "Roberto Reis na Crusoé: O avião é nosso, o piloto é deles",
    "resumo": "O Brasil desenvolveu uma curiosa modalidade de eleição presidencial: dois turnos para escolher quem governa e quatro anos para tentar provar que o país escolheu errado. Imagine um avião lotado de brasileiros saindo do aeroporto internaciona…",
@@ -166,24 +292,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/11/aviao-scaled-1.jpg",
    "data": "2026-11-28T15:38:08-03:00"
-  },
-  {
-   "id": "f3ba524d1616",
-   "titulo": "STJ pode barrar diplomação de deputado condenado por corrupção",
-   "resumo": "Sexta Turma do STJ julgará habeas corpus que suspendeu os efeitos da condenação de Jean Oliveira (PRD-RO); MPF pede revogação da liminar antes da diplomação",
-   "link": "https://www.poder360.com.br/poder-justica/stj-pode-barrar-diplomacao-de-deputado-condenado-por-corrupcao/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-28T15:36:11-03:00"
-  },
-  {
-   "id": "32004d7cbbb9",
-   "titulo": "Gilmar Mendes defende modernização nas relações de trabalho",
-   "resumo": "Em palestra para juízes do trabalho, ministro lembrou que o STF já reconheceu a “licitude da terceirização” e disse que a pejotização “não é um conceito jurídico de contornos fechados”",
-   "link": "https://www.poder360.com.br/poder-justica/gilmar-mendes-defende-modernizacao-nas-relacoes-de-trabalho/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-28T15:28:14-03:00"
   },
   {
    "id": "72778a4d829a",
@@ -222,15 +330,6 @@
    "data": "2026-11-28T13:19:00-03:00"
   },
   {
-   "id": "821722744031",
-   "titulo": "Lula defende escolha do “companheiro” Trabuco para Fazenda",
-   "resumo": "Lula (PT) defendeu neste sábado, 28, a escolha de Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, para comandar o Ministério da Fazenda a partir de 2027. Em transmissão ao vivo com o deputado André Janones (Rede-MG…",
-   "link": "https://oantagonista.com.br/brasil/lula-defende-escolha-do-companheiro-trabuco-para-fazenda/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/foto-canva-2026-11-27T123756.161.png",
-   "data": "2026-11-28T13:09:36-03:00"
-  },
-  {
    "id": "00328d8bbbe4",
    "titulo": "'Preciso trazer um top', diz Lula sobre escolha de Trabuco para Fazenda",
    "resumo": "",
@@ -249,15 +348,6 @@
    "data": "2026-11-28T12:57:32-03:00"
   },
   {
-   "id": "b274444caafc",
-   "titulo": "Associação de Alzheimer critica fala de Lula sobre FHC",
-   "resumo": "A Associação Brasileira de Alzheimer e Condições Relacionadas (ABRAz) divulgou neste sábado, 28, uma carta aberta para condenar a declaração de Lula (PT) sobre o estado de saúde do ex-presidente Fernando Henrique Cardoso. A entidade conside…",
-   "link": "https://oantagonista.com.br/brasil/associacao-de-alzheimer-critica-fala-de-lula-sobre-fhc/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2021/05/fhc.jpg",
-   "data": "2026-11-28T12:31:01-03:00"
-  },
-  {
    "id": "99da0c206f2d",
    "titulo": "Lula pede desculpas após chamar FHC de “morto-vivo” e admite gafe",
    "resumo": "Presidente reconheceu que errou ao comentar o estado de saúde de Fernando Henrique Cardoso, diagnosticado com Alzheimer avançado. Leia na Gazeta do Povo.",
@@ -265,15 +355,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/11/28115847/lula-foto-marcelo-camargo-agencia-brasil-9-960x540.jpg",
    "data": "2026-11-28T12:18:14-03:00"
-  },
-  {
-   "id": "021471b5aafa",
-   "titulo": "“Cometi uma gafe muito ruim”, diz Lula após chamar FHC de “morto-vivo”",
-   "resumo": "Lula (PT) pediu desculpas neste sábado, 28, por ter chamado o ex-presidente Fernando Henrique Cardoso de “morto-vivo”. Em transmissão ao vivo com o deputado federal André Janones, o petista disse ter reconhecido que errou ao comentar o esta…",
-   "link": "https://oantagonista.com.br/brasil/cometi-uma-gafe-muito-ruim-diz-lula-apos-chamar-fhc-de-morto-vivo/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Captura-de-Tela-2026-11-28-as-12.05.33-e1795878480297.png",
-   "data": "2026-11-28T12:17:58-03:00"
   },
   {
    "id": "dd7b12524ddc",
@@ -285,15 +366,6 @@
    "data": "2026-11-28T12:01:40-03:00"
   },
   {
-   "id": "7c9c6135aa21",
-   "titulo": "PGR se opõe a pedido do DF para obrigar União a socorrer o BRB",
-   "resumo": "A Procuradoria-Geral da República (PGR) se manifestou contra a tentativa do governo do Distrito Federal de obrigar a União e o Fundo Garantidor de Créditos (FGC) a viabilizar um empréstimo para socorrer o Banco de Brasília (BRB). Em parecer…",
-   "link": "https://oantagonista.com.br/brasil/pgr-se-opoe-a-pedido-do-df-para-obrigar-uniao-a-socorrer-o-brb/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/01/0d4a9209-scaled.jpg",
-   "data": "2026-11-28T11:47:13-03:00"
-  },
-  {
    "id": "96c0321b0072",
    "titulo": "Lula se desculpa por fala sobre estado de saúde de FHC: 'Cometi uma gafe muito ruim'",
    "resumo": "",
@@ -301,15 +373,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/8DBBxTGIialXUXmQ2t_c4wEMlEM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/6/2/eCRFAOS8ieyHBCzJwaAQ/imagem-do-whatsapp-de-2024-06-24-a-s-15.20.39-2d02e216.jpg",
    "data": "2026-11-28T11:27:47-03:00"
-  },
-  {
-   "id": "edcaebf3cd80",
-   "titulo": "Lula sanciona crédito para juízes aposentados compulsoriamente",
-   "resumo": "Lula sancionou uma lei que libera R$ 21 milhões para cobrir despesas com aposentadorias compulsórias de juízes. O crédito especial, publicado nesta sexta-feira, 27, no Diário Oficial da União, atende à Justiça do Trabalho e à Justiça Federa…",
-   "link": "https://oantagonista.com.br/brasil/lula-sanciona-credito-para-juizes-aposentados-compulsoriamente/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55662398133_45f6574588_6k-scaled.jpg",
-   "data": "2026-11-28T11:11:26-03:00"
   },
   {
    "id": "e93c3ad833b5",
@@ -328,15 +391,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/11/28095327/stf-sessao-30-09-2026-foto-reproducao-youtube-tv-justica-960x540.jpg",
    "data": "2026-11-28T09:53:51-03:00"
-  },
-  {
-   "id": "427b0b842e9c",
-   "titulo": "Resumo da semana: Câmara desafia STF para salvar mandato e imunidade de Van Hattem",
-   "resumo": "Os principais assuntos da semana estão reunidos no especial de melhores momentos do Gazeta Agora. Acompanhe.",
-   "link": "https://www.gazetadopovo.com.br/republica/resumo-da-semana-camara-desafia-stf-para-salvar-mandato-e-imunidade-de-van-hattem/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/27182531/thumb-gazeta-agora_cortes-34-960x540.jpg",
-   "data": "2026-11-28T09:31:00-03:00"
   },
   {
    "id": "ad685b937a86",
@@ -402,42 +456,6 @@
    "data": "2026-11-28T00:00:00-03:00"
   },
   {
-   "id": "e3479fa4adf6",
-   "titulo": "Moraes autoriza Braga Netto a deixar prisão para acompanhar nascimento da primeira neta",
-   "resumo": "Ex-ministro de Bolsonaro, general Braga Netto poderá deixar a prisão para acompanhar o nascimento da primeira neta.",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-autoriza-braga-netto-a-deixar-prisao-para-acompanhar-nascimento-da-primeira-neta/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/27224218/general-braga-netto-960x540.jpg",
-   "data": "2026-11-27T22:44:09-03:00"
-  },
-  {
-   "id": "0a091eace419",
-   "titulo": "Moraes autoriza Mauro Cid a mudar para o Rio de Janeiro",
-   "resumo": "Moraes acolheu parecer favorável da PGR e permitiu a transferência de Mauro Cid de Brasília para Niterói, no Rio de Janeiro.",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-autoriza-mauro-cid-a-mudar-para-o-rio-de-janeiro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/27215941/mauro-cid-2-960x540.jpg",
-   "data": "2026-11-27T22:03:20-03:00"
-  },
-  {
-   "id": "c60cb3f9ff20",
-   "titulo": "Fachin libera R$ 316 milhões do Master ao BRB, mas mantém bloqueio de outros valores",
-   "resumo": "Decisão atende parcialmente ao pleito do BRB; valores com disputa de titularidade seguem bloqueados. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/economia/fachin-libera-r-316-milhoes-do-master-ao-brb/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/27212601/fachin-1-960x540.jpg",
-   "data": "2026-11-27T21:32:31-03:00"
-  },
-  {
-   "id": "1df0b31a93ec",
-   "titulo": "Centrais sindicais divergem sobre indicação de executivo para a Fazenda",
-   "resumo": "A escolha de Luiz Carlos Trabuco para a Fazenda dividiu sindicatos. CUT e CTB recusam apoio, enquanto outras centrais defendem diálogo e juros baixos.",
-   "link": "https://www.gazetadopovo.com.br/republica/centrais-sindicais-divergem-sobre-indicacao-de-executivo-para-a-fazenda/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/27195256/5RE55AQHEJEO7LN5LC2U6NHEC4-1-1-2-960x540.jpg",
-   "data": "2026-11-27T19:52:49-03:00"
-  },
-  {
    "id": "1bf32c0cf8aa",
    "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/a…",
@@ -463,24 +481,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-11-27T16:51:00-03:00"
-  },
-  {
-   "id": "7d72d7244c34",
-   "titulo": "#NÃOÉBEMASSIM: STF não proibiu pacientes de irem à Justiça por remédios fora da lista do SUS, mas impôs condições para liberação",
-   "resumo": "",
-   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/11/27/naoebemassim-stf-nao-proibiu-pacientes-de-irem-a-justica-por-remedios-fora-da-lista-do-sus-mas-impos-condicoes-para-liberacao.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/ARbXFBLMwiWgQafwVfM3YZbfQCo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/9/lwbD2xRzCHG0Dnw72DGA/abre-materia-fof-77-.png",
-   "data": "2026-11-27T16:48:02-03:00"
-  },
-  {
-   "id": "72a387619195",
-   "titulo": "Dino suspende tramitação de emendas de Flávio Bolsonaro para 2027 e pede ao Senado explicações sobre atuação do senador",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/11/27/dino-suspende-tramitacao-de-emendas-de-flavio-bolsonaro-para-2027-ministro-pediu-que-senado-explique-atuacao-do-senador-de-fora-do-pais.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/nTaQkZ8O7uT6kouojAhx3qvMNu0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/0/HTDAGVRT2yY42WYepLcw/55663116704-ad8050d746-k.jpg",
-   "data": "2026-11-27T16:27:37-03:00"
   },
   {
    "id": "e2cd05933455",
