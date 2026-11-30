@@ -1,27 +1,171 @@
 {
- "atualizado": "2026-11-29T22:53:55.869638-03:00",
- "total": 60,
+ "atualizado": "2026-11-30T08:27:41.470168-03:00",
+ "total": 57,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
   {
-   "id": "03ef943e8927",
-   "titulo": "Janones lamenta derrota de Sánchez na Espanha",
-   "resumo": "Deputado mineiro havia declarado apoio a primeiro-ministro espanhol, que perdeu apoio no parlamento nas eleições deste domingo (29.nov.2026)",
-   "link": "https://www.poder360.com.br/poder-congresso/janones-lamenta-derrota-de-sanchez-na-espanha/",
+   "id": "51ab93bba6b1",
+   "titulo": "Como os computadores ajudam a descobrir novos medicamentos",
+   "resumo": "Biologia computacional ajuda a orientar experimentos, mas suas previsões ainda não substituem modelos e estudos em humanos",
+   "link": "https://www.poder360.com.br/?p=2654286",
    "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/11/janones-lamenta-derrota-sanchez-1.png",
-   "data": "2026-11-29T22:33:12-03:00"
+   "imagem": "",
+   "data": "2026-11-30T08:20:45-03:00"
   },
   {
-   "id": "81cd0876b01e",
-   "titulo": "Políticos lamentam a morte de Eunício Oliveira",
-   "resumo": "Deputado morreu aos 74 anos neste domingo (29.nov) depos de \"longo tratamento contra leucemia e mielodisplasia\"",
-   "link": "https://www.poder360.com.br/poder-congresso/politicos-lamentam-a-morte-de-eunicio-oliveira/",
+   "id": "9ed29616958c",
+   "titulo": "STJ barra recurso de vereador condenado por dizer que veria Camilo Santana algemado",
+   "resumo": "Inspetor Alberto comentava delação de Wesley Batista com menção à campanha de Camilo. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/stj-barra-recurso-de-vereador-condenado-por-dizer-que-veria-camilo-santana-algemado/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/30081122/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-4-960x540.jpg",
+   "data": "2026-11-30T08:12:43-03:00"
+  },
+  {
+   "id": "d5b3085e53bd",
+   "titulo": "Ministério da Saúde destina R$ 200 milhões para maternidades filantrópicas",
+   "resumo": "Valor integral do pacote de R$ 1 bilhão para Santas Casas; repasse custeia assistência em 893 unidades do SUS",
+   "link": "https://www.poder360.com.br/poder-saude/ministerio-da-saude-destina-r-200-milhoes-para-maternidades-filantropicas/",
    "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/11/morre-eunicio-hugo-motta.png",
-   "data": "2026-11-29T22:26:38-03:00"
+   "imagem": "",
+   "data": "2026-11-30T08:10:52-03:00"
+  },
+  {
+   "id": "6e5a862e618d",
+   "titulo": "Pedro Sánchez demite-se do comando do PSOE, diz jornal",
+   "resumo": "Decisão se dá um dia depois de partidos de direita terem conquistado a maioria parlamentar na Espanha",
+   "link": "https://www.poder360.com.br/poder-internacional/pedro-sanchez-demite-se-do-comando-do-psoe/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/11/espanhois-urnas-eleicoes-antecipadas-27-nov-2026-1-04-2-scaled.jpg",
+   "data": "2026-11-30T08:02:26-03:00"
+  },
+  {
+   "id": "e323188d8caa",
+   "titulo": "Logística influencia compra e venda de trigo no Brasil",
+   "resumo": "País importa de 60 nações e exporta para 142; área de cultivo pode dobrar com mais 4 milhões de hectares",
+   "link": "https://www.poder360.com.br/poder-agro/logistica-influencia-compra-e-venda-de-trigo-no-brasil/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-30T08:00:30-03:00"
+  },
+  {
+   "id": "a6d229e951be",
+   "titulo": "Lula reverte expectativas negativas com escolha de Trabuco, mas terá que acertar novas medidas fiscais",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/11/30/lula-reverte-expectativas-negativas-com-escolha-de-trabuco-mas-tera-que-acertar-novas-medidas-fiscais.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/vCQSSmvIdcY_pPuWJFirttFsZhA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/T/r8WRyyQV2Q950jyvD01Q/b5dc3820-ce2b-11f1-9f18-490cec60aa0f.jpg.webp",
+   "data": "2026-11-30T07:53:41-03:00"
+  },
+  {
+   "id": "31697f967895",
+   "titulo": "Turismo da China mira idosos e famílias para impulsionar setor",
+   "resumo": "Empresas apostam em idosos, famílias e turistas de alto padrão oferecendo experiências mais personalizadas",
+   "link": "https://www.poder360.com.br/poder-china/turismo-da-china-mira-idosos-e-familias-para-impulsionar-setor/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-30T07:50:31-03:00"
+  },
+  {
+   "id": "14620d9194e7",
+   "titulo": "Anvisa aprova 2 medicamentos à base de semaglutida e liraglutida",
+   "resumo": "Registros da Conlira, da Farma Vision, e do Moduclick, da Althaia, foram publicados no Diário Oficial da União",
+   "link": "https://www.poder360.com.br/poder-saude/anvisa-aprova-2-medicamentos-a-base-de-semaglutida-e-liraglutida/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-30T07:45:34-03:00"
+  },
+  {
+   "id": "6bcb5f9a2b53",
+   "titulo": "Alibaba e AliExpress têm 5 dias para retirar anúncios de canetas injetoras",
+   "resumo": "Senacon determinou a remoção de ofertas sem comprovação de regularidade sanitária junto à Anvisa; multa diária é de R$ 100 mil",
+   "link": "https://www.poder360.com.br/poder-justica/alibaba-e-aliexpress-tem-5-dias-para-retirar-anuncios-de-canetas-injetoras/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-30T07:27:57-03:00"
+  },
+  {
+   "id": "4a6ad1ff681d",
+   "titulo": "EUA destroem drone do Irã que tentava instalar minas em Ormuz",
+   "resumo": "Comando Central do país divulga vídeo do ataque e afirma que principais rotas do estreito estão livres de minas marítimas",
+   "link": "https://www.poder360.com.br/poder-internacional/eua-destroem-drone-do-ira-que-tentava-instalar-minas-em-ormuz/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-30T07:24:43-03:00"
+  },
+  {
+   "id": "4fae0a029897",
+   "titulo": "Controle rigoroso da pressão protege o cérebro após AVC, diz estudo",
+   "resumo": "Pesquisa brasileira indica que manter a pressão sistólica abaixo de 120 mmHg reduz em 21% o risco de novos eventos",
+   "link": "https://www.poder360.com.br/poder-saude/controle-rigoroso-da-pressao-protege-cerebro-pos-avc-diz-estudo/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-30T07:20:26-03:00"
+  },
+  {
+   "id": "936c9b1bd543",
+   "titulo": "Ex-prefeito é condenado a pagar R$ 103 mil por fazer “22” no terraço da prefeitura",
+   "resumo": "Joa Barbaglio recebeu Flávio durante campanha presidencial de Jair Bolsonaro em 2022. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/ex-prefeito-e-condenado-a-pagar-r-103-mil-por-fazer-22-no-terraco-da-prefeitura/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/30071522/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-3-960x540.jpg",
+   "data": "2026-11-30T07:20:21-03:00"
+  },
+  {
+   "id": "c11feb5b194a",
+   "titulo": "Hugo Motta decreta três dias de luto na Câmara pela morte de Eunício Oliveira",
+   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), decretou três dias de luto oficial na Casa pela morte do ex-presidente do Senado e deputado federal Eunício Oliveira (MDB-CE), ocorrida neste domingo, 29. Em manifestação, …",
+   "link": "https://oantagonista.com.br/brasil/hugo-motta-decreta-tres-dias-de-luto-na-camara-pela-morte-de-eunicio-oliveira/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Eunicio_oliveira_1.jpg",
+   "data": "2026-11-30T07:13:50-03:00"
+  },
+  {
+   "id": "4c11059d15f2",
+   "titulo": "Comissão aprova tarifa social de luz para idoso sem CadÚnico",
+   "resumo": "Benefício vale para pessoas com 60 anos ou mais e renda de até 1 salário mínimo; texto ainda vai ao Plenário da Câmara dos Deputados",
+   "link": "https://www.poder360.com.br/poder-congresso/comissao-aprova-tarifa-social-de-luz-para-idoso-sem-cadunico/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-30T07:00:45-03:00"
+  },
+  {
+   "id": "6b66143a1c6b",
+   "titulo": "Decisão do STF sobre Cleitinho abre caminho para defesa de Van Hattem",
+   "resumo": "Entenda como a decisão do STF sobre o senador Cleitinho cria um precedente de imunidade parlamentar que pode beneficiar Marcel Van Hattem no caso do delegado Shor.",
+   "link": "https://www.gazetadopovo.com.br/republica/decisao-do-stf-sobre-cleitinho-abre-caminho-para-defesa-de-van-hattem/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/30012216/marcel-van-hattem-senado-stf-1-960x540.jpg",
+   "data": "2026-11-30T01:22:06-03:00"
+  },
+  {
+   "id": "98baa29ff641",
+   "titulo": "Luiz Carlos Trabuco: o que pensa o escolhido de Lula para comandar a economia - O Assunto #1855",
+   "resumo": "",
+   "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/11/30/luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-1855.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/AfhIw1hoOeBzEldzGssE9BEI7Ic=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/x/lwYgxJS9OcsAWUnX0ymQ/54075991548-7feeea8a25-k.jpg",
+   "data": "2026-11-30T00:30:01-03:00"
+  },
+  {
+   "id": "b548f4decc9a",
+   "titulo": "Violência doméstica: 26 mil agressores usaram tornozeleira no primeiro semestre; monitoramento aumentou 191% de janeiro a junho",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/11/30/violencia-domestica-26-mil-agressores-usaram-tornozeleira-no-primeiro-semestre-monitoramento-aumentou-191percent-de-janeiro-a-junho.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/pxaUkgZjG-ecYYpQpa2zdQ5J1qM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/P/dfDgzRS5Or2JtSWbR1cg/balanco-sap-20191220-1436392141.jpg",
+   "data": "2026-11-30T00:00:01-03:00"
+  },
+  {
+   "id": "f34b030d1f9c",
+   "titulo": "De fora do ajuste fiscal, emendas parlamentares devem crescer R$ 7,8 bilhões em 2027",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/11/30/de-fora-do-ajuste-fiscal-emendas-parlamentares-devem-crescer-r-78-bilhoes-em-2027.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/S4dNqmfMy-VGhhFbPe5EcbDHuUQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/u/3ja7BUQrKLJGTvzs6ryQ/globo-canal-4-20260505-2000-frame-150493.jpeg",
+   "data": "2026-11-30T00:00:01-03:00"
   },
   {
    "id": "5f595a5ba59f",
@@ -33,15 +177,6 @@
    "data": "2026-11-29T22:25:33-03:00"
   },
   {
-   "id": "f2691f5f79ec",
-   "titulo": "Trump e Milei comemoram derrota de Sánchez na Espanha",
-   "resumo": "Eleição geral do país dá maioria parlamentar aos partidos de direita PP e Vox; resultado das urnas pode pôr fim ao governo do primeiro-ministro",
-   "link": "https://www.poder360.com.br/poder-internacional/trump-e-milei-comemoram-derrota-de-sanchez-na-espanha/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/11/javier-milei-post-29.nov_.png",
-   "data": "2026-11-29T22:25:09-03:00"
-  },
-  {
    "id": "28a2013ee300",
    "titulo": "Eunício Oliveira será velado no Congresso; Alcolumbre decreta três dias de luto oficial",
    "resumo": "O deputado federal Eunício Oliveira (MDB-CE), ex-presidente do Senado e do Congresso Nacional, será velado no Salão Negro do Congresso Nacional. A informação foi divulgada neste domingo, 29, pelo presidente do Senado, Davi Alcolumbre (União…",
@@ -49,15 +184,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Eunicio_Oliveira.jpg",
    "data": "2026-11-29T21:54:35-03:00"
-  },
-  {
-   "id": "c279c6d74d27",
-   "titulo": "Eunício Oliveira morre aos 74 anos",
-   "resumo": "Deputado federal pelo MDB do Ceará foi presidente do Senado e ministro de Lula; Alcolumbre diz que velório será no Congresso",
-   "link": "https://www.poder360.com.br/poder-congresso/eunicio-oliveira-morre-aos-74-anos/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-29T21:52:48-03:00"
   },
   {
    "id": "9ff746aa7824",
@@ -87,24 +213,6 @@
    "data": "2026-11-29T21:21:17-03:00"
   },
   {
-   "id": "7762bacf0c11",
-   "titulo": "Bolsonaro segue internado, mas já progrediu para dieta pastosa",
-   "resumo": "Novo boletim médico afirma que ex-presidente segue em tratamento, sem previsão de alta hospitalar",
-   "link": "https://www.poder360.com.br/poder-gente/bolsonaro-segue-internado-mas-ja-progrediu-para-dieta-pastosa/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-29T20:48:31-03:00"
-  },
-  {
-   "id": "0a3d5f768756",
-   "titulo": "Sánchez reconhece derrota e diz que está no “lado certo da história”",
-   "resumo": "Com maioria de direita no Parlamento, atual primeiro-ministro da Espanha deve dar lugar a Alberto Núñez Feijóo",
-   "link": "https://www.poder360.com.br/poder-internacional/sanchez-reconhece-derrota-e-diz-que-esta-no-lado-certo-da-historia/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-29T20:21:53-03:00"
-  },
-  {
    "id": "426e5b6235a1",
    "titulo": "Bolsonaro evolui bem, mas segue sem previsão de alta",
    "resumo": "Jair Bolsonaro segue internado na UTI do Hospital DF Star, em Brasília, sem previsão de alta, apesar da melhora no quadro de saúde. Boletim médico divulgado neste domingo, 29, informa que o ex-presidente apresenta boa evolução clínica e lab…",
@@ -112,15 +220,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/11/foto-canva-2026-11-24T143717.664.png",
    "data": "2026-11-29T20:11:16-03:00"
-  },
-  {
-   "id": "8854eb5a488e",
-   "titulo": "Valdemar Costa Neto cancela encontro que havia marcado com Lula",
-   "resumo": "Presidente do PL diz que integrantes do PT distorceram o propósito da reunião marcada para 1º de dezembro",
-   "link": "https://www.poder360.com.br/poder-congresso/valdemar-costa-neto-cancela-encontro-que-havia-marcado-com-lula/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-29T19:57:45-03:00"
   },
   {
    "id": "53405cf21e23",
@@ -132,24 +231,6 @@
    "data": "2026-11-29T19:57:35-03:00"
   },
   {
-   "id": "3b255a8ec0ac",
-   "titulo": "Lindbergh critica “silenciamento” de divergências sobre ajuste fiscal",
-   "resumo": "Deputado do PT afirma ser preciso defender o direito ao debate e que passará a fazer vídeos sobre economia",
-   "link": "https://www.poder360.com.br/poder-economia/lindbergh-critica-silenciamento-de-divergencias-sobre-ajuste-fiscal/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/UhqrHdhDopg/hqdefault.jpg",
-   "data": "2026-11-29T19:46:08-03:00"
-  },
-  {
-   "id": "f115c07d4005",
-   "titulo": "Robôs humanoides lutam e exibem habilidades em feira tech na China",
-   "resumo": "Desde tocar piano até a participar de linhas de montagem, máquinas executam diversas atividades cotidianas",
-   "link": "https://www.poder360.com.br/poder-tech/robos-humanoides-lutam-e-exibem-habilidades-em-feira-tech-na-china/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/W2uPl23IXlk/hqdefault.jpg",
-   "data": "2026-11-29T19:16:30-03:00"
-  },
-  {
    "id": "2f3892180cee",
    "titulo": "Valdemar cancela reunião com Lula e diz que PL não fará parte da base do governo",
    "resumo": "",
@@ -157,15 +238,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/IgHRcCbmrzrNeDeW0lrIDgxEj6w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/7/yl3ghgRommEPxBCiJZsA/53150698483-4e0c1bbc4a-k.jpg",
    "data": "2026-11-29T19:09:26-03:00"
-  },
-  {
-   "id": "61185a7b8c7f",
-   "titulo": "Serpro fará 2 data centers de R$ 3 bi para suportar a reforma tributária",
-   "resumo": "Estatal estima 110 bilhões de transações anuais e quer reforçar a soberania digital do país",
-   "link": "https://www.poder360.com.br/poder-tech/serpro-fara-2-data-centers-de-r-3-bi-para-suportar-a-reforma-tributaria/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-29T19:00:20-03:00"
   },
   {
    "id": "fa10f43fdba1",
@@ -285,15 +357,6 @@
    "data": "2026-11-29T14:22:56-03:00"
   },
   {
-   "id": "fb75e4d1217c",
-   "titulo": "Josias Teófilo na Crusoé: Em defesa do maximalismo",
-   "resumo": "Já tem umas boas décadas que o chamado “minimalismo” entrou na moda e não saiu mais. Ele está na arquitetura, no design de marcas e automobilístico, nas artes plásticas e na música. Está em todo lugar! Virou um padrão de elegância ter casas…",
-   "link": "https://oantagonista.com.br/brasil/josias-teofilo-na-crusoe-em-defesa-do-maximalismo/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/gilberto.jpg",
-   "data": "2026-11-29T14:00:00-03:00"
-  },
-  {
    "id": "7b5907be87d1",
    "titulo": "PT fecha a porta para anistia do 8 de Janeiro antes de reunião entre Lula e Valdemar",
    "resumo": "Edinho Silva diz que benefício é inegociável. Encontro entre Lula e o chefe do PL deve discutir anistia e apoio político ao governo. Leia na Gazeta do Povo.",
@@ -301,33 +364,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/11/29123026/edinho-silva-foto-paulo-pinto-agencia-brasil-960x540.jpg",
    "data": "2026-11-29T12:39:23-03:00"
-  },
-  {
-   "id": "8fb459ea1089",
-   "titulo": "Bolsonaro evolui alimentação no hospital, mas sem previsão de alta",
-   "resumo": "Saúde do ex-presidente apresenta melhora após quadro de suboclusão intestinal e broncopneumonia. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/bolsonaro-evolui-alimentacao-hospital-sem-previsao-alta/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/21103354/image-1-1-660x372.jpg",
-   "data": "2026-11-29T11:52:47-03:00"
-  },
-  {
-   "id": "f43af430d82c",
-   "titulo": "O que impede o PL de lançar uma candidatura competitiva contra Hugo Motta",
-   "resumo": "PL precisa vencer racha interno, falta de votos e a máquina de Hugo Motta para disputar o comando da Câmara. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/o-que-impede-o-pl-de-lancar-uma-candidatura-competitiva-contra-hugo-motta/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/16155219/hugo-motta-nikolas-ferreira-1-960x540.jpg",
-   "data": "2026-11-29T11:12:42-03:00"
-  },
-  {
-   "id": "53a12d57a415",
-   "titulo": "Como era a relação de amizade de ex-sócio de Vorcaro e ex-líder de Lula",
-   "resumo": "Prisão de Augusto Lima, ex-sócio de Daniel Vorcaro, reacende questionamentos sobre a proximidade com o senador petista. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/como-era-relacao-amizade-ex-socio-vorcaro-ex-lider-lula/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/29105608/jaques-wagner-foto-pedro-franca-agencia-senado-960x540.jpg",
-   "data": "2026-11-29T10:56:28-03:00"
   },
   {
    "id": "3c98490ba12c",
@@ -391,42 +427,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/fyg47X71j-9c40nKRu8whCRTsV8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/R/X/4APWJaT0ANik5ovIvb4w/50969871752-3ac84c4596-k.jpg",
    "data": "2026-11-29T00:00:00-03:00"
-  },
-  {
-   "id": "a196b758635d",
-   "titulo": "Congresso tem 150 propostas sobre mudanças do judiciário",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/11/29/congresso-pecs-judiciario-levantamento.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/r1TGB2CBGC5J79rVn_7DEHTzIvg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/A/tSID1SRbmUJpvWXekRfw/46735749802-a1deb07044-k.jpg",
-   "data": "2026-11-29T00:00:00-03:00"
-  },
-  {
-   "id": "341b157ed2db",
-   "titulo": "Maioridade penal: Congresso já teve mais de 50 propostas sobre o tema desde 1988",
-   "resumo": "A proposta de redução da maioridade penal, que deve ser analisada nesta semana pela Câmara dos Deputados, não é uma novidade na história do Congresso. Desde a promulgação da Constituição de 1988, ao menos 59 projetos sobre o tema foram apre…",
-   "link": "https://g1.globo.com/politica/noticia/2026/11/29/maioridade-penal-congresso-ja-teve-mais-de-50-propostas-sobre-o-tema-desde-1988.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "",
-   "data": "2026-11-29T00:00:00-03:00"
-  },
-  {
-   "id": "45a32bf32e14",
-   "titulo": "Augusto Lima, que voltou a ser preso pela PF, é ligado a petistas da Bahia",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/viZhNw68U00x-bonaG-Fq-izXuc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/Q/g0MHKZQWaDvLRI5yPQLQ/banco-pleno.jpg",
-   "data": "2026-11-28T19:58:51-03:00"
-  },
-  {
-   "id": "4b2d5be47a5e",
-   "titulo": "Trabuco e Durigan se reúnem na terça; futuro ministro ainda não definiu nomes de sua equipe para transição",
-   "resumo": "",
-   "link": "https://g1.globo.com/economia/noticia/2026/11/28/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe-para-transicao.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/LclzLz5Sai2Q2dsOQeqxSXYmb4k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/q/g4doPyQBGNcB0HFnvG9w/55658423199-5342f3f888-b.jpg",
-   "data": "2026-11-28T19:05:17-03:00"
   },
   {
    "id": "f8110c786b43",
@@ -517,33 +517,6 @@
    "fonte": "Metrópoles",
    "imagem": "https://images.metroimg.com/2026/11/img-003-jpg-2.jpeg",
    "data": "2026-11-27T13:57:44-03:00"
-  },
-  {
-   "id": "fd8a9d3bcefb",
-   "titulo": "Chegada de Trabuco ao governo é maior gesto de Lula desde Alckmin como vice",
-   "resumo": "Lula faz gesto ao mercado com chegada de Luiz Carlos Trabuco à Fazenda, comparável a escolha de Geraldo Alckmin como seu vice",
-   "link": "https://www.metropoles.com/colunas/igor-gadelha/chegada-de-trabuco-ao-governo-e-maior-gesto-de-lula-desde-alckmin-como-vice",
-   "fonte": "Metrópoles",
-   "imagem": "https://images.metroimg.com/2026/11/luiz-carlos-trabuco-metropoles-1-scaled.jpg",
-   "data": "2026-11-27T06:00:40-03:00"
-  },
-  {
-   "id": "60a0998813eb",
-   "titulo": "Alckmin será ministro da Segurança e avalia convidar Gakiya para secretário",
-   "resumo": "Segundo aliados, Geraldo Alckmin deve convidar o promotor Lincoln Gakiya para ser um \"supersecretário\" do Ministério da Segurança Pública",
-   "link": "https://www.metropoles.com/colunas/igor-gadelha/alckmin-sera-ministro-da-seguranca-e-avalia-convidar-gakiya-para-secretario",
-   "fonte": "Metrópoles",
-   "imagem": "https://images.metroimg.com/2026/04/alckmin-congresso-pt.jpeg",
-   "data": "2026-11-27T05:30:34-03:00"
-  },
-  {
-   "id": "a35980c99f8f",
-   "titulo": "Lula indica a aliados que quer um perfil político na Secom",
-   "resumo": "Sinalização de Lula levou lideranças petistas a apostarem que o presidente nacional do PT, Edinho Silva, deve assumir o comando da Secom",
-   "link": "https://www.metropoles.com/colunas/igor-gadelha/lula-indica-a-aliados-que-quer-um-perfil-politico-na-secom",
-   "fonte": "Metrópoles",
-   "imagem": "https://images.metroimg.com/2026/11/lula-reuniao-cnpe-11.jpeg",
-   "data": "2026-11-27T02:00:20-03:00"
   }
  ]
 }
