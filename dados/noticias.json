@@ -1,18 +1,207 @@
 {
- "atualizado": "2026-11-29T16:09:47.173290-03:00",
- "total": 62,
+ "atualizado": "2026-11-29T22:53:55.869638-03:00",
+ "total": 60,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
   {
-   "id": "42a03000dcbd",
-   "titulo": "Opep+ não ajustará a produção de petróleo no 1º trimestre de 2027",
-   "resumo": "Grupo manterá cotas atuais e voltará a avaliar volume de extração em junho; possibilidade de revisão não está descartada",
-   "link": "https://www.poder360.com.br/poder-internacional/opep-nao-ajustara-a-producao-de-petroleo-no-1o-trimestre-de-2027/",
+   "id": "03ef943e8927",
+   "titulo": "Janones lamenta derrota de Sánchez na Espanha",
+   "resumo": "Deputado mineiro havia declarado apoio a primeiro-ministro espanhol, que perdeu apoio no parlamento nas eleições deste domingo (29.nov.2026)",
+   "link": "https://www.poder360.com.br/poder-congresso/janones-lamenta-derrota-de-sanchez-na-espanha/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/11/janones-lamenta-derrota-sanchez-1.png",
+   "data": "2026-11-29T22:33:12-03:00"
+  },
+  {
+   "id": "81cd0876b01e",
+   "titulo": "Políticos lamentam a morte de Eunício Oliveira",
+   "resumo": "Deputado morreu aos 74 anos neste domingo (29.nov) depos de \"longo tratamento contra leucemia e mielodisplasia\"",
+   "link": "https://www.poder360.com.br/poder-congresso/politicos-lamentam-a-morte-de-eunicio-oliveira/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/11/morre-eunicio-hugo-motta.png",
+   "data": "2026-11-29T22:26:38-03:00"
+  },
+  {
+   "id": "5f595a5ba59f",
+   "titulo": "Valdemar cancela reunião com Lula sobre anistia e reafirma PL na oposição",
+   "resumo": "O presidente do PL, Valdemar Costa Neto, cancelou reunião com Lula sobre anistia. Ele acusa petistas de distorcer a pauta.",
+   "link": "https://www.gazetadopovo.com.br/republica/valdemar-cancela-reuniao-com-lula-sobre-anistia-e-reafirma-pl-na-oposicao/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/10/26195209/pl-valdemar-costa-neto-960x540.jpg",
+   "data": "2026-11-29T22:25:33-03:00"
+  },
+  {
+   "id": "f2691f5f79ec",
+   "titulo": "Trump e Milei comemoram derrota de Sánchez na Espanha",
+   "resumo": "Eleição geral do país dá maioria parlamentar aos partidos de direita PP e Vox; resultado das urnas pode pôr fim ao governo do primeiro-ministro",
+   "link": "https://www.poder360.com.br/poder-internacional/trump-e-milei-comemoram-derrota-de-sanchez-na-espanha/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/11/javier-milei-post-29.nov_.png",
+   "data": "2026-11-29T22:25:09-03:00"
+  },
+  {
+   "id": "28a2013ee300",
+   "titulo": "Eunício Oliveira será velado no Congresso; Alcolumbre decreta três dias de luto oficial",
+   "resumo": "O deputado federal Eunício Oliveira (MDB-CE), ex-presidente do Senado e do Congresso Nacional, será velado no Salão Negro do Congresso Nacional. A informação foi divulgada neste domingo, 29, pelo presidente do Senado, Davi Alcolumbre (União…",
+   "link": "https://oantagonista.com.br/brasil/eunicio-oliveira-sera-velado-no-congresso-alcolumbre-decreta-tres-dias-de-luto-oficial/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Eunicio_Oliveira.jpg",
+   "data": "2026-11-29T21:54:35-03:00"
+  },
+  {
+   "id": "c279c6d74d27",
+   "titulo": "Eunício Oliveira morre aos 74 anos",
+   "resumo": "Deputado federal pelo MDB do Ceará foi presidente do Senado e ministro de Lula; Alcolumbre diz que velório será no Congresso",
+   "link": "https://www.poder360.com.br/poder-congresso/eunicio-oliveira-morre-aos-74-anos/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-11-29T16:02:46-03:00"
+   "data": "2026-11-29T21:52:48-03:00"
+  },
+  {
+   "id": "9ff746aa7824",
+   "titulo": "Ex-presidente do Senado Eunício Oliveira morre aos 74 anos",
+   "resumo": "O deputado federal Eunício Oliveira (MDB-CE), ex-presidente do Senado e uma das principais lideranças do MDB no Congresso Nacional nas últimas décadas, morreu aos 74 anos na tarde deste domingo, 29. Ele estava internado na unidade do Sírio-…",
+   "link": "https://oantagonista.com.br/brasil/ex-presidente-do-senado-eunicio-oliveira-morre-aos-74-anos/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/Eunicio-Oliveira.jpg",
+   "data": "2026-11-29T21:35:33-03:00"
+  },
+  {
+   "id": "fb31c3d8e594",
+   "titulo": "Do que a senadora Tereza Cristina ainda não se deu conta",
+   "resumo": "Alexandre Garcia contesta Tereza Cristina sobre o risco de ruptura institucional: Constituição já foi rasgada várias vezes no Brasil.",
+   "link": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/alexandre-garcia-critica-fala-de-tereza-cristina-sobre-ruptura/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/29210155/Tereza-Cristina-Geraldo-Magela-Agencia-Senado-660x372.jpeg",
+   "data": "2026-11-29T21:23:51-03:00"
+  },
+  {
+   "id": "15b2ed3d95a8",
+   "titulo": "Decisão de Zanin sobre Cleitinho é precedente que pode salvar Van Hattem no STF",
+   "resumo": "STF rejeitou queixa contra Cleitinho, mas votos contra Van Hattem apontam controvérsia sobre a imunidade parlamentar. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/precedente-zanin-cleitinho-pode-livrar-van-hattem-processo-caso-shor/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/26170651/marcel-van-hattem-senado-stf-960x540.jpg",
+   "data": "2026-11-29T21:21:17-03:00"
+  },
+  {
+   "id": "7762bacf0c11",
+   "titulo": "Bolsonaro segue internado, mas já progrediu para dieta pastosa",
+   "resumo": "Novo boletim médico afirma que ex-presidente segue em tratamento, sem previsão de alta hospitalar",
+   "link": "https://www.poder360.com.br/poder-gente/bolsonaro-segue-internado-mas-ja-progrediu-para-dieta-pastosa/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-29T20:48:31-03:00"
+  },
+  {
+   "id": "0a3d5f768756",
+   "titulo": "Sánchez reconhece derrota e diz que está no “lado certo da história”",
+   "resumo": "Com maioria de direita no Parlamento, atual primeiro-ministro da Espanha deve dar lugar a Alberto Núñez Feijóo",
+   "link": "https://www.poder360.com.br/poder-internacional/sanchez-reconhece-derrota-e-diz-que-esta-no-lado-certo-da-historia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-29T20:21:53-03:00"
+  },
+  {
+   "id": "426e5b6235a1",
+   "titulo": "Bolsonaro evolui bem, mas segue sem previsão de alta",
+   "resumo": "Jair Bolsonaro segue internado na UTI do Hospital DF Star, em Brasília, sem previsão de alta, apesar da melhora no quadro de saúde. Boletim médico divulgado neste domingo, 29, informa que o ex-presidente apresenta boa evolução clínica e lab…",
+   "link": "https://oantagonista.com.br/brasil/bolsonaro-evolui-bem-mas-segue-sem-previsao-de-alta/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/foto-canva-2026-11-24T143717.664.png",
+   "data": "2026-11-29T20:11:16-03:00"
+  },
+  {
+   "id": "8854eb5a488e",
+   "titulo": "Valdemar Costa Neto cancela encontro que havia marcado com Lula",
+   "resumo": "Presidente do PL diz que integrantes do PT distorceram o propósito da reunião marcada para 1º de dezembro",
+   "link": "https://www.poder360.com.br/poder-congresso/valdemar-costa-neto-cancela-encontro-que-havia-marcado-com-lula/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-29T19:57:45-03:00"
+  },
+  {
+   "id": "53405cf21e23",
+   "titulo": "Valdemar cancela reunião com Lula",
+   "resumo": "O presidente do PL, Valdemar Costa Neto (foto), cancelou a reunião que teria com Lula na próxima terça-feira, 1º, no Palácio do Planalto. Em nota divulgada na noite deste domingo, 29, o dirigente acusou integrantes do PT de distorcerem o ob…",
+   "link": "https://oantagonista.com.br/brasil/valdemar-cancela-reuniao-com-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/07/d97bd4b3-0732-4e35-9dd3-6bfc16d8b1b5.jpg",
+   "data": "2026-11-29T19:57:35-03:00"
+  },
+  {
+   "id": "3b255a8ec0ac",
+   "titulo": "Lindbergh critica “silenciamento” de divergências sobre ajuste fiscal",
+   "resumo": "Deputado do PT afirma ser preciso defender o direito ao debate e que passará a fazer vídeos sobre economia",
+   "link": "https://www.poder360.com.br/poder-economia/lindbergh-critica-silenciamento-de-divergencias-sobre-ajuste-fiscal/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/UhqrHdhDopg/hqdefault.jpg",
+   "data": "2026-11-29T19:46:08-03:00"
+  },
+  {
+   "id": "f115c07d4005",
+   "titulo": "Robôs humanoides lutam e exibem habilidades em feira tech na China",
+   "resumo": "Desde tocar piano até a participar de linhas de montagem, máquinas executam diversas atividades cotidianas",
+   "link": "https://www.poder360.com.br/poder-tech/robos-humanoides-lutam-e-exibem-habilidades-em-feira-tech-na-china/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/W2uPl23IXlk/hqdefault.jpg",
+   "data": "2026-11-29T19:16:30-03:00"
+  },
+  {
+   "id": "2f3892180cee",
+   "titulo": "Valdemar cancela reunião com Lula e diz que PL não fará parte da base do governo",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/IgHRcCbmrzrNeDeW0lrIDgxEj6w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/7/yl3ghgRommEPxBCiJZsA/53150698483-4e0c1bbc4a-k.jpg",
+   "data": "2026-11-29T19:09:26-03:00"
+  },
+  {
+   "id": "61185a7b8c7f",
+   "titulo": "Serpro fará 2 data centers de R$ 3 bi para suportar a reforma tributária",
+   "resumo": "Estatal estima 110 bilhões de transações anuais e quer reforçar a soberania digital do país",
+   "link": "https://www.poder360.com.br/poder-tech/serpro-fara-2-data-centers-de-r-3-bi-para-suportar-a-reforma-tributaria/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-11-29T19:00:20-03:00"
+  },
+  {
+   "id": "fa10f43fdba1",
+   "titulo": "Exilado do 8 de Janeiro morre na Argentina após reencontrar a família",
+   "resumo": "Jesildo de Oliveira Lacerda morreu na Argentina poucas horas após reencontrar a família. Morte reacende debate sobre a anistia.",
+   "link": "https://www.gazetadopovo.com.br/republica/exilado-do-8-de-janeiro-morre-na-argentina-apos-reencontrar-a-familia/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/29202409/Gemini_Generated_Image_s2wj2ws2wj2ws2wj-960x540.jpg",
+   "data": "2026-11-29T18:41:59-03:00"
+  },
+  {
+   "id": "94fede035336",
+   "titulo": "Oposição critica possível acordo entre Valdemar e Lula",
+   "resumo": "Parlamentares da oposição usaram as redes sociais para criticar a possibilidade de um acordo entre o presidente do PL, Valdemar Costa Neto, e Lula. As manifestações foram feitas após o anúncio de uma reunião entre os dois políticos, previst…",
+   "link": "https://oantagonista.com.br/brasil/oposicao-critica-possivel-acordo-entre-valdemar-e-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/03/55091185907_c714d5ca62_k.jpg",
+   "data": "2026-11-29T18:10:27-03:00"
+  },
+  {
+   "id": "b63dc82bf52d",
+   "titulo": "Justiça do Maranhão inicia processo para rescindir contrato com BRB",
+   "resumo": "O Tribunal de Justiça do Maranhão (TJMA) iniciou um processo para rescindir o contrato com o Banco Regional de Brasília (BRB), responsável pela administração de depósitos judiciais, precatórios e requisições de pequeno valor (RPVs) no estad…",
+   "link": "https://oantagonista.com.br/brasil/justica-do-maranhao-inicia-processo-para-rescindir-contrato-com-brb/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/0d4a9502-1-e1776767979867.jpg",
+   "data": "2026-11-29T17:51:19-03:00"
+  },
+  {
+   "id": "839fea039723",
+   "titulo": "Maristela Basso na Crusoé: A democracia e seus novos intocáveis",
+   "resumo": "As revoluções liberais não foram feitas para substituir reis por magistrados, aristocratas por burocratas ou privilégios hereditários por privilégios funcionais. Foram feitas para submeter todos, indistintamente, à autoridade das leis. Há, …",
+   "link": "https://oantagonista.com.br/brasil/maristela-basso-na-crusoe-a-democracia-e-seus-novos-intocaveis/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55675435904_be4b370fa8_k.jpg",
+   "data": "2026-11-29T17:00:00-03:00"
   },
   {
    "id": "4af4dfe1bd1d",
@@ -33,24 +222,6 @@
    "data": "2026-11-29T15:46:36-03:00"
   },
   {
-   "id": "35978e562fcb",
-   "titulo": "Fachin diz que não cabe a ele sugerir nomes para Lula indicar ao STF",
-   "resumo": "Presidente do Supremo afirma que sugestão “quebra princípio republicano” e que cabe ao Senado analisar indicação do petista",
-   "link": "https://www.poder360.com.br/poder-justica/fachin-diz-que-nao-cabe-a-ele-sugerir-nomes-para-lula-indicar-ao-stf/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-29T15:40:28-03:00"
-  },
-  {
-   "id": "7968241d47f6",
-   "titulo": "Nasa, Northrop e SpaceX enviam foguete com suprimentos à ISS",
-   "resumo": "Foguete carrega nave Cygnus XL, com aproximadamente 5 toneladas de carga destinadas à estação espacial",
-   "link": "https://www.poder360.com.br/poder-tech/nasa-northrop-e-spacex-enviam-foguete-com-suprimentos-a-iss/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-29T15:36:51-03:00"
-  },
-  {
    "id": "a204314d05a6",
    "titulo": "Fachin chama de 'inadequada' possibilidade de indicar a Lula nomes para compor o STF",
    "resumo": "",
@@ -58,15 +229,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/Ous2W5IQ4XVx7tsH7M8UZq31rCs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/E/B5cmZbTRAAo95iI66zkA/55619005667-ec30ce2589-c.jpg",
    "data": "2026-11-29T15:33:54-03:00"
-  },
-  {
-   "id": "bf472af4d8eb",
-   "titulo": "Sánchez vota em Madri nas eleições parlamentares da Espanha",
-   "resumo": "Primeiro-ministro espanhol tenta a reeleição em contexto de crise habitacional no país; novos parlamentares escolherão o próximo chefe de governo",
-   "link": "https://www.poder360.com.br/poder-internacional/sanchez-vota-em-madri-nas-eleicoes-parlamentares-da-espanha/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/zZpoNzgJtEA/hqdefault.jpg",
-   "data": "2026-11-29T15:33:03-03:00"
   },
   {
    "id": "e12fa0b40fc8",
@@ -105,15 +267,6 @@
    "data": "2026-11-29T15:00:00-03:00"
   },
   {
-   "id": "3984703326ce",
-   "titulo": "Associação de Alzheimer critica fala de Lula sobre FHC",
-   "resumo": "ABRAz diz que fala “não foi apropriada” e que “nada justifica o descuido”; presidente se desculpou",
-   "link": "https://www.poder360.com.br/poder-saude/associacao-de-alzheimer-critica-fala-de-lula-sobre-fhc/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/Zm3nr41RjSw/hqdefault.jpg",
-   "data": "2026-11-29T14:49:48-03:00"
-  },
-  {
    "id": "990bb01e1a02",
    "titulo": "Lula cobra mais investimentos e diz que Brasil precisa acelerar crescimento",
    "resumo": "Presidente defendeu investimentos superiores a 20% do PIB, mais indústria e exportação de tecnologia e conhecimento. Leia na Gazeta do Povo.",
@@ -121,15 +274,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/11/29144511/lula-foto-fabio-rodrigues-pozzebom-agencia-brasil-4-960x540.jpg",
    "data": "2026-11-29T14:45:29-03:00"
-  },
-  {
-   "id": "aa5aad1ade3b",
-   "titulo": "Não dá para acreditar em Papai Noel, diz Carlos após PT rejeitar anistia",
-   "resumo": "Senador eleito reage à declaração de Edinho Silva a 2 dias do encontro de Lula com Valdemar Costa Neto, marcado para 3ª feira (1º.dez)",
-   "link": "https://www.poder360.com.br/poder-partidos-politicos/nao-da-para-acreditar-em-papai-noel-diz-carlos-apos-pt-rejeitar-anistia/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/11/post-carlos-29nov2026.png",
-   "data": "2026-11-29T14:38:48-03:00"
   },
   {
    "id": "9845284c8a2a",
@@ -141,24 +285,6 @@
    "data": "2026-11-29T14:22:56-03:00"
   },
   {
-   "id": "175cdd53b551",
-   "titulo": "“BBC” é investigada por suspeita de antissemitismo contra funcionários",
-   "resumo": "Inquérito fala em “crescente desconforto” entre judeus; emissora diz que trata “toda e qualquer alegação de discriminação com a máxima seriedade”",
-   "link": "https://www.poder360.com.br/poder-midia/bbc-e-investigada-por-suspeita-de-antissemitismo-contra-funcionarios/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-29T14:05:01-03:00"
-  },
-  {
-   "id": "5d054b8077ed",
-   "titulo": "Big techs chegam a valer até 39 vezes o próprio lucro no 3º trimestre",
-   "resumo": "Apple lidera o ranking da Elos Ayta; prêmio pago por investidores se baseia nas expectativas de crescimento no futuro",
-   "link": "https://www.poder360.com.br/poder-economia/big-techs-chegam-a-valer-ate-39-vezes-o-proprio-lucro-no-3o-trimestre/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/11/big-techs-valem-ate-39-vezes-seu-lucro-25-nov-2026.png",
-   "data": "2026-11-29T14:00:52-03:00"
-  },
-  {
    "id": "fb75e4d1217c",
    "titulo": "Josias Teófilo na Crusoé: Em defesa do maximalismo",
    "resumo": "Já tem umas boas décadas que o chamado “minimalismo” entrou na moda e não saiu mais. Ele está na arquitetura, no design de marcas e automobilístico, nas artes plásticas e na música. Está em todo lugar! Virou um padrão de elegância ter casas…",
@@ -166,33 +292,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/11/gilberto.jpg",
    "data": "2026-11-29T14:00:00-03:00"
-  },
-  {
-   "id": "d592620a9caf",
-   "titulo": "Europa deve ceder espaço ao Brics no FMI, diz economista britânico",
-   "resumo": "Criador do termo Bric, Jim O’Neill defende maior representação de Brasil, China e Índia nas instituições multilaterais",
-   "link": "https://www.poder360.com.br/poder-internacional/europa-deve-ceder-espaco-ao-brics-no-fmi-diz-economista-britanico/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-11-29T13:43:03-03:00"
-  },
-  {
-   "id": "4eb37fc636e0",
-   "titulo": "Combate à violência contra a mulher mobiliza ao menos 11 cidades",
-   "resumo": "Atos integram campanhas depois de o Brasil registrar 1.571 feminicídios em 2025, maior número da série histórica",
-   "link": "https://www.poder360.com.br/poder-brasil/combate-a-violencia-contra-a-mulher-mobiliza-ao-menos-11-cidades/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/11/Imagem-29-11-2026-as-12.33.png",
-   "data": "2026-11-29T13:35:53-03:00"
-  },
-  {
-   "id": "27558a1cb4dd",
-   "titulo": "Não cabe a presidente do STF sugerir nomes para a Corte, diz Fachin",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin (foto), afirmou neste domingo, 29, que não cabe a ele sugerir nomes a Lula para preencher a vaga atualmente aberta na Corte. Para o ministro, uma eventual indicação do Supremo ao …",
-   "link": "https://oantagonista.com.br/brasil/nao-cabe-a-presidente-do-stf-sugerir-nomes-para-a-corte-diz-fachin/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/55603645624_41b8552a60_k.jpg",
-   "data": "2026-11-29T13:11:53-03:00"
   },
   {
    "id": "7b5907be87d1",
@@ -204,24 +303,6 @@
    "data": "2026-11-29T12:39:23-03:00"
   },
   {
-   "id": "9ec4c91e4ac3",
-   "titulo": "Valdemar considera levar ala do PL para base de Lula, diz Edinho",
-   "resumo": "O presidente do PT, Edinho Silva, disse ao Globo que Valdemar Costa Neto está disposto a levar mais de 30 parlamentares do PL para a base do quarto mandato de Lula. Edinho e Valdemar já se reuniram duas vezes para tratar da formação da coal…",
-   "link": "https://oantagonista.com.br/brasil/valdemar-considera-levar-ala-do-pl-para-base-de-lula-diz-edinho/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/02/edinho-silva-entrevista-paulopinto-4.jpg",
-   "data": "2026-11-29T12:14:31-03:00"
-  },
-  {
-   "id": "828343c3f3a5",
-   "titulo": "Padilha diz que Lula decidirá se ele continua no Ministério da Saúde",
-   "resumo": "O ministro da Saúde, Alexandre Padilha, afirmou neste domingo, 29, que cabe a Lula decidir se ele continuará no cargo no próximo mandato. “Quem decide é o presidente. Eu estou à disposição dele para o que ele quiser que eu faça”, afirmou Pa…",
-   "link": "https://oantagonista.com.br/brasil/padilha-diz-que-lula-decidira-se-ele-continua-no-ministerio-da-saude/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55631106907_857e3f97c5_k.jpg",
-   "data": "2026-11-29T11:56:04-03:00"
-  },
-  {
    "id": "8fb459ea1089",
    "titulo": "Bolsonaro evolui alimentação no hospital, mas sem previsão de alta",
    "resumo": "Saúde do ex-presidente apresenta melhora após quadro de suboclusão intestinal e broncopneumonia. Leia na Gazeta do Povo.",
@@ -229,15 +310,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/11/21103354/image-1-1-660x372.jpg",
    "data": "2026-11-29T11:52:47-03:00"
-  },
-  {
-   "id": "28fcb862439c",
-   "titulo": "Anistia é inegociável para Lula, diz Edinho antes de encontro com Valdemar",
-   "resumo": "O presidente nacional do PT, Edinho Silva (foto), afirmou neste domingo que Lula não aceita anistia para os responsáveis pelo planejamento de um golpe de Estado. A declaração foi feita às vésperas de uma reunião entre Lula e o presidente na…",
-   "link": "https://oantagonista.com.br/brasil/anistia-e-inegociavel-para-lula-diz-edinho-antes-de-encontro-com-valdemar/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55231825738_c98fc25255_3k-e1795606025876.jpg",
-   "data": "2026-11-29T11:21:48-03:00"
   },
   {
    "id": "f43af430d82c",
@@ -267,15 +339,6 @@
    "data": "2026-11-29T10:33:28-03:00"
   },
   {
-   "id": "ada9149d3838",
-   "titulo": "MST sobe o tom contra governo Lula e retoma invasões",
-   "resumo": "O MST voltou a criticar publicamente o governo Lula (PT) por causa da política de reforma agrária da gestão petista. Depois de meses de trégua, o movimento contestou os números apresentados pela ministra Fernanda Machiaveli, do Desenvolvime…",
-   "link": "https://oantagonista.com.br/brasil/mst-sobe-o-tom-contra-governo-lula-e-retoma-invasoes/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/01/Captura-de-Tela-2026-01-24-as-08.26.50.png",
-   "data": "2026-11-29T10:24:15-03:00"
-  },
-  {
    "id": "f9a36c8700e0",
    "titulo": "Lula participa de corrida do MEC e diz que vai continuar investindo em educação no quarto mandato: 'Será o mandato da minha vida'",
    "resumo": "",
@@ -283,24 +346,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/w-mpeYo0ZjhV0hA6OGOvtOEZdQI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/q/ErVwomRwAq9Zy4f9ZT2A/55678712282-ff3f2890b9-o.jpg",
    "data": "2026-11-29T10:10:14-03:00"
-  },
-  {
-   "id": "767105247eb3",
-   "titulo": "Lula participa de caminhada com Janja em Brasília",
-   "resumo": "Lula (PT) participou neste domingo, 29, da Corrida e Caminhada do Ministério da Educação (MEC), em Brasília. Acompanhado da primeira-dama, Janja, o petista disse estar em melhor forma do que os ministros. “Quantas corridas tiver aqui eu vou…",
-   "link": "https://oantagonista.com.br/brasil/lula-participa-de-caminhada-com-janja-em-brasilia/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Captura-de-Tela-2026-11-29-as-10.02.37.png",
-   "data": "2026-11-29T10:09:04-03:00"
-  },
-  {
-   "id": "bf2a3c7ef4ca",
-   "titulo": "Zema condena fala de Lula sobre FHC: “Merece ser respeitado”",
-   "resumo": "O ex-governador de Minas Gerais Romeu Zema (Novo) criticou a declaração de Lula (PT) sobre Fernando Henrique Cardoso, a quem o petista chamou de “morto-vivo”. Zema comparou a situação do tucano à de seu próprio pai, que também tem Alzheimer…",
-   "link": "https://oantagonista.com.br/brasil/zema-condena-fala-de-lula-sobre-fhc-merece-ser-respeitado/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Zema-e-FHC.png",
-   "data": "2026-11-29T08:46:44-03:00"
   },
   {
    "id": "214a689ff213",
@@ -328,15 +373,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/Pz61yTXevqlokegdvW8p2o1QHUM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/P/K/dA9yytTTKtFl3XQdZZqA/f0753-lu-operacao-brb-18112025-frame-41964.jpeg",
    "data": "2026-11-29T01:06:52-03:00"
-  },
-  {
-   "id": "ed0058906394",
-   "titulo": "Michelle Bolsonaro define rumos da direita na disputa pela presidência do Senado",
-   "resumo": "Michelle Bolsonaro é peça-chave na disputa pela presidência do Senado entre Marinho e Tereza Cristina. Veja como o apoio dela impacta a direita contra Alcolumbre.",
-   "link": "https://www.gazetadopovo.com.br/republica/michelle-bolsonaro-define-rumos-da-direita-na-disputa-pela-presidencia-do-senado/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/29003224/valdemar-michelle-bolsonaro-960x540.jpg",
-   "data": "2026-11-29T00:32:17-03:00"
   },
   {
    "id": "978fb00cfaf5",
@@ -375,33 +411,6 @@
    "data": "2026-11-29T00:00:00-03:00"
   },
   {
-   "id": "da76b1dc7c4c",
-   "titulo": "Ex-sócio de Vorcaro ligado ao PT da Bahia volta à prisão",
-   "resumo": "A PF voltou a prender Augusto Lima, ex-sócio de Vorcaro no Banco Master, e investiga a ligação dele com o senador Jaques Wagner (PT-BA)",
-   "link": "https://www.gazetadopovo.com.br/republica/caso-master-augusto-lima-preso-novamente/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/28222709/EFEEPACLEMENS-BILAN-9-960x540.jpg",
-   "data": "2026-11-28T22:15:58-03:00"
-  },
-  {
-   "id": "954fd6ea1830",
-   "titulo": "Valdemar vai se reunir com Lula para discutir indulto aos condenados do 8 de Janeiro",
-   "resumo": "Reunião de Valdemar com Lula está prevista para terça (1º). O presidente do PL quer discutir indulto aos condenados pelo 8 de Janeiro",
-   "link": "https://www.gazetadopovo.com.br/republica/reuniao-de-valdemar-com-lula/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/28210551/EFEEPACLEMENS-BILAN-7-960x540.jpg",
-   "data": "2026-11-28T21:08:34-03:00"
-  },
-  {
-   "id": "8e39b6051278",
-   "titulo": "Michelle será decisiva na escolha de candidatura da direita à chefia do Senado",
-   "resumo": "Declaração pública de apoio de Michelle Bolsonaro a um dos nomes da direita na briga pela presidência do Senado poderá ter impacto decisivo.",
-   "link": "https://www.gazetadopovo.com.br/republica/michelle-sera-decisiva-na-escolha-de-candidatura-da-direita-a-chefia-do-senado/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/10/27234902/valdemar-michelle-bolsonaro-960x540.jpg",
-   "data": "2026-11-28T20:31:08-03:00"
-  },
-  {
    "id": "45a32bf32e14",
    "titulo": "Augusto Lima, que voltou a ser preso pela PF, é ligado a petistas da Bahia",
    "resumo": "",
@@ -427,15 +436,6 @@
    "fonte": "Metrópoles",
    "imagem": "https://images.metroimg.com/2026/07/presidente-do-pl-valdemar-costa-neto-fala-com-a-imprensa-apos-se-reunir-com-michelle-bolsonaro-metropoles-1-scaled.jpg",
    "data": "2026-11-28T16:59:51-03:00"
-  },
-  {
-   "id": "d365b42a2f8c",
-   "titulo": "Javier Milei diz não ter interesse em ser convidado para a cerimônia de posse de Lula",
-   "resumo": "",
-   "link": "https://g1.globo.com/mundo/noticia/2026/11/28/javier-milei-diz-nao-ter-interesse-em-ser-convidado-para-a-cerimonia-de-posse-de-lula.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/smSJjXhcEvHzNFjEngMg6UnasnU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/s/CeBaUETceaOSdtXHVY5g/2026-10-21t122117z-865763534-rc2m7oaofiyp-rtrmadp-3-spain-argentina.jpg",
-   "data": "2026-11-28T16:15:51-03:00"
   },
   {
    "id": "ebc0e53a0f41",
@@ -544,24 +544,6 @@
    "fonte": "Metrópoles",
    "imagem": "https://images.metroimg.com/2026/11/lula-reuniao-cnpe-11.jpeg",
    "data": "2026-11-27T02:00:20-03:00"
-  },
-  {
-   "id": "5fc7c2d97ba2",
-   "titulo": "Trabuco viajou com a esposa a Brasília para reunião com Lula",
-   "resumo": "Presidente do Conselho de Administração do Bradesco, Luiz Carlos Trabuco deve aceitar convite para ser ministro da Fazenda de Lula",
-   "link": "https://www.metropoles.com/colunas/igor-gadelha/trabuco-viajou-com-a-esposa-a-brasilia-para-reuniao-com-lula",
-   "fonte": "Metrópoles",
-   "imagem": "https://images.metroimg.com/2026/11/luiz-carlos-trabuco-metropoles-3-scaled.jpg",
-   "data": "2026-11-26T18:52:00-03:00"
-  },
-  {
-   "id": "5a764238db6f",
-   "titulo": "Lula e Cleitinho debatem negociação de dívida de Minas Gerais",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-e-cleitinho-debatem-negociacao-de-divida-de-minas-gerais\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-e-cleitinho-debatem-negociacao-de-divida-de-minas-gerais",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-11-26T17:31:00-03:00"
   }
  ]
 }
