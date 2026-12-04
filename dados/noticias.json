@@ -1,297 +1,432 @@
 {
- "atualizado": "2026-12-04T06:54:17.917508-03:00",
+ "atualizado": "2026-12-04T15:58:22.033658-03:00",
  "total": 59,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
   {
-   "id": "6fa5fd6827c4",
-   "titulo": "Nike e CBF lançam camisa branca da seleção brasileira feminina",
-   "resumo": "Uniforme estreia no sábado (5.dez) contra o Japão; modelos para torcedores são anunciados por R$ 449,99",
-   "link": "https://www.poder360.com.br/poder-sportsmkt/nike-e-cbf-lancam-camisa-branca-da-selecao-brasileira-feminina/",
+   "id": "d675d1af701e",
+   "titulo": "Lula e Milei se evitam durante foto oficial do Mercosul",
+   "resumo": "Separados pelo uruguaio Orsi, presidentes não se cumprimentam no 1º encontro entre ambos desde a reeleição do petista",
+   "link": "https://www.poder360.com.br/poder-internacional/lula-e-milei-se-evitam-durante-foto-oficial-do-mercosul/",
    "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-04T06:44:20-03:00"
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/Mercosur-04.12.2026-1.png",
+   "data": "2026-12-04T15:54:05-03:00"
   },
   {
-   "id": "89737c6de5b9",
-   "titulo": "Governo Lula: leia a agenda de ministros do governo nesta 6ª feira",
-   "resumo": "Cúpula do Mercosul e compromissos em Palmas, Teresina e Fortaleza estão nas agendas de integrantes do Executivo",
-   "link": "https://www.poder360.com.br/poder-governo/governo-lula-leia-a-agenda-de-ministros-do-governo-nesta-6a-feira-18/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-04T06:15:56-03:00"
+   "id": "9096ad7abdbf",
+   "titulo": "Planalto confirma show de Roger Waters na posse de Lula",
+   "resumo": "O Palácio do Planalto confirmou nesta sexta-feira, 4, a participação do músico britânico Roger Waters, um dos fundadores da banda Pink Floyd, nas atrações culturais da posse do presidente Lula (PT), marcada para 5 de janeiro de 2027, em Bra…",
+   "link": "https://oantagonista.com.br/brasil/planalto-confirma-show-de-roger-waters-na-posse-de-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Lula-e-roger-waters.jpg",
+   "data": "2026-12-04T15:51:47-03:00"
   },
   {
-   "id": "3b102f7d818d",
-   "titulo": "Agenda de Lula: leia os compromissos do presidente nesta 6ª feira",
-   "resumo": "Presidente participa de cúpula do Mercosul, reúne-se com líderes de Paraguai e Uruguai e viaja a São Paulo",
-   "link": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-6a-feira-8/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-04T06:15:54-03:00"
+   "id": "4af958e4348c",
+   "titulo": "“Não existe América do Sul forte com países agindo isoladamente”, diz Lula",
+   "resumo": "O presidente Lula (PT) alertou nesta sexta-feira, 4, para os riscos para a América do Sul caso os países decidam negociar acordos isoladamente com nações de outros continentes. Em publicação no X, o petista defendeu a integração regional e …",
+   "link": "https://oantagonista.com.br/brasil/nao-existe-america-do-sul-forte-com-paises-agindo-isoladamente-diz-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55690005951_f8b0f5024a_o-1.jpg",
+   "data": "2026-12-04T15:49:05-03:00"
   },
   {
-   "id": "62295d22f8ae",
-   "titulo": "Saiba quais ações estão na pauta do STF nesta 6ª feira",
-   "resumo": "Sessão virtual começa às 11h e inclui ações sobre a lei da dosimetria e as eleições para o governo do Rio",
-   "link": "https://www.poder360.com.br/poder-justica/saiba-quais-acoes-estao-na-pauta-do-stf-nesta-6a-feira/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-04T06:15:18-03:00"
-  },
-  {
-   "id": "ff504ccc9aed",
-   "titulo": "Saiba quais indicadores e balanços saem nesta 6ª feira",
-   "resumo": "Balança comercial de novembro, juros na Índia e desemprego nos Estados Unidos estão na agenda econômica",
-   "link": "https://www.poder360.com.br/poder-economia/saiba-quais-indicadores-e-balancos-saem-nesta-6a-feira-15/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/indicadores-4-dezembro.png",
-   "data": "2026-12-04T06:00:34-03:00"
-  },
-  {
-   "id": "1a5e217cf777",
-   "titulo": "Leia quais ministros já foram definidos por Lula para o 4º mandato",
-   "resumo": "Geraldo Alckmin e Luiz Carlos Trabuco são os primeiros nomes anunciados; criação de um 41º ministério está em estudo",
-   "link": "https://www.poder360.com.br/poder-governo/leia-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-2/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/lula-4-tera-maior-ministerios-6-nov-2026-2-lista-1_page-0001.jpg",
-   "data": "2026-12-04T06:00:33-03:00"
-  },
-  {
-   "id": "2f9504a14a51",
-   "titulo": "STF começa a julgar dosimetria que pode beneficiar 455 condenados",
-   "resumo": "Moraes suspendeu a aplicação da lei até o julgamento de ações que questionam sua constitucionalidade; Bolsonaro também poderá ser beneficiado",
-   "link": "https://www.poder360.com.br/poder-justica/stf-comeca-a-julgar-dosimetria-que-pode-beneficiar-455-condenados/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-04T06:00:15-03:00"
-  },
-  {
-   "id": "6aafb4a13507",
-   "titulo": "Modelo da Embraer é o avião mais voado nos EUA em 2026",
-   "resumo": "E175, jato desenvolvido para a aviação regional com capacidade para até 88 passageiros, respondeu por 14% das decolagens no país de janeiro a agosto",
-   "link": "https://www.poder360.com.br/poder-infra/modelo-da-embraer-e-o-aviao-mais-voado-nos-eua-em-2026/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/modelo-embraer-aviao-mais-voado-eua-3-dez-2026-01-scaled.png",
-   "data": "2026-12-04T06:00:00-03:00"
-  },
-  {
-   "id": "70d98b5dc3bb",
-   "titulo": "Leia a íntegra da MP que cria Ministério da Segurança Pública",
-   "resumo": "Texto assinado pelo presidente Lula foi incluído na edição desta 6ª feira (4.dez) do “Diário Oficial da União”",
-   "link": "https://www.poder360.com.br/poder-governo/leia-a-integra-da-mp-que-cria-ministerio-da-seguranca-publica/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-04T05:04:54-03:00"
-  },
-  {
-   "id": "35477122ce5a",
-   "titulo": "Meta começa a vender IA de bolso por US$ 299",
-   "resumo": "Empresa lançou aparelho dedicado ao agente de inteligência artificial Muse nos Estados Unidos",
-   "link": "https://www.poder360.com.br/poder-tech/meta-comeca-a-vender-ia-de-bolso-por-us-299/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/muse-charm-1.jpg",
-   "data": "2026-12-04T04:30:03-03:00"
-  },
-  {
-   "id": "95d5310d0776",
-   "titulo": "Lula e Milei frente a frente: relembre os ataques e a crise diplomática entre os países",
+   "id": "ab70f2c41512",
+   "titulo": "Lula lê cartaz com pedido por ministra negra no STF, mas diz que não é necessário 'pressa' porque ele terá 4 indicações a fazer",
    "resumo": "",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/04/lula-e-milei-frente-a-frente-relembre-os-ataques-e-a-crise-diplomatica-entre-os-paises.ghtml",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/04/em-montevideu-lula-le-placa-com-pedido-de-ministra-negra-e-diz-que-nao-e-necessario-pressa-porque-ele-tem-4-indicacoes-a-fazer.ghtml",
    "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/0f0KBMiRiXm_EiPnzuwf21A9UKk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/g/Mpql7qQ6mgBJUxllhYEQ/2026-07-25t160828z-1813509285-rc24lmalfgsd-rtrmadp-3-brazil-politics.jpg",
-   "data": "2026-12-04T03:00:00-03:00"
+   "imagem": "https://s2-g1.glbimg.com/KV4MfFCuUHbB_6NGdkM8xt5peuY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/R/gBQXQfQtSs2mQBpKOgmg/lula-montevideu.png",
+   "data": "2026-12-04T15:43:16-03:00"
   },
   {
-   "id": "cd9c758e8a74",
-   "titulo": "O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859",
+   "id": "c2dcd1bd0a72",
+   "titulo": "Planalto confirma Roger Waters na posse de Lula; veja lista dos artistas que ainda estão em tratativas",
    "resumo": "",
-   "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/04/planalto-confirma-roger-waters-daniela-mercury-diogo-nogueira-na-posse-de-lula-veja-lista-dos-primeiros-nomes-da-posse.ghtml",
    "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/eST-fjbfVOtRL7983dWF5hu94jc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/t/xdZBW3RWeDC1x52jcijA/2026-11-24t130310z-1-lynxnpeman147-rtroptp-4-nvidia-ceo-taiwan.jpg",
-   "data": "2026-12-04T00:30:00-03:00"
+   "imagem": "https://s2-g1.glbimg.com/8nF6yERv9lVakuGwXbFe7rXJHIo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/K/nc1iWXQLW0PzAgae358A/482828074-1292739402213073-8229932389662711788-n.jpg",
+   "data": "2026-12-04T15:35:29-03:00"
   },
   {
-   "id": "3327df839c2c",
-   "titulo": "Flávio Bolsonaro desautoriza Valdemar e rejeita negociação do PL com Lula",
-   "resumo": "Flávio alerta Valdemar de que “não há meio-termo” e defende que parlamentares dispostos a negociar com o governo Lula deixem o PL.",
-   "link": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-desautoriza-valdemar-e-rejeita-negociacao-do-pl-com-lula/",
+   "id": "8438fb592c2c",
+   "titulo": "Superavit da balança comercial sobe 33% e vai a US$ 7,66 bi",
+   "resumo": "Exportações brasileiras batem recorde para novembro; saldo positivo no acumulado do ano chega a US$ 78,47 bilhões",
+   "link": "https://www.poder360.com.br/poder-economia/superavit-da-balanca-comercial-sobe-33-e-vai-a-us-766-bi/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-04T15:28:20-03:00"
+  },
+  {
+   "id": "fe2ae0128aec",
+   "titulo": "Passaporte retido: enteado de Jaques Wagner usa padrasto como argumento no STF",
+   "resumo": "O secretário de Meio Ambiente da Bahia, Eduardo Mendonça Sodré Martins, voltou ao Supremo Tribunal Federal (STF) para tentar recuperar o passaporte e conseguir autorização para viajar ao exterior. No argumento apresentado à Corte, ele invoc…",
+   "link": "https://oantagonista.com.br/brasil/passaporte-retido-enteado-de-jaques-wagner-usa-padrasto-como-argumento-no-stf/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/foto-canva-2026-12-04T152328.838.png",
+   "data": "2026-12-04T15:24:56-03:00"
+  },
+  {
+   "id": "7b803dad9470",
+   "titulo": "Claro vai encerrar TV por assinatura via satélite no Brasil",
+   "resumo": "Descontinuidade do serviço deve atingir 1,2 milhão de assinantes; operadora orienta migração para TV via internet",
+   "link": "https://www.poder360.com.br/poder-tech/claro-vai-encerrar-tv-por-assinatura-via-satelite-no-brasil/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-04T15:10:58-03:00"
+  },
+  {
+   "id": "34f201eddf5c",
+   "titulo": "Gilmar diz que indicação ao STF tem “conotação política” porque ministros “inspiram confiança”",
+   "resumo": "Ministro minimizou pressão para que Lula indique mulher e falou em \"ranço histórico\". Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/gilmar-diz-que-indicacao-ao-stf-tem-conotacao-politica-porque-ministros-inspiram-confianca/",
    "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/04001221/valdemar-flavio-960x540.jpg",
-   "data": "2026-12-04T00:14:02-03:00"
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04150305/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-46-960x540.jpg",
+   "data": "2026-12-04T15:05:03-03:00"
+  },
+  {
+   "id": "4b0120c30897",
+   "titulo": "Lula libera até R$ 3 bilhões em crédito para companhias aéreas",
+   "resumo": "O governo Lula abriu uma nova linha de socorro financeiro para o setor aéreo. Medida provisória publicada nesta sexta-feira, 4, no Diário Oficial da União autoriza até 3 bilhões de reais em financiamentos para capital de giro de companhias …",
+   "link": "https://oantagonista.com.br/brasil/lula-libera-ate-r-3-bilhoes-em-credito-para-companhias-aereas/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/08/3bd70dcc-7591-4626-a458-422f5ad67391-1.png",
+   "data": "2026-12-04T14:49:03-03:00"
+  },
+  {
+   "id": "00a157af0a4c",
+   "titulo": "Lula acusa países do Mercosul de violar acordo e ameaça revisar regras",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-04T14:46:00-03:00"
   },
   {
    "id": "84745b829ca5",
-   "titulo": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
-   "resumo": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial Mercosul vive uma encruzilhada, com Argentina e Uruguai pleiteando mais liberdade para fechar acordos por conta própria. Brasil acredita que negociaç…",
+   "titulo": "Cúpula do Mercosul é marcada por discurso duro de Lula e 'foto de família' sem interação",
+   "resumo": "",
    "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
    "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/VsOZ_z8Jmmkb-xfR3atAY2erUHI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/V/uPrfYfSgWYfIBT4KJ5bw/captura-de-tela-2026-12-04-110059.png",
+   "data": "2026-12-04T14:33:26-03:00"
+  },
+  {
+   "id": "2f9b2b34cc80",
+   "titulo": "Trump questiona vitória de Lula sobre Flávio: “Não foi uma eleição justa”",
+   "resumo": "Trump voltou a criticar a eleição no Brasil, ao alegar que “não foi justa”, mas afirmou que se dá bem com Lula",
+   "link": "https://www.gazetadopovo.com.br/mundo/trump-questiona-vitoria-lula-sobre-flavio-nao-foi-uma-eleicao-justa/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/03075012/trump.pressiona-960x540.jpg",
+   "data": "2026-12-04T14:24:53-03:00"
+  },
+  {
+   "id": "8c497910fb3b",
+   "titulo": "STF tem 4 X 0 para validar Lei da Dosimetria",
+   "resumo": "Toffoli, Gilmar e Zanin acompanharam o relator Alexandre de Moraes; regras podem beneficiar Jair Bolsonaro",
+   "link": "https://www.poder360.com.br/poder-justica/stf-tem-4-x-0-para-validar-lei-da-dosimetria/",
+   "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-04T00:04:17-03:00"
+   "data": "2026-12-04T14:23:43-03:00"
   },
   {
-   "id": "7bade4f96b18",
-   "titulo": "Novos relatórios da PF sobre relação entre ministros do STF e Master podem arrastar crise no tribunal para 2027",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/04/novos-relatorios-da-pf-sobre-relacao-entre-ministros-do-stf-e-master-podem-arrastar-crise-no-tribunal-para-2027.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/kUs0bFH50zdIrb4vwUOze3IRD9s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/5/kLdgD9SRufHunxXnUBBg/globo-canal-4-20260925-2000-frame-124656.jpeg",
-   "data": "2026-12-04T00:00:01-03:00"
-  },
-  {
-   "id": "d92ab102b5e9",
-   "titulo": "Suspensa há seis meses, Lei da Dosimetria começa a ser julgada pelo STF",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/RYgiOgj7p8h3Uzw-zpcqun1aj2o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/N/E5A2pOSNmoQKmacsQNug/2.180802.jpg",
-   "data": "2026-12-04T00:00:00-03:00"
-  },
-  {
-   "id": "17c0fb8cfe39",
-   "titulo": "TSE julga nesta sexta contas de Lula e Alckmin para destravar diplomação",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/04/tse-julga-nesta-sexta-contas-de-lula-e-alckmin-para-destravar-diplomacao.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/QnNIvt_qDVjkxhZllRLv69PNnFg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/3/gmOtiXRNqOB5vWSF5glw/whatsapp-image-2026-10-26-at-00.44.58.jpeg",
-   "data": "2026-12-04T00:00:00-03:00"
-  },
-  {
-   "id": "1ea793071813",
-   "titulo": "PF quer investigar mudança política de amiga de Lulinha antes da eleição; lobista reage",
-   "resumo": "Roberta Luchsinger disse estar revoltada com pedido e destacou que \"não deve fidelidade política a absolutamente ninguém\".",
-   "link": "https://www.gazetadopovo.com.br/republica/pf-quer-investigar-mudanca-politica-de-amiga-de-lulinha-antes-da-eleicao-lobista-reage/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/03224713/roberta-luchsinger-instagram-960x540.jpg",
-   "data": "2026-12-03T22:52:35-03:00"
-  },
-  {
-   "id": "47950e2a882c",
-   "titulo": "Nunes inaugura nova sede do Smart Sampa e fala sobre Alckmin",
-   "resumo": "A Prefeitura de São Paulo abriu na quinta-feira, 3, a nova central do Smart Sampa, programa de videomonitoramento da capital. O prefeito Ricardo Nunes (MDB) anunciou a meta de ampliar a rede, hoje com 20 mil câmeras públicas e 38 mil de emp…",
-   "link": "https://oantagonista.com.br/brasil/nunes-inaugura-nova-sede-do-smart-sampa-e-fala-sobre-alckmin/",
+   "id": "4de101feffc6",
+   "titulo": "Toffoli ignora ressalvas e vota para aprovar contas de campanha de Lula",
+   "resumo": "O Tribunal Superior Eleitoral (TSE) formou maioria nesta sexta-feira, 4, para aprovar sem ressalvas a prestação de contas da campanha presidencial de Lula (PT) e Geraldo Alckmin (PSB) nas eleições de 2026. Até o momento, quatro ministros vo…",
+   "link": "https://oantagonista.com.br/brasil/toffoli-ignora-ressalvas-e-vota-para-aprovar-contas-de-campanha-de-lula/",
    "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2025/08/Ricardo-Nunes-scaled.jpg",
-   "data": "2026-12-03T22:00:12-03:00"
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55614942932_42fb0a025a_k.jpg",
+   "data": "2026-12-04T14:23:35-03:00"
   },
   {
-   "id": "400da285b96b",
-   "titulo": "Justiça autoriza lives do Discord no Brasil, mas só para adultos",
-   "resumo": "O Discord poderá voltar a oferecer transmissões ao vivo no Brasil, mas só a maiores de idade que passarem por verificação etária. A Justiça Federal em Brasília autorizou a retomada na quinta-feira, 3. A plataforma pagará R$ 1 milhão por cad…",
-   "link": "https://oantagonista.com.br/brasil/justica-autoriza-lives-do-discord-no-brasil-mas-so-para-adultos/",
+   "id": "83347a6f2559",
+   "titulo": "Moraes abre margem para manter pena de Bolsonaro mesmo após lei da dosimetria",
+   "resumo": "O voto do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), nas ações que questionam a Lei da Dosimetria abre margem para manter a pena de Jair Bolsonaro e de outros condenados do 8 de janeiro, mesmo diante da aprovação da ch…",
+   "link": "https://oantagonista.com.br/brasil/moraes-abre-margem-para-manter-pena-de-bolsonaro-mesmo-apos-lei-da-dosimetria/",
    "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/08/6e46f67b-4105-42ec-9fe7-ddde619f4872-scaled.jpg",
-   "data": "2026-12-03T21:42:43-03:00"
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55620004836_7068782c11_5k-scaled-e1793985495177.jpg",
+   "data": "2026-12-04T14:17:56-03:00"
   },
   {
-   "id": "23bb0816a4b4",
-   "titulo": "Quatro ações de Fachin no caso Master que favorecem abusos no STF",
-   "resumo": "Juristas ouvidos pela Gazeta do Povo enxergam problemas na forma como o minsitro Edson Fachin, do STF, vem conduzindo o caso Master.",
-   "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/quatro-acoes-de-fachin-no-caso-master-que-favorecem-abusos-no-stf/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/03164207/edson-fachin_master_stf-960x540.jpg",
-   "data": "2026-12-03T21:40:11-03:00"
-  },
-  {
-   "id": "691505905b25",
-   "titulo": "Empresa de mulher de juiz cotado ao STF recebeu R$ 11,7 milhões do Master",
-   "resumo": "A empresa de Gabriela Gaspar Bello, esposa do juiz federal Ney Bello (foto), do TRF-1, recebeu R$ 11,7 milhões do Banco Master, segundo a Folha de S.Paulo. Bello é um dos cotados para ocupar a vaga aberta de ministro do Supremo Tribunal Fed…",
-   "link": "https://oantagonista.com.br/brasil/empresa-de-mulher-de-juiz-cotado-ao-stf-recebeu-r-117-milhoes-do-master/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-tela-2026-12-03-212437-1.png",
-   "data": "2026-12-03T21:34:01-03:00"
-  },
-  {
-   "id": "41fdf1300e29",
-   "titulo": "Justiça autoriza Discord a retomar lives para maiores de 18 anos",
-   "resumo": "",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/03/justica-discord-lives.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/G9FqRhGEi6XbpjI7aPBEXs4fnMY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/8/buPHArRkWwcvnTMZussQ/discord-1200.jpg",
-   "data": "2026-12-03T21:22:06-03:00"
-  },
-  {
-   "id": "2871d133e32f",
-   "titulo": "Moraes mantém no plenário virtual o julgamento da Lei da Dosimetria",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), recusou o requerimento da federação PSOL-Rede para que o exame da Lei da Dosimetria fosse feito em sessão presencial. O caso continuará no ambiente eletrônico da Corte, com …",
-   "link": "https://oantagonista.com.br/brasil/moraes-mantem-no-plenario-virtual-o-julgamento-da-lei-da-dosimetria/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55662801399_2e6c447757_5k-scaled-e1795189214715.jpg",
-   "data": "2026-12-03T21:16:39-03:00"
-  },
-  {
-   "id": "f94f453d4b99",
-   "titulo": "Fachin estende prazo de investigação sobre o “Projeto DV”",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, prorrogou por mais 60 dias o inquérito da Polícia Federal (PF) que investiga uma rede de influenciadores digitais suspeita de defender os interesses do ex-banqueiro Dani…",
-   "link": "https://oantagonista.com.br/brasil/fachin-estende-prazo-de-investigacao-sobre-o-projeto-dv/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/delacao-vorcaro-maior.png",
-   "data": "2026-12-03T21:08:01-03:00"
-  },
-  {
-   "id": "d44e160cc87f",
-   "titulo": "Flávio Bolsonaro diz que falas de Valdemar têm atrapalhado",
-   "resumo": "O senador Flávio Bolsonaro (PL-RJ) criticou nesta quinta-feira, 3, a recente declaração do presidente do PL, Valdemar Costa Neto, elogiando três nomes cotados pelo presidente Lula (PT) para ocupar a vaga aberta no Supremo Tribunal Federal (…",
-   "link": "https://oantagonista.com.br/brasil/flavio-bolsonaro-diz-que-falas-de-valdemar-tem-incomodado/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Captura-de-Tela-2026-11-20-as-08.15.12-e1795176297380.png",
-   "data": "2026-12-03T20:37:24-03:00"
-  },
-  {
-   "id": "53127e1d9e40",
-   "titulo": "Após eleição, ala da direita busca reorganização por meio de frentes variadas",
-   "resumo": "Após a derrota de Flávio Bolsonaro para Lula, direita do Brasil abre diferentes frentes para se reorganizar.",
-   "link": "https://www.gazetadopovo.com.br/vozes/silvio-ribas/apos-eleicao-ala-da-direita-busca-reorganizacao-por-meio-de-frentes-variadas/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2019/08/20191554/alceu-moreira-640x372.jpg",
-   "data": "2026-12-03T20:35:19-03:00"
-  },
-  {
-   "id": "e072fbd0b47f",
-   "titulo": "Anvisa autorizou farmácia de injetáveis com instalações em obra",
-   "resumo": "A Anvisa (Agência Nacional de Vigilância Sanitária) concedeu duas autorizações a uma farmácia de manipulação de produtos estéreis, categoria que abrange as canetas para emagrecimento, quando o prédio da empresa, em Brasília, ainda estava em…",
-   "link": "https://oantagonista.com.br/brasil/anvisa-autorizou-farmacia-de-injetaveis-com-instalacoes-em-obra/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/Anvisa-alerta-para-falsos-anuncios-sobre-canetas-para-emagrecer-628x353-1.jpg",
-   "data": "2026-12-03T20:30:29-03:00"
-  },
-  {
-   "id": "2bac6782f161",
-   "titulo": "Brasil diz que restrições a mulheres no Afeganistão criam 'sistema de discriminação institucionalizada'",
-   "resumo": "O governo brasileiro divulgou um comunicado nesta quinta-feira (3) no qual manifestou \"preocupação\" com a situação das mulheres no Afeganistão. O Ministério das Relações Exteriores do Brasil afirmou que as restrições impostas pelo regime lo…",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/03/brasil-diz-que-restricoes-a-mulheres-no-afeganistao-criam-sistema-de-discriminacao-institucionalizada.ghtml",
-   "fonte": "G1 Política",
+   "id": "ea8811a49b02",
+   "titulo": "2ª fase do leilão de baterias contrata 824 MW e terá aportes de R$ 5,5 bi",
+   "resumo": "Disputa sem exigência de conteúdo nacional repete alta concorrência da 1ª etapa e termina com deságio de 53,3%",
+   "link": "https://www.poder360.com.br/poder-energia/2a-fase-do-leilao-de-baterias-contrata-824-mw-e-tera-aportes-de-r-5-bi/",
+   "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-03T20:25:53-03:00"
+   "data": "2026-12-04T14:13:59-03:00"
   },
   {
-   "id": "804eb8047577",
-   "titulo": "Diretor da Anvisa sob investigação é relator de processo sobre canetas emagrecedoras",
-   "resumo": "Daniel Pereira, titular da 4ª Diretoria da Agência Nacional de Vigilância Sanitária (Anvisa), não participará de uma discussão sobre canetas emagrecedoras, marcada para 16 de dezembro, na diretoria colegiada da agência. Ele é investigado pe…",
-   "link": "https://oantagonista.com.br/brasil/diretor-da-anvisa-sob-investigacao-e-relator-de-processo-sobre-canetas-emagrecedoras/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/Anvisa-suspende-a-venda-de-xarope-por-risco-de-arritmia-grave-2.jpeg",
-   "data": "2026-12-03T20:11:24-03:00"
+   "id": "f43de6b5667b",
+   "titulo": "Saiba como votou cada deputado para aprovar a PEC da 1ª infância",
+   "resumo": "Texto relatado por Amanda Gentil amplia obrigações do Estado e cria regras de transparência; proposta segue ao Senado",
+   "link": "https://www.poder360.com.br/poder-congresso/saiba-como-votou-cada-deputado-para-aprovar-a-pec-da-1a-infancia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-04T14:09:59-03:00"
   },
   {
-   "id": "3bfa8a5bf634",
-   "titulo": "Sóstenes ironiza pressa de Lula para aprovar “Lei da Censura”",
-   "resumo": "O deputado federal Sóstenes Cavalcante (PL-RJ) ironizou nesta quinta-feira, 3, a pressa do governo Lula para aprovar o projeto de lei que estabelece regras para a atuação das big techs e amplia os instrumentos de fiscalização do Conselho Ad…",
-   "link": "https://oantagonista.com.br/brasil/sostenes-ironiza-pressa-de-lula-para-aprovar-lei-da-censura/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/05/img20260506221510948.jpg",
-   "data": "2026-12-03T19:47:37-03:00"
+   "id": "cc844d7ba479",
+   "titulo": "Brasil quer negociar só, rever tarifas e manter acordos do Mercosul",
+   "resumo": "Lula avalia mudanças para evitar triangulação comercial; Canadá, Japão, Vietnã e Coreia do Sul entram na mira para negociações",
+   "link": "https://www.poder360.com.br/poder-governo/brasil-quer-negociar-so-rever-tarifas-e-manter-acordos-do-mercosul/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/k4Ju9vGvsx4/hqdefault.jpg",
+   "data": "2026-12-04T14:09:15-03:00"
   },
   {
-   "id": "558d0e8dcb1b",
-   "titulo": "STF dá mais 60 dias à PF em apuração sobre Cláudio Castro",
-   "resumo": "O ministro Edson Fachin, presidente do Supremo Tribunal Federal, ampliou em dois meses o tempo de que a Polícia Federal dispõe para encerrar diligências sobre o ex-governador do Rio Cláudio Castro (PL). A decisão é desta quinta-feira, 3, e …",
-   "link": "https://oantagonista.com.br/brasil/stf-da-mais-60-dias-a-pf-em-apuracao-sobre-claudio-castro/",
+   "id": "a7c2091ba41c",
+   "titulo": "Câmara aprova PEC para estabelecer primeira infância como prioridade no Brasil",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/04/camara-aprova-pec-para-estabelecer-primeira-infancia-como-prioridade-no-brasil.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/8yGaa1pyScI7ZY1dpuRwtg132FU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/r/N/Gtgt12QbyaPh7Zddw2JA/crianca-em-brinquedo.jpg",
+   "data": "2026-12-04T13:59:31-03:00"
+  },
+  {
+   "id": "3e4c247346ae",
+   "titulo": "Moraes vota para validar lei da dosimetria; Toffoli e Gilmar acompanham",
+   "resumo": "Julgamento virtual definirá tempo até a liberdade de Bolsonaro e dos condenados pelo 8 de janeiro. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/moraes-vota-na-lei-da-dosimetria/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04102157/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-44-960x540.jpg",
+   "data": "2026-12-04T13:51:24-03:00"
+  },
+  {
+   "id": "d6df48931610",
+   "titulo": "Lula agradece apoio do Mercosul a pacto de combate ao feminicídio",
+   "resumo": "A declaração foi feita durante a 69ª Cúpula de Presidentes dos Estados Partes do Mercosul e Estados Associados, em Montevidéu",
+   "link": "https://www.poder360.com.br/poder-governo/lula-agradece-apoio-do-mercosul-a-pacto-de-combate-ao-feminicidio/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/k4Ju9vGvsx4/hqdefault.jpg",
+   "data": "2026-12-04T13:48:14-03:00"
+  },
+  {
+   "id": "077285e1ca65",
+   "titulo": "A resistência de uma ala do PT a Rui Costa no ministério de Minas e Energia",
+   "resumo": "A possível entrega dos ministérios de Minas e Energia ou dos Transportes a Rui Costa (PT-BA, foto à esquerda) encontrou resistência dentro da própria ala baiana do PT. Segundo relatos de integrantes desse grupo, a movimentação contra o ex-g…",
+   "link": "https://oantagonista.com.br/brasil/a-resistencia-de-uma-ala-do-pt-a-rui-costa-no-ministerio-de-minas-e-energia/",
    "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/05/52547888969_710af5373f_c-1.jpg",
-   "data": "2026-12-03T19:41:09-03:00"
+   "imagem": "https://cdn.oantagonista.com/uploads/2024/03/img_6235-scaled-e1710265983817.jpeg",
+   "data": "2026-12-04T13:44:18-03:00"
+  },
+  {
+   "id": "d71f2cef8fdb",
+   "titulo": "Leia a íntegra do discurso de Lula no Mercosul",
+   "resumo": "Presidente participou de cúpula em Montevideo, no Uruguai, realizada nesta 6ª feira (4.dez)",
+   "link": "https://www.poder360.com.br/poder-governo/leia-a-integra-do-discurso-de-lula-no-mercosul-2/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/k4Ju9vGvsx4/hqdefault.jpg",
+   "data": "2026-12-04T13:38:28-03:00"
+  },
+  {
+   "id": "f6ce3f4abfce",
+   "titulo": "Trump volta a dizer que eleição no Brasil foi injusta",
+   "resumo": "Presidente dos EUA diz que não apoiou candidatos e gosta de Lula; republicano já criticou a eleição brasileira este ano",
+   "link": "https://www.poder360.com.br/poder-internacional/trump-volta-a-dizer-que-eleicao-no-brasil-foi-injusta/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-04T13:32:04-03:00"
+  },
+  {
+   "id": "d96338dcb5ba",
+   "titulo": "Em fala mais dura de reuniões do Mercosul, Lula manda recado a Milei e diz que Brasil não aceitará burla a regras do bloco",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/04/em-fala-mais-dura-de-reunioes-do-mercosul-lula-manda-recado-a-milei-e-diz-que-brasil-nao-aceitara-burla-a-regras-do-bloco.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/pFJeRpcUfOxVE69-5od_oOb3_qg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/q/5Ae6YrTKuhhmeTpde9EQ/captura-de-tela-2026-12-04-120448.png",
+   "data": "2026-12-04T13:27:35-03:00"
+  },
+  {
+   "id": "4c58af8f2953",
+   "titulo": "Presidente do MDB diz que se reunirá com Lula na próxima semana",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/04/presidente-do-mdb-diz-que-se-reunira-com-lula-na-proxima-semana.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/ebwGxn3AarcqHm8O8sKseuPnX1Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/e/cCdAU0R6qfJIWSOqA7WQ/montagem-horizontal-1280x720px-2-.jpg",
+   "data": "2026-12-04T13:03:17-03:00"
+  },
+  {
+   "id": "a91b9043d686",
+   "titulo": "Zanin vota para invalidar lei das escolas cívico-militares de Tarcísio",
+   "resumo": "O ministro Cristiano Zanin, do Supremo Tribunal Federal (STF), abriu divergência nesta sexta-feira, 4, em relação ao relator, Gilmar Mendes, e votou pela inconstitucionalidade integral da lei que instituiu o programa de escolas cívico-milit…",
+   "link": "https://oantagonista.com.br/brasil/zanin-vota-para-invalidar-lei-das-escolas-civico-militares-de-tarcisio/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/55226072061_3eae606f5d_k.jpg",
+   "data": "2026-12-04T12:59:13-03:00"
+  },
+  {
+   "id": "55d26b4df0d2",
+   "titulo": "Lula diz que 'ficou feliz' com derrotas da extrema direita no Brasil, de Trump nos EUA e de Netanyahu em Israel",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/04/lula-diz-que-ficou-feliz-com-derrotas-da-extrema-direita-no-brasil-de-trump-nos-eua-e-de-netanyahu-em-israel.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/MwwfvJLm44OhRoM3JdvDypSMek8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/g/fLL0aTToqx8q6FkDbp2Q/g1-mercosul-cupula-de-presidentes-20261204-0855-frame-205866.jpeg",
+   "data": "2026-12-04T12:53:13-03:00"
+  },
+  {
+   "id": "3559da163408",
+   "titulo": "Zanin vota para arquivar ação do PSD por segundo turno no RJ",
+   "resumo": "O ministro Cristiano Zanin, do Supremo Tribunal Federal (STF), votou nesta sexta-feira, 4, pela extinção da ação do PSD que pede a realização de um segundo turno na eleição para o governo do Rio de Janeiro, entre Eduardo Paes (PSD) e Dougla…",
+   "link": "https://oantagonista.com.br/brasil/zanin-vota-para-arquivar-acao-do-psd-por-segundo-turno-no-rio/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55530747368_77fae4a06d_5k-scaled.jpg",
+   "data": "2026-12-04T12:53:05-03:00"
+  },
+  {
+   "id": "0ba460bb8672",
+   "titulo": "Lula alfineta Milei por Argentina querer negociar acordos comerciais fora do Mercosul",
+   "resumo": "Presidente brasileiro criticou tentativa de Milei de estabelecer acordos comerciais fora do Mercosul. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-alfineta-milei-argentina-querer-negociar-acordos-comerciais-fora-mercosul/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04122212/lula-cupula-mercosul-04-12-2026-foto-reproducao-youtube-canal-gov-960x540.jpg",
+   "data": "2026-12-04T12:43:37-03:00"
+  },
+  {
+   "id": "989ae3f41d77",
+   "titulo": "Leia a íntegra do discurso de Lula na Cúpula do Mercosul, no Uruguai",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/04/leia-a-integra-do-discurso-de-lula-na-cupula-do-mercosul-no-uruguai.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/pFJeRpcUfOxVE69-5od_oOb3_qg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/q/5Ae6YrTKuhhmeTpde9EQ/captura-de-tela-2026-12-04-120448.png",
+   "data": "2026-12-04T12:40:40-03:00"
+  },
+  {
+   "id": "13d2cef11dba",
+   "titulo": "Lula e Milei não se cumprimentam no Mercosul e argentino diz que “fantasia socialista” atrasa bloco",
+   "resumo": "Após não cumprimentar Lula na produção das fotos oficiais, Milei fez discurso com fortes críticas ao momento do Mercosul",
+   "link": "https://www.gazetadopovo.com.br/mundo/lula-milei-discurso-cupula-mercosul-uruguai/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04123340/milei.mercosul-960x540.jpg",
+   "data": "2026-12-04T12:34:34-03:00"
+  },
+  {
+   "id": "36cc0b2322e4",
+   "titulo": "Sem citar nomes, Lula critica membros do Mercosul, ameaça revisar regras do bloco e negociar 'sozinho' com outros países",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/04/lula-critica-paises-que-querem-flexibilizar-regras-do-mercosul-entristece-o-brasil.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/XHno5kYg0e0rttOhu0rZ_-aLELQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/Q/btUGhySQCcczQNx8koVg/captura-de-tela-2026-12-04-120448.png",
+   "data": "2026-12-04T12:11:03-03:00"
+  },
+  {
+   "id": "8092e8a49ce5",
+   "titulo": "Zanin vota contra obrigar Alcolumbre a instalar CPI do Master",
+   "resumo": "O ministro Cristiano Zanin, do Supremo Tribunal Federal (STF), votou nesta sexta-feira, 4, contra o pedido do senador Alessandro Vieira (MDB-SE) para obrigar o presidente do Senado, Davi Alcolumbre (União-AP), a instalar uma Comissão Parlam…",
+   "link": "https://oantagonista.com.br/brasil/zanin-vota-contra-obrigar-alcolumbre-a-instalar-cpi-do-master/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55528930192_fe92ee955a_5k-scaled.jpg",
+   "data": "2026-12-04T11:47:51-03:00"
+  },
+  {
+   "id": "1bf21de9e63c",
+   "titulo": "Ajustes finais atrasam envio da segunda etapa do ajuste fiscal ao Congresso e desagradam o mercado",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/04/ajustes-finais-atrasam-envio-da-segunda-etapa-do-ajuste-fiscal-ao-congresso-e-desagradam-o-mercado.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/57s7EwWXEezCkC0AJJVeXolW2EI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/0/cCyVbEQ4y6xwqptMKNCA/55666256810-323a4c7e50-k.jpg",
+   "data": "2026-12-04T11:43:26-03:00"
+  },
+  {
+   "id": "91f1386b7093",
+   "titulo": "Ao votar pela validade de lei que pode beneficiar Bolsonaro, Moraes diz que grupo do ex-presidente agiu de forma 'covarde' e 'traiçoeira'",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/04/ao-votar-pela-validade-de-lei-que-beneficia-bolsonaro-moraes-diz-que-grupo-do-ex-presidente-agiu-de-forma-covarde-e-traicoeira.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/1hrhC2yA5m8n5cj1BLbrhOOAwFA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/X/Z/z8A1GtTBG0yIXzBt38eg/afp-20250610-49uh4mc-v1-highres-brazilpoliticsjusticetrialcoupbolsonaro.jpg",
+   "data": "2026-12-04T11:36:21-03:00"
+  },
+  {
+   "id": "ac145d18b23d",
+   "titulo": "Campanha de Lula tem gastos questionados por técnicos do TSE",
+   "resumo": "O Tribunal Superior Eleitoral (TSE) analisa nesta sexta-feira, 4, a prestação de contas da campanha à reeleição do presidente Lula (PT) e do vice-presidente Geraldo Alckmin (PSB). A análise ocorre a seis dias da diplomação da chapa, previst…",
+   "link": "https://oantagonista.com.br/brasil/campanha-de-lula-tem-gastos-questionados-por-tecnicos-do-tse/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55676819606_76911c3ecc_5k-scaled-e1795868183522.jpg",
+   "data": "2026-12-04T11:18:09-03:00"
+  },
+  {
+   "id": "2080a8cef757",
+   "titulo": "Edson Fachin critica atuação da PF e impõe limite a Andrei Rodrigues",
+   "resumo": "Este episódio do Podcast 15 Minutos analisa os desenvolvimentos recentes nas apurações envolvendo o escândalo do Banco Master",
+   "link": "https://www.gazetadopovo.com.br/republica/edson-fachin-critica-atuacao-da-pf-e-impoe-limite-a-andrei-rodrigues/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/09/14101134/id_15_minutos_completo-960x540.png",
+   "data": "2026-12-04T11:11:19-03:00"
+  },
+  {
+   "id": "7b7cdc0d9a48",
+   "titulo": "Em reunião em Montevidéu, novo presidente do Paraguai cobra Lula sobre devolver canhão",
+   "resumo": "Lula e Pedro Alliana falaram sobre Itaipu e devolução do canhão Cristiano, após controvérsia gerada por declaração do petista em julho",
+   "link": "https://www.gazetadopovo.com.br/mundo/reuniao-montevideu-novo-presidente-paraguai-cobra-lula-devolver-canhao/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04110626/alliana.lula_-960x540.jpg",
+   "data": "2026-12-04T11:07:26-03:00"
+  },
+  {
+   "id": "998176015b74",
+   "titulo": "Moraes e Toffoli votam para manter integralmente a Lei da Dosimetria",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), votou nesta sexta-feira, 4, pela manutenção integral da Lei da Dosimetria, que reduz penas para os condenados pelos atos de 8 de janeiro de 2023, incluindo o ex-presidente J…",
+   "link": "https://oantagonista.com.br/brasil/moraes-vota-a-favor-da-constitucionalidade-da-lei-da-dosimetria/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Alexandre-de-Moraes.jpg",
+   "data": "2026-12-04T11:05:53-03:00"
+  },
+  {
+   "id": "fdbc87e5a3a1",
+   "titulo": "Diretor-presidente do FGC se afasta após reportagem revelar vazamentos a Vorcaro",
+   "resumo": "Conselho de administração também determinou instauração de investigação interna com apoio independente. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/diretor-presidente-do-fgc-se-afasta-apos-reportagem-revelar-vazamentos-a-vorcaro/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04094807/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-43-960x540.jpg",
+   "data": "2026-12-04T10:11:25-03:00"
+  },
+  {
+   "id": "893ba779ae4e",
+   "titulo": "Brasileiros esperam viver até os 100 anos, mas temem desastre climático e efeitos nocivos da tecnologia",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/04/ipsos-tendencias-brasil.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/7EsnUOC60cP8eRJPZduh8TM9TOg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/X/bl6GOIRZSHjpQ3GaOA6A/raf05688.jpg",
+   "data": "2026-12-04T10:00:17-03:00"
+  },
+  {
+   "id": "73a6d5aa7040",
+   "titulo": "Governo e Congresso propõem código único para rastrear emendas parlamentares",
+   "resumo": "Proposta enviada ao STF prevê identificação de cada indicação parlamentar, do destino inicial ao pagamento final. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/governo-congresso-propoem-codigo-unico-rastrear-emendas-parlamentares/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04095829/camara-plenario-14-12-2023-foto-zeca-ribeiro-camara-960x540.jpg",
+   "data": "2026-12-04T09:58:50-03:00"
+  },
+  {
+   "id": "3481af54e356",
+   "titulo": "Justiça Federal libera lives do Discord para maiores de 18 anos",
+   "resumo": "Decisão estabelece multas de até R$ 10 milhões caso ocorram crimes contra crianças e adolescentes na plataforma. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/justica-federal-libera-lives-do-discord-para-maiores-de-18-anos/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04092810/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-42-960x540.jpg",
+   "data": "2026-12-04T09:28:45-03:00"
+  },
+  {
+   "id": "eec09ea0995e",
+   "titulo": "Fachin prorroga investigação contra Cláudio Castro no caso Master",
+   "resumo": "Presidente do Supremo atendeu ao pedido da PGR após mais de cinco meses do fim do prazo. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/fachin-prorroga-investigacao-contra-castro-no-master/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04081748/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-40-960x540.jpg",
+   "data": "2026-12-04T08:19:44-03:00"
+  },
+  {
+   "id": "d8d1e7c01e61",
+   "titulo": "PL das big techs: como regulamentação tenta encobertar a censura",
+   "resumo": "No programa Última Análise desta quinta-feira (03), os convidados falam das consequências da aprovação de PL das Big Techs.",
+   "link": "https://www.gazetadopovo.com.br/republica/pl-das-big-techs-como-regulamentacao-encoberta-a-censura/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/10/19134456/ASPA-GRANDE-2026-10-19T134453.159-960x540.jpg",
+   "data": "2026-12-04T08:04:08-03:00"
   },
   {
    "id": "4b650c49535d",
@@ -303,69 +438,6 @@
    "data": "2026-12-03T19:25:00-03:00"
   },
   {
-   "id": "30c3ce3fb750",
-   "titulo": "TJ-SP anula júri que absolveu tenente pela morte de Leandro Lo",
-   "resumo": "O Tribunal de Justiça de São Paulo (TJ-SP) anulou nesta quinta, 3, o júri que absolveu o tenente Henrique Velozo pelo assassinato do campeão mundial de jiu-jitsu Leandro Lo (foto). Por unanimidade, os três desembargadores da 8ª Câmara Crimi…",
-   "link": "https://oantagonista.com.br/brasil/tj-sp-anula-juri-que-absolveu-tenente-pela-morte-de-leandro-lo/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-tela-2026-12-03-191757-1.png",
-   "data": "2026-12-03T19:21:04-03:00"
-  },
-  {
-   "id": "99fce6269788",
-   "titulo": "Diretor da Anvisa investigado pela PF pede férias e não participará de votação sobre canetas emagrecedoras",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/03/diretor-da-anvisa-investigado-pela-pf-pede-ferias-e-nao-participara-de-votacao-sobre-canetas-emagrecedoras.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/6e9or8j2-wxQLEq4zRTEy_Ginro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/J/LWLZGBSrq6Vmd3z7ghGA/55090307424-5746d6a848-k.jpg",
-   "data": "2026-12-03T19:05:30-03:00"
-  },
-  {
-   "id": "0af073d77645",
-   "titulo": "Câmara aprova PL das Big Techs e amplia poderes do Cade sobre plataformas digitais",
-   "resumo": "As grandes plataformas digitais poderão ficar sujeitas a novas obrigações de concorrência no Brasil. A Câmara dos Deputados aprovou nesta quinta-feira, 3, o projeto de lei que estabelece regras para a atuação das big techs e amplia os instr…",
-   "link": "https://oantagonista.com.br/brasil/camara-aprova-pl-das-big-techs-e-amplia-poderes-do-cade-sobre-plataformas-digitais/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/taxa-das-blusinhas-1.jpg",
-   "data": "2026-12-03T19:03:43-03:00"
-  },
-  {
-   "id": "f52bd1884007",
-   "titulo": "Como votou cada deputado no PL das big techs",
-   "resumo": "Veja como cada deputado votou no PL das big techs que amplia poder estatal sobre as grandes plataformas digitais.",
-   "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/como-votou-cada-deputado-no-pl-das-big-techs/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/03184843/como-votou-deputado-pl-das-big-techs-960x540.jpg",
-   "data": "2026-12-03T18:58:47-03:00"
-  },
-  {
-   "id": "0bbdb1dde2d8",
-   "titulo": "Anvisa deu autorizações à farmácia de canetas emagrecedoras antes de local ficar pronto; empresa é de sócio do irmão de diretor da agência",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/03/anvisa-deu-autorizacoes-a-farmacia-de-canetas-emagrecedoras-antes-de-local-ficar-pronto-empresa-e-de-socio-do-irmao-do-diretor-da-agencia.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/P7Z8bldrRBXab0Ls6TQwCC9QYxs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/i/Vl3xg2RYCEg1qGf6PdXg/11-11-2020-sede-anvisa-4-0.jpg",
-   "data": "2026-12-03T18:34:15-03:00"
-  },
-  {
-   "id": "155f65f7e1c2",
-   "titulo": "TRE-ES manda deputado do PL explicar uso de R$ 310 mil recebidos de fundo eleitoral voltado para candidatos negros",
-   "resumo": "",
-   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/03/tre-es-manda-deputado-do-pl-explicar-uso-de-r-310-mil-recebidos-de-fundo-eleitoral-voltado-para-candidatos-negros.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/iLj7vG0vVmVrpzXdDfyJAN5eYOs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/G/KX8oJvSt6kgcqU21gPjg/thumb-fotos-2026-12-03t175808.296.jpg",
-   "data": "2026-12-03T18:22:01-03:00"
-  },
-  {
-   "id": "0ab2306218f3",
-   "titulo": "Governo e Congresso enviam ao STF proposta para criar código de rastreio único de emendas parlamentares",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/03/governo-e-congresso-enviam-ao-stf-proposta-para-criar-identificador-unico-das-emendas-parlamentares.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/f-nOqPZsG93YNPRI2oJm28aa4s4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/n/iHfDgETQOTBUa5dzPk0A/edicao-imagens-g1-2026-11-13t102653.948.jpg",
-   "data": "2026-12-03T18:14:46-03:00"
-  },
-  {
    "id": "f3e8f9915fae",
    "titulo": "Câmara aprova projeto para regular concorrência em mercados digitais",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-eb…",
@@ -373,69 +445,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-03T18:09:00-03:00"
-  },
-  {
-   "id": "3290261e1544",
-   "titulo": "Enquanto governo prepara segunda etapa de ajuste fiscal, bancada do PT tenta ampliar gastos",
-   "resumo": "Equipe econômica discute medidas de ajuste fiscal para reduzir dívida pública, enquanto bancada do PT tenta ampliar gastos do governo.",
-   "link": "https://www.gazetadopovo.com.br/economia/governo-ajuste-fiscal-segunda-etapa-pt-aumento-gastos/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/03151153/pedro-uczai-pt-sc-ajuste-fiscal-960x540.jpg",
-   "data": "2026-12-03T17:05:09-03:00"
-  },
-  {
-   "id": "04bc85cf44a3",
-   "titulo": "Mendonça prorroga investigação contra Lulinha e mantém caso no STF",
-   "resumo": "Mendonça prorroga investigações sobre suspeitas tráfico de influência envolvendo Lulinha, filho mais velho do presidente.",
-   "link": "https://www.gazetadopovo.com.br/republica/mendonca-prorroga-investigacao-contra-lulinha-e-mantem-caso-no-stf/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/03163031/mendonca-stf-960x540.jpg",
-   "data": "2026-12-03T16:37:19-03:00"
-  },
-  {
-   "id": "e2bf9f712663",
-   "titulo": "Fachin cobra explicações da PF sobre relações de ministros do STF com Vorcaro",
-   "resumo": "Presidente do STF determina complementação de relatórios e reforça obrigação da PF de comunicar possíveis indícios de crimes. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/fachin-cobra-explicacoes-pf-relacoes-ministros-stf-vorcaro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/03155448/edson-fachin-foto-marcelo-camargo-agencia-brasil-960x540.jpg",
-   "data": "2026-12-03T15:55:08-03:00"
-  },
-  {
-   "id": "f2ea4f06facf",
-   "titulo": "Ministros do STF articulam sucessão interna e pressionam Lula por novos aliados",
-   "resumo": "Ministros do STF articulam sucessão interna para barrar impeachments. Lula enfrenta impasse político entre aliados e pressões da Corte e do Senado.",
-   "link": "https://www.gazetadopovo.com.br/republica/ministros-do-stf-articulam-sucessao-interna-e-pressionam-lula-por-novos-aliados/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/03155418/Lula-Moraes-1-960x540.jpg",
-   "data": "2026-12-03T15:54:13-03:00"
-  },
-  {
-   "id": "ff7103fa73aa",
-   "titulo": "Governo demite agente com canal no YouTube e discute mudança na Abin",
-   "resumo": "Este episódio do Podcast 15 Minutos analisa as controvérsias e os desafios institucionais em torno da Agência Brasileira de Inteligência (ABIN).",
-   "link": "https://www.gazetadopovo.com.br/republica/governo-demite-agente-com-canal-no-youtube-e-discute-mudanca-na-abin/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/09/14101134/id_15_minutos_completo-960x540.png",
-   "data": "2026-12-03T15:18:58-03:00"
-  },
-  {
-   "id": "a4ec0c8c99e9",
-   "titulo": "Lula veta exigência de ensino superior para técnicos do BC",
-   "resumo": "Presidente vem deixado de lado reivindicação dos servidores há 20 anos, contrariando iniciativas petistas. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-veta-exigencia-de-ensino-superior-para-tecnicos-do-bc/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/03150418/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-37-960x540.jpg",
-   "data": "2026-12-03T15:04:59-03:00"
-  },
-  {
-   "id": "62de7a770e89",
-   "titulo": "Sob pressão, Lula diz que indicará “muitas mulheres” ao STF",
-   "resumo": "Presidente petista sofre pressão para indicar uma mulher à vaga aberta no STF após a aposentadoria de Luís Roberto Barroso. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/sob-pressao-lula-indicara-muitas-mulheres-stf/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/03145133/lula-com-alexandre-de-moraes-foto-edilson-rodrigues-agencia-senado-960x540.jpg",
-   "data": "2026-12-03T14:52:10-03:00"
   },
   {
    "id": "30616c14e75d",
@@ -526,15 +535,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-02T11:41:00-03:00"
-  },
-  {
-   "id": "1169985df2d8",
-   "titulo": "Lula vai ao velório do ex-presidente do Senado Eunício Oliveira",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-01T12:23:00-03:00"
   }
  ]
 }
