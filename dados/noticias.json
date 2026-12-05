@@ -1,10 +1,217 @@
 {
- "atualizado": "2026-12-04T22:44:10.836728-03:00",
+ "atualizado": "2026-12-05T07:33:42.903308-03:00",
  "total": 59,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
+  {
+   "id": "d82cc2d9ec66",
+   "titulo": "O que será vendido no novo leilão do Banco Master",
+   "resumo": "Um livro sobre os 200 anos de uma fabricante italiana de charutos, publicações dedicadas a Ferrari e Lamborghini e obras sobre artistas como Picasso e Van Gogh estão entre os itens do próximo leilão de bens do Banco Master e do Will Bank. O…",
+   "link": "https://oantagonista.com.br/brasil/o-que-sera-vendido-no-novo-leilao-do-banco-master/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/0g0a6467-1-e1776430627917.jpg",
+   "data": "2026-12-05T07:21:07-03:00"
+  },
+  {
+   "id": "4cfe5d5d3794",
+   "titulo": "Nova variante da mpox chega ao Brasil e acende alerta",
+   "resumo": "De acordo com a OMS, 145 países e territórios registraram cerca de 190.000 casos e mais de 500 mortes",
+   "link": "https://www.poder360.com.br/poder-saude/nova-variante-da-mpox-chega-ao-brasil-e-acende-alerta/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T07:20:10-03:00"
+  },
+  {
+   "id": "1b39e28cf715",
+   "titulo": "Refinaria da Petrobrás em SP eleva produção de diesel e querosene",
+   "resumo": "A Refinaria Henrique Lage, em São José dos Campos, passa a ter capacidade de processamento de 270 mil barris por dia",
+   "link": "https://www.poder360.com.br/poder-economia/refinaria-da-petrobras-em-sp-eleva-producao-de-diesel-e-querosene/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T07:00:41-03:00"
+  },
+  {
+   "id": "5a5482217433",
+   "titulo": "STF tem cinco votos para manter Lei da Dosimetria",
+   "resumo": "O Supremo Tribunal Federal (STF) formou nesta sexta-feira placar de 5 a 0 pela constitucionalidade da Lei da Dosimetria. O relator, Alexandre de Moraes, e outros quatro ministros votaram pela validade da norma. Dias Toffoli, Gilmar Mendes, …",
+   "link": "https://oantagonista.com.br/brasil/stf-tem-cinco-votos-para-manter-lei-da-dosimetria/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/55198012825_5cb14f44f1_k.jpg",
+   "data": "2026-12-05T06:50:49-03:00"
+  },
+  {
+   "id": "7922e1a7cb50",
+   "titulo": "Pesquisa sobre envelhecimento da população trans é retomada no Brasil",
+   "resumo": "Interrompido em 2024 por corte de verba, projeto volta com estudos de caso e apoio do Ministério dos Direitos Humanos",
+   "link": "https://www.poder360.com.br/poder-brasil/pesquisa-sobre-envelhecimento-da-populacao-trans-e-retomada-no-brasil/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/Tiana-Cardeal-92-anos-foto-Yuri-Fernandes-Antra-e1795813588783-864x445-1.jpg",
+   "data": "2026-12-05T06:45:06-03:00"
+  },
+  {
+   "id": "691c22a51f8e",
+   "titulo": "Crise no Sudão se agrava com ataques e fuga em massa",
+   "resumo": "ONU registra mais de 383.000 deslocados em Cordofão do Oeste em 1 ano e alerta para falta de verba",
+   "link": "https://www.poder360.com.br/poder-internacional/crise-no-sudao-se-agrava-com-ataques-e-fuga-em-massa/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T06:30:01-03:00"
+  },
+  {
+   "id": "1136f4cc7b2f",
+   "titulo": "Queda de verba global compromete controle do HIV, diz Unaids",
+   "resumo": "Unaids registra recorde de 32,1 milhões em tratamento, mas vê recuo nos repasses dos EUA e do Fundo Global",
+   "link": "https://www.poder360.com.br/poder-saude/queda-de-verba-global-compromete-controle-do-hiv-diz-unaids/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T06:20:53-03:00"
+  },
+  {
+   "id": "3d3ec0534411",
+   "titulo": "52,9% das pessoas com HIV no Brasil já sofreram discriminação",
+   "resumo": "Estudo sobre discriminação de 2025 registra violações graves dos direitos humanos em serviços de saúde",
+   "link": "https://www.poder360.com.br/poder-saude/529-das-pessoas-com-hiv-no-brasil-ja-sofreram-discriminacao/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T06:10:50-03:00"
+  },
+  {
+   "id": "2b936ea4eed4",
+   "titulo": "Infra em 1 minuto: solução para baterias está no mercado",
+   "resumo": "Pedro Rodrigues, do CBIE, avalia que a falta de incentivos econômicos para o armazenamento de energia torna o setor dependente de leilões governamentais",
+   "link": "https://www.poder360.com.br/poder-infra/infra-em-1-minuto-solucao-para-baterias-esta-no-mercado/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/O6cY0NXlRsw/hqdefault.jpg",
+   "data": "2026-12-05T06:02:03-03:00"
+  },
+  {
+   "id": "be908937cb82",
+   "titulo": "Ajuste fiscal, dosimetria no STF e El Niño: “Por Que Isso Importa?”",
+   "resumo": "Podcast do Poder360 analisa os temas políticos da semana que se encerra e traz o que haverá de mais importante na semana que começa",
+   "link": "https://www.poder360.com.br/poder-videos/ajuste-fiscal-dosimetria-no-stf-e-el-nino-por-que-isso-importa/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/XFhLDgOBF14/hqdefault.jpg",
+   "data": "2026-12-05T06:00:46-03:00"
+  },
+  {
+   "id": "03f838fe7227",
+   "titulo": "Efeito Trabuco derruba risco Brasil em 35 pontos desde anúncio",
+   "resumo": "Indicador recua a 136 pontos-base; escolha do banqueiro para a Fazenda reduz percepção de risco dos investidores",
+   "link": "https://www.poder360.com.br/poder-economia/efeito-trabuco-derruba-risco-brasil-em-35-pontos-desde-anuncio/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/risco-brasil-2026-set-2026-2-03-scaled.png",
+   "data": "2026-12-05T06:00:40-03:00"
+  },
+  {
+   "id": "f98fe3c522f5",
+   "titulo": "1º leilão de baterias contrata 3 GW e tem aportes de R$ 20,4 bi",
+   "resumo": "Certame de armazenamento inédito na história do país teve alta competitividade, disputa de quase 10 horas e deságio médio de 53,3%",
+   "link": "https://www.poder360.com.br/poder-energia/1o-leilao-de-baterias-contrata-3-gw-e-tem-aportes-de-r-204-bi/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T06:00:38-03:00"
+  },
+  {
+   "id": "b2eadf2086c8",
+   "titulo": "Um banqueiro na Fazenda: como Trabuco pode ajudar o governo a reduzir o endividamento?",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/05/um-banqueiro-na-fazenda-como-trabuco-pode-ajudar-o-governo-a-reduzir-o-endividamento.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/r19g8YjtvLsbVsvCPBFSibzPE8I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/Z/Em8aExQZuyIGIe469vWQ/2026-12-02t204025z-727634489-rc2vzoax53v1-rtrmadp-3-brazil-economy-finance-minister.jpg",
+   "data": "2026-12-05T05:00:01-03:00"
+  },
+  {
+   "id": "6931bd179d1d",
+   "titulo": "OAB aciona STF para derrubar sigilo de cem anos em documentos do governo",
+   "resumo": "A OAB acionou o STF para barrar o uso indevido do sigilo de 100 anos pelo governo, defendendo que a transparência deve ser a regra na administração pública.",
+   "link": "https://www.gazetadopovo.com.br/republica/oab-aciona-stf-para-derrubar-sigilo-de-cem-anos-em-documentos-do-governo/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/05030023/beto-simonetti-oab-1-960x540.jpg",
+   "data": "2026-12-05T03:00:17-03:00"
+  },
+  {
+   "id": "a3d3af26b10b",
+   "titulo": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
+   "resumo": "",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/Ihw-5YPkyk2QKXYT2VUfeyn6MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/M/U/cEsza0THiAMUNkUzeP0w/telemarkiting.jpg",
+   "data": "2026-12-05T03:00:01-03:00"
+  },
+  {
+   "id": "43ab37d71421",
+   "titulo": "Privatização, empréstimo, imóveis e venda de carteiras: relembre as saídas pensadas para salvar o BRB",
+   "resumo": "",
+   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/05/privatizacao-emprestimo-imoveis-e-venda-de-carteiras-relembre-as-saidas-pensadas-para-salvar-o-brb.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/Pz61yTXevqlokegdvW8p2o1QHUM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/P/K/dA9yytTTKtFl3XQdZZqA/f0753-lu-operacao-brb-18112025-frame-41964.jpeg",
+   "data": "2026-12-05T02:00:00-03:00"
+  },
+  {
+   "id": "c56f4b5c8369",
+   "titulo": "Fachin arquiva relatórios de seis ministros do STF no caso do Banco Master",
+   "resumo": "Fachin arquiva seis relatórios sobre ministros do STF no caso Banco Master por falta de indícios. Outros quatro documentos serão refeitos pela Polícia Federal.",
+   "link": "https://www.gazetadopovo.com.br/republica/fachin-arquiva-relatorios-de-seis-ministros-do-stf-no-caso-do-banco-master/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/05010107/Design-sem-nome-22-960x540.jpg",
+   "data": "2026-12-05T01:01:01-03:00"
+  },
+  {
+   "id": "492eeef4e17b",
+   "titulo": "Moraes defende redução de penas mas veta anistia para réus do 8 de janeiro",
+   "resumo": "Alexandre de Moraes valida Lei da Dosimetria para reduzir penas do 8 de janeiro, mas reafirma que anistia para crimes contra a democracia é inconstitucional.",
+   "link": "https://www.gazetadopovo.com.br/republica/moraes-defende-reducao-de-penas-mas-veta-anistia-para-reus-do-8-de-janeiro/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/05004625/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa-960x540.jpg",
+   "data": "2026-12-05T00:46:20-03:00"
+  },
+  {
+   "id": "836e236865a0",
+   "titulo": "Lula participa de jantar do Prerrogativas com homenagem a Janones",
+   "resumo": "Lula participou da confraternização de fim de ano do grupo Prerrogativas em São Paulo; Janones foi homenageado no evento.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-participa-de-jantar-do-prerrogativas-com-homenagem-a-janones/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/05000028/lula-janones-960x540.jpg",
+   "data": "2026-12-05T00:01:31-03:00"
+  },
+  {
+   "id": "eebfd4219eaa",
+   "titulo": "Lula 4: veja quais são os nomes confirmados e cotados para próximo mandato",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/05/lula-4-nomes-confirmados-cotados.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/VUmHauUJFc-jOG8IQ-dP2Mj9kdA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/K/W6wnHFQ9ugpMGEkj1ITw/2026-11-11t150331z-1848656573-rc2gioa8v2h7-rtrmadp-3-brazil-economy-tax.jpg",
+   "data": "2026-12-05T00:00:00-03:00"
+  },
+  {
+   "id": "e584c7d5ff2a",
+   "titulo": "Qual será o papel do Ministério da Justiça sem as polícias? Ex-ministros e especialistas avaliam",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/05/ministerio-justica-seguranca-publica-ministros.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/5s5Zp2eKNAkNTJfhL9K-72gn8sc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/T/3CRgSYTqGAUEQhdUPvGg/montagem-horizontal-1280x720px-3-.jpg",
+   "data": "2026-12-05T00:00:00-03:00"
+  },
+  {
+   "id": "38bf975fa878",
+   "titulo": "OAB pede que STF limite uso do sigilo de 100 anos pelo governo",
+   "resumo": "OAB afirma que uso automático de sigilo de 100 anos pelo governo cria uma \"restrição indireta\" à liberdade de expressão.",
+   "link": "https://www.gazetadopovo.com.br/republica/oab-pede-que-stf-limite-uso-do-sigilo-de-100-anos-pelo-governo/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04225831/beto-simonetti-oab-960x540.jpg",
+   "data": "2026-12-04T22:59:38-03:00"
+  },
+  {
+   "id": "77f13f91cf4f",
+   "titulo": "Lula, Alckmin e Janones participam de jantar do grupo Prerrogativas em São Paulo",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/04/lula-alckmin-janones-prerrogativas.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/r9tsERYDSrI7nw8BeEnjPyVOGv0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/k/dYamKmROi71MEn4Cw1Xg/montagem-horizontal-1280x720px-4-.jpg",
+   "data": "2026-12-04T22:58:54-03:00"
+  },
   {
    "id": "88ee392ab0b1",
    "titulo": "Caso Master: por que seis relatórios sobre ministros do STF foram arquivados",
@@ -33,15 +240,6 @@
    "data": "2026-12-04T21:48:18-03:00"
   },
   {
-   "id": "f8d5a2b1a323",
-   "titulo": "Mercosul evita mencionar divergência entre Lula e Milei sobre acordos",
-   "resumo": "Documento divulgado ao fim da cúpula não menciona a possibilidade de acordos comerciais negociados fora do bloco",
-   "link": "https://www.poder360.com.br/poder-internacional/mercosul-evita-mencionar-divergencia-entre-lula-e-milei-sobre-acordos/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-04T21:41:46-03:00"
-  },
-  {
    "id": "ae064b380bef",
    "titulo": "TSE aprova contas da chapa Lula-Alckmin",
    "resumo": "O Tribunal Superior Eleitoral (TSE) aprovou nesta sexta-feira, 4, por unanimidade, as contas da campanha do presidente Lula (PT) e do vice Geraldo Alckmin, reeleitos em outubro. O relator, ministro Dias Toffoli, votou pela aprovação das con…",
@@ -49,15 +247,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55536776523_1f02b2e8bb_k.jpg",
    "data": "2026-12-04T21:08:14-03:00"
-  },
-  {
-   "id": "f6d3bdeb068f",
-   "titulo": "Disputa por IA e terras-raras desafia autonomia do Brasil, diz Abin",
-   "resumo": "Importações de bens de tecnologia da informação e comunicação foram 24 vezes maiores que as exportações na última década",
-   "link": "https://www.poder360.com.br/poder-tech/disputa-por-ia-e-terras-raras-desafia-autonomia-do-brasil-diz-abin/",
-   "fonte": "Poder360",
-   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1711329&o=node",
-   "data": "2026-12-04T21:05:17-03:00"
   },
   {
    "id": "52d74b9dad67",
@@ -87,15 +276,6 @@
    "data": "2026-12-04T20:35:39-03:00"
   },
   {
-   "id": "4ca17158711f",
-   "titulo": "“TV Gazeta” demite 20 funcionários e altera programação",
-   "resumo": "Cortes em cargos de liderança e alteração no \"Gazeta News\" marcam reestruturação na emissora",
-   "link": "https://www.poder360.com.br/poder-midia/tv-gazeta-demite-20-funcionarios-e-altera-programacao/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-04T20:34:02-03:00"
-  },
-  {
    "id": "4348053d9166",
    "titulo": "Nikolas e Marinho são os favoritos dos brasileiros para presidir Câmara e Senado, diz pesquisa",
    "resumo": "Pesquisa Gerp aponta que Nikolas e Marinho têm a preferência dos brasileiros na disputa contra Motta e Alcolumbre.",
@@ -105,24 +285,6 @@
    "data": "2026-12-04T20:21:02-03:00"
   },
   {
-   "id": "d2e9fd187fb7",
-   "titulo": "Presidente do FGC é afastado após mensagens com Vorcaro",
-   "resumo": "Daniel Lima ocupava cargo desde 2019; decisão foi tomada após mensagens com ex-banqueiro serem divulgadas",
-   "link": "https://www.poder360.com.br/poder-economia/presidente-do-fgc-e-afastado-apos-mensagens-com-vorcaro/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/Lima-e-Vorcaro-out2023.jpeg",
-   "data": "2026-12-04T20:18:29-03:00"
-  },
-  {
-   "id": "bc5f00e7b108",
-   "titulo": "Nikolas deixa de seguir Eduardo, Carlos e Jair Renan em rede social",
-   "resumo": "Deputado manteve só Jair, Michelle e Flávio Bolsonaro no Instagram após críticas por desejar sucesso a Trabuco",
-   "link": "https://www.poder360.com.br/poder-congresso/nikolas-deixa-de-seguir-eduardo-carlos-e-jair-renan-em-rede-social/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/nikolas-trabuco-27nov2026.png",
-   "data": "2026-12-04T20:18:11-03:00"
-  },
-  {
    "id": "f646b929f254",
    "titulo": "Bolsonaro apresenta melhora nos quadros digestivo e respiratório",
    "resumo": "O ex-presidente Jair Bolsonaro (PL) apresentou melhora nos sintomas digestivos e respiratórios nesta sexta-feira, 4. Bolsonaro completou duas semanas de internação. Ele foi hospitalizado em 20 de novembro, após sentir fortes dores abdominai…",
@@ -130,15 +292,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/10/55610110854_10d623e4ef_k.jpg",
    "data": "2026-12-04T20:12:26-03:00"
-  },
-  {
-   "id": "4d600c24e6b6",
-   "titulo": "Goiás cria secretaria para centralizar política de terras raras",
-   "resumo": "Estado concentra as únicas 4 áreas com lavra ativa dos minérios e se inspira em modelo chinês para se tornar hub de refino",
-   "link": "https://www.poder360.com.br/poder-infra/goias-cria-secretaria-para-centralizar-politica-de-terras-raras/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-04T20:10:38-03:00"
   },
   {
    "id": "dc5a4512a8dc",
@@ -159,24 +312,6 @@
    "data": "2026-12-04T20:06:00-03:00"
   },
   {
-   "id": "a3d0afbe1bf6",
-   "titulo": "Christine Lagarde vai presidir o Fórum Econômico Mundial",
-   "resumo": "Presidente do BCE deixa o banco em fevereiro; posse em março depende de aval do Comitê de Ética do BCE",
-   "link": "https://www.poder360.com.br/poder-internacional/christine-lagarde-vai-presidir-o-forum-economico-mundial/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-04T20:05:00-03:00"
-  },
-  {
-   "id": "02276d967042",
-   "titulo": "PGR denuncia ex-presidente do INSS e mais 19 por fraudes",
-   "resumo": "Deputado Euclydes Pettersen e ex-ministro de Bolsonaro estão entre os acusados; esquema movimentou R$ 736 milhões",
-   "link": "https://www.poder360.com.br/poder-justica/pgr-denuncia-ex-presidente-do-inss-e-mais-19-por-fraudes/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-04T19:53:09-03:00"
-  },
-  {
    "id": "545c965f8c35",
    "titulo": "Auditores querem impor lista tríplice a Trabuco para comando da Receita",
    "resumo": "A montagem da equipe econômica do próximo governo Lula já começou a provocar disputas por espaço. Auditores fiscais da Receita Federal querem participar da escolha do futuro chefe do órgão e pretendem apresentar uma lista tríplice ao futuro…",
@@ -184,15 +319,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/02/20152955661_9f2fcb80f7_b-1.jpg",
    "data": "2026-12-04T19:52:13-03:00"
-  },
-  {
-   "id": "99c03bb5d97f",
-   "titulo": "Justiça determina que PF investigue queimadas criminosas no Pará",
-   "resumo": "O Estado teve o maior número de queimadas do país em novembro, com 14.582 focos de fogo",
-   "link": "https://www.poder360.com.br/poder-seguranca-publica/justica-determina-que-pf-investigue-queimadas-criminosas-no-para/",
-   "fonte": "Poder360",
-   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1711345&o=node",
-   "data": "2026-12-04T19:45:56-03:00"
   },
   {
    "id": "ff6b7f315253",
@@ -240,15 +366,6 @@
    "data": "2026-12-04T19:05:00-03:00"
   },
   {
-   "id": "b7dc0d241058",
-   "titulo": "PM do RJ compra 1.000 fuzis israelenses por R$ 10,1 milhões",
-   "resumo": "Armamentos devem ser entregues no 1º semestre de 2027; aquisição foi custeada com recursos próprios da corporação",
-   "link": "https://www.poder360.com.br/poder-seguranca-publica/pm-do-rj-compra-1-000-fuzis-israelenses-por-r-101-milhoes/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-04T18:52:51-03:00"
-  },
-  {
    "id": "dd9b7269f317",
    "titulo": "Moraes acompanha Zanin e vota pelo fim de ação do PSD sobre eleição no Rio",
    "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), acompanhou o relator Cristiano Zanin e votou pela extinção da ação do PSD que pede a realização de um segundo turno na eleição para o governo do Rio de Janeiro, entre Eduard…",
@@ -285,15 +402,6 @@
    "data": "2026-12-04T17:32:33-03:00"
   },
   {
-   "id": "48d2a0df9106",
-   "titulo": "Operação Sem Desconto: PGR denuncia ex-presidente do INSS e outras 19 pessoas",
-   "resumo": "A Procuradoria-Geral da República (PGR) denunciou nesta sexta-feira, 4, o ex-presidente do INSS Instituto Nacional do Seguro Social) Alessandro Stefanutto e outras 19 pessoas por suspeitas relacionadas ao esquema de descontos de mensalidade…",
-   "link": "https://oantagonista.com.br/brasil/operacao-sem-desconto-pgr-denuncia-ex-presidente-do-inss-e-outras-19-pessoas/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Aposentado-recebe-R-900-a-mais-por-mes-do-INSS-por-erro-do-proprio-orgao-durante-4-anos-e-cobrado-em-R-43-mil-e-descobre-que-so-escapa-de-devolver-se-provar-boa-fe-1.jpg",
-   "data": "2026-12-04T17:28:40-03:00"
-  },
-  {
    "id": "a167c24f51fc",
    "titulo": "Bia Kicis reforça apoio a Marinho e diz que PL tem “toda condição” de vencer no Senado",
    "resumo": "Bia Kicis reforça apoio a Marinho e diz que PL tem toda condição de vencer no Senado. Leia mais na Gazeta do Povo.",
@@ -312,33 +420,6 @@
    "data": "2026-12-04T17:17:00-03:00"
   },
   {
-   "id": "7f5070245f55",
-   "titulo": "Gilmar defende condenação de Bolsonaro durante evento sobre Mercosul na Europa",
-   "resumo": "Durante evento sobre o acordo entre Mercosul e UE, Gilmar Mendes classificou como “exemplar” a atuação do STF no julgamento de Bolsonaro.",
-   "link": "https://www.gazetadopovo.com.br/mundo/gilmar-defende-condenacao-de-bolsonaro-durante-evento-sobre-mercosul-na-europa/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/10/21002632/gilmar-mendes-2-960x540.jpg",
-   "data": "2026-12-04T17:05:30-03:00"
-  },
-  {
-   "id": "516c3aa94a07",
-   "titulo": "Lula acusa Europa de difamar carne do Mercosul para esconder baixa competitividade",
-   "resumo": "O presidente Lula (PT) afirmou nesta sexta-feira, 4, que “difamar a carne exportada pelo Mercosul” serve “para mascarar a baixa competitividade do setor agrícola europeu”. “Além das salvaguardas agrícolas, da Lei Antidesmatamento e do Mecan…",
-   "link": "https://oantagonista.com.br/brasil/lula-acusa-europa-de-difamar-carne-do-mercosul-para-esconder-baixa-competitividade/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/1000016477-scaled-e1796057285895.jpg",
-   "data": "2026-12-04T17:03:07-03:00"
-  },
-  {
-   "id": "66f29d320198",
-   "titulo": "Planalto confirma show de Roger Waters na posse de Lula",
-   "resumo": "Além de Roger Waters, Planalto afirmou que está em tratativas com artistas nacionais para a cerimônia de posse de Lula.",
-   "link": "https://www.gazetadopovo.com.br/republica/planalto-confirma-show-de-roger-waters-na-posse-de-lula/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/04165440/roger-waters-lula-960x540.jpg",
-   "data": "2026-12-04T16:57:56-03:00"
-  },
-  {
    "id": "128fd423ee94",
    "titulo": "PGR faz a primeira denúncia da Operação Sem Desconto, que mirou fraudes no INSS",
    "resumo": "",
@@ -355,15 +436,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/n8xVE5_mtocQ-yNPM0CO1gOpHzs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/B/sbSfHPRvqBMcbVBeBH3w/captura-de-tela-2026-12-04-114427.png",
    "data": "2026-12-04T16:11:53-03:00"
-  },
-  {
-   "id": "95b4b902877a",
-   "titulo": "Lula diz que “ficou feliz” por derrotar o que classifica como extrema-direita no Brasil",
-   "resumo": "Presidente comemorou vitória eleitoral no Brasil e derrotas de Donald Trump, nos EUA, e Benjamin Netanyahu, em Israel. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-ficou-feliz-derrotar-o-que-classifica-extrema-direita-brasil/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/04160453/lula-foto-marcelo-camargo-agencia-brasil-14-960x540.jpg",
-   "data": "2026-12-04T16:05:10-03:00"
   },
   {
    "id": "a8ec6be1058d",
@@ -393,15 +465,6 @@
    "data": "2026-12-04T15:35:29-03:00"
   },
   {
-   "id": "34f201eddf5c",
-   "titulo": "Gilmar diz que indicação ao STF tem “conotação política” porque ministros “inspiram confiança”",
-   "resumo": "Ministro minimizou pressão para que Lula indique mulher e falou em \"ranço histórico\". Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/gilmar-diz-que-indicacao-ao-stf-tem-conotacao-politica-porque-ministros-inspiram-confianca/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/04150305/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-46-960x540.jpg",
-   "data": "2026-12-04T15:05:03-03:00"
-  },
-  {
    "id": "00a157af0a4c",
    "titulo": "Lula acusa países do Mercosul de violar acordo e ameaça revisar regras",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-…",
@@ -409,69 +472,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-04T14:46:00-03:00"
-  },
-  {
-   "id": "84745b829ca5",
-   "titulo": "Cúpula do Mercosul é marcada por discurso duro de Lula e 'foto de família' sem interação",
-   "resumo": "",
-   "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/VsOZ_z8Jmmkb-xfR3atAY2erUHI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/V/uPrfYfSgWYfIBT4KJ5bw/captura-de-tela-2026-12-04-110059.png",
-   "data": "2026-12-04T14:33:26-03:00"
-  },
-  {
-   "id": "2f9b2b34cc80",
-   "titulo": "Trump questiona vitória de Lula sobre Flávio: “Não foi uma eleição justa”",
-   "resumo": "Trump voltou a criticar a eleição no Brasil, ao alegar que “não foi justa”, mas afirmou que se dá bem com Lula",
-   "link": "https://www.gazetadopovo.com.br/mundo/trump-questiona-vitoria-lula-sobre-flavio-nao-foi-uma-eleicao-justa/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/03075012/trump.pressiona-960x540.jpg",
-   "data": "2026-12-04T14:24:53-03:00"
-  },
-  {
-   "id": "a7c2091ba41c",
-   "titulo": "Câmara aprova PEC para estabelecer primeira infância como prioridade no Brasil",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/04/camara-aprova-pec-para-estabelecer-primeira-infancia-como-prioridade-no-brasil.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/8yGaa1pyScI7ZY1dpuRwtg132FU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/r/N/Gtgt12QbyaPh7Zddw2JA/crianca-em-brinquedo.jpg",
-   "data": "2026-12-04T13:59:31-03:00"
-  },
-  {
-   "id": "d96338dcb5ba",
-   "titulo": "Em fala mais dura de reuniões do Mercosul, Lula manda recado a Milei e diz que Brasil não aceitará burla a regras do bloco",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/04/em-fala-mais-dura-de-reunioes-do-mercosul-lula-manda-recado-a-milei-e-diz-que-brasil-nao-aceitara-burla-a-regras-do-bloco.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/pFJeRpcUfOxVE69-5od_oOb3_qg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/q/5Ae6YrTKuhhmeTpde9EQ/captura-de-tela-2026-12-04-120448.png",
-   "data": "2026-12-04T13:27:35-03:00"
-  },
-  {
-   "id": "4c58af8f2953",
-   "titulo": "Presidente do MDB diz que se reunirá com Lula na próxima semana",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/04/presidente-do-mdb-diz-que-se-reunira-com-lula-na-proxima-semana.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/ebwGxn3AarcqHm8O8sKseuPnX1Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/e/cCdAU0R6qfJIWSOqA7WQ/montagem-horizontal-1280x720px-2-.jpg",
-   "data": "2026-12-04T13:03:17-03:00"
-  },
-  {
-   "id": "55d26b4df0d2",
-   "titulo": "Lula diz que 'ficou feliz' com derrotas da extrema direita no Brasil, de Trump nos EUA e de Netanyahu em Israel",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/04/lula-diz-que-ficou-feliz-com-derrotas-da-extrema-direita-no-brasil-de-trump-nos-eua-e-de-netanyahu-em-israel.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/MwwfvJLm44OhRoM3JdvDypSMek8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/g/fLL0aTToqx8q6FkDbp2Q/g1-mercosul-cupula-de-presidentes-20261204-0855-frame-205866.jpeg",
-   "data": "2026-12-04T12:53:13-03:00"
-  },
-  {
-   "id": "989ae3f41d77",
-   "titulo": "Leia a íntegra do discurso de Lula na Cúpula do Mercosul, no Uruguai",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/04/leia-a-integra-do-discurso-de-lula-na-cupula-do-mercosul-no-uruguai.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/pFJeRpcUfOxVE69-5od_oOb3_qg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/q/5Ae6YrTKuhhmeTpde9EQ/captura-de-tela-2026-12-04-120448.png",
-   "data": "2026-12-04T12:40:40-03:00"
   },
   {
    "id": "4b650c49535d",
