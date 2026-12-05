@@ -1,117 +1,252 @@
 {
- "atualizado": "2026-12-05T07:33:42.903308-03:00",
- "total": 59,
+ "atualizado": "2026-12-05T16:12:46.259177-03:00",
+ "total": 58,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
   {
-   "id": "d82cc2d9ec66",
-   "titulo": "O que será vendido no novo leilão do Banco Master",
-   "resumo": "Um livro sobre os 200 anos de uma fabricante italiana de charutos, publicações dedicadas a Ferrari e Lamborghini e obras sobre artistas como Picasso e Van Gogh estão entre os itens do próximo leilão de bens do Banco Master e do Will Bank. O…",
-   "link": "https://oantagonista.com.br/brasil/o-que-sera-vendido-no-novo-leilao-do-banco-master/",
+   "id": "a6b096360a16",
+   "titulo": "Lula fará live neste domingo sob expectativa de anunciar ministros",
+   "resumo": "André Janones divulgou transmissão para as 11h; governo também prepara medidas fiscais e negocia nomes para a Esplanada",
+   "link": "https://www.poder360.com.br/poder-governo/lula-fara-live-neste-domingo-sob-expectativa-de-anunciar-ministros/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T16:01:23-03:00"
+  },
+  {
+   "id": "425c87a3d1af",
+   "titulo": "Menções a Flávio Bolsonaro despencam e ficam mais negativas",
+   "resumo": "Menções ao senador Flávio Bolsonaro (PL-RJ) nas redes sociais caíram 95,5% desde o primeiro turno das eleições e passaram a ter um tom mais negativo, inclusive entre perfis identificados com a direita, segundo levantamento da Datrix, empres…",
+   "link": "https://oantagonista.com.br/brasil/mencoes-a-flavio-bolsonaro-despencam-e-ficam-mais-negativas/",
    "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/0g0a6467-1-e1776430627917.jpg",
-   "data": "2026-12-05T07:21:07-03:00"
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Captura-de-Tela-2026-11-20-as-08.15.12-e1795176297380.png",
+   "data": "2026-12-05T15:38:57-03:00"
   },
   {
-   "id": "4cfe5d5d3794",
-   "titulo": "Nova variante da mpox chega ao Brasil e acende alerta",
-   "resumo": "De acordo com a OMS, 145 países e territórios registraram cerca de 190.000 casos e mais de 500 mortes",
-   "link": "https://www.poder360.com.br/poder-saude/nova-variante-da-mpox-chega-ao-brasil-e-acende-alerta/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T07:20:10-03:00"
-  },
-  {
-   "id": "1b39e28cf715",
-   "titulo": "Refinaria da Petrobrás em SP eleva produção de diesel e querosene",
-   "resumo": "A Refinaria Henrique Lage, em São José dos Campos, passa a ter capacidade de processamento de 270 mil barris por dia",
-   "link": "https://www.poder360.com.br/poder-economia/refinaria-da-petrobras-em-sp-eleva-producao-de-diesel-e-querosene/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T07:00:41-03:00"
-  },
-  {
-   "id": "5a5482217433",
-   "titulo": "STF tem cinco votos para manter Lei da Dosimetria",
-   "resumo": "O Supremo Tribunal Federal (STF) formou nesta sexta-feira placar de 5 a 0 pela constitucionalidade da Lei da Dosimetria. O relator, Alexandre de Moraes, e outros quatro ministros votaram pela validade da norma. Dias Toffoli, Gilmar Mendes, …",
-   "link": "https://oantagonista.com.br/brasil/stf-tem-cinco-votos-para-manter-lei-da-dosimetria/",
+   "id": "938cccf277b8",
+   "titulo": "Presidente do BB trata como especulação notícias sobre saída do cargo",
+   "resumo": "A presidente do Banco do Brasil, Tarciana Medeiros, evitou dizer se deseja permanecer no cargo e afirmou que a decisão sobre seu futuro cabe ao presidente Lula. Em entrevista à Folha, ela disse que ainda não conversou com o governo sobre o …",
+   "link": "https://oantagonista.com.br/brasil/presidente-do-bb-trata-como-especulacao-noticias-sobre-saida-do-cargo/",
    "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/55198012825_5cb14f44f1_k.jpg",
-   "data": "2026-12-05T06:50:49-03:00"
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Captura-de-Tela-2026-11-14-as-10.36.14-e1794663501394.png",
+   "data": "2026-12-05T15:02:31-03:00"
   },
   {
-   "id": "7922e1a7cb50",
-   "titulo": "Pesquisa sobre envelhecimento da população trans é retomada no Brasil",
-   "resumo": "Interrompido em 2024 por corte de verba, projeto volta com estudos de caso e apoio do Ministério dos Direitos Humanos",
-   "link": "https://www.poder360.com.br/poder-brasil/pesquisa-sobre-envelhecimento-da-populacao-trans-e-retomada-no-brasil/",
+   "id": "e6d0bb94fa29",
+   "titulo": "Brasil tem “diversas razões” para ter data centers, diz Luis Tossi",
+   "resumo": "Vice-presidente da Associação Brasileira de Data Centers defende que abrigar infraestrutura digital é questão de soberania nacional",
+   "link": "https://www.poder360.com.br/poder-infra/brasil-tem-diversas-razoes-para-ter-data-centers-diz-luis-tossi/",
    "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/Tiana-Cardeal-92-anos-foto-Yuri-Fernandes-Antra-e1795813588783-864x445-1.jpg",
-   "data": "2026-12-05T06:45:06-03:00"
+   "imagem": "https://i.ytimg.com/vi/46B1cn_vzLg/hqdefault.jpg",
+   "data": "2026-12-05T14:00:47-03:00"
   },
   {
-   "id": "691c22a51f8e",
-   "titulo": "Crise no Sudão se agrava com ataques e fuga em massa",
-   "resumo": "ONU registra mais de 383.000 deslocados em Cordofão do Oeste em 1 ano e alerta para falta de verba",
-   "link": "https://www.poder360.com.br/poder-internacional/crise-no-sudao-se-agrava-com-ataques-e-fuga-em-massa/",
+   "id": "e8586a4738d4",
+   "titulo": "Barulho e água não são impasse para data centers no Brasil, diz setor",
+   "resumo": "Vice-presidente da Associação Brasileira de Data Centers argumenta que normas ambientais e tecnologias de refrigeração adotadas no país mitigam impactos dos empreendimentos",
+   "link": "https://www.poder360.com.br/poder-infra/barulho-e-agua-nao-sao-impasse-para-data-centers-no-brasil-diz-setor/",
    "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T06:30:01-03:00"
+   "imagem": "https://i.ytimg.com/vi/46B1cn_vzLg/hqdefault.jpg",
+   "data": "2026-12-05T14:00:39-03:00"
   },
   {
-   "id": "1136f4cc7b2f",
-   "titulo": "Queda de verba global compromete controle do HIV, diz Unaids",
-   "resumo": "Unaids registra recorde de 32,1 milhões em tratamento, mas vê recuo nos repasses dos EUA e do Fundo Global",
-   "link": "https://www.poder360.com.br/poder-saude/queda-de-verba-global-compromete-controle-do-hiv-diz-unaids/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T06:20:53-03:00"
+   "id": "23c7af5c04e3",
+   "titulo": "Rodolfo Borges na Crusoé: Paisagem com a queda do Botafogo",
+   "resumo": "Paisagem com a Queda de Ícaro é um famoso quadro do renascentista Pieter Bruegel que retrata o personagem mitológico caído na água após se aproximar demais do sol com suas asas de cera. As pernas de Ícaro para fora da água são apenas um det…",
+   "link": "https://oantagonista.com.br/brasil/rodolfo-borges-na-crusoe-paisagem-com-a-queda-do-botafogo/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55687070924_da6e87d04f_4k-scaled-e1796305221692.jpg",
+   "data": "2026-12-05T14:00:00-03:00"
   },
   {
-   "id": "3d3ec0534411",
-   "titulo": "52,9% das pessoas com HIV no Brasil já sofreram discriminação",
-   "resumo": "Estudo sobre discriminação de 2025 registra violações graves dos direitos humanos em serviços de saúde",
-   "link": "https://www.poder360.com.br/poder-saude/529-das-pessoas-com-hiv-no-brasil-ja-sofreram-discriminacao/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T06:10:50-03:00"
-  },
-  {
-   "id": "2b936ea4eed4",
-   "titulo": "Infra em 1 minuto: solução para baterias está no mercado",
-   "resumo": "Pedro Rodrigues, do CBIE, avalia que a falta de incentivos econômicos para o armazenamento de energia torna o setor dependente de leilões governamentais",
-   "link": "https://www.poder360.com.br/poder-infra/infra-em-1-minuto-solucao-para-baterias-esta-no-mercado/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/O6cY0NXlRsw/hqdefault.jpg",
-   "data": "2026-12-05T06:02:03-03:00"
-  },
-  {
-   "id": "be908937cb82",
-   "titulo": "Ajuste fiscal, dosimetria no STF e El Niño: “Por Que Isso Importa?”",
-   "resumo": "Podcast do Poder360 analisa os temas políticos da semana que se encerra e traz o que haverá de mais importante na semana que começa",
-   "link": "https://www.poder360.com.br/poder-videos/ajuste-fiscal-dosimetria-no-stf-e-el-nino-por-que-isso-importa/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/XFhLDgOBF14/hqdefault.jpg",
-   "data": "2026-12-05T06:00:46-03:00"
-  },
-  {
-   "id": "03f838fe7227",
-   "titulo": "Efeito Trabuco derruba risco Brasil em 35 pontos desde anúncio",
-   "resumo": "Indicador recua a 136 pontos-base; escolha do banqueiro para a Fazenda reduz percepção de risco dos investidores",
-   "link": "https://www.poder360.com.br/poder-economia/efeito-trabuco-derruba-risco-brasil-em-35-pontos-desde-anuncio/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/risco-brasil-2026-set-2026-2-03-scaled.png",
-   "data": "2026-12-05T06:00:40-03:00"
-  },
-  {
-   "id": "f98fe3c522f5",
-   "titulo": "1º leilão de baterias contrata 3 GW e tem aportes de R$ 20,4 bi",
-   "resumo": "Certame de armazenamento inédito na história do país teve alta competitividade, disputa de quase 10 horas e deságio médio de 53,3%",
-   "link": "https://www.poder360.com.br/poder-energia/1o-leilao-de-baterias-contrata-3-gw-e-tem-aportes-de-r-204-bi/",
+   "id": "947788a90983",
+   "titulo": "Entidades judaicas criticam show de Roger Waters na posse de Lula",
+   "resumo": "Conib e Judias e Judeus pela Democracia questionam escolha; apresentação está marcada para 5 de janeiro de 2027",
+   "link": "https://www.poder360.com.br/poder-governo/entidades-judaicas-criticam-show-de-roger-waters-na-posse-de-lula/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-05T06:00:38-03:00"
+   "data": "2026-12-05T13:58:19-03:00"
+  },
+  {
+   "id": "cedd462e0a11",
+   "titulo": "Prefeitura de SP afasta fiscais de contratos da decoração de Natal",
+   "resumo": "Os funcionários foram substituídos por auditores municipais de controle interno da própria CGM",
+   "link": "https://www.poder360.com.br/poder-brasil/prefeitura-de-sp-afasta-fiscais-de-contratos-da-decoracao-de-natal/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T13:56:14-03:00"
+  },
+  {
+   "id": "591cea5b8d60",
+   "titulo": "Isnaldo Bulhões perde força na SRI e PT resiste a entregar o posto",
+   "resumo": "Falta de acordo com o partido e resistência de Lula enfraquecem o deputado, cuja indicação foi articulada sem consulta à bancada petista",
+   "link": "https://www.poder360.com.br/poder-governo/isnaldo-bulhoes-perde-forca-na-sri-e-pt-resiste-entregar-o-posto/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T13:54:46-03:00"
+  },
+  {
+   "id": "003408130baf",
+   "titulo": "Moraes pede vista e suspende julgamento sobre escolas cívico-militares",
+   "resumo": "Relator do caso, Gilmar Mendes tinha votado pela constitucionalidade do programa paulista; Zanin divergiu antes da manifestação de Moraes",
+   "link": "https://www.poder360.com.br/poder-justica/moraes-pede-vista-e-suspende-julgamento-sobre-escolas-civico-militares/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T13:47:50-03:00"
+  },
+  {
+   "id": "66d3c4693a11",
+   "titulo": "Eleitores de sete municípios voltam às urnas neste domingo (6) para escolher prefeitos",
+   "resumo": "Confira onde haverá eleições, os motivos da nova disputa e como consultar sua seção eleitoral. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/eleicoes/2026/eleitores-de-sete-municipios-voltam-as-urnas-neste-domingo-6-para-escolher-prefeitos/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/05125512/urna-960x540.jpg",
+   "data": "2026-12-05T13:39:33-03:00"
+  },
+  {
+   "id": "864af63f1410",
+   "titulo": "OAB questiona no STF sigilo de 100 anos para documentos públicos",
+   "resumo": "O Conselho Federal da Ordem dos Advogados do Brasil (OAB) pediu ao Supremo Tribunal Federal (STF) que impeça órgãos públicos de impor automaticamente sigilo de até 100 anos a documentos que contenham dados pessoais. A entidade quer que cada…",
+   "link": "https://oantagonista.com.br/brasil/oab-questiona-no-stf-sigilo-de-100-anos-para-documentos-publicos/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Conselho-OAB.png",
+   "data": "2026-12-05T13:31:39-03:00"
+  },
+  {
+   "id": "434ee40952ca",
+   "titulo": "STF tem 2 X 0 para rejeitar ação do PSD que pede 2º turno no Rio",
+   "resumo": "Partido de Paes pede suspensão de decisão do TSE que levou à vitória de Ruas no 1º turno; análise segue até 15 de dezembro",
+   "link": "https://www.poder360.com.br/poder-justica/stf-acao-do-psd-que-pede-2o-turno-no-rio/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T13:19:31-03:00"
+  },
+  {
+   "id": "06cb3ec5866c",
+   "titulo": "Centrais sindicais pedem a Lula permanência de Luiz Marinho",
+   "resumo": "Oito centrais sindicais enviaram uma carta ao presidente Lula em defesa da permanência de Luiz Marinho no comando do Ministério do Trabalho e Emprego. No documento, os dirigentes afirmam que a continuidade do ministro é fundamental para o f…",
+   "link": "https://oantagonista.com.br/brasil/centrais-sindicais-pedem-a-lula-permanencia-de-luiz-marinho/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/03/55127800993_f43fda0ce5_k.jpg",
+   "data": "2026-12-05T13:12:59-03:00"
+  },
+  {
+   "id": "32be01aac314",
+   "titulo": "Favorita na Secom, Gleisi pode dar novo perfil à comunicação de Lula",
+   "resumo": "Presidente busca um político no posto; ex-dirigente do PT tem apoio de Sidônio e é cotada para assumir em fevereiro",
+   "link": "https://www.poder360.com.br/poder-governo/favorita-na-secom-gleisi-pode-dar-novo-perfil-a-comunicacao-de-lula/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T13:08:42-03:00"
+  },
+  {
+   "id": "a8d8c6f49015",
+   "titulo": "Movimento critica Lula por fala sobre mulher negra no Supremo",
+   "resumo": "Em nota no Instagram, organização cobra urgência e apresenta juristas para a vaga deixada por Luís Roberto Barroso",
+   "link": "https://www.poder360.com.br/poder-governo/movimento-critica-lula-por-fala-sobre-mulher-negra-no-supremo/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T13:04:46-03:00"
+  },
+  {
+   "id": "d25f713aac29",
+   "titulo": "Michelle anuncia alta de Bolsonaro para este sábado",
+   "resumo": "Michelle Bolsonaro (PL) afirmou que o marido, Jair Bolsonaro, deve receber alta hospitalar neste sábado, 5, após duas semanas de internação em Brasília. Em publicação nas redes sociais, a ex-primeira-dama disse que o ex-presidente está bem …",
+   "link": "https://oantagonista.com.br/brasil/michelle-anuncia-alta-de-bolsonaro-para-este-sabado/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Jair-e-Michelle-Bolsonaro.jpg",
+   "data": "2026-12-05T12:23:05-03:00"
+  },
+  {
+   "id": "40a6f86336e8",
+   "titulo": "Prefeitura de São Paulo afasta fiscais de contratos da decoração de Natal",
+   "resumo": "Prefeitura substitui fiscais e gestores dos contratos por auditores da Controladoria após questionamentos do Ministério Público.",
+   "link": "https://www.gazetadopovo.com.br/republica/prefeitura-de-sao-paulo-afasta-fiscais-de-contratos-da-decoracao-de-natal/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/05120113/Decoracao-Natal-960x540.jpg",
+   "data": "2026-12-05T12:21:21-03:00"
+  },
+  {
+   "id": "ac8fdbb46a26",
+   "titulo": "Maristela Basso na Crusoé: A política é maior do que os partidos",
+   "resumo": "Uma das confusões mais empobrecedoras da vida pública contemporânea consiste em identificar a política com a atividade partidária. Como se pensar o país, questionar o exercício do poder, defender as instituições ou denunciar injustiças sign…",
+   "link": "https://oantagonista.com.br/brasil/maristela-basso-na-crusoe-a-politica-e-maior-do-que-os-partidos/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/bar-scaled-1.jpg",
+   "data": "2026-12-05T12:18:00-03:00"
+  },
+  {
+   "id": "b2dec89d44c3",
+   "titulo": "Nas redes sociais, Michelle Bolsonaro indica que Jair terá alta neste sábado (5)",
+   "resumo": "Michelle Bolsonaro afirmou que pretende levar Jair Bolsonaro para casa neste sábado (5): “Meu amor está bem, graças a Deus!”",
+   "link": "https://www.gazetadopovo.com.br/republica/nas-redes-sociais-michelle-bolsonaro-indica-que-jair-tera-alta-neste-sabado-5/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/05120907/Gazeta-do-Povo-6-1-960x540.jpg",
+   "data": "2026-12-05T12:16:50-03:00"
+  },
+  {
+   "id": "84873efbf8c1",
+   "titulo": "Moraes pede vista e suspende julgamento sobre escolas cívico-militares em SP",
+   "resumo": "O ministro Alexandre de Moraes (foto), do Supremo Tribunal Federal (STF), suspendeu o julgamento sobre a constitucionalidade das escolas cívico-militares do governo Tarcísio de Freitas (Republicanos), em São Paulo. O pedido de vista interro…",
+   "link": "https://oantagonista.com.br/brasil/moraes-pede-vista-e-suspende-julgamento-sobre-escolas-civico-militares-em-sp/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55675370603_e298c1d878_4k-scaled-e1796295634733.jpg",
+   "data": "2026-12-05T11:35:09-03:00"
+  },
+  {
+   "id": "85451ee95a53",
+   "titulo": "Cleitinho: “Vou ser pior do que o Bukele lá de El Salvador”",
+   "resumo": "O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), prometeu endurecer o combate ao crime e ampliar o modelo de ressocialização das Associações de Proteção e Assistência aos Condenados (APACs) em todo o estado. Durante vi…",
+   "link": "https://oantagonista.com.br/brasil/cleitinho-vou-ser-pior-do-que-o-bukele-la-de-el-salvador/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Cleitinho2.png",
+   "data": "2026-12-05T11:13:56-03:00"
+  },
+  {
+   "id": "029bfbf81e44",
+   "titulo": "Wilson Pedroso na Crusoé: Gonet quer o relatório que em setembro ele queria anular",
+   "resumo": "O procurador-geral da República, Paulo Gonet, devolveu ao presidente do Supremo Tribunal Federal (STF) Edson Fachin os relatórios da Polícia Federal (PF) sobre Moraes, Toffoli, Kassio Nunes Marques e Mendonça. Segundo ele, os documentos est…",
+   "link": "https://oantagonista.com.br/brasil/wilson-pedroso-na-crusoe-gonet-quer-o-relatorio-que-em-setembro-ele-queria-anular/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/dia-do-soldado_mcamgo_abr_22082024-2-scaled-1.jpg",
+   "data": "2026-12-05T11:00:00-03:00"
+  },
+  {
+   "id": "858b0fb35a35",
+   "titulo": "Wellington César Lima é nomeado ministro interino da Segurança Pública",
+   "resumo": "O ministro da Justiça, Wellington César Lima e Silva (foto), foi nomeado para comandar interinamente o recém-criado Ministério da Segurança Pública. Ele acumulará as duas funções durante a fase de estruturação da nova pasta, sem deixar as a…",
+   "link": "https://oantagonista.com.br/brasil/wellington-cesar-lima-e-nomeado-ministro-interino-da-seguranca-publica/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/ministro-da-justica-1.jpg",
+   "data": "2026-12-05T10:46:09-03:00"
+  },
+  {
+   "id": "53c764dab70e",
+   "titulo": "Família em conserva: Acadêmicos de Niterói enfrenta ação de R$ 2,15 milhões por ala do Carnaval",
+   "resumo": "Entenda a polêmica envolvendo a ala “Neoconservadores em conserva” e o pedido do MP-RJ de indenização contra a escola.",
+   "link": "https://www.gazetadopovo.com.br/republica/familia-em-conserva-academicos-de-niteroi-enfrenta-acao-de-r-215-milhoes-por-ala-do-carnaval/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/05100934/Academicos-960x540.jpg",
+   "data": "2026-12-05T10:18:54-03:00"
+  },
+  {
+   "id": "73a55197fb71",
+   "titulo": "Justiça mantém bloqueio de bens de ex-presidente do BRB",
+   "resumo": "A Justiça do Distrito Federal manteve o bloqueio parcial de bens do ex-presidente do BRB Paulo Henrique Costa (foto) e de dois ex-diretores do banco, investigados por prejuízos em operações com o Banco Master. As restrições atingem imóveis …",
+   "link": "https://oantagonista.com.br/brasil/justica-mantem-bloqueio-de-bens-de-ex-presidente-do-brb/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/52994324148_c05b1802d0_k.jpg",
+   "data": "2026-12-05T10:17:55-03:00"
+  },
+  {
+   "id": "d0ee79e0eef5",
+   "titulo": "Resumo da semana: farofa de insetos é o plano de Lula para o prato do brasileiro",
+   "resumo": "Os principais assuntos da semana estão reunidos no especial de melhores momentos do Gazeta Agora. Acompanhe.",
+   "link": "https://www.gazetadopovo.com.br/republica/resumo-da-semana-farofa-de-insetos-e-o-plano-de-lula-para-o-prato-do-brasileiro/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04162022/thumb-gazeta-agora_cortes-3-2-960x540.jpg",
+   "data": "2026-12-05T09:30:00-03:00"
   },
   {
    "id": "b2eadf2086c8",
@@ -222,15 +357,6 @@
    "data": "2026-12-04T22:10:14-03:00"
   },
   {
-   "id": "503d9fbd367e",
-   "titulo": "Operação da Polícia Civil prende sete por tráfico de drogas e armas em SP",
-   "resumo": "Uma investigação iniciada com um celular apreendido no começo do ano levou a Polícia Civil de São Paulo a prender sete pessoas na quinta-feira, 3. A Operação Black Dealer mirou um grupo suspeito de traficar drogas e armas, e de vender medic…",
-   "link": "https://oantagonista.com.br/brasil/operacao-da-policia-civil-prende-sete-por-trafico-de-drogas-e-armas-em-sp/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Opera-Instantaneo_2026-12-04_214354_www.agenciasp.sp_.gov_.br-1.png",
-   "data": "2026-12-04T21:53:34-03:00"
-  },
-  {
    "id": "bee5c76862ec",
    "titulo": "Por unanimidade, TSE aprova contas da campanha de Lula e Alckmin",
    "resumo": "Aprovação das contas de Lula e Alckmin era necessária para viabilizar a diplomação da chapa reeleita, marcada para o próximo dia 10.",
@@ -238,15 +364,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/04214639/lula-alckmin-1-960x540.jpg",
    "data": "2026-12-04T21:48:18-03:00"
-  },
-  {
-   "id": "ae064b380bef",
-   "titulo": "TSE aprova contas da chapa Lula-Alckmin",
-   "resumo": "O Tribunal Superior Eleitoral (TSE) aprovou nesta sexta-feira, 4, por unanimidade, as contas da campanha do presidente Lula (PT) e do vice Geraldo Alckmin, reeleitos em outubro. O relator, ministro Dias Toffoli, votou pela aprovação das con…",
-   "link": "https://oantagonista.com.br/brasil/tse-aprova-contas-da-chapa-lula-alckmin-2/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55536776523_1f02b2e8bb_k.jpg",
-   "data": "2026-12-04T21:08:14-03:00"
   },
   {
    "id": "52d74b9dad67",
@@ -267,42 +384,6 @@
    "data": "2026-12-04T20:45:12-03:00"
   },
   {
-   "id": "0e57f014a504",
-   "titulo": "Movimento social reage à fala de Lula sobre “mulheres negras” no STF",
-   "resumo": "O movimento Mulheres Negras Decidem criticou nesta sexta-feira, 4, a declaração do presidente Lula (PT) de que não precisa ter pressa para indicar uma mulher negra ao Supremo Tribunal Federal (STF). Em nota, o grupo questiona a fala do peti…",
-   "link": "https://oantagonista.com.br/brasil/movimento-social-reage-a-fala-de-lula-sobre-mulheres-negras-no-stf/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/55530107548_10fa926d94_k.jpg",
-   "data": "2026-12-04T20:35:39-03:00"
-  },
-  {
-   "id": "4348053d9166",
-   "titulo": "Nikolas e Marinho são os favoritos dos brasileiros para presidir Câmara e Senado, diz pesquisa",
-   "resumo": "Pesquisa Gerp aponta que Nikolas e Marinho têm a preferência dos brasileiros na disputa contra Motta e Alcolumbre.",
-   "link": "https://www.gazetadopovo.com.br/republica/nikolas-e-marinho-sao-os-favoritos-dos-brasileiros-para-presidir-camara-e-senado-diz-pesquisa/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/04201710/nikolas-rogerio-marinho-960x540.jpg",
-   "data": "2026-12-04T20:21:02-03:00"
-  },
-  {
-   "id": "f646b929f254",
-   "titulo": "Bolsonaro apresenta melhora nos quadros digestivo e respiratório",
-   "resumo": "O ex-presidente Jair Bolsonaro (PL) apresentou melhora nos sintomas digestivos e respiratórios nesta sexta-feira, 4. Bolsonaro completou duas semanas de internação. Ele foi hospitalizado em 20 de novembro, após sentir fortes dores abdominai…",
-   "link": "https://oantagonista.com.br/brasil/bolsonaro-apresenta-melhora-nos-quadros-digestivo-e-respiratorio/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/55610110854_10d623e4ef_k.jpg",
-   "data": "2026-12-04T20:12:26-03:00"
-  },
-  {
-   "id": "dc5a4512a8dc",
-   "titulo": "Efraim Filho defende conversa de Valdemar com Lula sobre anistia",
-   "resumo": "A disposição do presidente nacional do PL, Valdemar Costa Neto, de negociar com Lula (PT) a situação do ex-presidente Jair Bolsonaro não significa uma aproximação do partido com o governo. Essa é a avaliação do senador Efraim Filho (PL-PB),…",
-   "link": "https://oantagonista.com.br/brasil/efraim-filho-defende-conversa-de-valdemar-com-lula-sobre-anistia/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/03/efraim-filho-1.jpg",
-   "data": "2026-12-04T20:08:00-03:00"
-  },
-  {
    "id": "4c632c5a7f27",
    "titulo": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@…",
@@ -310,33 +391,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-04T20:06:00-03:00"
-  },
-  {
-   "id": "545c965f8c35",
-   "titulo": "Auditores querem impor lista tríplice a Trabuco para comando da Receita",
-   "resumo": "A montagem da equipe econômica do próximo governo Lula já começou a provocar disputas por espaço. Auditores fiscais da Receita Federal querem participar da escolha do futuro chefe do órgão e pretendem apresentar uma lista tríplice ao futuro…",
-   "link": "https://oantagonista.com.br/brasil/auditores-querem-impor-lista-triplice-a-trabuco-para-comando-da-receita-1/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/02/20152955661_9f2fcb80f7_b-1.jpg",
-   "data": "2026-12-04T19:52:13-03:00"
-  },
-  {
-   "id": "ff6b7f315253",
-   "titulo": "Alessandro Vieira quer limitar penduricalhos no serviço público",
-   "resumo": "O senador Alessandro Vieira (MDB-SE) apresentou um projeto de lei para restringir os chamados penduricalhos no serviço público. A proposta estabelece limites para verbas indenizatórias que permitem a servidores dos Três Poderes receber remu…",
-   "link": "https://oantagonista.com.br/brasil/alessandro-vieira-quer-limitar-penduricalhos-no-servico-publico/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/55207977210_280d1cec2e_k.jpg",
-   "data": "2026-12-04T19:36:35-03:00"
-  },
-  {
-   "id": "a989dd57f71d",
-   "titulo": "“Só a direita não pode falar o que pensa”, diz Van Hattem em desabafo na tribuna; assista",
-   "resumo": "Marcel Van Hattem defendeu a imunidade parlamentar, criticou Dino e Moraes e apontou que quem está na direita \"não pode falar o que pensa\"",
-   "link": "https://www.gazetadopovo.com.br/republica/so-a-direita-nao-pode-falar-o-que-pensa-diz-van-hattem-em-desabafo-na-tribuna-assista/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/04192603/marcel-van-hattem-960x540.jpg",
-   "data": "2026-12-04T19:28:06-03:00"
   },
   {
    "id": "26ac25585383",
@@ -348,15 +402,6 @@
    "data": "2026-12-04T19:18:27-03:00"
   },
   {
-   "id": "9f4dc20c3a5b",
-   "titulo": "MPRJ aciona Acadêmicos de Niterói por suposta discriminação religiosa no Carnaval",
-   "resumo": "O Ministério Público do Estado do Rio de Janeiro (MPRJ) ajuizou uma ação civil pública contra a Acadêmicos de Niterói por danos morais coletivos, sob suspeita de discriminação religiosa durante o desfile da agremiação na Marquês de Sapucaí.…",
-   "link": "https://oantagonista.com.br/brasil/mprj-aciona-academicos-de-niteroi-por-suposta-discriminacao-religiosa-no-carnaval/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/02/capa-noticia-2133x1200-9-2.jpg",
-   "data": "2026-12-04T19:05:41-03:00"
-  },
-  {
    "id": "73a8e241486d",
    "titulo": "Brasil e Bolívia querem abrir rotas para escoamento de produção",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasil-e-bolivia-querem-abrir-rotas-para-escoamento-de-producao\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0…",
@@ -366,15 +411,6 @@
    "data": "2026-12-04T19:05:00-03:00"
   },
   {
-   "id": "dd9b7269f317",
-   "titulo": "Moraes acompanha Zanin e vota pelo fim de ação do PSD sobre eleição no Rio",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), acompanhou o relator Cristiano Zanin e votou pela extinção da ação do PSD que pede a realização de um segundo turno na eleição para o governo do Rio de Janeiro, entre Eduard…",
-   "link": "https://oantagonista.com.br/brasil/moraes-acompanha-zanin-e-vota-pelo-fim-de-acao-do-psd-sobre-eleicao-no-rio/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Alexandre-de-Moraes.webp",
-   "data": "2026-12-04T18:38:50-03:00"
-  },
-  {
    "id": "c63b034028e6",
    "titulo": "Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.…",
@@ -382,33 +418,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-04T18:26:00-03:00"
-  },
-  {
-   "id": "42f2780532ad",
-   "titulo": "Moro leva presidente da bancada ruralista para secretaria no Paraná",
-   "resumo": "O governador eleito do Paraná, Sergio Moro (PL), começou a montar sua equipe com um nome de peso do agronegócio. Nesta sexta-feira, 4, anunciou o deputado federal Pedro Lupion (Republicanos-PR) como futuro secretário de Agricultura e Meio A…",
-   "link": "https://oantagonista.com.br/brasil/moro-leva-presidente-da-bancada-ruralista-para-secretaria-no-parana/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/foto-canva-2026-12-04T180502.996.png",
-   "data": "2026-12-04T18:07:11-03:00"
-  },
-  {
-   "id": "f0d09c543251",
-   "titulo": "Lula critica pressão por mulher negra no STF e diz que não precisa ter pressa",
-   "resumo": "Presidente afirma que terá quatro indicações ao Supremo no próximo mandato e reage a cobrança de movimentos sociais. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-critica-pressao-mulher-negra-stf-nao-precisa-ter-pressa/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/04173206/lula-foto-andre-borges-efe-9-960x540.jpg",
-   "data": "2026-12-04T17:32:33-03:00"
-  },
-  {
-   "id": "a167c24f51fc",
-   "titulo": "Bia Kicis reforça apoio a Marinho e diz que PL tem “toda condição” de vencer no Senado",
-   "resumo": "Bia Kicis reforça apoio a Marinho e diz que PL tem toda condição de vencer no Senado. Leia mais na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/bia-kicis-reforca-apoio-a-marinho-e-diz-que-pl-tem-toda-condicao-de-vencer-no-senado/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/27154434/biakicis-960x540.jpg",
-   "data": "2026-12-04T17:27:58-03:00"
   },
   {
    "id": "aef6750f2b9a",
@@ -517,24 +526,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-03T13:04:00-03:00"
-  },
-  {
-   "id": "299d1c2316e9",
-   "titulo": "Lula escolhe líder do União Brasil como novo ministro da Integração",
-   "resumo": "Decisão sobre novo ministro da Integração foi tomada por Lula após reunião com lideranças do União Brasil nesta quarta-feira (2/12)",
-   "link": "https://www.metropoles.com/colunas/igor-gadelha/lula-escolhe-lider-do-uniao-brasil-como-novo-ministro-da-integracao",
-   "fonte": "Metrópoles",
-   "imagem": "https://images.metroimg.com/2025/04/11110213/pedro-lucas-fernandes.jpg",
-   "data": "2026-12-02T13:53:19-03:00"
-  },
-  {
-   "id": "403f862489dd",
-   "titulo": "Lula avisa a Alcolumbre que deixará indicação ao STF para 2027",
-   "resumo": "Lula avisou ao presidente do Senado, Davi Alcolumbre, que só fará a indicação ao STF para vaga de Luís Roberto Barroso em 2027",
-   "link": "https://www.metropoles.com/colunas/igor-gadelha/lula-avisa-a-alcolumbre-que-deixara-indicacao-ao-stf-para-2027",
-   "fonte": "Metrópoles",
-   "imagem": "https://images.metroimg.com/2025/08/13135609/lula-e-alcolumbre.jpeg",
-   "data": "2026-12-02T11:57:52-03:00"
   }
  ]
 }
