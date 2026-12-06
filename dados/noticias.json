@@ -1,36 +1,153 @@
 {
- "atualizado": "2026-12-05T22:38:05.547830-03:00",
+ "atualizado": "2026-12-06T07:14:37.057553-03:00",
  "total": 58,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
   {
-   "id": "5064e6b805af",
-   "titulo": "Hackers chineses teriam usado IA para invadir sistemas do FBI",
-   "resumo": "Agência de inteligência norte-americana e Departamento de Agricultura também teriam sido alvos",
-   "link": "https://www.poder360.com.br/poder-internacional/hackers-chineses-teriam-usado-ia-para-invadir-sistemas-do-fbi/",
+   "id": "234f47450a8d",
+   "titulo": "Mega-Sena pode pagar R$ 130 milhões neste domingo",
+   "resumo": "Sorteio do concurso 3.095 ocorre às 11h, em São Paulo",
+   "link": "https://www.poder360.com.br/poder-brasil/mega-sena-pode-pagar-r-130-milhoes-neste-domingo/",
    "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T22:20:59-03:00"
+   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1709700&o=node",
+   "data": "2026-12-06T07:13:57-03:00"
   },
   {
-   "id": "da89b33a993d",
-   "titulo": "Santarém tem 42 casos de intoxicação por fumaça em 1 dia",
-   "resumo": "Município do Pará soma 434 notificações em 2026 e enfrenta qualidade do ar ruim por causa das queimadas na região",
-   "link": "https://www.poder360.com.br/poder-brasil/santarem-tem-42-casos-de-intoxicacao-por-fumaca-em-1-dia/",
+   "id": "d4634f4add6c",
+   "titulo": "Alta dos aluguéis compromete renda e limita poupança",
+   "resumo": "Reajustes acima da inflação reduzem o poder de compra e aumentam o risco de endividamento para custear gastos básicos",
+   "link": "https://www.poder360.com.br/poder-economia/alta-dos-alugueis-compromete-renda-e-limita-poupanca/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-05T21:52:32-03:00"
+   "data": "2026-12-06T07:10:27-03:00"
   },
   {
-   "id": "29963f82e7dc",
-   "titulo": "Bolsonaro seguirá com medicação oral e fisioterapia em casa",
-   "resumo": "Médico do ex-presidente destacou a necessidade de recuperação pulmonar depois de 4 episódios de pneumonia em 15 meses",
-   "link": "https://www.poder360.com.br/poder-gente/bolsonaro-seguira-com-medicacao-oral-e-fisioterapia-em-casa/",
+   "id": "3cff36a19aa6",
+   "titulo": "ONU aponta avanço do tráfico humano por meio de mídias digitais",
+   "resumo": "Relatório aponta uso de inteligência artificial para manipular vítimas e ampliar a exploração sexual e o trabalho forçado",
+   "link": "https://www.poder360.com.br/poder-internacional/onu-aponta-avanco-do-trafico-humano-por-meio-de-midias-digitais/",
    "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/_SNEpD8TDTo/hqdefault.jpg",
-   "data": "2026-12-05T20:56:47-03:00"
+   "imagem": "",
+   "data": "2026-12-06T07:00:02-03:00"
+  },
+  {
+   "id": "49edbbce2ff9",
+   "titulo": "Ex-servidor do STJ ligado a aliado de Flávio negocia delação",
+   "resumo": "Humberto Pradera, ex-secretário de Tecnologia da Informação e Comunicação do Superior Tribunal de Justiça (STJ), negocia um acordo de delação premiada com a Polícia Federal, diz O Globo. Preso preventivamente há quase um mês, ele é investig…",
+   "link": "https://oantagonista.com.br/brasil/ex-servidor-do-stj-ligado-a-aliado-de-flavio-negocia-delacao/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Flavio-e-Willer-Tomaz.png",
+   "data": "2026-12-06T06:57:45-03:00"
+  },
+  {
+   "id": "0e0ff354ac86",
+   "titulo": "Brasil terá campanha permanente para prevenir casos de engasgo",
+   "resumo": "Ação Recrutando Anjos terá como foco restaurantes e unidades de saúde; lei prevê capacitação em primeiros socorros",
+   "link": "https://www.poder360.com.br/poder-saude/brasil-tera-campanha-permanente-para-prevenir-casos-de-engasgo/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-06T06:50:30-03:00"
+  },
+  {
+   "id": "d8fc976304ff",
+   "titulo": "Bolsonaro recebe alta após 16 dias internado",
+   "resumo": "Jair Bolsonaro (PL) recebeu alta hospitalar neste sábado, após 16 dias internado no Hospital DF Star, em Brasília, com obstrução intestinal e pneumonia. Segundo o médico Brasil Caiado, o ex-presidente continuará o tratamento em casa, com me…",
+   "link": "https://oantagonista.com.br/brasil/bolsonaro-recebe-alta-apos-16-dias-internado/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/05/Captura-de-Tela-2026-05-03-as-19.02.52.png",
+   "data": "2026-12-06T06:40:15-03:00"
+  },
+  {
+   "id": "307c183695a7",
+   "titulo": "Pesca do camarão é proibida em Pernambuco, Alagoas e Bahia",
+   "resumo": "Medida vale até março e busca proteger reprodução e estoques naturais; proibição também abrange transporte e comércio",
+   "link": "https://www.poder360.com.br/poder-sustentavel/pesca-do-camarao-e-proibida-em-pernambuco-alagoas-e-bahia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-06T06:32:22-03:00"
+  },
+  {
+   "id": "63f55f5734b4",
+   "titulo": "Falta de informação aumenta risco de HIV entre idosos, diz instituto",
+   "resumo": "Infectologistas alertam para o tabu sobre sexualidade na 3ª idade e defendem conscientização",
+   "link": "https://www.poder360.com.br/poder-saude/falta-de-informacao-aumenta-risco-de-hiv-entre-idosos-diz-instituto/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-06T06:10:38-03:00"
+  },
+  {
+   "id": "15a932470762",
+   "titulo": "Ajustes na reforma tributária não afastam insegurança jurídica",
+   "resumo": "Tributaristas falam em avanços na regulamentação, mas divergem sobre a necessidade de adiar a cobrança em 2027",
+   "link": "https://www.poder360.com.br/poder-economia/ajustes-na-reforma-tributaria-nao-afastam-inseguranca-juridica/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-06T06:02:59-03:00"
+  },
+  {
+   "id": "098cb438bda3",
+   "titulo": "Reforma tributária ameaça capital de giro de empresas em 2027",
+   "resumo": "Estudo da CNC estima retenção de R$ 42,7 bilhões mensais; ajustes feitos pelo governo não eliminam riscos",
+   "link": "https://www.poder360.com.br/poder-economia/reforma-tributaria-ameaca-capital-de-giro-de-empresas-em-2027/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-06T06:00:59-03:00"
+  },
+  {
+   "id": "a694abb0fc0b",
+   "titulo": "A 30 dias da posse, Lula definiu 2 ministros; saiba quais",
+   "resumo": "Geraldo Alckmin e Luiz Carlos Trabuco são os primeiros nomes anunciados; Camilo Santana e Rui Costa devem ser os próximos",
+   "link": "https://www.poder360.com.br/poder-governo/a-30-dias-da-posse-lula-definiu-2-ministros-saiba-quais/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/ministros-lula-4-1-dez-2026-scaled.png",
+   "data": "2026-12-06T06:00:18-03:00"
+  },
+  {
+   "id": "2cc62904b8e9",
+   "titulo": "Distribuidoras defendem métricas para respostas a eventos climáticos",
+   "resumo": "Presidente da Adelat, que representa companhias latino-americanas, afirma que setor precisa desenvolver indicadores para medir resiliência",
+   "link": "https://www.poder360.com.br/poder-energia/distribuidoras-defendem-metricas-para-respostas-a-eventos-climaticos/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/okoaKLmJP1Q/hqdefault.jpg",
+   "data": "2026-12-06T06:00:12-03:00"
+  },
+  {
+   "id": "4fe8b9602297",
+   "titulo": "Prisão de Augusto Lima expõe conexão entre Banco Master e o PT da Bahia",
+   "resumo": "Entenda como a prisão de Augusto Lima reabre as investigações sobre o Banco Master, Jaques Wagner e contratos de crédito consignado em governos do PT na Bahia.",
+   "link": "https://www.gazetadopovo.com.br/republica/prisao-de-augusto-lima-expoe-conexao-entre-banco-master-e-o-pt-da-bahia/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/06000112/EFEEPACLEMENS-BILAN-9-960x540.jpg",
+   "data": "2026-12-06T00:01:07-03:00"
+  },
+  {
+   "id": "600fbb16835f",
+   "titulo": "No Conselhão de Lula, Trabuco defendeu ‘transformar pobres em consumidores’ e criticou custo do crédito",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/GGIR-Q60cl3ItfvLZr0QqDdDc8g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/T/OULBaVQBGfVnnibD9DTA/foto-ricardo-stuckert-pr-discurso-de-trabuco-durante-1a-reuniao-plenaria-em-04052023.jpeg",
+   "data": "2026-12-06T00:00:00-03:00"
+  },
+  {
+   "id": "dc20af9a70e5",
+   "titulo": "Deputado federal José Rocha é encontrado após desaparecer em trilha",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-e-encontrado-apos-desaparecer-em-trilha.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/ieI6dsx5r_SqCXt1bE3E4063nwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/o/FZkvPVRGW9RdDay8E8BA/design-sem-nome-2026-12-05t193739.354.png",
+   "data": "2026-12-05T23:53:55-03:00"
+  },
+  {
+   "id": "ecdcc7d2f827",
+   "titulo": "Deputado federal José Rocha desaparece durante trilha no oeste da Bahia, diz assessoria",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-se-perde-na-bahia-diz-assessoria.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/ieI6dsx5r_SqCXt1bE3E4063nwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/o/FZkvPVRGW9RdDay8E8BA/design-sem-nome-2026-12-05t193739.354.png",
+   "data": "2026-12-05T22:50:23-03:00"
   },
   {
    "id": "62eeb627fb0e",
@@ -40,33 +157,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/11/27085034/Design-sem-nome-61-960x540.jpg",
    "data": "2026-12-05T20:51:03-03:00"
-  },
-  {
-   "id": "325eeb1edb0e",
-   "titulo": "Centrais sindicais pedem permanência de Marinho no Lula 4",
-   "resumo": "Carta enviada ao presidente reúne 8 entidades que defendem a continuidade do ministro do Trabalho em 2027",
-   "link": "https://www.poder360.com.br/poder-governo/centrais-sindicais-pedem-permanencia-de-marinho-no-lula-4/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T20:36:57-03:00"
-  },
-  {
-   "id": "f9a77c528d5c",
-   "titulo": "RJ soma 634 casos de mpox; nova variante predomina em exames",
-   "resumo": "Pesquisa da UFRJ identificou linhagem do vírus em 77% das amostras analisadas; Estado registrou duas mortes em 2026",
-   "link": "https://www.poder360.com.br/poder-saude/rio-soma-634-casos-de-mpox-nova-variante-predomina-em-exames/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T20:31:10-03:00"
-  },
-  {
-   "id": "b843712fb2f0",
-   "titulo": "Cleitinho diz que será “pior que Bukele” e vai “matar o criminoso”",
-   "resumo": "No entanto, o governador eleito de Minas defendeu a expansão de unidades prisionais humanitárias para condenados que queiram ser ressocializados",
-   "link": "https://www.poder360.com.br/poder-seguranca-publica/cleitinho-diz-que-sera-pior-que-bukele-e-vai-matar-o-criminoso/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/5hHD0Go-C7Q/hqdefault.jpg",
-   "data": "2026-12-05T20:25:56-03:00"
   },
   {
    "id": "7cc786099314",
@@ -96,33 +186,6 @@
    "data": "2026-12-05T19:59:51-03:00"
   },
   {
-   "id": "2f843162ff71",
-   "titulo": "Bolsonaro tem alta hospitalar após 15 dias internado em Brasília",
-   "resumo": "Ex-presidente tratou suboclusão intestinal e broncopneumonia no Hospital DF Star, na capital federal",
-   "link": "https://www.poder360.com.br/poder-brasil/bolsonaro-tem-alta-hospitalar-apos-15-dias-internado-em-brasilia/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T19:54:04-03:00"
-  },
-  {
-   "id": "a974167f9069",
-   "titulo": "Éden Valadares nega convite à Secom; Gleisi é a favorita",
-   "resumo": "Secretário de Comunicação do PT diz que não houve conversas sobre cargos; ex-ministra ganha força para substituir Sidônio Palmeira",
-   "link": "https://www.poder360.com.br/poder-governo/eden-valadares-nega-convite-a-secom-gleisi-e-a-favorita/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T19:40:49-03:00"
-  },
-  {
-   "id": "67619081019a",
-   "titulo": "Exército dos EUA executa por fuzilamento ex-militar Nidal Hasan",
-   "resumo": "Ex-major foi condenado à morte por ter matado 13 pessoas em uma base militar; foi a 1ª execução do tipo no país desde 1945",
-   "link": "https://www.poder360.com.br/poder-internacional/exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T19:13:09-03:00"
-  },
-  {
    "id": "39265561a1a3",
    "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc…",
@@ -130,15 +193,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-05T19:05:00-03:00"
-  },
-  {
-   "id": "d2059369befd",
-   "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras",
-   "resumo": "Procedimentos foram realizados no Hospital Sírio-Libanês, em São Paulo; presidente deve retomar atividades na 2ª feira",
-   "link": "https://www.poder360.com.br/poder-governo/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T18:45:43-03:00"
   },
   {
    "id": "82e1a9d907af",
@@ -276,24 +330,6 @@
    "data": "2026-12-05T12:16:50-03:00"
   },
   {
-   "id": "84873efbf8c1",
-   "titulo": "Moraes pede vista e suspende julgamento sobre escolas cívico-militares em SP",
-   "resumo": "O ministro Alexandre de Moraes (foto), do Supremo Tribunal Federal (STF), suspendeu o julgamento sobre a constitucionalidade das escolas cívico-militares do governo Tarcísio de Freitas (Republicanos), em São Paulo. O pedido de vista interro…",
-   "link": "https://oantagonista.com.br/brasil/moraes-pede-vista-e-suspende-julgamento-sobre-escolas-civico-militares-em-sp/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55675370603_e298c1d878_4k-scaled-e1796295634733.jpg",
-   "data": "2026-12-05T11:35:09-03:00"
-  },
-  {
-   "id": "85451ee95a53",
-   "titulo": "Cleitinho: “Vou ser pior do que o Bukele lá de El Salvador”",
-   "resumo": "O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), prometeu endurecer o combate ao crime e ampliar o modelo de ressocialização das Associações de Proteção e Assistência aos Condenados (APACs) em todo o estado. Durante vi…",
-   "link": "https://oantagonista.com.br/brasil/cleitinho-vou-ser-pior-do-que-o-bukele-la-de-el-salvador/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Cleitinho2.png",
-   "data": "2026-12-05T11:13:56-03:00"
-  },
-  {
    "id": "53c764dab70e",
    "titulo": "Família em conserva: Acadêmicos de Niterói enfrenta ação de R$ 2,15 milhões por ala do Carnaval",
    "resumo": "Entenda a polêmica envolvendo a ala “Neoconservadores em conserva” e o pedido do MP-RJ de indenização contra a escola.",
@@ -366,15 +402,6 @@
    "data": "2026-12-05T00:46:20-03:00"
   },
   {
-   "id": "836e236865a0",
-   "titulo": "Lula participa de jantar do Prerrogativas com homenagem a Janones",
-   "resumo": "Lula participou da confraternização de fim de ano do grupo Prerrogativas em São Paulo; Janones foi homenageado no evento.",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-participa-de-jantar-do-prerrogativas-com-homenagem-a-janones/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/05000028/lula-janones-960x540.jpg",
-   "data": "2026-12-05T00:01:31-03:00"
-  },
-  {
    "id": "eebfd4219eaa",
    "titulo": "Lula 4: veja quais são os nomes confirmados e cotados para próximo mandato",
    "resumo": "",
@@ -420,13 +447,13 @@
    "data": "2026-12-04T20:06:00-03:00"
   },
   {
-   "id": "26ac25585383",
-   "titulo": "Comunicado conjunto do Mercosul não inclui divergência entre Lula e Milei sobre negociações fora do bloco",
+   "id": "413e34b13cfe",
+   "titulo": "42 candidatos responderam à Justiça Eleitoral por suspeita de ligação com organizações criminosas e 6 foram eleitos; saiba quem são",
    "resumo": "",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/04/comunicado-conjunto-do-mercosul-deixa-de-fora-divergencia-entre-lula-e-milei-sobre-negociacoes-fora-do-bloco.ghtml",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/04/justica-eleitoral-suspeita-crime-organizado.ghtml",
    "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/n8xVE5_mtocQ-yNPM0CO1gOpHzs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/B/sbSfHPRvqBMcbVBeBH3w/captura-de-tela-2026-12-04-114427.png",
-   "data": "2026-12-04T19:18:27-03:00"
+   "imagem": "https://s2-g1.glbimg.com/bUnP0_2Jd2i093ES6Oo6jcKRtYo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/B/ox0FDwR3WxS8zsYOJzrQ/261204-info-montagem.jpg",
+   "data": "2026-12-04T19:40:00-03:00"
   },
   {
    "id": "73a8e241486d",
@@ -454,33 +481,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-04T17:17:00-03:00"
-  },
-  {
-   "id": "128fd423ee94",
-   "titulo": "PGR faz a primeira denúncia da Operação Sem Desconto, que mirou fraudes no INSS",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/04/pgr-faz-a-primeira-denuncia-da-operacao-sem-desconto-que-mirou-fraudes-no-inss.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/h_ESZuNtt1TyaFzOoLAWcZi7Mxw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/0/AOD1usTZOoSE6Or0jh2g/fotojet-1-.jpg",
-   "data": "2026-12-04T16:40:34-03:00"
-  },
-  {
-   "id": "5edba0a0c442",
-   "titulo": "Após fala de Lula, Milei assume presidência do Mercosul defendendo negociar acordos fora do bloco",
-   "resumo": "",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/n8xVE5_mtocQ-yNPM0CO1gOpHzs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/B/sbSfHPRvqBMcbVBeBH3w/captura-de-tela-2026-12-04-114427.png",
-   "data": "2026-12-04T16:11:53-03:00"
-  },
-  {
-   "id": "a8ec6be1058d",
-   "titulo": "Lula acusa Europa de difamar carne do Mercosul para mascarar baixa competitividade",
-   "resumo": "",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/lula-carne-mercosul.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/go9GoEa9MKJRliYoTD5e48-3vCE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/b/3GAgGLTHuRObj9zxiutg/design-sem-nome-2026-12-03t073808.907.jpg",
-   "data": "2026-12-04T15:57:38-03:00"
   },
   {
    "id": "00a157af0a4c",
