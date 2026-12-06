@@ -1,117 +1,369 @@
 {
- "atualizado": "2026-12-06T07:14:37.057553-03:00",
- "total": 58,
+ "atualizado": "2026-12-06T16:13:34.603097-03:00",
+ "total": 57,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
   {
-   "id": "234f47450a8d",
-   "titulo": "Mega-Sena pode pagar R$ 130 milhões neste domingo",
-   "resumo": "Sorteio do concurso 3.095 ocorre às 11h, em São Paulo",
-   "link": "https://www.poder360.com.br/poder-brasil/mega-sena-pode-pagar-r-130-milhoes-neste-domingo/",
-   "fonte": "Poder360",
-   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1709700&o=node",
-   "data": "2026-12-06T07:13:57-03:00"
-  },
-  {
-   "id": "d4634f4add6c",
-   "titulo": "Alta dos aluguéis compromete renda e limita poupança",
-   "resumo": "Reajustes acima da inflação reduzem o poder de compra e aumentam o risco de endividamento para custear gastos básicos",
-   "link": "https://www.poder360.com.br/poder-economia/alta-dos-alugueis-compromete-renda-e-limita-poupanca/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-06T07:10:27-03:00"
-  },
-  {
-   "id": "3cff36a19aa6",
-   "titulo": "ONU aponta avanço do tráfico humano por meio de mídias digitais",
-   "resumo": "Relatório aponta uso de inteligência artificial para manipular vítimas e ampliar a exploração sexual e o trabalho forçado",
-   "link": "https://www.poder360.com.br/poder-internacional/onu-aponta-avanco-do-trafico-humano-por-meio-de-midias-digitais/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-06T07:00:02-03:00"
-  },
-  {
-   "id": "49edbbce2ff9",
-   "titulo": "Ex-servidor do STJ ligado a aliado de Flávio negocia delação",
-   "resumo": "Humberto Pradera, ex-secretário de Tecnologia da Informação e Comunicação do Superior Tribunal de Justiça (STJ), negocia um acordo de delação premiada com a Polícia Federal, diz O Globo. Preso preventivamente há quase um mês, ele é investig…",
-   "link": "https://oantagonista.com.br/brasil/ex-servidor-do-stj-ligado-a-aliado-de-flavio-negocia-delacao/",
+   "id": "d6ecbb9fbd74",
+   "titulo": "PT chama de “retrocesso” validação da Lei da Dosimetria pelo STF",
+   "resumo": "O PT classificou como um “retrocesso” a decisão do Supremo Tribunal Federal (STF) de validar a Lei da Dosimetria, que reduz as penas de condenados pelos ataques do 8 de Janeiro. Em nota divulgada neste domingo, 6, o partido afirmou que a mu…",
+   "link": "https://oantagonista.com.br/brasil/pt-chama-de-retrocesso-validacao-da-lei-da-dosimetria-pelo-stf/",
    "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Flavio-e-Willer-Tomaz.png",
-   "data": "2026-12-06T06:57:45-03:00"
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55231825738_c98fc25255_3k-e1795606025876.jpg",
+   "data": "2026-12-06T16:04:31-03:00"
   },
   {
-   "id": "0e0ff354ac86",
-   "titulo": "Brasil terá campanha permanente para prevenir casos de engasgo",
-   "resumo": "Ação Recrutando Anjos terá como foco restaurantes e unidades de saúde; lei prevê capacitação em primeiros socorros",
-   "link": "https://www.poder360.com.br/poder-saude/brasil-tera-campanha-permanente-para-prevenir-casos-de-engasgo/",
+   "id": "124d56abd71d",
+   "titulo": "Itamaraty impõe sigilo a telegramas sobre viagem de Flávio aos EUA, diz jornal",
+   "resumo": "Quatro telegramas entre Brasília e embaixadas seriam classificados como secretos ou reservados, com restrições de acesso de até 15 anos.",
+   "link": "https://www.gazetadopovo.com.br/republica/itamaraty-impoe-sigilo-a-telegramas-sobre-viagem-de-flavio-aos-eua-diz-jornal/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/06154457/Flavio-Bolsonaro-960x540.jpg",
+   "data": "2026-12-06T15:52:12-03:00"
+  },
+  {
+   "id": "0ddbb164e837",
+   "titulo": "Sem citar nomes, Flávio cobra “traíras” e “ingratos” nas redes sociais",
+   "resumo": "Ex-candidato à Presidência está nos EUA desde 28 de outubro, quando perdeu o 2º turno; publicação se dá durante a atritos entre a família Bolsonaro e líderes da direita",
+   "link": "https://www.poder360.com.br/poder-eleicoes/sem-citar-nomes-flavio-cobra-trairas-e-ingratos-nas-redes-sociais/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-06T06:50:30-03:00"
+   "data": "2026-12-06T15:47:35-03:00"
   },
   {
-   "id": "d8fc976304ff",
-   "titulo": "Bolsonaro recebe alta após 16 dias internado",
-   "resumo": "Jair Bolsonaro (PL) recebeu alta hospitalar neste sábado, após 16 dias internado no Hospital DF Star, em Brasília, com obstrução intestinal e pneumonia. Segundo o médico Brasil Caiado, o ex-presidente continuará o tratamento em casa, com me…",
-   "link": "https://oantagonista.com.br/brasil/bolsonaro-recebe-alta-apos-16-dias-internado/",
+   "id": "c565239e899a",
+   "titulo": "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-e…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-06T15:24:00-03:00"
+  },
+  {
+   "id": "4e0c0ad13655",
+   "titulo": "Ministério Público pede ao TCU investigação contra sigilos do governo Lula",
+   "resumo": "Ministério Público pede ao TCU investigação sobre falta de transparência e aumento de sigilos no governo Lula, incluindo gastos com cartão corporativo.",
+   "link": "https://www.gazetadopovo.com.br/republica/ministerio-publico-pede-ao-tcu-investigacao-contra-sigilos-do-governo-lula/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/06151657/8023888128001-960x540.jpg",
+   "data": "2026-12-06T15:16:46-03:00"
+  },
+  {
+   "id": "92e05669f01b",
+   "titulo": "Ministério da Segurança Pública vai precisar de ‘dinheirinho extra’, diz Lula",
+   "resumo": "Lula (PT) disse neste domingo, 6, que o Ministério da Segurança Pública precisará de recursos adicionais para funcionar e cobrou que a equipe econômica se prepare para liberar verba. A declaração foi feita na véspera da apresentação de nova…",
+   "link": "https://oantagonista.com.br/brasil/ministerio-da-seguranca-publica-vai-precisar-de-dinheirinho-extra-diz-lula/",
    "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/05/Captura-de-Tela-2026-05-03-as-19.02.52.png",
-   "data": "2026-12-06T06:40:15-03:00"
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Lula-e-Janones2.png",
+   "data": "2026-12-06T15:03:08-03:00"
   },
   {
-   "id": "307c183695a7",
-   "titulo": "Pesca do camarão é proibida em Pernambuco, Alagoas e Bahia",
-   "resumo": "Medida vale até março e busca proteger reprodução e estoques naturais; proibição também abrange transporte e comércio",
-   "link": "https://www.poder360.com.br/poder-sustentavel/pesca-do-camarao-e-proibida-em-pernambuco-alagoas-e-bahia/",
+   "id": "d1e4b28fffb0",
+   "titulo": "Ladrão invade sede do PT em SP e furta televisão",
+   "resumo": "A sede do diretório estadual do PT, na Lapa, zona oeste de São Paulo, foi invadida na madrugada deste domingo, 6. Um homem foi registrado pelo sistema de monitoramento do prédio, e uma televisão de 43 polegadas foi furtada da recepção. Não …",
+   "link": "https://oantagonista.com.br/brasil/ladrao-invade-sede-do-pt-em-sp-e-furta-televisao/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/bandeira-do-PT.png",
+   "data": "2026-12-06T14:50:49-03:00"
+  },
+  {
+   "id": "20f3b2518a72",
+   "titulo": "De óculos escuros após cirurgia, Lula diz que tirou 'cinco manchas no corpo' e que está livre de câncer de pele",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/06/de-oculos-escuros-lula-diz-que-tirou-cinco-manchas-no-corpo-e-que-esta-livre-de-cancer-de-pele.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/XIAXfs2-EuT7u00VQoNfzpvzhQk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/g/4RoHfERAGGYvSdqLZIPg/lula-live.png",
+   "data": "2026-12-06T14:47:32-03:00"
+  },
+  {
+   "id": "ca808ea395e8",
+   "titulo": "Lula diz estar livre de câncer de pele após retirar 5 manchas",
+   "resumo": "Presidente afirmou que lesões foram removidas em procedimento realizado no sábado (5.dez) e recomendou cuidados com a exposição ao sol",
+   "link": "https://www.poder360.com.br/poder-governo/lula-diz-estar-livre-de-cancer-de-pele-apos-retirar-5-manchas/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/VUCezyEA2CY/hqdefault.jpg",
+   "data": "2026-12-06T14:43:22-03:00"
+  },
+  {
+   "id": "f5d8218914f6",
+   "titulo": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-06T14:27:00-03:00"
+  },
+  {
+   "id": "6cd537f9abfe",
+   "titulo": "Saiba quanto vai ganhar o campeão da Copa do Brasil",
+   "resumo": "Palmeiras e Grêmio decidem título neste domingo (6.dez); vencedor recebe R$ 78 milhões pela final, além das cotas anteriores",
+   "link": "https://www.poder360.com.br/poder-sportsmkt/saiba-quanto-vai-ganhar-o-campeao-da-copa-do-brasil/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-06T06:32:22-03:00"
+   "data": "2026-12-06T14:20:22-03:00"
   },
   {
-   "id": "63f55f5734b4",
-   "titulo": "Falta de informação aumenta risco de HIV entre idosos, diz instituto",
-   "resumo": "Infectologistas alertam para o tabu sobre sexualidade na 3ª idade e defendem conscientização",
-   "link": "https://www.poder360.com.br/poder-saude/falta-de-informacao-aumenta-risco-de-hiv-entre-idosos-diz-instituto/",
+   "id": "c052256ae7b2",
+   "titulo": "EUA alertam para risco de ataques a bares na Guatemala",
+   "resumo": "Embaixada cita planos da MS-13 em áreas turísticas; governo guatemalteco anuncia operações preventivas na capital",
+   "link": "https://www.poder360.com.br/poder-internacional/eua-alertam-para-risco-de-ataques-a-bares-na-guatemala/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/EUA-Guatemala-post-X.png",
+   "data": "2026-12-06T14:02:59-03:00"
+  },
+  {
+   "id": "d6a9c1a380af",
+   "titulo": "Lula chega a 170 dias fora do Brasil em quase 4 anos de mandato",
+   "resumo": "Cúpula do Mercosul, no Uruguai, foi o 11º compromisso internacional do ano; presidente ainda vai aos EUA em dezembro",
+   "link": "https://www.poder360.com.br/poder-governo/lula-chega-a-170-dias-fora-do-brasil-em-quase-4-anos-de-mandato/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/lula-exterior-viagens-5-dez-2026-scaled.png",
+   "data": "2026-12-06T14:00:55-03:00"
+  },
+  {
+   "id": "2ea3959b7967",
+   "titulo": "Número de processos judiciais cresce 8% ao ano com chegada de IAs",
+   "resumo": "Startup Enter desenvolveu tecnologia para apoiar empresas no contencioso de massa; OAB questiona modelo de atuação",
+   "link": "https://www.poder360.com.br/brasil/unicornio-brasileiro-usa-ia-para-lidar-com-avalanche-de-acoes-na-justica/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/numero-novos-processos-justica-sobe-ano-ia-1-dez-2026-1-1.png",
+   "data": "2026-12-06T14:00:21-03:00"
+  },
+  {
+   "id": "c0dde9c72058",
+   "titulo": "Licença-maternidade expôs “falha do sistema” no Japão, diz prefeita",
+   "resumo": "Shoko Kawata foi criticada por ter sido a 1ª mulher a se afastar temporariamente do cargo para cuidar de seu bebê",
+   "link": "https://www.poder360.com.br/poder-internacional/licenca-maternidade-expos-falha-do-sistema-no-japao-diz-prefeita/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-06T06:10:38-03:00"
+   "data": "2026-12-06T14:00:06-03:00"
   },
   {
-   "id": "15a932470762",
-   "titulo": "Ajustes na reforma tributária não afastam insegurança jurídica",
-   "resumo": "Tributaristas falam em avanços na regulamentação, mas divergem sobre a necessidade de adiar a cobrança em 2027",
-   "link": "https://www.poder360.com.br/poder-economia/ajustes-na-reforma-tributaria-nao-afastam-inseguranca-juridica/",
+   "id": "de3cea3d69a8",
+   "titulo": "“Se um Lula incomoda, imagina 2”, diz presidente sobre “clones”",
+   "resumo": "Presidente brincou com teorias falsas e disse que Janja poderia lucrar se suas cópias fossem produzidas",
+   "link": "https://www.poder360.com.br/poder-governo/se-um-lula-incomoda-imagina-dois-diz-presidente-sobre-clones/",
    "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/beNyeAiN_CQ/hqdefault.jpg",
+   "data": "2026-12-06T13:59:40-03:00"
+  },
+  {
+   "id": "5c600710ad7f",
+   "titulo": "Lula diz que Fazenda terá de encontrar dinheiro para tirar Ministério da Segurança do papel",
+   "resumo": "Lula revela bastidores da escolha de Alckmin e Trabuco e antecipa a tarefa da Fazenda na estruturação da nova pasta.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-diz-que-fazenda-tera-de-encontrar-dinheiro-para-tirar-ministerio-da-seguranca-do-papel/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/06133852/Live-Lula-capa-960x540.jpg",
+   "data": "2026-12-06T13:54:52-03:00"
+  },
+  {
+   "id": "3f6482db8b37",
+   "titulo": "Lula diz que Brasil trabalha para zerar apostas on-line",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/asse…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line",
+   "fonte": "Agência Brasil",
    "imagem": "",
-   "data": "2026-12-06T06:02:59-03:00"
+   "data": "2026-12-06T13:51:00-03:00"
   },
   {
-   "id": "098cb438bda3",
-   "titulo": "Reforma tributária ameaça capital de giro de empresas em 2027",
-   "resumo": "Estudo da CNC estima retenção de R$ 42,7 bilhões mensais; ajustes feitos pelo governo não eliminam riscos",
-   "link": "https://www.poder360.com.br/poder-economia/reforma-tributaria-ameaca-capital-de-giro-de-empresas-em-2027/",
+   "id": "b8129eafec14",
+   "titulo": "Lula anuncia novos ministros a partir da próxima semana",
+   "resumo": "Presidente afirma que conversará com os partidos antes de definir a composição; objetivo é concluir mudanças em dezembro",
+   "link": "https://www.poder360.com.br/poder-governo/lula-anuncia-novos-ministros-a-partir-da-proxima-semana/",
    "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/5WTozrnQSNE/hqdefault.jpg",
+   "data": "2026-12-06T13:50:48-03:00"
+  },
+  {
+   "id": "533136768eef",
+   "titulo": "Gilmar propõe mudança nas regras do STF que deve afetar os rumos do caso Master",
+   "resumo": "Gilmar Mendes propõe mudanças nas regras do STF que podem transferir o caso Banco Master da Segunda Turma para o plenário da Corte.",
+   "link": "https://www.gazetadopovo.com.br/republica/gilmar-mendes-mudanca-regimento-stf-caso-master-plenario/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/22210907/Gilmar-Mendes-1-960x540.jpg",
+   "data": "2026-12-06T13:42:03-03:00"
+  },
+  {
+   "id": "a68fec46f516",
+   "titulo": "Lula planeja visitar ilha disputada por Richarlison em Angra",
+   "resumo": "Em live, presidente disse que quer visitar imóvel e pediu a Esther Dweck que revise transferência dos direitos de ocupação",
+   "link": "https://www.poder360.com.br/poder-governo/lula-planeja-visitar-ilha-disputada-por-richarlison-em-angra/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/wO5Mw680IFg/hqdefault.jpg",
+   "data": "2026-12-06T13:42:03-03:00"
+  },
+  {
+   "id": "4ee34fb2ca43",
+   "titulo": "Vorcaro vetou entrevista após aprovar perguntas e revisar edição",
+   "resumo": "Daniel Vorcaro gravou uma longa entrevista para o podcast Café com Ferri, em setembro de 2025, mas impediu sua publicação depois de assistir à edição, diz o UOL. O ex-banqueiro havia recebido as perguntas antecipadamente, solicitado mudança…",
+   "link": "https://oantagonista.com.br/brasil/vorcaro-vetou-entrevista-apos-aprovar-perguntas-e-revisar-edicao/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/Daniel-Vorcaro-1.jpg",
+   "data": "2026-12-06T13:32:55-03:00"
+  },
+  {
+   "id": "a0eac41551ad",
+   "titulo": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/f1ILxtgKj7Cm3ar1cPHm5Ysuab4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/w/OAJUJ7TueAY7vwBoOa4A/design-sem-nome-2026-12-06t125753.938.jpg",
+   "data": "2026-12-06T12:58:38-03:00"
+  },
+  {
+   "id": "aac1f83bfd29",
+   "titulo": "Lula diz estar livre do câncer de pele após retirar manchas",
+   "resumo": "O presidente Lula (PT) afirmou neste domingo, 6, que retirou cinco manchas de pele durante procedimentos realizados no Hospital Sírio-Libanês, em São Paulo. Segundo ele, a intervenção o deixou livre do câncer de pele, que já havia tratado a…",
+   "link": "https://oantagonista.com.br/brasil/lula-diz-estar-livre-do-cancer-de-pele-apos-retirar-manchas/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Lula-com-Janones.png",
+   "data": "2026-12-06T12:47:02-03:00"
+  },
+  {
+   "id": "22cfffc79596",
+   "titulo": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/XIAXfs2-EuT7u00VQoNfzpvzhQk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/g/4RoHfERAGGYvSdqLZIPg/lula-live.png",
+   "data": "2026-12-06T12:37:03-03:00"
+  },
+  {
+   "id": "6bb33a258ff3",
+   "titulo": "Lula diz que conversará com partidos aliados nesta semana para formar governo",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/06/lula-diz-que-conversara-com-partidos-aliados-nesta-semana-para-formar-governo.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/nynwy4m97cglb1Y3hWbEmPakgvY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/C/eB0iJ8S0iGOpXxUPvruQ/lula-janones.png",
+   "data": "2026-12-06T12:32:38-03:00"
+  },
+  {
+   "id": "984d5173324f",
+   "titulo": "Sete municípios têm eleições suplementares neste domingo",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo",
+   "fonte": "Agência Brasil",
    "imagem": "",
-   "data": "2026-12-06T06:00:59-03:00"
+   "data": "2026-12-06T12:11:00-03:00"
   },
   {
-   "id": "a694abb0fc0b",
-   "titulo": "A 30 dias da posse, Lula definiu 2 ministros; saiba quais",
-   "resumo": "Geraldo Alckmin e Luiz Carlos Trabuco são os primeiros nomes anunciados; Camilo Santana e Rui Costa devem ser os próximos",
-   "link": "https://www.poder360.com.br/poder-governo/a-30-dias-da-posse-lula-definiu-2-ministros-saiba-quais/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/ministros-lula-4-1-dez-2026-scaled.png",
-   "data": "2026-12-06T06:00:18-03:00"
+   "id": "5b41a001fe76",
+   "titulo": "STF forma maioria para validar Lei da Dosimetria",
+   "resumo": "O Supremo Tribunal Federal (STF) formou maioria neste domingo, 6, para validar a Lei da Dosimetria, que pode diminuir as penas dos condenados pela tentativa de golpe de Estado, entre eles o ex-presidente Jair Bolsonaro. O placar está em 6 a…",
+   "link": "https://oantagonista.com.br/brasil/stf-forma-maioria-para-validar-lei-da-dosimetria/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55575489069_03f94e4311_k.jpg",
+   "data": "2026-12-06T11:36:01-03:00"
   },
   {
-   "id": "2cc62904b8e9",
-   "titulo": "Distribuidoras defendem métricas para respostas a eventos climáticos",
-   "resumo": "Presidente da Adelat, que representa companhias latino-americanas, afirma que setor precisa desenvolver indicadores para medir resiliência",
-   "link": "https://www.poder360.com.br/poder-energia/distribuidoras-defendem-metricas-para-respostas-a-eventos-climaticos/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/okoaKLmJP1Q/hqdefault.jpg",
-   "data": "2026-12-06T06:00:12-03:00"
+   "id": "0e22554598a3",
+   "titulo": "STF forma maioria para validar Lei da Dosimetria e abre caminho para reduzir pena de Bolsonaro",
+   "resumo": "STF forma maioria para validar a Lei da Dosimetria, que pode reduzir penas de Jair Bolsonaro e outros condenados pelos atos de 8 de Janeiro.",
+   "link": "https://www.gazetadopovo.com.br/republica/stf-maioria-lei-dosimetria-reducao-pena-bolsonaro/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/13232947/jair-bolsonaro-1-960x540.jpg",
+   "data": "2026-12-06T11:28:52-03:00"
+  },
+  {
+   "id": "1942b20f4dcf",
+   "titulo": "Muralha de sigilos e falta de transparência colocam Lula 3 na mira do TCU",
+   "resumo": "Representação no TCU questiona sigilos sobre gastos, decisões e documentos do governo Lula, que prometeu ampliar a transparência.",
+   "link": "https://www.gazetadopovo.com.br/republica/muralha-sigilos-falta-transparencia-colocam-lula-3-mira-tcu/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/19140645/8023888128001-960x540.jpg",
+   "data": "2026-12-06T11:15:50-03:00"
+  },
+  {
+   "id": "873922410a4e",
+   "titulo": "Nikolas comemora alta de Bolsonaro: “O país sente sua falta”",
+   "resumo": "O deputado federal Nikolas Ferreira (PL-MG) comemorou a alta hospitalar de Jair Bolsonaro, após 16 dias de internação em Brasília. Em publicação nas redes sociais, o parlamentar desejou forças ao ex-presidente e voltou a contestar sua conde…",
+   "link": "https://oantagonista.com.br/brasil/nikolas-comemora-alta-de-bolsonaro-o-pais-sente-sua-falta/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Captura-de-Tela-2026-11-27-as-08.43.04-e1795780026652.png",
+   "data": "2026-12-06T11:08:52-03:00"
+  },
+  {
+   "id": "67396322fbd9",
+   "titulo": "Bets podem patrocinar a Copa do Mundo Feminina de 2027 mesmo com proibição no Brasil",
+   "resumo": "Lei da Copa mantém autorização para exposição de marcas de apostas no Mundial, apesar da proibição de publicidade das bets no Brasil.",
+   "link": "https://www.gazetadopovo.com.br/republica/bets-podem-patrocinar-a-copa-do-mundo-feminina-de-2027-mesmo-com-proibicao-no-brasil/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/06110608/bets-960x540.jpg",
+   "data": "2026-12-06T11:07:39-03:00"
+  },
+  {
+   "id": "b3385c9d0d63",
+   "titulo": "Flávio critica “traíras” e manda recado a quem abandona o bolsonarismo",
+   "resumo": "Flávio Bolsonaro critica antigos aliados, cobra lealdade e manda recado a políticos que se afastam do bolsonarismo após as eleições de 2026.",
+   "link": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-recado-aliados-abandonam-bolsonarismo-copiar/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/06105840/Flavio-Bolsonaro-Youtube-960x540.jpg",
+   "data": "2026-12-06T11:06:47-03:00"
+  },
+  {
+   "id": "1ae0d4c61195",
+   "titulo": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/RYgiOgj7p8h3Uzw-zpcqun1aj2o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/N/E5A2pOSNmoQKmacsQNug/2.180802.jpg",
+   "data": "2026-12-06T10:45:16-03:00"
+  },
+  {
+   "id": "b730da99acde",
+   "titulo": "TCU cobra explicações da Câmara sobre compra de tablets",
+   "resumo": "O ministro Augusto Nardes, do Tribunal de Contas da União (TCU), deu cinco dias para a Câmara dos Deputados explicar a licitação de R$ 5,8 milhões para comprar 604 tablets. O relator não determinou a suspensão do processo, como havia recome…",
+   "link": "https://oantagonista.com.br/brasil/tcu-cobra-explicacoes-da-camara-sobre-compra-de-tablets/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2025/09/img20250916181013700.jpg",
+   "data": "2026-12-06T10:37:57-03:00"
+  },
+  {
+   "id": "fae514043e32",
+   "titulo": "Flávio critica aliados que não se dizem bolsonaristas",
+   "resumo": "O senador Flávio Bolsonaro (PL-RJ) publicou neste domingo, 6, um longo texto com críticas indiretas a integrantes do próprio partido. Sem citar nomes, falou em “traíras” em seu entorno e questionou políticos que se dizem de direita, mas não…",
+   "link": "https://oantagonista.com.br/brasil/flavio-critica-aliados-que-nao-se-dizem-bolsonaristas/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/foto-canva-2026-11-13T113005.700.png",
+   "data": "2026-12-06T10:02:24-03:00"
+  },
+  {
+   "id": "22a4770a2d47",
+   "titulo": "PT de Minas anuncia oposição “programática” ao governo de Cleitinho",
+   "resumo": "O diretório estadual do PT em Minas Gerais decidiu atuar na oposição ao governo de Cleitinho Azevedo (Republicanos), mas manterá o diálogo com a gestão do senador eleito. A posição foi definida neste sábado, 5, em reunião com dirigentes e p…",
+   "link": "https://oantagonista.com.br/brasil/pt-de-minas-anuncia-oposicao-programatica-ao-governo-de-cleitinho/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55675517630_45f9e630d0_5k-scaled-e1795714761621.jpg",
+   "data": "2026-12-06T09:19:38-03:00"
+  },
+  {
+   "id": "5b2599d61fa5",
+   "titulo": "Gilmar propõe mudança no regimento que pode levar Caso Master ao plenário do STF",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/06/gilmar-propoe-mudanca-no-regimento-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/y1D6O-SnDgFEzVIz9o71tKOGRhM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/o/lYfJSlQ5GgvJolfsLGDw/55604225138-5263c876bf-k.jpg",
+   "data": "2026-12-06T09:09:05-03:00"
+  },
+  {
+   "id": "8381d99c82fb",
+   "titulo": "Josias Teófilo na Crusoé: Os limites da intervenção",
+   "resumo": "Um dos documentários mais falados deste ano é Tudo pode ser visto, de Nathan Fielder e Lance Oppenheim. O filme, desde o primeiro trailer lançado, viralizou e provocou enorme comoção nas redes sociais, especialmente no X. Chama atenção inic…",
+   "link": "https://oantagonista.com.br/brasil/josias-teofilo-na-crusoe-os-limites-da-intervencao/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/tudo_pode_ser_visto_plano_critico.jpg",
+   "data": "2026-12-06T09:00:00-03:00"
+  },
+  {
+   "id": "82536aeb9720",
+   "titulo": "Deputado é encontrado após se perder em trilha na Bahia",
+   "resumo": "O deputado federal José Rocha (União Brasil-BA) foi encontrado na noite deste sábado, 5, após desaparecer durante uma trilha de quadriciclo em Coribe, no oeste da Bahia. Ele foi localizado por volta das 23h20, depois de passar horas desapar…",
+   "link": "https://oantagonista.com.br/brasil/deputado-e-encontrado-apos-se-perder-em-trilha-na-bahia/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Jose-Rocha.png",
+   "data": "2026-12-06T08:11:39-03:00"
   },
   {
    "id": "4fe8b9602297",
@@ -195,15 +447,6 @@
    "data": "2026-12-05T19:05:00-03:00"
   },
   {
-   "id": "82e1a9d907af",
-   "titulo": "Lula passa por cirurgia em São Paulo",
-   "resumo": "O presidente Lula passou por dois procedimentos médicos neste sábado, 5, no Hospital Sírio-Libanês, em São Paulo: a retirada de uma lesão cancerígena no braço direito e uma cirurgia nas pálpebras inferiores dos dois olhos. As intervenções o…",
-   "link": "https://oantagonista.com.br/brasil/lula-passa-por-cirurgia-em-sao-paulo/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/decreto-escala-5x2-mc_abr_19112026-9-scaled-e1795786085113.jpg",
-   "data": "2026-12-05T18:42:47-03:00"
-  },
-  {
    "id": "6ce74e169d11",
    "titulo": "Lula faz procedimentos médicos para retirar lesão de pele no braço e excesso de pele na pálpebra, em São Paulo",
    "resumo": "",
@@ -211,60 +454,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/lFWMpFL2H6TLq5Utj2r6blINEig=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/m/wjmXTCRvusIN5rAdbUcQ/captura-de-tela-2026-12-03-115604.png",
    "data": "2026-12-05T18:29:19-03:00"
-  },
-  {
-   "id": "7b7389cb56e8",
-   "titulo": "Camilo Santana será relator de nova PEC de ajuste fiscal no Senado",
-   "resumo": "O senador Camilo Santana (PT-CE) será o relator, no Senado, da nova PEC de ajuste fiscal do governo Lula. O texto será apresentado por Jaques Wagner (PT-BA), que ficará responsável pela autoria da proposta. A escolha de Camilo ocorre enquan…",
-   "link": "https://oantagonista.com.br/brasil/camilo-santana-sera-relator-de-nova-pec-de-ajuste-fiscal-no-senado/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/raf09402-471x353-1.jpg",
-   "data": "2026-12-05T17:33:39-03:00"
-  },
-  {
-   "id": "ba4017e7b9a4",
-   "titulo": "MP investiga secretaria do governo Tarcísio por suspeita de sobrepreço",
-   "resumo": "O Ministério Público de São Paulo abriu um inquérito civil para investigar possível superfaturamento no uso de emendas parlamentares destinadas à Confederação Brasileira de Karatê Interestilos (CBKI) e a atuação da Secretaria de Esportes do…",
-   "link": "https://oantagonista.com.br/brasil/mp-investiga-secretaria-do-governo-tarcisio-por-suspeita-de-sobrepreco/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/CBKI.png",
-   "data": "2026-12-05T16:27:51-03:00"
-  },
-  {
-   "id": "b519c1585c71",
-   "titulo": "Moraes suspende julgamento sobre escolas cívico-militares em SP",
-   "resumo": "Moraes pediu vista e suspendeu o julgamento no STF sobre a constitucionalidade do programa de escolas cívico-militares em São Paulo.",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-suspende-julgamento-sobre-escolas-civico-militares-em-sp/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/05162149/54873305525_248a7751ba_o-960x540.jpg",
-   "data": "2026-12-05T16:22:16-03:00"
-  },
-  {
-   "id": "425c87a3d1af",
-   "titulo": "Menções a Flávio Bolsonaro despencam e ficam mais negativas",
-   "resumo": "Menções ao senador Flávio Bolsonaro (PL-RJ) nas redes sociais caíram 95,5% desde o primeiro turno das eleições e passaram a ter um tom mais negativo, inclusive entre perfis identificados com a direita, segundo levantamento da Datrix, empres…",
-   "link": "https://oantagonista.com.br/brasil/mencoes-a-flavio-bolsonaro-despencam-e-ficam-mais-negativas/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Captura-de-Tela-2026-11-20-as-08.15.12-e1795176297380.png",
-   "data": "2026-12-05T15:38:57-03:00"
-  },
-  {
-   "id": "938cccf277b8",
-   "titulo": "Presidente do BB trata como especulação notícias sobre saída do cargo",
-   "resumo": "A presidente do Banco do Brasil, Tarciana Medeiros, evitou dizer se deseja permanecer no cargo e afirmou que a decisão sobre seu futuro cabe ao presidente Lula. Em entrevista à Folha, ela disse que ainda não conversou com o governo sobre o …",
-   "link": "https://oantagonista.com.br/brasil/presidente-do-bb-trata-como-especulacao-noticias-sobre-saida-do-cargo/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Captura-de-Tela-2026-11-14-as-10.36.14-e1794663501394.png",
-   "data": "2026-12-05T15:02:31-03:00"
-  },
-  {
-   "id": "23c7af5c04e3",
-   "titulo": "Rodolfo Borges na Crusoé: Paisagem com a queda do Botafogo",
-   "resumo": "Paisagem com a Queda de Ícaro é um famoso quadro do renascentista Pieter Bruegel que retrata o personagem mitológico caído na água após se aproximar demais do sol com suas asas de cera. As pernas de Ícaro para fora da água são apenas um det…",
-   "link": "https://oantagonista.com.br/brasil/rodolfo-borges-na-crusoe-paisagem-com-a-queda-do-botafogo/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55687070924_da6e87d04f_4k-scaled-e1796305221692.jpg",
-   "data": "2026-12-05T14:00:00-03:00"
   },
   {
    "id": "66d3c4693a11",
@@ -276,78 +465,6 @@
    "data": "2026-12-05T13:39:33-03:00"
   },
   {
-   "id": "864af63f1410",
-   "titulo": "OAB questiona no STF sigilo de 100 anos para documentos públicos",
-   "resumo": "O Conselho Federal da Ordem dos Advogados do Brasil (OAB) pediu ao Supremo Tribunal Federal (STF) que impeça órgãos públicos de impor automaticamente sigilo de até 100 anos a documentos que contenham dados pessoais. A entidade quer que cada…",
-   "link": "https://oantagonista.com.br/brasil/oab-questiona-no-stf-sigilo-de-100-anos-para-documentos-publicos/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Conselho-OAB.png",
-   "data": "2026-12-05T13:31:39-03:00"
-  },
-  {
-   "id": "06cb3ec5866c",
-   "titulo": "Centrais sindicais pedem a Lula permanência de Luiz Marinho",
-   "resumo": "Oito centrais sindicais enviaram uma carta ao presidente Lula em defesa da permanência de Luiz Marinho no comando do Ministério do Trabalho e Emprego. No documento, os dirigentes afirmam que a continuidade do ministro é fundamental para o f…",
-   "link": "https://oantagonista.com.br/brasil/centrais-sindicais-pedem-a-lula-permanencia-de-luiz-marinho/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/03/55127800993_f43fda0ce5_k.jpg",
-   "data": "2026-12-05T13:12:59-03:00"
-  },
-  {
-   "id": "d25f713aac29",
-   "titulo": "Michelle anuncia alta de Bolsonaro para este sábado",
-   "resumo": "Michelle Bolsonaro (PL) afirmou que o marido, Jair Bolsonaro, deve receber alta hospitalar neste sábado, 5, após duas semanas de internação em Brasília. Em publicação nas redes sociais, a ex-primeira-dama disse que o ex-presidente está bem …",
-   "link": "https://oantagonista.com.br/brasil/michelle-anuncia-alta-de-bolsonaro-para-este-sabado/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Jair-e-Michelle-Bolsonaro.jpg",
-   "data": "2026-12-05T12:23:05-03:00"
-  },
-  {
-   "id": "40a6f86336e8",
-   "titulo": "Prefeitura de São Paulo afasta fiscais de contratos da decoração de Natal",
-   "resumo": "Prefeitura substitui fiscais e gestores dos contratos por auditores da Controladoria após questionamentos do Ministério Público.",
-   "link": "https://www.gazetadopovo.com.br/republica/prefeitura-de-sao-paulo-afasta-fiscais-de-contratos-da-decoracao-de-natal/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/05120113/Decoracao-Natal-960x540.jpg",
-   "data": "2026-12-05T12:21:21-03:00"
-  },
-  {
-   "id": "ac8fdbb46a26",
-   "titulo": "Maristela Basso na Crusoé: A política é maior do que os partidos",
-   "resumo": "Uma das confusões mais empobrecedoras da vida pública contemporânea consiste em identificar a política com a atividade partidária. Como se pensar o país, questionar o exercício do poder, defender as instituições ou denunciar injustiças sign…",
-   "link": "https://oantagonista.com.br/brasil/maristela-basso-na-crusoe-a-politica-e-maior-do-que-os-partidos/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/bar-scaled-1.jpg",
-   "data": "2026-12-05T12:18:00-03:00"
-  },
-  {
-   "id": "b2dec89d44c3",
-   "titulo": "Nas redes sociais, Michelle Bolsonaro indica que Jair terá alta neste sábado (5)",
-   "resumo": "Michelle Bolsonaro afirmou que pretende levar Jair Bolsonaro para casa neste sábado (5): “Meu amor está bem, graças a Deus!”",
-   "link": "https://www.gazetadopovo.com.br/republica/nas-redes-sociais-michelle-bolsonaro-indica-que-jair-tera-alta-neste-sabado-5/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/05120907/Gazeta-do-Povo-6-1-960x540.jpg",
-   "data": "2026-12-05T12:16:50-03:00"
-  },
-  {
-   "id": "53c764dab70e",
-   "titulo": "Família em conserva: Acadêmicos de Niterói enfrenta ação de R$ 2,15 milhões por ala do Carnaval",
-   "resumo": "Entenda a polêmica envolvendo a ala “Neoconservadores em conserva” e o pedido do MP-RJ de indenização contra a escola.",
-   "link": "https://www.gazetadopovo.com.br/republica/familia-em-conserva-academicos-de-niteroi-enfrenta-acao-de-r-215-milhoes-por-ala-do-carnaval/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/05100934/Academicos-960x540.jpg",
-   "data": "2026-12-05T10:18:54-03:00"
-  },
-  {
-   "id": "d0ee79e0eef5",
-   "titulo": "Resumo da semana: farofa de insetos é o plano de Lula para o prato do brasileiro",
-   "resumo": "Os principais assuntos da semana estão reunidos no especial de melhores momentos do Gazeta Agora. Acompanhe.",
-   "link": "https://www.gazetadopovo.com.br/republica/resumo-da-semana-farofa-de-insetos-e-o-plano-de-lula-para-o-prato-do-brasileiro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/04162022/thumb-gazeta-agora_cortes-3-2-960x540.jpg",
-   "data": "2026-12-05T09:30:00-03:00"
-  },
-  {
    "id": "b2eadf2086c8",
    "titulo": "Um banqueiro na Fazenda: como Trabuco pode ajudar o governo a reduzir o endividamento?",
    "resumo": "",
@@ -355,78 +472,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/r19g8YjtvLsbVsvCPBFSibzPE8I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/Z/Em8aExQZuyIGIe469vWQ/2026-12-02t204025z-727634489-rc2vzoax53v1-rtrmadp-3-brazil-economy-finance-minister.jpg",
    "data": "2026-12-05T05:00:01-03:00"
-  },
-  {
-   "id": "6931bd179d1d",
-   "titulo": "OAB aciona STF para derrubar sigilo de cem anos em documentos do governo",
-   "resumo": "A OAB acionou o STF para barrar o uso indevido do sigilo de 100 anos pelo governo, defendendo que a transparência deve ser a regra na administração pública.",
-   "link": "https://www.gazetadopovo.com.br/republica/oab-aciona-stf-para-derrubar-sigilo-de-cem-anos-em-documentos-do-governo/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/05030023/beto-simonetti-oab-1-960x540.jpg",
-   "data": "2026-12-05T03:00:17-03:00"
-  },
-  {
-   "id": "a3d3af26b10b",
-   "titulo": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
-   "resumo": "",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/Ihw-5YPkyk2QKXYT2VUfeyn6MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/M/U/cEsza0THiAMUNkUzeP0w/telemarkiting.jpg",
-   "data": "2026-12-05T03:00:01-03:00"
-  },
-  {
-   "id": "43ab37d71421",
-   "titulo": "Privatização, empréstimo, imóveis e venda de carteiras: relembre as saídas pensadas para salvar o BRB",
-   "resumo": "",
-   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/05/privatizacao-emprestimo-imoveis-e-venda-de-carteiras-relembre-as-saidas-pensadas-para-salvar-o-brb.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/Pz61yTXevqlokegdvW8p2o1QHUM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/P/K/dA9yytTTKtFl3XQdZZqA/f0753-lu-operacao-brb-18112025-frame-41964.jpeg",
-   "data": "2026-12-05T02:00:00-03:00"
-  },
-  {
-   "id": "c56f4b5c8369",
-   "titulo": "Fachin arquiva relatórios de seis ministros do STF no caso do Banco Master",
-   "resumo": "Fachin arquiva seis relatórios sobre ministros do STF no caso Banco Master por falta de indícios. Outros quatro documentos serão refeitos pela Polícia Federal.",
-   "link": "https://www.gazetadopovo.com.br/republica/fachin-arquiva-relatorios-de-seis-ministros-do-stf-no-caso-do-banco-master/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/05010107/Design-sem-nome-22-960x540.jpg",
-   "data": "2026-12-05T01:01:01-03:00"
-  },
-  {
-   "id": "492eeef4e17b",
-   "titulo": "Moraes defende redução de penas mas veta anistia para réus do 8 de janeiro",
-   "resumo": "Alexandre de Moraes valida Lei da Dosimetria para reduzir penas do 8 de janeiro, mas reafirma que anistia para crimes contra a democracia é inconstitucional.",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-defende-reducao-de-penas-mas-veta-anistia-para-reus-do-8-de-janeiro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/05004625/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa-960x540.jpg",
-   "data": "2026-12-05T00:46:20-03:00"
-  },
-  {
-   "id": "eebfd4219eaa",
-   "titulo": "Lula 4: veja quais são os nomes confirmados e cotados para próximo mandato",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/05/lula-4-nomes-confirmados-cotados.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/VUmHauUJFc-jOG8IQ-dP2Mj9kdA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/K/W6wnHFQ9ugpMGEkj1ITw/2026-11-11t150331z-1848656573-rc2gioa8v2h7-rtrmadp-3-brazil-economy-tax.jpg",
-   "data": "2026-12-05T00:00:00-03:00"
-  },
-  {
-   "id": "e584c7d5ff2a",
-   "titulo": "Qual será o papel do Ministério da Justiça sem as polícias? Ex-ministros e especialistas avaliam",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/05/ministerio-justica-seguranca-publica-ministros.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/5s5Zp2eKNAkNTJfhL9K-72gn8sc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/T/3CRgSYTqGAUEQhdUPvGg/montagem-horizontal-1280x720px-3-.jpg",
-   "data": "2026-12-05T00:00:00-03:00"
-  },
-  {
-   "id": "77f13f91cf4f",
-   "titulo": "Lula, Alckmin e Janones participam de jantar do grupo Prerrogativas em São Paulo",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/04/lula-alckmin-janones-prerrogativas.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/r9tsERYDSrI7nw8BeEnjPyVOGv0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/k/dYamKmROi71MEn4Cw1Xg/montagem-horizontal-1280x720px-4-.jpg",
-   "data": "2026-12-04T22:58:54-03:00"
   },
   {
    "id": "52d74b9dad67",
@@ -445,15 +490,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-04T20:06:00-03:00"
-  },
-  {
-   "id": "413e34b13cfe",
-   "titulo": "42 candidatos responderam à Justiça Eleitoral por suspeita de ligação com organizações criminosas e 6 foram eleitos; saiba quem são",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/04/justica-eleitoral-suspeita-crime-organizado.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/bUnP0_2Jd2i093ES6Oo6jcKRtYo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/B/ox0FDwR3WxS8zsYOJzrQ/261204-info-montagem.jpg",
-   "data": "2026-12-04T19:40:00-03:00"
   },
   {
    "id": "73a8e241486d",
@@ -481,51 +517,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-04T17:17:00-03:00"
-  },
-  {
-   "id": "00a157af0a4c",
-   "titulo": "Lula acusa países do Mercosul de violar acordo e ameaça revisar regras",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-04T14:46:00-03:00"
-  },
-  {
-   "id": "4b650c49535d",
-   "titulo": "Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-eb…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-03T19:25:00-03:00"
-  },
-  {
-   "id": "f3e8f9915fae",
-   "titulo": "Câmara aprova projeto para regular concorrência em mercados digitais",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-eb…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-03T18:09:00-03:00"
-  },
-  {
-   "id": "30616c14e75d",
-   "titulo": "Lula assina medida provisória que cria Ministério da Segurança Pública",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-medida-provisoria-que-cria-ministerio-da-seguranca-publico\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-medida-provisoria-que-cria-ministerio-da-seguranca-publico",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-03T13:38:00-03:00"
-  },
-  {
-   "id": "0cfd5f765453",
-   "titulo": "Cotado para Fazenda de Flávio aprova e parabeniza Trabuco",
-   "resumo": "Marcelo Kayath, que foi cotado para o Ministério da Fazenda de Flávio, mandou mensagem parabenizando Luiz Carlos Trabuco pelo cargo",
-   "link": "https://www.metropoles.com/colunas/igor-gadelha/cotado-para-fazenda-de-flavio-aprova-e-parabeniza-trabuco",
-   "fonte": "Metrópoles",
-   "imagem": "https://images.metroimg.com/2026/11/luiz-carlos-trabuco-metropoles-1-scaled.jpg",
-   "data": "2026-12-03T13:37:59-03:00"
   }
  ]
 }
