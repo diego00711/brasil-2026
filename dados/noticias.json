@@ -1,18 +1,189 @@
 {
- "atualizado": "2026-12-05T16:12:46.259177-03:00",
+ "atualizado": "2026-12-05T22:38:05.547830-03:00",
  "total": 58,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
   {
-   "id": "a6b096360a16",
-   "titulo": "Lula fará live neste domingo sob expectativa de anunciar ministros",
-   "resumo": "André Janones divulgou transmissão para as 11h; governo também prepara medidas fiscais e negocia nomes para a Esplanada",
-   "link": "https://www.poder360.com.br/poder-governo/lula-fara-live-neste-domingo-sob-expectativa-de-anunciar-ministros/",
+   "id": "5064e6b805af",
+   "titulo": "Hackers chineses teriam usado IA para invadir sistemas do FBI",
+   "resumo": "Agência de inteligência norte-americana e Departamento de Agricultura também teriam sido alvos",
+   "link": "https://www.poder360.com.br/poder-internacional/hackers-chineses-teriam-usado-ia-para-invadir-sistemas-do-fbi/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-05T16:01:23-03:00"
+   "data": "2026-12-05T22:20:59-03:00"
+  },
+  {
+   "id": "da89b33a993d",
+   "titulo": "Santarém tem 42 casos de intoxicação por fumaça em 1 dia",
+   "resumo": "Município do Pará soma 434 notificações em 2026 e enfrenta qualidade do ar ruim por causa das queimadas na região",
+   "link": "https://www.poder360.com.br/poder-brasil/santarem-tem-42-casos-de-intoxicacao-por-fumaca-em-1-dia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T21:52:32-03:00"
+  },
+  {
+   "id": "29963f82e7dc",
+   "titulo": "Bolsonaro seguirá com medicação oral e fisioterapia em casa",
+   "resumo": "Médico do ex-presidente destacou a necessidade de recuperação pulmonar depois de 4 episódios de pneumonia em 15 meses",
+   "link": "https://www.poder360.com.br/poder-gente/bolsonaro-seguira-com-medicacao-oral-e-fisioterapia-em-casa/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/_SNEpD8TDTo/hqdefault.jpg",
+   "data": "2026-12-05T20:56:47-03:00"
+  },
+  {
+   "id": "62eeb627fb0e",
+   "titulo": "Bolsonaro recebe alta hospitalar após 15 dias de internação",
+   "resumo": "O ex-presidente Jair Bolsonaro recebeu alta hospitalar neste sábado (5), após 15 dias de internação no Hospital DF Star, em Brasília.",
+   "link": "https://www.gazetadopovo.com.br/republica/bolsonaro-recebe-alta-hospitalar-apos-15-dias-de-internacao/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/27085034/Design-sem-nome-61-960x540.jpg",
+   "data": "2026-12-05T20:51:03-03:00"
+  },
+  {
+   "id": "325eeb1edb0e",
+   "titulo": "Centrais sindicais pedem permanência de Marinho no Lula 4",
+   "resumo": "Carta enviada ao presidente reúne 8 entidades que defendem a continuidade do ministro do Trabalho em 2027",
+   "link": "https://www.poder360.com.br/poder-governo/centrais-sindicais-pedem-permanencia-de-marinho-no-lula-4/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T20:36:57-03:00"
+  },
+  {
+   "id": "f9a77c528d5c",
+   "titulo": "RJ soma 634 casos de mpox; nova variante predomina em exames",
+   "resumo": "Pesquisa da UFRJ identificou linhagem do vírus em 77% das amostras analisadas; Estado registrou duas mortes em 2026",
+   "link": "https://www.poder360.com.br/poder-saude/rio-soma-634-casos-de-mpox-nova-variante-predomina-em-exames/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T20:31:10-03:00"
+  },
+  {
+   "id": "b843712fb2f0",
+   "titulo": "Cleitinho diz que será “pior que Bukele” e vai “matar o criminoso”",
+   "resumo": "No entanto, o governador eleito de Minas defendeu a expansão de unidades prisionais humanitárias para condenados que queiram ser ressocializados",
+   "link": "https://www.poder360.com.br/poder-seguranca-publica/cleitinho-diz-que-sera-pior-que-bukele-e-vai-matar-o-criminoso/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/5hHD0Go-C7Q/hqdefault.jpg",
+   "data": "2026-12-05T20:25:56-03:00"
+  },
+  {
+   "id": "7cc786099314",
+   "titulo": "Lula retira lesão de câncer de pele no braço e faz cirurgia nas pálpebras",
+   "resumo": "O presidente Luiz Inácio Lula da Silva (PT), de 81 anos, passou por dois procedimentos cirúrgicos no Hospital Sírio-Libanês, em São Paulo.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-retira-lesao-de-cancer-de-pele-no-braco-e-faz-cirurgia-nas-palpebras/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/05201659/lula-1-960x540.jpg",
+   "data": "2026-12-05T20:20:28-03:00"
+  },
+  {
+   "id": "6ce437003501",
+   "titulo": "Prisão de ex-sócio de Vorcaro reabre elo entre Banco Master, PT da Bahia e governo Lula",
+   "resumo": "Ex-sócio de Vorcaro construiu negócios em governos do PT na BA, levou CredCesta ao Master e seria intermediário de vantagens a Jaques Wagner.",
+   "link": "https://www.gazetadopovo.com.br/republica/prisao-de-ex-socio-de-vorcaro-reabre-elo-entre-banco-master-pt-da-bahia-e-governo-lula/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/28222709/EFEEPACLEMENS-BILAN-9-960x540.jpg",
+   "data": "2026-12-05T20:00:09-03:00"
+  },
+  {
+   "id": "45f46d856f0d",
+   "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/46fp6f5WWQKEGzNwfLRvF3e7UII=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/R/v/ezHm5zSIuTpPTlr0YTIw/bolsonaro.jpg",
+   "data": "2026-12-05T19:59:51-03:00"
+  },
+  {
+   "id": "2f843162ff71",
+   "titulo": "Bolsonaro tem alta hospitalar após 15 dias internado em Brasília",
+   "resumo": "Ex-presidente tratou suboclusão intestinal e broncopneumonia no Hospital DF Star, na capital federal",
+   "link": "https://www.poder360.com.br/poder-brasil/bolsonaro-tem-alta-hospitalar-apos-15-dias-internado-em-brasilia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T19:54:04-03:00"
+  },
+  {
+   "id": "a974167f9069",
+   "titulo": "Éden Valadares nega convite à Secom; Gleisi é a favorita",
+   "resumo": "Secretário de Comunicação do PT diz que não houve conversas sobre cargos; ex-ministra ganha força para substituir Sidônio Palmeira",
+   "link": "https://www.poder360.com.br/poder-governo/eden-valadares-nega-convite-a-secom-gleisi-e-a-favorita/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T19:40:49-03:00"
+  },
+  {
+   "id": "67619081019a",
+   "titulo": "Exército dos EUA executa por fuzilamento ex-militar Nidal Hasan",
+   "resumo": "Ex-major foi condenado à morte por ter matado 13 pessoas em uma base militar; foi a 1ª execução do tipo no país desde 1945",
+   "link": "https://www.poder360.com.br/poder-internacional/exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T19:13:09-03:00"
+  },
+  {
+   "id": "39265561a1a3",
+   "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-05T19:05:00-03:00"
+  },
+  {
+   "id": "d2059369befd",
+   "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras",
+   "resumo": "Procedimentos foram realizados no Hospital Sírio-Libanês, em São Paulo; presidente deve retomar atividades na 2ª feira",
+   "link": "https://www.poder360.com.br/poder-governo/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-05T18:45:43-03:00"
+  },
+  {
+   "id": "82e1a9d907af",
+   "titulo": "Lula passa por cirurgia em São Paulo",
+   "resumo": "O presidente Lula passou por dois procedimentos médicos neste sábado, 5, no Hospital Sírio-Libanês, em São Paulo: a retirada de uma lesão cancerígena no braço direito e uma cirurgia nas pálpebras inferiores dos dois olhos. As intervenções o…",
+   "link": "https://oantagonista.com.br/brasil/lula-passa-por-cirurgia-em-sao-paulo/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/decreto-escala-5x2-mc_abr_19112026-9-scaled-e1795786085113.jpg",
+   "data": "2026-12-05T18:42:47-03:00"
+  },
+  {
+   "id": "6ce74e169d11",
+   "titulo": "Lula faz procedimentos médicos para retirar lesão de pele no braço e excesso de pele na pálpebra, em São Paulo",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/05/lula-faz-procedimentos-medicos-para-retirar-lesao-na-pele-e-na-palpebra-em-sao-paulo.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/lFWMpFL2H6TLq5Utj2r6blINEig=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/m/wjmXTCRvusIN5rAdbUcQ/captura-de-tela-2026-12-03-115604.png",
+   "data": "2026-12-05T18:29:19-03:00"
+  },
+  {
+   "id": "7b7389cb56e8",
+   "titulo": "Camilo Santana será relator de nova PEC de ajuste fiscal no Senado",
+   "resumo": "O senador Camilo Santana (PT-CE) será o relator, no Senado, da nova PEC de ajuste fiscal do governo Lula. O texto será apresentado por Jaques Wagner (PT-BA), que ficará responsável pela autoria da proposta. A escolha de Camilo ocorre enquan…",
+   "link": "https://oantagonista.com.br/brasil/camilo-santana-sera-relator-de-nova-pec-de-ajuste-fiscal-no-senado/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/raf09402-471x353-1.jpg",
+   "data": "2026-12-05T17:33:39-03:00"
+  },
+  {
+   "id": "ba4017e7b9a4",
+   "titulo": "MP investiga secretaria do governo Tarcísio por suspeita de sobrepreço",
+   "resumo": "O Ministério Público de São Paulo abriu um inquérito civil para investigar possível superfaturamento no uso de emendas parlamentares destinadas à Confederação Brasileira de Karatê Interestilos (CBKI) e a atuação da Secretaria de Esportes do…",
+   "link": "https://oantagonista.com.br/brasil/mp-investiga-secretaria-do-governo-tarcisio-por-suspeita-de-sobrepreco/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/CBKI.png",
+   "data": "2026-12-05T16:27:51-03:00"
+  },
+  {
+   "id": "b519c1585c71",
+   "titulo": "Moraes suspende julgamento sobre escolas cívico-militares em SP",
+   "resumo": "Moraes pediu vista e suspendeu o julgamento no STF sobre a constitucionalidade do programa de escolas cívico-militares em São Paulo.",
+   "link": "https://www.gazetadopovo.com.br/republica/moraes-suspende-julgamento-sobre-escolas-civico-militares-em-sp/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/05162149/54873305525_248a7751ba_o-960x540.jpg",
+   "data": "2026-12-05T16:22:16-03:00"
   },
   {
    "id": "425c87a3d1af",
@@ -33,24 +204,6 @@
    "data": "2026-12-05T15:02:31-03:00"
   },
   {
-   "id": "e6d0bb94fa29",
-   "titulo": "Brasil tem “diversas razões” para ter data centers, diz Luis Tossi",
-   "resumo": "Vice-presidente da Associação Brasileira de Data Centers defende que abrigar infraestrutura digital é questão de soberania nacional",
-   "link": "https://www.poder360.com.br/poder-infra/brasil-tem-diversas-razoes-para-ter-data-centers-diz-luis-tossi/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/46B1cn_vzLg/hqdefault.jpg",
-   "data": "2026-12-05T14:00:47-03:00"
-  },
-  {
-   "id": "e8586a4738d4",
-   "titulo": "Barulho e água não são impasse para data centers no Brasil, diz setor",
-   "resumo": "Vice-presidente da Associação Brasileira de Data Centers argumenta que normas ambientais e tecnologias de refrigeração adotadas no país mitigam impactos dos empreendimentos",
-   "link": "https://www.poder360.com.br/poder-infra/barulho-e-agua-nao-sao-impasse-para-data-centers-no-brasil-diz-setor/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/46B1cn_vzLg/hqdefault.jpg",
-   "data": "2026-12-05T14:00:39-03:00"
-  },
-  {
    "id": "23c7af5c04e3",
    "titulo": "Rodolfo Borges na Crusoé: Paisagem com a queda do Botafogo",
    "resumo": "Paisagem com a Queda de Ícaro é um famoso quadro do renascentista Pieter Bruegel que retrata o personagem mitológico caído na água após se aproximar demais do sol com suas asas de cera. As pernas de Ícaro para fora da água são apenas um det…",
@@ -58,42 +211,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55687070924_da6e87d04f_4k-scaled-e1796305221692.jpg",
    "data": "2026-12-05T14:00:00-03:00"
-  },
-  {
-   "id": "947788a90983",
-   "titulo": "Entidades judaicas criticam show de Roger Waters na posse de Lula",
-   "resumo": "Conib e Judias e Judeus pela Democracia questionam escolha; apresentação está marcada para 5 de janeiro de 2027",
-   "link": "https://www.poder360.com.br/poder-governo/entidades-judaicas-criticam-show-de-roger-waters-na-posse-de-lula/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T13:58:19-03:00"
-  },
-  {
-   "id": "cedd462e0a11",
-   "titulo": "Prefeitura de SP afasta fiscais de contratos da decoração de Natal",
-   "resumo": "Os funcionários foram substituídos por auditores municipais de controle interno da própria CGM",
-   "link": "https://www.poder360.com.br/poder-brasil/prefeitura-de-sp-afasta-fiscais-de-contratos-da-decoracao-de-natal/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T13:56:14-03:00"
-  },
-  {
-   "id": "591cea5b8d60",
-   "titulo": "Isnaldo Bulhões perde força na SRI e PT resiste a entregar o posto",
-   "resumo": "Falta de acordo com o partido e resistência de Lula enfraquecem o deputado, cuja indicação foi articulada sem consulta à bancada petista",
-   "link": "https://www.poder360.com.br/poder-governo/isnaldo-bulhoes-perde-forca-na-sri-e-pt-resiste-entregar-o-posto/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T13:54:46-03:00"
-  },
-  {
-   "id": "003408130baf",
-   "titulo": "Moraes pede vista e suspende julgamento sobre escolas cívico-militares",
-   "resumo": "Relator do caso, Gilmar Mendes tinha votado pela constitucionalidade do programa paulista; Zanin divergiu antes da manifestação de Moraes",
-   "link": "https://www.poder360.com.br/poder-justica/moraes-pede-vista-e-suspende-julgamento-sobre-escolas-civico-militares/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T13:47:50-03:00"
   },
   {
    "id": "66d3c4693a11",
@@ -114,15 +231,6 @@
    "data": "2026-12-05T13:31:39-03:00"
   },
   {
-   "id": "434ee40952ca",
-   "titulo": "STF tem 2 X 0 para rejeitar ação do PSD que pede 2º turno no Rio",
-   "resumo": "Partido de Paes pede suspensão de decisão do TSE que levou à vitória de Ruas no 1º turno; análise segue até 15 de dezembro",
-   "link": "https://www.poder360.com.br/poder-justica/stf-acao-do-psd-que-pede-2o-turno-no-rio/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T13:19:31-03:00"
-  },
-  {
    "id": "06cb3ec5866c",
    "titulo": "Centrais sindicais pedem a Lula permanência de Luiz Marinho",
    "resumo": "Oito centrais sindicais enviaram uma carta ao presidente Lula em defesa da permanência de Luiz Marinho no comando do Ministério do Trabalho e Emprego. No documento, os dirigentes afirmam que a continuidade do ministro é fundamental para o f…",
@@ -130,24 +238,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/03/55127800993_f43fda0ce5_k.jpg",
    "data": "2026-12-05T13:12:59-03:00"
-  },
-  {
-   "id": "32be01aac314",
-   "titulo": "Favorita na Secom, Gleisi pode dar novo perfil à comunicação de Lula",
-   "resumo": "Presidente busca um político no posto; ex-dirigente do PT tem apoio de Sidônio e é cotada para assumir em fevereiro",
-   "link": "https://www.poder360.com.br/poder-governo/favorita-na-secom-gleisi-pode-dar-novo-perfil-a-comunicacao-de-lula/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T13:08:42-03:00"
-  },
-  {
-   "id": "a8d8c6f49015",
-   "titulo": "Movimento critica Lula por fala sobre mulher negra no Supremo",
-   "resumo": "Em nota no Instagram, organização cobra urgência e apresenta juristas para a vaga deixada por Luís Roberto Barroso",
-   "link": "https://www.poder360.com.br/poder-governo/movimento-critica-lula-por-fala-sobre-mulher-negra-no-supremo/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-05T13:04:46-03:00"
   },
   {
    "id": "d25f713aac29",
@@ -204,24 +294,6 @@
    "data": "2026-12-05T11:13:56-03:00"
   },
   {
-   "id": "029bfbf81e44",
-   "titulo": "Wilson Pedroso na Crusoé: Gonet quer o relatório que em setembro ele queria anular",
-   "resumo": "O procurador-geral da República, Paulo Gonet, devolveu ao presidente do Supremo Tribunal Federal (STF) Edson Fachin os relatórios da Polícia Federal (PF) sobre Moraes, Toffoli, Kassio Nunes Marques e Mendonça. Segundo ele, os documentos est…",
-   "link": "https://oantagonista.com.br/brasil/wilson-pedroso-na-crusoe-gonet-quer-o-relatorio-que-em-setembro-ele-queria-anular/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/dia-do-soldado_mcamgo_abr_22082024-2-scaled-1.jpg",
-   "data": "2026-12-05T11:00:00-03:00"
-  },
-  {
-   "id": "858b0fb35a35",
-   "titulo": "Wellington César Lima é nomeado ministro interino da Segurança Pública",
-   "resumo": "O ministro da Justiça, Wellington César Lima e Silva (foto), foi nomeado para comandar interinamente o recém-criado Ministério da Segurança Pública. Ele acumulará as duas funções durante a fase de estruturação da nova pasta, sem deixar as a…",
-   "link": "https://oantagonista.com.br/brasil/wellington-cesar-lima-e-nomeado-ministro-interino-da-seguranca-publica/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/ministro-da-justica-1.jpg",
-   "data": "2026-12-05T10:46:09-03:00"
-  },
-  {
    "id": "53c764dab70e",
    "titulo": "Família em conserva: Acadêmicos de Niterói enfrenta ação de R$ 2,15 milhões por ala do Carnaval",
    "resumo": "Entenda a polêmica envolvendo a ala “Neoconservadores em conserva” e o pedido do MP-RJ de indenização contra a escola.",
@@ -229,15 +301,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/05100934/Academicos-960x540.jpg",
    "data": "2026-12-05T10:18:54-03:00"
-  },
-  {
-   "id": "73a55197fb71",
-   "titulo": "Justiça mantém bloqueio de bens de ex-presidente do BRB",
-   "resumo": "A Justiça do Distrito Federal manteve o bloqueio parcial de bens do ex-presidente do BRB Paulo Henrique Costa (foto) e de dois ex-diretores do banco, investigados por prejuízos em operações com o Banco Master. As restrições atingem imóveis …",
-   "link": "https://oantagonista.com.br/brasil/justica-mantem-bloqueio-de-bens-de-ex-presidente-do-brb/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/52994324148_c05b1802d0_k.jpg",
-   "data": "2026-12-05T10:17:55-03:00"
   },
   {
    "id": "d0ee79e0eef5",
@@ -330,15 +393,6 @@
    "data": "2026-12-05T00:00:00-03:00"
   },
   {
-   "id": "38bf975fa878",
-   "titulo": "OAB pede que STF limite uso do sigilo de 100 anos pelo governo",
-   "resumo": "OAB afirma que uso automático de sigilo de 100 anos pelo governo cria uma \"restrição indireta\" à liberdade de expressão.",
-   "link": "https://www.gazetadopovo.com.br/republica/oab-pede-que-stf-limite-uso-do-sigilo-de-100-anos-pelo-governo/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/04225831/beto-simonetti-oab-960x540.jpg",
-   "data": "2026-12-04T22:59:38-03:00"
-  },
-  {
    "id": "77f13f91cf4f",
    "titulo": "Lula, Alckmin e Janones participam de jantar do grupo Prerrogativas em São Paulo",
    "resumo": "",
@@ -348,24 +402,6 @@
    "data": "2026-12-04T22:58:54-03:00"
   },
   {
-   "id": "88ee392ab0b1",
-   "titulo": "Caso Master: por que seis relatórios sobre ministros do STF foram arquivados",
-   "resumo": "PF diz não ter identificado indícios de crimes nem necessidade de aprofundar menções a seis membros do STF. Quatro relatórios serão refeitos.",
-   "link": "https://www.gazetadopovo.com.br/republica/caso-master-por-que-seis-relatorios-sobre-ministros-do-stf-foram-arquivados/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/19141342/Design-sem-nome-22-960x540.jpg",
-   "data": "2026-12-04T22:10:14-03:00"
-  },
-  {
-   "id": "bee5c76862ec",
-   "titulo": "Por unanimidade, TSE aprova contas da campanha de Lula e Alckmin",
-   "resumo": "Aprovação das contas de Lula e Alckmin era necessária para viabilizar a diplomação da chapa reeleita, marcada para o próximo dia 10.",
-   "link": "https://www.gazetadopovo.com.br/republica/por-unanimidade-tse-aprova-contas-da-campanha-de-lula-e-alckmin/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/04214639/lula-alckmin-1-960x540.jpg",
-   "data": "2026-12-04T21:48:18-03:00"
-  },
-  {
    "id": "52d74b9dad67",
    "titulo": "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1…",
@@ -373,15 +409,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-04T20:51:00-03:00"
-  },
-  {
-   "id": "16ef1b2d8d33",
-   "titulo": "Moraes acena à direita com redução de penas, mas descarta perdão no 8 de Janeiro",
-   "resumo": "Alexandre de Moraes vota para validar dosimetria, prevê desconto menor para líderes como Bolsonaro e reafirma que anistia é inconstitucional.",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-acena-a-direita-com-reducao-de-penas-mas-descarta-perdao-no-8-de-janeiro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/27132823/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa-960x540.jpg",
-   "data": "2026-12-04T20:45:12-03:00"
   },
   {
    "id": "4c632c5a7f27",
@@ -456,24 +483,6 @@
    "data": "2026-12-04T15:57:38-03:00"
   },
   {
-   "id": "ab70f2c41512",
-   "titulo": "Lula lê cartaz com pedido por ministra negra no STF, mas diz que não precisa 'pressa', porque terá 4 indicações a fazer",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/04/em-montevideu-lula-le-placa-com-pedido-de-ministra-negra-e-diz-que-nao-e-necessario-pressa-porque-ele-tem-4-indicacoes-a-fazer.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/KV4MfFCuUHbB_6NGdkM8xt5peuY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/R/gBQXQfQtSs2mQBpKOgmg/lula-montevideu.png",
-   "data": "2026-12-04T15:43:16-03:00"
-  },
-  {
-   "id": "c2dcd1bd0a72",
-   "titulo": "Planalto confirma Roger Waters na posse de Lula; veja lista dos artistas que ainda estão em negociação",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/04/planalto-confirma-roger-waters-daniela-mercury-diogo-nogueira-na-posse-de-lula-veja-lista-dos-primeiros-nomes-da-posse.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/8nF6yERv9lVakuGwXbFe7rXJHIo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/K/nc1iWXQLW0PzAgae358A/482828074-1292739402213073-8229932389662711788-n.jpg",
-   "data": "2026-12-04T15:35:29-03:00"
-  },
-  {
    "id": "00a157af0a4c",
    "titulo": "Lula acusa países do Mercosul de violar acordo e ameaça revisar regras",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-…",
@@ -517,15 +526,6 @@
    "fonte": "Metrópoles",
    "imagem": "https://images.metroimg.com/2026/11/luiz-carlos-trabuco-metropoles-1-scaled.jpg",
    "data": "2026-12-03T13:37:59-03:00"
-  },
-  {
-   "id": "4754439fafc7",
-   "titulo": "Congresso promulga Emenda com novo pacto federativo para a segurança",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-03T13:04:00-03:00"
   }
  ]
 }
