@@ -1,81 +1,387 @@
 {
- "atualizado": "2026-12-07T08:25:03.275730-03:00",
- "total": 58,
+ "atualizado": "2026-12-07T22:51:46.143138-03:00",
+ "total": 53,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
   {
-   "id": "838a991b1cf4",
-   "titulo": "Governo regulamenta regras para hotéis e prestadores de serviços turísticos",
-   "resumo": "Decreto estabelece critérios para divulgação de preços de hospedagem, cadastro de empresas e aplicação de multas",
-   "link": "https://www.poder360.com.br/poder-governo/governo-regulamenta-regras-para-hoteis-e-prestadores-de-servicos-turisticos/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-07T08:13:24-03:00"
-  },
-  {
-   "id": "a5a64f840058",
-   "titulo": "Congresso promulga crédito de R$ 360 mi para Defesa Civil",
-   "resumo": "Segundo o governo, autor da proposta, projeção é atender até 3 milhões de pessoas",
-   "link": "https://www.poder360.com.br/poder-congresso/congresso-promulga-credito-de-r-360-mi-para-defesa-civil/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-07T08:11:50-03:00"
-  },
-  {
-   "id": "5d690875cf74",
-   "titulo": "Ministro do Centrão não terá “vida própria”, diz Teresa Leitão",
-   "resumo": "Segundo a líder do governo no Senado, o compromisso dos escolhidos para a Esplanada deve ser com o \"programa\" de Lula",
-   "link": "https://www.poder360.com.br/poder-congresso/ministro-do-centrao-nao-tera-vida-propria-diz-teresa-leitao/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-07T07:52:56-03:00"
-  },
-  {
-   "id": "9b9d8aa53aeb",
-   "titulo": "LG Energy Solution retoma produção em 7 fábricas após ataque hacker",
-   "resumo": "Fabricante sul-coreana de baterias havia suspendido operação global; outras unidades passam por verificações de segurança",
-   "link": "https://www.poder360.com.br/poder-tech/lg-energy-solution-retoma-producao-em-7-fabricas-apos-ataque-hacker/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-07T07:44:17-03:00"
-  },
-  {
-   "id": "f2ef9b374101",
-   "titulo": "Paulo Dantas renuncia ao governo de Alagoas",
-   "resumo": "Faltando menos de um mês para concluir o mandato, o governador de Alagoas, Paulo Dantas (MDB, foto), renunciou ao cargo no domingo, 6. A decisão foi comunicada em carta enviada ao presidente da Assembleia Legislativa de Alagoas, deputado Ma…",
-   "link": "https://oantagonista.com.br/brasil/paulo-dantas-renuncia-ao-governo-de-alagoas/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Paulo-Dantas-16_9.jpg",
-   "data": "2026-12-07T07:42:33-03:00"
-  },
-  {
-   "id": "f0a0c7569e07",
-   "titulo": "Fifa anuncia arara Zanara como mascote da Copa Feminina de 2027",
-   "resumo": "Personagem foi apresentada por Marta em São Paulo e também esteve na final da Copa do Brasil, em Brasília, no domingo",
-   "link": "https://www.poder360.com.br/poder-sportsmkt/fifa-anuncia-arara-zanara-como-mascote-da-copa-feminina-de-2027/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-07T07:39:33-03:00"
-  },
-  {
-   "id": "12dddbb098e8",
-   "titulo": "Zelensky diz que irá a encontro com Putin se Lula organizar reunião",
-   "resumo": "Presidente ucraniano destaca influência do Brasil, cobra pressão sobre Moscou e rejeita ceder território à Rússia",
-   "link": "https://www.poder360.com.br/poder-internacional/zelensky-diz-que-ira-a-encontro-com-putin-se-lula-organizar-reuniao/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-07T07:37:42-03:00"
-  },
-  {
-   "id": "d5c75cfc2010",
-   "titulo": "Zelensky diz que pode se encontrar com Putin se Lula organizar reunião",
-   "resumo": "Em entrevista à TV Globo, presidente da Ucrânia disse que “o Brasil tem uma voz muito forte na América Latina e grande influência no mundo”",
-   "link": "https://www.gazetadopovo.com.br/mundo/zelensky-diz-pode-encontrar-putin-lula-organizar-reuniao/",
+   "id": "6fd258abc48e",
+   "titulo": "Mercado recebe novo pacote fiscal de Lula com ceticismo",
+   "resumo": "Mercado vê contribuição modesta do Executivo na PEC do ajuste fiscal, focada em impostos e corte de emendas.",
+   "link": "https://www.gazetadopovo.com.br/economia/mercado-recebe-novo-pacote-fiscal-de-lula-com-ceticismo/",
    "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/23074402/ucrania.libia_-960x540.jpg",
-   "data": "2026-12-07T07:36:44-03:00"
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/07224536/trabuco-durigan-moretti-ajuste-fiscal-960x540.jpg",
+   "data": "2026-12-07T22:49:37-03:00"
+  },
+  {
+   "id": "77b63d732882",
+   "titulo": "Governo quer taxar renda rural e setor vê risco ao reinvestimento",
+   "resumo": "Ajuste fiscal do governo inclui produtores rurais na tributação da alta renda e cobra IR sobre títulos hoje isentos, como LCAs e CRAs",
+   "link": "https://www.poder360.com.br/poder-economia/governo-quer-taxar-renda-rural-e-setor-ve-risco-ao-reinvestimento/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-07T22:46:52-03:00"
+  },
+  {
+   "id": "76a6ed210bd6",
+   "titulo": "Governo quer cobrar IOF sobre novas aplicações em LCI e LCA",
+   "resumo": "Medida não atinge investimentos já existentes na carteira e dispensa aval do Congresso; decreto e PL que eleva CSLL de bancos somam impacto estimado de R$ 22 bilhões ao ano",
+   "link": "https://www.poder360.com.br/poder-economia/governo-quer-cobrar-iof-sobre-novas-aplicacoes-em-lci-e-lca/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-07T22:32:29-03:00"
+  },
+  {
+   "id": "23f03dad5c98",
+   "titulo": "Com tensões no PL, Valdemar vai aos EUA encontrar Eduardo e Flávio",
+   "resumo": "Viagem ocorre após Flávio criticar aproximação do dirigente com o governo Lula; em paralelo, Nikolas Ferreira deixou de seguir Eduardo, Carlos e Jair Renan no Instagram",
+   "link": "https://www.poder360.com.br/poder-partidos-politicos/com-tensoes-no-pl-valdemar-vai-aos-eua-encontrar-eduardo-e-flavio/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-07T22:22:20-03:00"
+  },
+  {
+   "id": "2335fc56e098",
+   "titulo": "“Minha eleição ao Senado foi a maior derrota que essas víboras poderiam sofrer”",
+   "resumo": "O senador eleito Carlos Bolsonaro (PL-SC) afirmou nesta segunda, 7, que sua vitória ao Senado foi a “maior derrota” que “essas víboras poderiam sofrer”. A indireta foi direcionada à deputada estadual Ana Campagnolo, uma das principais críti…",
+   "link": "https://oantagonista.com.br/brasil/minha-eleicao-ao-senado-foi-a-maior-derrota-que-essas-viboras-poderiam-sofrer/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/Captura-de-Tela-2026-04-27-as-08.01.50-e1777287801342.png",
+   "data": "2026-12-07T22:03:10-03:00"
+  },
+  {
+   "id": "e5485a0fe353",
+   "titulo": "Aceno do presidente do PL a Lula cria embaraços à candidatura de Marinho para o Senado",
+   "resumo": "A briga do senador Rogério Marinho pela presidência do Senado é projudicada pelo aceno de Valdemar Costa Neto a Lula.",
+   "link": "https://www.gazetadopovo.com.br/republica/aceno-do-presidente-do-pl-a-lula-cria-embaracos-a-candidatura-de-marinho-para-o-senado/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/10/29094127/valdemar-costa-neto-foto-marcello-casal-jr-agencia-brasil-960x540.jpg",
+   "data": "2026-12-07T21:55:07-03:00"
+  },
+  {
+   "id": "ac73368df7ca",
+   "titulo": "Lista Forbes de mulheres mais poderosas do mundo tem duas brasileiras",
+   "resumo": "Presidente do Banco do Brasil aparece pela 4ª vez consecutiva; cofundadora da Kalshi estreia na lista",
+   "link": "https://www.poder360.com.br/poder-economia/lista-forbes-de-mulheres-mais-poderosas-do-mundo-tem-duas-brasileiras/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-07T21:42:34-03:00"
+  },
+  {
+   "id": "064c0916b4ea",
+   "titulo": "Luiz Philippe mantém candidatura à presidência da Câmara e chama Motta de “fantoche de Lula”",
+   "resumo": "Luiz Philippe rejeita acordo por cargos com Hugo Motta, desafia ala pragmática do PL e mantém candidatura para 2027. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/luiz-philippe-mantem-candidatura-a-presidencia-da-camara-e-chama-motta-de-fantoche-de-lula/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/03175324/Dep-Luiz-Philippe-1-960x540.jpg",
+   "data": "2026-12-07T21:25:24-03:00"
+  },
+  {
+   "id": "f4b10b7258f7",
+   "titulo": "Brasil e 132 países assinam declaração em defesa das regras de guerra",
+   "resumo": "EUA, Rússia e Israel não aderiram ao texto, que não cita conflitos nem fixa prazos ou mecanismos de cobrança",
+   "link": "https://www.poder360.com.br/poder-internacional/brasil-e-132-paises-assinam-declaracao-em-defesa-das-regras-de-guerra/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-07T21:24:48-03:00"
+  },
+  {
+   "id": "0cdfc3f5ab81",
+   "titulo": "“Se tivessem dignidade sairiam do partido”, diz Eduardo",
+   "resumo": "O ex-deputado Eduardo Bolsonaro (PL-SP) afirmou nesta segunda-feira, 7, que o deputado Nikolas Ferreira (PL-MG) e a deputada estadual Ana Campagnolo (PL-SC) “se tivessem dignidade sairiam do partido”. A declaração foi feita no X, em respost…",
+   "link": "https://oantagonista.com.br/brasil/se-tivesse-dignidade-sairiam-do-partido-diz-eduardo/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/enhance_upscale_image_03.png",
+   "data": "2026-12-07T21:24:34-03:00"
+  },
+  {
+   "id": "54ecc05ed408",
+   "titulo": "Paulo Dantas é aprovado para o TCE-AL 1 dia após renunciar ao governo",
+   "resumo": "A vaga de conselheiro era ocupada por Otávio Lessa, irmão de Ronaldo Lessa, ex-vice-governador de Alagoas",
+   "link": "https://www.poder360.com.br/poder-brasil/paulo-dantas-e-aprovado-para-o-tce-al-1-dia-apos-renunciar-ao-governo/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-07T21:10:02-03:00"
+  },
+  {
+   "id": "c34bf6324977",
+   "titulo": "Com Orçamento pendente, Braga cobra clareza sobre pacote fiscal",
+   "resumo": "Senador se reunirá com Alcolumbre para discutir tramitação da PEC; governo quer aprovar medidas até 17 de dezembro",
+   "link": "https://www.poder360.com.br/poder-congresso/com-orcamento-pendente-braga-cobra-clareza-sobre-pacote-fiscal/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/ajuste-fiscal-governo-Lula-4-7-dez-2026-06-scaled.png",
+   "data": "2026-12-07T20:38:15-03:00"
+  },
+  {
+   "id": "b0a70e040764",
+   "titulo": "Irmãos Batistas compram 49% da rede de rádios TMC",
+   "resumo": "Operação pela Globe Investimentos movimentou R$ 23 milhões; rede pertence ao Grupo Camargo de Comunicação",
+   "link": "https://www.poder360.com.br/poder-midia/irmaos-batistas-compram-4971-da-rede-de-radios-tmc/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-07T20:33:17-03:00"
+  },
+  {
+   "id": "52d616239910",
+   "titulo": "Secretário de Pernambuco diz que MC Poze faz ‘marketing do CV’",
+   "resumo": "O secretário de Defesa Social de Pernambuco, Alessandro Carvalho, afirmou nesta segunda-feira, 7, que o cantor MC Poze do Rodo faz propaganda do Comando Vermelho (CV). A declaração veio após o cancelamento de dois shows do artista em Recife…",
+   "link": "https://oantagonista.com.br/brasil/secretario-de-pernambuco-diz-que-mc-poze-faz-marketing-do-cv/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/1_mc_poze_do_rodo_e_preso_por_suspeita_de_envolvimento_com_o_trafico_2-464470-530x353-1.jpg",
+   "data": "2026-12-07T20:20:52-03:00"
+  },
+  {
+   "id": "893377722c4f",
+   "titulo": "Deputado eleito do PL cobra lealdade de Nikolas à família Bolsonaro",
+   "resumo": "O deputado federal eleito Cristiano Caporezzo (PL-MG) cobrou lealdade do deputado Nikolas Ferreira (PL-MG) à família Bolsonaro. Caporezzo afirmou que o ex-deputado Eduardo Bolsonaro (PL-SP) ajudou Nikolas a se eleger vereador de Belo Horizo…",
+   "link": "https://oantagonista.com.br/brasil/deputado-eleito-do-pl-cobra-lealdade-de-nikolas-a-familia-bolsonaro/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/54345057055_8a92b06480_k.jpg",
+   "data": "2026-12-07T20:20:12-03:00"
+  },
+  {
+   "id": "afa50eafd550",
+   "titulo": "Felipe Salto entra na transição da Fazenda e é cotado para secretaria",
+   "resumo": "Ex-diretor da Instituição Fiscal Independente do Senado aceitou convite de Trabuco, que assumirá o ministério em janeiro",
+   "link": "https://www.poder360.com.br/poder-economia/felipe-salto-entra-na-transicao-da-fazenda-e-e-cotado-para-secretaria/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-07T20:16:54-03:00"
+  },
+  {
+   "id": "0e3af21ff4d2",
+   "titulo": "PEC limita crescimento real dos gastos a menos de 1,8% se dívida subir",
+   "resumo": "Proposta estabelece gatilhos para conter despesas; governo estima economia de R$ 17,3 bilhões em 2027",
+   "link": "https://www.poder360.com.br/poder-economia/pec-limita-crescimento-real-dos-gastos-a-menos-de-18-se-divida-subir/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/ajuste-fiscal-governo-Lula-4-7-dez-2026-11-scaled.png",
+   "data": "2026-12-07T20:12:41-03:00"
+  },
+  {
+   "id": "7893bf151dc9",
+   "titulo": "Embratur destina R$ 12 milhões às escolas de samba do Rio para o Carnaval",
+   "resumo": "A Liga Independente das Escolas de Samba do Rio de Janeiro (Liesa) e a Embratur assinaram nesta segunda-feira, 7, um novo termo de cooperação para financiar os desfiles do Carnaval do Rio 2027. O acordo foi formalizado na Cidade do Samba, n…",
+   "link": "https://oantagonista.com.br/brasil/embratur-destina-r-12-milhoes-as-escolas-de-samba-do-rio-para-o-carnaval/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2024/03/mg_0912-scaled-e1711466679450.jpeg",
+   "data": "2026-12-07T19:52:00-03:00"
+  },
+  {
+   "id": "5e9d9b55019d",
+   "titulo": "Gilmar Mendes diverge de Zanin e defende análise de pedido por 2º turno no Rio",
+   "resumo": "Gilmar considera que STF deve analisar ação do PSD que tenta anular a vitória de Ruas e levar a disputa pelo governo Rio ao 2º turno.",
+   "link": "https://www.gazetadopovo.com.br/republica/gilmar-mendes-diverge-de-zanin-e-defende-analise-de-pedido-por-2o-turno-no-rio/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/07190601/gilmar-mendes-stf-960x540.jpg",
+   "data": "2026-12-07T19:07:04-03:00"
+  },
+  {
+   "id": "f0e532782d71",
+   "titulo": "Um dia após renunciar, Paulo Dantas é indicado ao Tribunal de Contas de Alagoas",
+   "resumo": "Um dia após renunciar ao governo de Alagoas, Paulo Dantas (MDB, foto) foi indicado novo governador, Marcelo Victor (MDB), ao cargo de conselheiro do Tribunal de Contas do Estado (TCE-AL). O cargo é vitalício e tem remuneração mensal de R$ 4…",
+   "link": "https://oantagonista.com.br/brasil/um-dia-apos-renunciar-paulo-dantas-e-indicado-ao-tribunal-de-contas-de-alagoas/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/05/Renan-Calheiros-e-Paulo-Dantas-1600-x-1280.jpg",
+   "data": "2026-12-07T18:42:32-03:00"
+  },
+  {
+   "id": "5ce7949b807e",
+   "titulo": "Dólar desacelera queda após anúncio de novo ajuste fiscal de Lula; Bolsa cai",
+   "resumo": "Dólar fechou em R$ 5,69, enquanto ações de bancos recuaram após governo anunciar aumento da CSLL e cobrança de IOF sobre títulos incentivados.",
+   "link": "https://www.gazetadopovo.com.br/economia/dolar-desacelera-queda-apos-anuncio-de-novo-ajuste-fiscal-de-lula/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/10181621/dolar-960x540.jpg",
+   "data": "2026-12-07T18:35:15-03:00"
+  },
+  {
+   "id": "fdf4b9c72595",
+   "titulo": "Governo joga no colo do Congresso decisão sobre corte de emendas",
+   "resumo": "O governo Lula deixou nas mãos do Congresso a definição de como será distribuído o corte de 30% previsto para as emendas parlamentares. A proposta foi apresentada nesta segunda-feira, 7, durante coletiva dos ministros Bruno Moretti, do Plan…",
+   "link": "https://oantagonista.com.br/brasil/governo-joga-no-colo-do-congresso-decisao-sobre-corte-de-emendas/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/reuniao_de_lideres-8_0-1-e1794857294799.jpg",
+   "data": "2026-12-07T18:33:32-03:00"
+  },
+  {
+   "id": "e431310be765",
+   "titulo": "Em Cuba, ministro da Saúde de Lula defende criação de “novas alianças”",
+   "resumo": "Em visita a Havana, ministro da Saúde de Lula defende novas parcerias com Cuba nas áreas de produção de medicamentos, vacinas e pesquisa.",
+   "link": "https://www.gazetadopovo.com.br/mundo/em-cuba-ministro-da-saude-de-lula-defende-criar-novas-aliancas/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/07181417/cuba-lula-960x540.jpg",
+   "data": "2026-12-07T18:23:29-03:00"
+  },
+  {
+   "id": "07ce055c563e",
+   "titulo": "Carlos Bolsonaro acusa PL de agir contra a família e cobra Valdemar",
+   "resumo": "O senador eleito Carlos Bolsonaro (PL-SC) reagiu nesta segunda-feira, 7, a uma publicação que mostra o deputado Nikolas Ferreira (PL-MG) repostando uma postagem da deputada Ana Campagnolo, que se distanciou do bolsonarismo. Em publicação no…",
+   "link": "https://oantagonista.com.br/brasil/carlos-bolsonaro-acusa-pl-de-agir-contra-a-familia-e-cobra-valdemar/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/07/Captura-de-Tela-2026-07-25-as-12.20.05.png",
+   "data": "2026-12-07T18:20:01-03:00"
+  },
+  {
+   "id": "41e6f41c9cc1",
+   "titulo": "Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/TGR8tpsJK_oPNlMy4h4KnhpAS3E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/B/0WJhEDTOAwfXT5JS3nHw/55695950046-6fa696a44a-k.jpg",
+   "data": "2026-12-07T17:44:42-03:00"
+  },
+  {
+   "id": "5cec8b941b92",
+   "titulo": "Bolsonaro pede inclusão do deputado eleito Major Vitor Hugo na sua equipe de defesa no STF",
+   "resumo": "Jair Bolsonaro solicita ao ministro Alexandre de Moraes a habilitação do deputado Vitor Hugo em sua defesa jurídica. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/bolsonaro-pede-inclusao-do-deputado-eleito-major-vitor-hugo-na-sua-equipe-de-defesa-no-stf/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2023/04/01124754/Major-Vitor-Hugo-380x214.jpg",
+   "data": "2026-12-07T17:41:55-03:00"
+  },
+  {
+   "id": "d2ecdc1fb4c7",
+   "titulo": "MP de Contas pede ao TCU suspensão de tratativas para federalização do BRB",
+   "resumo": "O subprocurador-geral do Ministério Público junto ao Tribunal de Contas da União (MPTCU) Lucas Rocha Furtado pediu nesta segunda-feira, 7, a concessão de medida cautelar para impedir que a Caixa Econômica Federal avance nas tratativas para …",
+   "link": "https://oantagonista.com.br/brasil/mp-de-contas-pede-ao-tcu-suspensao-de-tratativas-para-federalizacao-do-brb/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/01/0d4a9209-scaled.jpg",
+   "data": "2026-12-07T17:37:54-03:00"
+  },
+  {
+   "id": "996ce48400aa",
+   "titulo": "Governo apresenta novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/tlWLYDfcyAjLFoYayDhoXH65zCI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/S/pzYLPrR3ieIWjeAtzE2g/55695996654-a34c663fc2-k.jpg",
+   "data": "2026-12-07T17:27:34-03:00"
+  },
+  {
+   "id": "0f91ae042355",
+   "titulo": "Gilmar diverge de Zanin e defende análise de ação sobre segundo turno no Rio",
+   "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), votou nesta segunda-feira, 7m para que a Corte dê prosseguimento à ação do PSD que pede a realização de um segundo turno na eleição para o governo do Rio de Janeiro, entre Eduardo…",
+   "link": "https://oantagonista.com.br/brasil/gilmar-diverge-de-zanin-e-defende-analise-de-acao-sobre-segundo-turno-no-rio/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/55547104720_590346e839_3k-e1791218617246.jpg",
+   "data": "2026-12-07T17:27:04-03:00"
+  },
+  {
+   "id": "45c68ea32fca",
+   "titulo": "Segunda etapa do ajuste fiscal de Lula prevê R$ 100 bi em cortes e aumento de impostos",
+   "resumo": "Medidas serão enviadas ao Congresso para votação ainda neste ano antes do início do recesso parlamentar. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/economia/segunda-etapa-ajuste-fiscal-lula-preve-economia-78-bilhoes/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/07155935/dario-durigan-apresentacao-ajuste-fiscal-07-12-2026-foto-reproducao-youtube-ministerio-planejame-960x540.jpg",
+   "data": "2026-12-07T17:22:33-03:00"
+  },
+  {
+   "id": "78fe8c2c63c8",
+   "titulo": "“Nenhuma família paulista vai atravessar essa chuva sozinha”, diz Tarcísio",
+   "resumo": "O governador reeleito de São Paulo, Tarcísio de Freitas (Republicanos-SP), afirmou nesta segunda, 7, que “nenhuma família paulista” enfrentará as consequências das chuvas e dos ventos fortes sem apoio do governo estadual. Tarcísio informou,…",
+   "link": "https://oantagonista.com.br/brasil/nenhuma-familia-paulista-vai-atravessar-essa-chuva-sozinha-diz-tarcisio/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55649407456_6cf10445cc_3k-e1794574479728.jpg",
+   "data": "2026-12-07T17:13:13-03:00"
+  },
+  {
+   "id": "ff1eb1c0e651",
+   "titulo": "Governo Lula tenta novamente taxar LCI e LCA no novo pacote de ajuste fiscal",
+   "resumo": "Decreto prevê cobrança de IOF sobre novas aplicações em títulos hoje isentos de impostos. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/economia/governo-lula-tenta-novamente-taxar-lci-lca-novo-pacote-ajuste-fiscal/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/07170157/real-notas-dinheiro-foto-jose-cruz-agencia-brasil-1-960x540.jpg",
+   "data": "2026-12-07T17:10:13-03:00"
+  },
+  {
+   "id": "d6d3839825b7",
+   "titulo": "Gilmar Mendes diz que Lula não deve indicar mulher ao STF",
+   "resumo": "O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes afirmou nesta segunda-feira, 7, que o presidente Lula (PT) não deve indicar uma mulher para a Corte em 2027. Durante uma conferência de imprensa no Fórum Acordo Mercosul-UE, o decan…",
+   "link": "https://oantagonista.com.br/brasil/gilmar-mendes-diz-que-lula-nao-deve-indicar-mulher-negra-ao-stf/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55604225138_7f2c090afd_3k-e1795455953104.jpg",
+   "data": "2026-12-07T16:51:41-03:00"
+  },
+  {
+   "id": "aa703ed20c91",
+   "titulo": "'Tempos difíceis requerem medidas complexas', diz Trabuco sobre novo pacote fiscal",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/07/tempos-dificeis-requerem-medidas-complexas-diz-trabuco-sobre-novo-pacote-fiscal.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/ITFXPn2HPvQVV6fENuI5UZVePno=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/7/zHZgivSA6Cw50Gm1muiw/55696056148-5c432d59e0-k.jpg",
+   "data": "2026-12-07T16:12:01-03:00"
+  },
+  {
+   "id": "46da5fe1a75a",
+   "titulo": "André Mendonça nega prisão domiciliar para Deolane Bezerra",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/07/andre-mendonca-nega-domiciliar-para-deolane-bezerra.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/ScZYxRFjQC2678yqcqBJ_IalyQM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/f/l/ADxdpFSnCU3qVyZCrmNA/dradeolane-2022-g1-7574-marcelo-brandt.jpg",
+   "data": "2026-12-07T15:58:26-03:00"
+  },
+  {
+   "id": "26755bbad3c0",
+   "titulo": "Governo Lula planeja reduzir emendas parlamentares para equilibrar as contas",
+   "resumo": "Governo planeja reduzir R$ 15 bilhões em emendas parlamentares no novo ajuste fiscal, impactando a relação com o Centrão e a negociação de ministérios.",
+   "link": "https://www.gazetadopovo.com.br/republica/governo-lula-planeja-reduzir-emendas-parlamentares-para-equilibrar-as-contas/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/07152816/lula-alcolumbre-1-960x540.jpg",
+   "data": "2026-12-07T15:28:11-03:00"
+  },
+  {
+   "id": "42d5867a49f6",
+   "titulo": "Anvisa afasta diretor investigado pela Polícia Federal por suspeita de tráfico de influência",
+   "resumo": "Anvisa afasta diretor alvo de investigação da PF por atuação em favor de fabricantes de canetas emagrecedoras. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/anvisa-afasta-diretor-investigado-pela-policia-federal-por-suspeita-de-trafico-de-influencia/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2023/01/20180820/11-11-2020_sede_anvisa-5_0-crop-20230120210803-960x540.jpg",
+   "data": "2026-12-07T15:06:45-03:00"
+  },
+  {
+   "id": "a441ba06905f",
+   "titulo": "Tarcísio defende acordo entre direita e esquerda para aprovar reformas no Brasil",
+   "resumo": "Governador paulista defende diálogo entre partidos para aprovar reformas e critica a desorganização política. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/tarcisio-defende-acordo-direita-esquerda-aprovar-reformas-brasil/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/07145400/tarcisio-de-freitas-foto-pablo-jacob-governo-sp-2-960x540.jpg",
+   "data": "2026-12-07T14:58:36-03:00"
+  },
+  {
+   "id": "b5d769a24c50",
+   "titulo": "Anvisa afasta Daniel Pereira do comando da fiscalização após denúncias de favorecimento a empresas",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/07/anvisa-afasta-daniel-pereira-do-comando-da-fiscalizacao-apos-denuncias-de-favorecimento-a-empresas.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/6e9or8j2-wxQLEq4zRTEy_Ginro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/J/LWLZGBSrq6Vmd3z7ghGA/55090307424-5746d6a848-k.jpg",
+   "data": "2026-12-07T13:21:07-03:00"
+  },
+  {
+   "id": "5496b97e99e4",
+   "titulo": "Eduardo Bolsonaro vê Nikolas como ameaça e quer subordiná-lo politicamente, avaliam aliados do deputado",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/07/eduardo-bolsonaro-nikolas-ferreira-disputa-direita.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/17cDaEWLC099x6A1M1B-kr2JYoE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/l/Lhf2cvTi2rJEGdNrmiRQ/eduardo-bolsonaro-nikolas-ferreira-fotos-michel-jesus-pablo-valadares-camara-dos-deputados.jpg",
+   "data": "2026-12-07T10:06:39-03:00"
+  },
+  {
+   "id": "467b11417355",
+   "titulo": "Nova etapa do ajuste fiscal vai limitar aumento real de gastos em 2% e proibir novas vinculações de receitas",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/07/nova-etapa-do-ajuste-fiscal-vai-limitar-aumento-real-de-gastos-em-2percent-e-proibir-novas-vinculacoes-de-receitas.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/r19g8YjtvLsbVsvCPBFSibzPE8I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/Z/Em8aExQZuyIGIe469vWQ/2026-12-02t204025z-727634489-rc2vzoax53v1-rtrmadp-3-brazil-economy-finance-minister.jpg",
+   "data": "2026-12-07T09:25:58-03:00"
+  },
+  {
+   "id": "c88e646c92f4",
+   "titulo": "Governo anuncia nesta segunda nova etapa do pacote fiscal para equilibrar contas públicas",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/07/governo-anuncia-nesta-segunda-nova-etapa-do-pacote-fiscal-para-equilibrar-contas-publicas.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/r1gUhL_zqpscxKV7RQplFvn6ktE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/5/R/26UgwdTOiBkzTH0aie8Q/fotojet-2025-04-24t110702.844.jpg",
+   "data": "2026-12-07T08:39:13-03:00"
   },
   {
    "id": "c42f8b4bc719",
@@ -85,42 +391,6 @@
    "fonte": "Metrópoles",
    "imagem": "https://images.metroimg.com/2026/07/presidente-do-pl-valdemar-costa-neto-fala-com-a-imprensa-apos-se-reunir-com-michelle-bolsonaro-metropoles-3-scaled.jpg",
    "data": "2026-12-07T07:32:28-03:00"
-  },
-  {
-   "id": "267b9fc653c9",
-   "titulo": "União deixa conta da tarifa zero com municípios, diz Sebastião Melo",
-   "resumo": "Presidente da FNP cobra participação do governo federal no custeio do transporte público e defende compensação pelo fim da escala 6 X 1",
-   "link": "https://www.poder360.com.br/poder-economia/uniao-deixa-conta-da-tarifa-zero-com-municipios-diz-sebastiao-melo/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-07T06:32:45-03:00"
-  },
-  {
-   "id": "1c61df3f74d9",
-   "titulo": "Agenda de Lula: leia os compromissos do presidente nesta 2ª feira",
-   "resumo": "Chefe do Executivo federal recebe Oswaldo Malatesta, Marcelo Weick e Miriam Belchior no Palácio da Alvorada",
-   "link": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-2a-feira-10/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-07T06:21:53-03:00"
-  },
-  {
-   "id": "df287e6f74a5",
-   "titulo": "Governo Lula: leia a agenda de ministros do governo nesta 2ª feira",
-   "resumo": "Durigan, Marinho, Santoro e André de Paula têm compromissos; 34 ministérios estão sem agenda informada",
-   "link": "https://www.poder360.com.br/poder-governo/governo-lula-leia-a-agenda-de-ministros-do-governo-nesta-2a-feira-14/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-07T06:15:05-03:00"
-  },
-  {
-   "id": "8fc326bcbe73",
-   "titulo": "Agenda da semana: ajuste fiscal, prévia do PIB e diplomação de Lula",
-   "resumo": "Semana tem diplomação da chapa de Lula e Alckmin, votação da Lei de Diretrizes Orçamentárias de 2027 e prévia do PIB",
-   "link": "https://www.poder360.com.br/poder-economia/agenda-da-semana-copom-ipca-de-novembro-mercosul-e-pesquisas/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/poder-na-semana-destaques-agenda-6-dez-2026-2-scaled.png",
-   "data": "2026-12-07T06:12:52-03:00"
   },
   {
    "id": "8db734e182ec",
@@ -141,69 +411,6 @@
    "data": "2026-12-07T04:00:00-03:00"
   },
   {
-   "id": "824867cbf767",
-   "titulo": "Revista americana acusa JBS de corrupção e de encarecer carne nos EUA",
-   "resumo": "A revista Esquire publicou reportagem que acusa os irmãos Joesley e Wesley Batista, da JBS, de manipular o mercado para expandir negócios.",
-   "link": "https://www.gazetadopovo.com.br/mundo/revista-americana-acusa-jbs-de-corrupcao-e-de-encarecer-carne-nos-eua/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/06204444/jbs-esquire-960x540.jpg",
-   "data": "2026-12-06T20:51:06-03:00"
-  },
-  {
-   "id": "e7a97887cbff",
-   "titulo": "Senado pode votar projeto para punir discriminação contra políticos",
-   "resumo": "O Senado deve votar nesta terça-feira, 8, um projeto que prevê prisão de até quatro anos para instituições financeiras que discriminarem políticos e outras pessoas politicamente expostas na oferta de serviços. A proposta também alcança inve…",
-   "link": "https://oantagonista.com.br/brasil/senado-pode-votar-projeto-para-punir-discriminacao-contra-politicos/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/senado-federal-2-1.jpg",
-   "data": "2026-12-06T20:08:37-03:00"
-  },
-  {
-   "id": "c205114f406d",
-   "titulo": "Lei da Dosimetria foi criada para proteger Bolsonaro, diz Erika Hilton",
-   "resumo": "A deputada federal Erika Hilton (PSOL-SP) criticou a Lei da Dosimetria e afirmou que a mudança nas penas favorece Jair Bolsonaro e outros condenados pela tentativa de golpe de Estado. Em publicação nas redes sociais, a parlamentar afirmou n…",
-   "link": "https://oantagonista.com.br/brasil/lei-da-dosimetria-foi-criada-para-proteger-bolsonaro-diz-erika-hilton/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/foto-canva-2026-12-02T172800.030.png",
-   "data": "2026-12-06T19:50:01-03:00"
-  },
-  {
-   "id": "14a6d999f2ba",
-   "titulo": "Gilmar propõe regra que pode tirar caso Master da Segunda Turma do STF",
-   "resumo": "O ministro Gilmar Mendes (foto), do Supremo Tribunal Federal (STF) propôs uma mudança no regimento interno da Corte que pode tirar o caso Banco Master da Segunda Turma e levá-lo ao plenário. A alteração prevê que processos criminais sejam t…",
-   "link": "https://oantagonista.com.br/brasil/gilmar-propoe-regra-que-pode-tirar-caso-master-da-segunda-turma-do-stf/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/55562223777_5ba02afa05_k.jpg",
-   "data": "2026-12-06T19:00:56-03:00"
-  },
-  {
-   "id": "ee7bf526132a",
-   "titulo": "Correios planejam gastar R$ 538 milhões em novos computadores",
-   "resumo": "Em meio a uma grave crise financeira, os Correios negociam a compra de até 63.815 computadores por R$ 538,3 milhões. A licitação, vencida pela fabricante Daten Tecnologia, foi questionada pela Controladoria-Geral da União (CGU), que identif…",
-   "link": "https://oantagonista.com.br/brasil/correios-planejam-gastar-r-538-milhoes-em-novos-computadores/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2025/12/55012306604_dbdbe1159d_k.jpg",
-   "data": "2026-12-06T18:35:09-03:00"
-  },
-  {
-   "id": "289e72902d42",
-   "titulo": "Lula cobra que Ministério da Fazenda viabilize nova pasta da Segurança Pública",
-   "resumo": "Lula afirma que a Fazenda deve garantir recursos para o novo Ministério da Segurança Pública e explica as escolhas de Alckmin e Trabuco para o governo.",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-cobra-que-ministerio-da-fazenda-viabilize-nova-pasta-da-seguranca-publica/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/06175554/Live-Lula-capa-1-960x540.jpg",
-   "data": "2026-12-06T17:55:48-03:00"
-  },
-  {
-   "id": "96706ea318b9",
-   "titulo": "Ricardo Nunes: “Seria uma honra ser governador de São Paulo”",
-   "resumo": "O prefeito de São Paulo, Ricardo Nunes (MDB), afirmou que considera possível disputar o governo paulista em 2030 e disse que ficaria honrado com a candidatura. Em entrevista ao Estadão, ele afirmou que seu nome ganhou força após pesquisas e…",
-   "link": "https://oantagonista.com.br/brasil/ricardo-nunes-seria-uma-honra-ser-governador-de-sao-paulo/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Ricardo-Nunes.jpg",
-   "data": "2026-12-06T17:24:53-03:00"
-  },
-  {
    "id": "7f2f2e1d83c6",
    "titulo": "Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul",
    "resumo": "",
@@ -213,24 +420,6 @@
    "data": "2026-12-06T16:17:11-03:00"
   },
   {
-   "id": "d6ecbb9fbd74",
-   "titulo": "PT chama de “retrocesso” validação da Lei da Dosimetria pelo STF",
-   "resumo": "O PT classificou como um “retrocesso” a decisão do Supremo Tribunal Federal (STF) de validar a Lei da Dosimetria, que reduz as penas de condenados pelos ataques do 8 de Janeiro. Em nota divulgada neste domingo, 6, o partido afirmou que a mu…",
-   "link": "https://oantagonista.com.br/brasil/pt-chama-de-retrocesso-validacao-da-lei-da-dosimetria-pelo-stf/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55231825738_c98fc25255_3k-e1795606025876.jpg",
-   "data": "2026-12-06T16:04:31-03:00"
-  },
-  {
-   "id": "124d56abd71d",
-   "titulo": "Itamaraty impõe sigilo a telegramas sobre viagem de Flávio aos EUA, diz jornal",
-   "resumo": "Quatro telegramas entre Brasília e embaixadas seriam classificados como secretos ou reservados, com restrições de acesso de até 15 anos.",
-   "link": "https://www.gazetadopovo.com.br/republica/itamaraty-impoe-sigilo-a-telegramas-sobre-viagem-de-flavio-aos-eua-diz-jornal/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/06154457/Flavio-Bolsonaro-960x540.jpg",
-   "data": "2026-12-06T15:52:12-03:00"
-  },
-  {
    "id": "c565239e899a",
    "titulo": "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-e…",
@@ -238,33 +427,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-06T15:24:00-03:00"
-  },
-  {
-   "id": "4e0c0ad13655",
-   "titulo": "Ministério Público pede ao TCU investigação contra sigilos do governo Lula",
-   "resumo": "Ministério Público pede ao TCU investigação sobre falta de transparência e aumento de sigilos no governo Lula, incluindo gastos com cartão corporativo.",
-   "link": "https://www.gazetadopovo.com.br/republica/ministerio-publico-pede-ao-tcu-investigacao-contra-sigilos-do-governo-lula/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/06151657/8023888128001-960x540.jpg",
-   "data": "2026-12-06T15:16:46-03:00"
-  },
-  {
-   "id": "92e05669f01b",
-   "titulo": "Ministério da Segurança Pública vai precisar de ‘dinheirinho extra’, diz Lula",
-   "resumo": "Lula (PT) disse neste domingo, 6, que o Ministério da Segurança Pública precisará de recursos adicionais para funcionar e cobrou que a equipe econômica se prepare para liberar verba. A declaração foi feita na véspera da apresentação de nova…",
-   "link": "https://oantagonista.com.br/brasil/ministerio-da-seguranca-publica-vai-precisar-de-dinheirinho-extra-diz-lula/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Lula-e-Janones2.png",
-   "data": "2026-12-06T15:03:08-03:00"
-  },
-  {
-   "id": "d1e4b28fffb0",
-   "titulo": "Ladrão invade sede do PT em SP e furta televisão",
-   "resumo": "A sede do diretório estadual do PT, na Lapa, zona oeste de São Paulo, foi invadida na madrugada deste domingo, 6. Um homem foi registrado pelo sistema de monitoramento do prédio, e uma televisão de 43 polegadas foi furtada da recepção. Não …",
-   "link": "https://oantagonista.com.br/brasil/ladrao-invade-sede-do-pt-em-sp-e-furta-televisao/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/bandeira-do-PT.png",
-   "data": "2026-12-06T14:50:49-03:00"
   },
   {
    "id": "20f3b2518a72",
@@ -285,15 +447,6 @@
    "data": "2026-12-06T14:27:00-03:00"
   },
   {
-   "id": "5c600710ad7f",
-   "titulo": "Lula diz que Fazenda terá de encontrar dinheiro para tirar Ministério da Segurança do papel",
-   "resumo": "Lula revela bastidores da escolha de Alckmin e Trabuco e antecipa a tarefa da Fazenda na estruturação da nova pasta.",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-diz-que-fazenda-tera-de-encontrar-dinheiro-para-tirar-ministerio-da-seguranca-do-papel/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/06133852/Live-Lula-capa-960x540.jpg",
-   "data": "2026-12-06T13:54:52-03:00"
-  },
-  {
    "id": "3f6482db8b37",
    "titulo": "Lula diz que Brasil trabalha para zerar apostas on-line",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/asse…",
@@ -303,60 +456,6 @@
    "data": "2026-12-06T13:51:00-03:00"
   },
   {
-   "id": "533136768eef",
-   "titulo": "Gilmar propõe mudança nas regras do STF que deve afetar os rumos do caso Master",
-   "resumo": "Gilmar Mendes propõe mudanças nas regras do STF que podem transferir o caso Banco Master da Segunda Turma para o plenário da Corte.",
-   "link": "https://www.gazetadopovo.com.br/republica/gilmar-mendes-mudanca-regimento-stf-caso-master-plenario/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/22210907/Gilmar-Mendes-1-960x540.jpg",
-   "data": "2026-12-06T13:42:03-03:00"
-  },
-  {
-   "id": "4ee34fb2ca43",
-   "titulo": "Vorcaro vetou entrevista após aprovar perguntas e revisar edição",
-   "resumo": "Daniel Vorcaro gravou uma longa entrevista para o podcast Café com Ferri, em setembro de 2025, mas impediu sua publicação depois de assistir à edição, diz o UOL. O ex-banqueiro havia recebido as perguntas antecipadamente, solicitado mudança…",
-   "link": "https://oantagonista.com.br/brasil/vorcaro-vetou-entrevista-apos-aprovar-perguntas-e-revisar-edicao/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/Daniel-Vorcaro-1.jpg",
-   "data": "2026-12-06T13:32:55-03:00"
-  },
-  {
-   "id": "a0eac41551ad",
-   "titulo": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/f1ILxtgKj7Cm3ar1cPHm5Ysuab4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/w/OAJUJ7TueAY7vwBoOa4A/design-sem-nome-2026-12-06t125753.938.jpg",
-   "data": "2026-12-06T12:58:38-03:00"
-  },
-  {
-   "id": "aac1f83bfd29",
-   "titulo": "Lula diz estar livre do câncer de pele após retirar manchas",
-   "resumo": "O presidente Lula (PT) afirmou neste domingo, 6, que retirou cinco manchas de pele durante procedimentos realizados no Hospital Sírio-Libanês, em São Paulo. Segundo ele, a intervenção o deixou livre do câncer de pele, que já havia tratado a…",
-   "link": "https://oantagonista.com.br/brasil/lula-diz-estar-livre-do-cancer-de-pele-apos-retirar-manchas/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Lula-com-Janones.png",
-   "data": "2026-12-06T12:47:02-03:00"
-  },
-  {
-   "id": "22cfffc79596",
-   "titulo": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/XIAXfs2-EuT7u00VQoNfzpvzhQk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/g/4RoHfERAGGYvSdqLZIPg/lula-live.png",
-   "data": "2026-12-06T12:37:03-03:00"
-  },
-  {
-   "id": "6bb33a258ff3",
-   "titulo": "Lula diz que conversará com partidos aliados nesta semana para formar governo",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/06/lula-diz-que-conversara-com-partidos-aliados-nesta-semana-para-formar-governo.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/nynwy4m97cglb1Y3hWbEmPakgvY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/C/eB0iJ8S0iGOpXxUPvruQ/lula-janones.png",
-   "data": "2026-12-06T12:32:38-03:00"
-  },
-  {
    "id": "984d5173324f",
    "titulo": "Sete municípios têm eleições suplementares neste domingo",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/…",
@@ -364,105 +463,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-06T12:11:00-03:00"
-  },
-  {
-   "id": "5b41a001fe76",
-   "titulo": "STF forma maioria para validar Lei da Dosimetria",
-   "resumo": "O Supremo Tribunal Federal (STF) formou maioria neste domingo, 6, para validar a Lei da Dosimetria, que pode diminuir as penas dos condenados pela tentativa de golpe de Estado, entre eles o ex-presidente Jair Bolsonaro. O placar está em 6 a…",
-   "link": "https://oantagonista.com.br/brasil/stf-forma-maioria-para-validar-lei-da-dosimetria/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55575489069_03f94e4311_k.jpg",
-   "data": "2026-12-06T11:36:01-03:00"
-  },
-  {
-   "id": "0e22554598a3",
-   "titulo": "STF forma maioria para validar Lei da Dosimetria e abre caminho para reduzir pena de Bolsonaro",
-   "resumo": "STF forma maioria para validar a Lei da Dosimetria, que pode reduzir penas de Jair Bolsonaro e outros condenados pelos atos de 8 de Janeiro.",
-   "link": "https://www.gazetadopovo.com.br/republica/stf-maioria-lei-dosimetria-reducao-pena-bolsonaro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/13232947/jair-bolsonaro-1-960x540.jpg",
-   "data": "2026-12-06T11:28:52-03:00"
-  },
-  {
-   "id": "1942b20f4dcf",
-   "titulo": "Muralha de sigilos e falta de transparência colocam Lula 3 na mira do TCU",
-   "resumo": "Representação no TCU questiona sigilos sobre gastos, decisões e documentos do governo Lula, que prometeu ampliar a transparência.",
-   "link": "https://www.gazetadopovo.com.br/republica/muralha-sigilos-falta-transparencia-colocam-lula-3-mira-tcu/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/19140645/8023888128001-960x540.jpg",
-   "data": "2026-12-06T11:15:50-03:00"
-  },
-  {
-   "id": "67396322fbd9",
-   "titulo": "Bets podem patrocinar a Copa do Mundo Feminina de 2027 mesmo com proibição no Brasil",
-   "resumo": "Lei da Copa mantém autorização para exposição de marcas de apostas no Mundial, apesar da proibição de publicidade das bets no Brasil.",
-   "link": "https://www.gazetadopovo.com.br/republica/bets-podem-patrocinar-a-copa-do-mundo-feminina-de-2027-mesmo-com-proibicao-no-brasil/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/06110608/bets-960x540.jpg",
-   "data": "2026-12-06T11:07:39-03:00"
-  },
-  {
-   "id": "b3385c9d0d63",
-   "titulo": "Flávio critica “traíras” e manda recado a quem abandona o bolsonarismo",
-   "resumo": "Flávio Bolsonaro critica antigos aliados, cobra lealdade e manda recado a políticos que se afastam do bolsonarismo após as eleições de 2026.",
-   "link": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-recado-aliados-abandonam-bolsonarismo-copiar/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/06105840/Flavio-Bolsonaro-Youtube-960x540.jpg",
-   "data": "2026-12-06T11:06:47-03:00"
-  },
-  {
-   "id": "1ae0d4c61195",
-   "titulo": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/RYgiOgj7p8h3Uzw-zpcqun1aj2o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/N/E5A2pOSNmoQKmacsQNug/2.180802.jpg",
-   "data": "2026-12-06T10:45:16-03:00"
-  },
-  {
-   "id": "5b2599d61fa5",
-   "titulo": "Gilmar propõe mudança no regimento que pode levar Caso Master ao plenário do STF",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/06/gilmar-propoe-mudanca-no-regimento-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/y1D6O-SnDgFEzVIz9o71tKOGRhM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/o/lYfJSlQ5GgvJolfsLGDw/55604225138-5263c876bf-k.jpg",
-   "data": "2026-12-06T09:09:05-03:00"
-  },
-  {
-   "id": "4fe8b9602297",
-   "titulo": "Prisão de Augusto Lima expõe conexão entre Banco Master e o PT da Bahia",
-   "resumo": "Entenda como a prisão de Augusto Lima reabre as investigações sobre o Banco Master, Jaques Wagner e contratos de crédito consignado em governos do PT na Bahia.",
-   "link": "https://www.gazetadopovo.com.br/republica/prisao-de-augusto-lima-expoe-conexao-entre-banco-master-e-o-pt-da-bahia/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/06000112/EFEEPACLEMENS-BILAN-9-960x540.jpg",
-   "data": "2026-12-06T00:01:07-03:00"
-  },
-  {
-   "id": "600fbb16835f",
-   "titulo": "No Conselhão de Lula, Trabuco defendeu ‘transformar pobres em consumidores’ e criticou custo do crédito",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/GGIR-Q60cl3ItfvLZr0QqDdDc8g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/T/OULBaVQBGfVnnibD9DTA/foto-ricardo-stuckert-pr-discurso-de-trabuco-durante-1a-reuniao-plenaria-em-04052023.jpeg",
-   "data": "2026-12-06T00:00:00-03:00"
-  },
-  {
-   "id": "dc20af9a70e5",
-   "titulo": "Deputado federal José Rocha é encontrado após desaparecer em trilha",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-e-encontrado-apos-desaparecer-em-trilha.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/ieI6dsx5r_SqCXt1bE3E4063nwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/o/FZkvPVRGW9RdDay8E8BA/design-sem-nome-2026-12-05t193739.354.png",
-   "data": "2026-12-05T23:53:55-03:00"
-  },
-  {
-   "id": "ecdcc7d2f827",
-   "titulo": "Deputado federal José Rocha desaparece durante trilha no oeste da Bahia, diz assessoria",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-se-perde-na-bahia-diz-assessoria.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/ieI6dsx5r_SqCXt1bE3E4063nwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/o/FZkvPVRGW9RdDay8E8BA/design-sem-nome-2026-12-05t193739.354.png",
-   "data": "2026-12-05T22:50:23-03:00"
   },
   {
    "id": "39265561a1a3",
@@ -481,51 +481,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/05125512/urna-960x540.jpg",
    "data": "2026-12-05T13:39:33-03:00"
-  },
-  {
-   "id": "52d74b9dad67",
-   "titulo": "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-04T20:51:00-03:00"
-  },
-  {
-   "id": "4c632c5a7f27",
-   "titulo": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-04T20:06:00-03:00"
-  },
-  {
-   "id": "73a8e241486d",
-   "titulo": "Brasil e Bolívia querem abrir rotas para escoamento de produção",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasil-e-bolivia-querem-abrir-rotas-para-escoamento-de-producao\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasil-e-bolivia-querem-abrir-rotas-para-escoamento-de-producao",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-04T19:05:00-03:00"
-  },
-  {
-   "id": "c63b034028e6",
-   "titulo": "Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-04T18:26:00-03:00"
-  },
-  {
-   "id": "aef6750f2b9a",
-   "titulo": "Resolução prevê etapas para criar Plano Nacional de Minerais Críticos",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/resolucao-preve-etapas-para-criar-plano-nacional-de-minerais-criticos\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-e…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/resolucao-preve-etapas-para-criar-plano-nacional-de-minerais-criticos",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-04T17:17:00-03:00"
   }
  ]
 }
