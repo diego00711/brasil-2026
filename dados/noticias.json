@@ -1,171 +1,459 @@
 {
- "atualizado": "2026-12-10T16:33:48.414965-03:00",
+ "atualizado": "2026-12-11T07:08:19.970427-03:00",
  "total": 57,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
   {
-   "id": "678868bc5faf",
-   "titulo": "Com queda de US$ 700 mi, fortuna de Trump cai ao menor nível do ano",
-   "resumo": "Motivo da queda é desvalorização acentuada em empresas nas quais o presidente é sócio",
-   "link": "https://www.poder360.com.br/poder-economia/com-queda-de-us-700-mi-fortuna-de-trump-cai-ao-menor-nivel-do-ano/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-10T16:32:47-03:00"
-  },
-  {
-   "id": "44fa6a7b7ea2",
-   "titulo": "STF inaugura retrato de Barroso na galeria de presidentes",
-   "resumo": "Estiveram presentes no Salão Branco o atual presidente Edson Fachin e outros 6 ministros da Corte",
-   "link": "https://www.poder360.com.br/poder-justica/stf-inaugura-retrato-de-barroso-na-galeria-de-presidentes/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/di3aF2-Bkuw/hqdefault.jpg",
-   "data": "2026-12-10T16:27:09-03:00"
-  },
-  {
-   "id": "55a59361f6e7",
-   "titulo": "Cade abre inquérito contra iFood por suspeita de venda casada",
-   "resumo": "Órgão apura suspeita de abuso de posição dominante; empresa nega irregularidades e afirma não haver dano à concorrência",
-   "link": "https://www.poder360.com.br/poder-economia/cade-abre-inquerito-contra-ifood-por-suspeita-de-venda-casada/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-10T16:26:13-03:00"
-  },
-  {
-   "id": "b638e2bf2103",
-   "titulo": "Setor do livro cresce 18,5% e chega a 56.976 empresas no Brasil",
-   "resumo": "Estudo aponta 73.800 empregos formais e R$ 4 bilhões em massa salarial em 2025; edição de livros e comércio varejista puxaram expansão",
-   "link": "https://www.poder360.com.br/poder-cultura/setor-do-livro-cresce-185-e-chega-a-56-976-empresas-no-brasil/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-10T16:22:27-03:00"
-  },
-  {
-   "id": "4223f75d5b3f",
-   "titulo": "Transparência Internacional critica corte tímido em emendas e alerta para risco de corrupção eleitoral",
+   "id": "c132b2ea8f53",
+   "titulo": "Fundos eleitorais e emendas fortaleceram Congresso e reduziram poder do Executivo",
    "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/10/transparencia-internacional-critica-corte-timido-em-emendas-e-alerta-para-risco-de-corrupcao-eleitoral.ghtml",
+   "link": "https://g1.globo.com/politica/blog/julia-duailibi/post/2026/12/11/fundos-eleitorais-e-emendas-fortaleceram-congresso-e-reduziram-poder-do-executivo.ghtml",
    "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/_u4TxD9FlElXU3AZlFUkemHJVhM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/2/PpKzakQ3KGUOGsBNMhvQ/55699894352-174922551c-o.jpg",
-   "data": "2026-12-10T16:15:06-03:00"
+   "imagem": "https://s2-g1.glbimg.com/QbicrTs6j5SIhjjt-oK1x7nUPwc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/9/GbKTj6S96zpaVObvghzw/a28fbd3a-834d-4d2f-82a5-7947a0b0e6e7.jpg",
+   "data": "2026-12-11T06:58:38-03:00"
   },
   {
-   "id": "92ede2fbc3e7",
-   "titulo": "Adiar reforma tributária custaria R$ 65,5 bi, diz Receita",
-   "resumo": "Confederações empresariais pediram ao STF prazo de 90 dias depois da fixação de alíquota para iniciar cobrança da CBS",
-   "link": "https://www.poder360.com.br/poder-economia/adiar-reforma-tributaria-custaria-r-655-bi-diz-receita/",
+   "id": "0c1b2731abf9",
+   "titulo": "Governo Lula: leia a agenda de ministros do governo nesta 6ª feira",
+   "resumo": "Integrantes do Executivo têm reuniões no Planalto, participam de evento sobre vegetação nativa e assinam contrato do Luz para Todos",
+   "link": "https://www.poder360.com.br/poder-governo/governo-lula-leia-a-agenda-de-ministros-do-governo-nesta-6a-feira-19/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-10T16:10:20-03:00"
+   "data": "2026-12-11T06:15:46-03:00"
   },
   {
-   "id": "b0425269964a",
-   "titulo": "PGR arquiva pedido de investigação contra Jordy por chamar Lula de “bêbado”",
-   "resumo": "A Procuradoria-Geral da República (PGR) arquivou uma notícia de fato apresentada pelos advogados Marco Aurélio de Carvalho e Reinaldo Santos de Almeida, integrantes do grupo Prerrogativas, que acusava o deputado federal Carlos Jordy (PL-RJ)…",
-   "link": "https://oantagonista.com.br/brasil/pgr-arquiva-pedido-de-investigacao-contra-jordy-por-chamar-lula-de-bebado/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2025/12/img20251203183050419.jpg",
-   "data": "2026-12-10T16:08:43-03:00"
-  },
-  {
-   "id": "a76d929662ed",
-   "titulo": "Ao vivo: TSE realiza diplomação da chapa Lula-Alckmin",
-   "resumo": "Presidente e vice recebem diplomas assinados pelo presidente da Corte, Nunes Marques",
-   "link": "https://www.poder360.com.br/poder-governo/ao-vivo-tse-realiza-diplomacao-da-chapa-lula-alckmin/",
+   "id": "8d2bf23fc842",
+   "titulo": "Plenário do STF: saiba quais ações estão na pauta desta 6ª feira",
+   "resumo": "Supremo analisa proposta sobre despesas públicas, caso Tagliaferro e participação de mulheres na Aeronáutica",
+   "link": "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-6a-feira-8/",
    "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/4-0QkqHFYls/hqdefault.jpg",
-   "data": "2026-12-10T16:00:07-03:00"
+   "imagem": "",
+   "data": "2026-12-11T06:15:07-03:00"
   },
   {
-   "id": "b4da68fb42b1",
-   "titulo": "Ajuste fiscal: Senado avança na análise de projeto que taxa big techs e aumenta imposto para bancos",
+   "id": "6cfadbb2460c",
+   "titulo": "Saiba quais ações estão na pauta do Congresso nesta 6ª feira",
+   "resumo": "Deputados votam em 2º turno a PEC do ajuste fiscal; relatório do Orçamento de 2027 tem de ser publicado",
+   "link": "https://www.poder360.com.br/poder-congresso/saiba-quais-acoes-estao-na-pauta-do-congresso-nesta-6a-feira/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-11T06:15:04-03:00"
+  },
+  {
+   "id": "54ed6c39bf60",
+   "titulo": "Inflação anual da França cai para 2,8% em novembro",
+   "resumo": "Preços ao consumidor recuaram 0,7% na comparação mensal, depois de um aumento de 0,4% em outubro",
+   "link": "https://www.poder360.com.br/poder-internacional/inflacao-anual-da-franca-cai-para-28-em-novembro/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-11T06:02:42-03:00"
+  },
+  {
+   "id": "2269eebdda6d",
+   "titulo": "Saiba quais indicadores saem nesta 6ª feira",
+   "resumo": "Confiança do empresário industrial e prévia do PIB estão entre os dados programados para divulgação nesta 6ª feira (11.dez)",
+   "link": "https://www.poder360.com.br/poder-economia/saiba-quais-indicadores-saem-nesta-6a-feira-2/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/indicadores-11dez2026.png",
+   "data": "2026-12-11T06:00:34-03:00"
+  },
+  {
+   "id": "f128e6b16922",
+   "titulo": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
+   "resumo": "Alckmin e Luiz Carlos Trabuco são os primeiros nomes anunciados; Camilo Santana e Guilherme Boulos devem ser os próximos",
+   "link": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-4/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/ministros-lula-4-1-dez-2026-01-scaled.png",
+   "data": "2026-12-11T06:00:07-03:00"
+  },
+  {
+   "id": "8207e3d20a4e",
+   "titulo": "JBS abre temporada de churrasco no Brasil",
+   "resumo": "Friboi, Seara e Swift aumentam a oferta e distribuição de produtos para liderar a “barbecue season” brasileira",
+   "link": "https://www.poder360.com.br/conteudo-de-marca/jbs-abre-temporada-de-churrasco-no-brasil/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/infografico-conteudo-marca-jbs-churrasco-poder360-dez-2026-2-scaled.png",
+   "data": "2026-12-11T06:00:02-03:00"
+  },
+  {
+   "id": "865c5f7acf5e",
+   "titulo": "Leia decreto que restringe nuvem externa para dados do governo",
+   "resumo": "Medida do governo Lula foi publicada no \"Diário Oficial da União\" na 5ª feira (10.dez)",
+   "link": "https://www.poder360.com.br/poder-governo/leia-decreto-que-restringe-nuvem-externa-para-dados-do-governo/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-11T05:04:19-03:00"
+  },
+  {
+   "id": "40930ab0066d",
+   "titulo": "Taxação e regulação das big techs: entenda o que pode mudar para usuários e consumidores",
    "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-senado-aprova-texto-base-de-projeto-que-taxa-big-techs-e-aumenta-imposto-sobre-bancos.ghtml",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/11/taxacao-e-regulacao-das-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
    "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/3iLBvPTZP8cXaUaB_LDEYNRFEoo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/6/LyzRFDRJ6GGYMExBZtmQ/55686822329-6a8b181ba0-k.jpg",
-   "data": "2026-12-10T15:55:49-03:00"
+   "imagem": "https://s2-g1.glbimg.com/Djb8YU5lPdYlFreQypzwnK3p1nU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/u/BX8UdtTtAlJKU3ABz8Kg/globo-canal-4-20260914-2000-frame-166990.jpeg",
+   "data": "2026-12-11T05:00:00-03:00"
   },
   {
-   "id": "4f71286bc19b",
-   "titulo": "PGR pede investigação de instituto que Mendonça foi sócio por relação com Vorcaro",
-   "resumo": "Gonet aponta relação entre deputado, Instituto Iter e encontro entre ministro do STF e ex-banqueiro do Banco Master. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/pgr-investigacao-instituto-mendonca-socio-relacao-vorcaro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/10155115/andre-mendonca-foto-victor-piemonte-stf-960x540.jpg",
-   "data": "2026-12-10T15:52:03-03:00"
-  },
-  {
-   "id": "f0764efa4f9b",
-   "titulo": "Crise na PF: delegados desafiam direção e enviam relatórios sobre ministros do STF",
-   "resumo": "Este episódio do Podcast 15 Minutos analisa os relatórios complementares da Polícia Federal entregues ao Supremo Tribunal Federal",
-   "link": "https://www.gazetadopovo.com.br/republica/crise-na-pf-delegados-desafiam-direcao-e-enviam-relatorios-sobre-ministros-do-stf/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/10154805/THUMB_15-minutos-VIDEOCAST-1-5-960x540.jpg",
-   "data": "2026-12-10T15:49:08-03:00"
-  },
-  {
-   "id": "c5e290a932b2",
-   "titulo": "Bancada do agro preserva uso de créditos de PIS e Cofins para pagar CBS",
-   "resumo": "Restrição poderia afetar exportadoras do agro, que venderam US$ 149,4 bilhões até outubro; texto segue para a Câmara",
-   "link": "https://www.poder360.com.br/poder-congresso/bancada-do-agro-preserva-uso-de-creditos-de-pis-e-cofins-para-pagar-cbs/",
+   "id": "f78775950e1e",
+   "titulo": "Governo restringe uso de nuvens externas para dados públicos",
+   "resumo": "Gestão do presidente Lula estabeleceu política de governança de dados na administração pública federal",
+   "link": "https://www.poder360.com.br/poder-governo/governo-restringe-uso-de-nuvens-externas-para-dados-publicos/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-10T15:43:18-03:00"
+   "data": "2026-12-11T04:58:05-03:00"
   },
   {
-   "id": "21f5b188d371",
-   "titulo": "Ciro Nogueira deixa o Senado e assume secretaria na Prefeitura de Teresina",
-   "resumo": "O senador Ciro Nogueira (PP-PI, foto) foi nomeado para a secretaria de Relações Institucionais da prefeitura de Teresina. Nogueira antecipou sua saída do Senado, cujo mandato terminaria em 31 de janeiro, após ser derrotado na tentativa de r…",
-   "link": "https://oantagonista.com.br/brasil/ciro-nogueira-deixa-o-senado-e-assume-secretaria-na-prefeitura-de-teresina/",
+   "id": "321c8a15a0d7",
+   "titulo": "Delegados da Polícia Federal confrontam diretor e reenviam relatórios ao STF",
+   "resumo": "Delegados da PF confrontam diretor Andrei Rodrigues e reenviam relatórios com indícios contra ministros do STF. Entenda a crise na Polícia Federal.",
+   "link": "https://www.gazetadopovo.com.br/republica/delegados-da-policia-federal-confrontam-diretor-e-reenviam-relatorios-ao-stf/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/11013544/pf-andrei-rodrigues-1-960x540.jpg",
+   "data": "2026-12-11T01:35:41-03:00"
+  },
+  {
+   "id": "456574a31c2e",
+   "titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
+   "resumo": "Deputados mantiveram IR de 5% sobre rendimentos de FIIs e Fiagros; proposta, que também eleva tributos sobre bancos e big techs, segue para sanção presidencial",
+   "link": "https://www.poder360.com.br/poder-congresso/camara-aprova-pl-do-ajuste-fiscal-e-mantem-tributacao-de-fiagro/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-11T01:14:44-03:00"
+  },
+  {
+   "id": "f2291df095fe",
+   "titulo": "Câmara aprova PEC do ajuste fiscal de Lula em primeiro turno",
+   "resumo": "Câmara dos Deputados aprova em primeiro turno a PEC do ajuste fiscal de Lula.",
+   "link": "https://www.gazetadopovo.com.br/economia/camara-aprova-pec-do-ajuste-fiscal-de-lula-em-primeiro-turno/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/23213145/camara-dos-deputados-960x540.jpg",
+   "data": "2026-12-11T01:05:19-03:00"
+  },
+  {
+   "id": "5cba540e23f6",
+   "titulo": "Após mudanças do Senado, Câmara aprova projeto que taxa big techs e títulos do agro",
+   "resumo": "Câmara aprova emendas do Senado ao projeto de lei do ajuste fiscal e texto segue para sanção de Lula. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/economia/apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-agro/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/11004723/camara-imposto-big-techs-agro-960x540.jpg",
+   "data": "2026-12-11T00:56:09-03:00"
+  },
+  {
+   "id": "f9510bc65f1e",
+   "titulo": "Milei volta a chamar Lula de “corrupto” e acusa o petista de financiar campanha anti-Argentina",
+   "resumo": "Milei volta a chamar Lula de “corrupto”, o acusa de financiar campanha anti-Argentina e sugere que ele também paga jornalistas.",
+   "link": "https://www.gazetadopovo.com.br/mundo/milei-volta-a-chamar-lula-de-corrupto-e-acusa-o-petista-de-financiar-campanha-anti-argentina/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/10/21210409/milei-espanha-ditador-960x540.jpg",
+   "data": "2026-12-11T00:42:12-03:00"
+  },
+  {
+   "id": "f0907debc18b",
+   "titulo": "Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs",
+   "resumo": "Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs Foram 356 votos a favor, 116 contra e três abstenções. Deputados votarão os destaques da PEC nesta sexta-feira (11). A Câmara …",
+   "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "",
+   "data": "2026-12-11T00:17:57-03:00"
+  },
+  {
+   "id": "6f164de7343b",
+   "titulo": "Após mudanças no Senado, Câmara aprova taxação das big techs com receita de R$ 18 bilhões para o governo",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/11/apos-mudancas-no-senado-camara-aprova-texto-base-do-projeto-taxacao-das-big-techs-com-receita-de-r-18-bilhoes-para-o-governo.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/gkhfJqnrkbXfckz5I845SuQRo6E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/Z/1lJXysT92CdtkffHsZBg/img20261015153521759.jpg",
+   "data": "2026-12-11T00:09:11-03:00"
+  },
+  {
+   "id": "077b9b3f55ff",
+   "titulo": "PEC do ajuste fiscal: Câmara dos Deputados aprova texto-base em primeiro turno: como votaram os deputados",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/votacoes-no-congresso/noticia/2026/12/10/pec-do-ajuste-fiscal-texto-que-limita-de-gastos-cortes-de-emendas-investimentos-e-mudancas-no-fundeb-e-aprovado-em-primeiro-turno-como-votaram-os-deputados.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/dWax-lJGIXInGEldObj8E5xtPdo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/x/4wYkajRnybyjBrksAQAQ/image-54-.png",
+   "data": "2026-12-10T23:49:05-03:00"
+  },
+  {
+   "id": "fde96631213b",
+   "titulo": "Delegados desafiam Andrei Rodrigues, resgatam relatórios rejeitados e aprofundam crise na PF",
+   "resumo": "Movimento pode ser forma de pressão para que Andrei peça para sair. Relatórios sobre Moraes, Toffoli e Marques indicam possíveis crimes.",
+   "link": "https://www.gazetadopovo.com.br/republica/delegados-desafiam-andrei-rodrigues-resgatam-relatorios-rejeitados-e-aprofundam-crise-na-pf/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/01231922/pf-andrei-rodrigues-960x540.jpg",
+   "data": "2026-12-10T23:33:09-03:00"
+  },
+  {
+   "id": "f11dc656303a",
+   "titulo": "Fachin envia à PGR novos relatórios da PF sobre citações a ministros no caso Master",
+   "resumo": "Fachin enviou à PGR os novos relatórios da Polícia Federal sobre menções a Moraes, Nunes Marques, Toffoli e Mendonça no caso Master.",
+   "link": "https://www.gazetadopovo.com.br/republica/fachin-envia-a-pgr-novos-relatorios-da-pf-sobre-citacoes-a-ministros-no-caso-master/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/10230106/fachin-960x540.jpg",
+   "data": "2026-12-10T23:29:18-03:00"
+  },
+  {
+   "id": "3add6da132c4",
+   "titulo": "Ajuste fiscal: Câmara dos Deputados aprova texto-base da PEC do corte de gastos em primeiro turno",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-camara-dos-deputados-aprova-pec-do-corte-de-gastos.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/lFOpUTryGycjq_jAlzHOc_aIWjU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/4/YA8VsWR6eSGZoor8zmbg/img20260917101908252.jpg",
+   "data": "2026-12-10T23:28:54-03:00"
+  },
+  {
+   "id": "9d7397ab0a38",
+   "titulo": "Fachin devolve caso Master para André Mendonça",
+   "resumo": "Fachin devolve a relatoria das investigações do caso Master para o ministro André Mendonça. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/fachin-devolve-caso-master-para-andre-mendonca/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/10215235/mendonca-relator-caso-master-960x540.jpg",
+   "data": "2026-12-10T23:25:08-03:00"
+  },
+  {
+   "id": "e9450073fce3",
+   "titulo": "Centrão articula a liberação de financiamento de campanha por empresas sem limites",
+   "resumo": "Câmara pode aprovar ainda hoje (10/12) PEC de ajuste fiscal que já passou pelo Senado Partidos do Centrão articulam a volta do financiamento privado de campanhas de maneira indiscriminada. A mudança foi proposta nesta quinta-feira (11) dura…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/10/centrao-faz-manobra-e-libera-financiamento-de-campanha-por-empresas-sem-limites.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "",
+   "data": "2026-12-10T23:12:14-03:00"
+  },
+  {
+   "id": "a32c11f4ecbf",
+   "titulo": "Caso Van Hattem mobiliza mais de 50 instituições; OAB não se posiciona sobre imunidade parlamentar",
+   "resumo": "Entidades empresariais, sindicatos, organizações jurídicas e representantes do Legislativo alertam para riscos no caso Van Hattem.",
+   "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/caso-van-hattem-mobiliza-50-instituicoes-oab-nao-se-posiciona-sobre-imunidade-parlamentar/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/09182255/Caso-Marcel-Van-HAttem-mobiliza-entidades-1-960x540.jpg",
+   "data": "2026-12-10T23:09:52-03:00"
+  },
+  {
+   "id": "7c76abdba431",
+   "titulo": "Fachin devolve caso Master a André Mendonça",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, decidiu nesta quinta-feira, 10, devolver as investigações do caso Master ao ministro André Mendonça. Em outubro, o ministro já havia devolvido ao colega as investigações da Opera…",
+   "link": "https://oantagonista.com.br/brasil/fachin-devolve-caso-master-a-andre-mendonca/",
    "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/05/55254788963_61fe3bce81_k.jpg",
-   "data": "2026-12-10T15:42:18-03:00"
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55674563417_8aa27c6f58_4k-scaled.jpg",
+   "data": "2026-12-10T22:06:35-03:00"
   },
   {
-   "id": "3629bc59d525",
-   "titulo": "Relator mantém texto da Câmara sobre tributação das big techs",
-   "resumo": "O senador Renan Filho (MDB-AL) apresentou nesta quinta-feira, 10, parecer favorável ao projeto de lei 6.155/2026, que integra a segunda etapa do pacote de ajuste fiscal do governo Lula. O relator recomendou a manutenção das principais mudan…",
-   "link": "https://oantagonista.com.br/brasil/relator-mantem-texto-da-camara-sobre-tributacao-das-big-techs/",
+   "id": "a6f6559c523d",
+   "titulo": "Gonet se manifesta contra retirada de tornozeleira de ex-chefe do BC",
+   "resumo": "A tornozeleira eletrônica de Belline Santana, ex-chefe do Departamento de Supervisão Bancária do Banco Central (BC), investigado no caso do Banco Master, deverá ser mantido. Em manifestação encaminhada ao Supremo Tribunal Federal (STF), o p…",
+   "link": "https://oantagonista.com.br/brasil/gonet-se-manifesta-contra-retirada-de-tornozeleira-de-ex-chefe-do-bc/",
    "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/foto-canva-2026-12-10T153342.072.png",
-   "data": "2026-12-10T15:35:12-03:00"
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55501157982_407dc603d4_6k-scaled-e1789157295746.jpg",
+   "data": "2026-12-10T22:01:34-03:00"
   },
   {
-   "id": "feded21e4c25",
-   "titulo": "Trump diz que Eisenkot será “excelente” premiê de Israel",
-   "resumo": "Presidente dos EUA apoiou Netanyahu na eleição, mas elogiou o rival antes da votação no Parlamento",
-   "link": "https://www.poder360.com.br/poder-internacional/trump-diz-que-eisenkot-sera-excelente-premie-de-israel/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-10T15:34:41-03:00"
+   "id": "67360d111a60",
+   "titulo": "Fachin marca sessão para discutir proposta de proibir policiais e militares como funcionários de gabinetes de ministros do STF",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-marca-sessao-para-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros-do-stf.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/8ZKQ_e_6YAIZXzUMPB8QpAEfsR0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/A/GYxzdGTpCBKkNT9RABbA/55632812910-36e9d60a0b-k.jpg",
+   "data": "2026-12-10T22:00:14-03:00"
   },
   {
-   "id": "0c5cffc188bd",
-   "titulo": "Milei retira placa do Banco Central da Argentina e muda regras do órgão",
-   "resumo": "Reforma estabelece como missão principal preservar o valor da moeda e proíbe empréstimos da autoridade monetária ao governo",
-   "link": "https://www.poder360.com.br/poder-internacional/milei-retira-placa-do-banco-central-da-argentina-e-muda-regras-do-orgao/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-10T15:30:48-03:00"
-  },
-  {
-   "id": "8bff9b789a85",
-   "titulo": "Idosos dobram em planos de saúde em 20 anos, mas cobertura estagna",
-   "resumo": "Estudo do Iess mostra que 97,2% do avanço de beneficiários com 60 anos ou mais vem da mudança demográfica",
-   "link": "https://www.poder360.com.br/poder-saude/idosos-dobram-em-planos-de-saude-em-20-anos-mas-cobertura-estagna/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-10T15:14:10-03:00"
-  },
-  {
-   "id": "3adb30435767",
-   "titulo": "Milei acusa Lula de infiltrar militantes em protestos na Argentina",
-   "resumo": "Após endossar post que sugeriu que campanha supostamente orquestrada por Lula seria responsável por desvalorizar peso, Milei fez nova acusação",
-   "link": "https://www.gazetadopovo.com.br/mundo/milei-acusa-lula-infiltrar-militantes-protestos-argentina/",
+   "id": "c31c2b372a34",
+   "titulo": "Marinho percorre estados para garantir votos na disputa pelo comando do Senado",
+   "resumo": "Rogério Marinho percorre estados na busca dos votos necessários à Presidência do Senado e evitar deserções na disputa contra Davi Alcolumbre",
+   "link": "https://www.gazetadopovo.com.br/republica/marinho-percorre-estados-para-garantir-votos-na-disputa-pelo-comando-do-senado/",
    "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/10150849/milei.lula_.infiltra-960x540.jpg",
-   "data": "2026-12-10T15:09:59-03:00"
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/07233258/rogerio-marinho-960x540.jpg",
+   "data": "2026-12-10T21:45:13-03:00"
+  },
+  {
+   "id": "fde2f86ebe19",
+   "titulo": "Fachin envia relatório da PF sobre ministros Mendonça,Moraes, Nunes Marques e Toffoli para PGR",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-envia-relatorio-da-pf-sobre-o-ministro-andre-mendonca-para-procuradora-geral-da-republica.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/i7ZubrRvb9qJuq1vf7BkEgzcEtY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/i/I6lsbNSAOxoS0nnhzowg/fotojet-1-.jpg",
+   "data": "2026-12-10T21:45:06-03:00"
+  },
+  {
+   "id": "480297f3c1cc",
+   "titulo": "Fachin devolve caso Master ao ministro André Mendonça",
+   "resumo": "Fachin devolve caso Master ao ministro André Mendonça O presidente do Supremo Tribunal Federal (STF), Edson Fachin, decidiu nesta quinta-feira (10) devolver as investigações do caso Master ao ministro André Mendonça. \"A progressiva autonomi…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-devolve-caso-master-ao-ministro-andre-mendonca.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "",
+   "data": "2026-12-10T21:44:58-03:00"
+  },
+  {
+   "id": "6bffa60e6e5a",
+   "titulo": "Lula é diplomado pelo TSE, se emociona e diz encerrar ciclo político",
+   "resumo": "Diplomado de óculos escuros, Lula diz encerrar ciclo político e critica Flávio e Jair Bolsonaro. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-e-diplomado-pelo-tse-se-emociona-e-diz-encerrar-ciclo-politico/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/10213850/lula-tse-diplomacao-960x540.jpg",
+   "data": "2026-12-10T21:39:19-03:00"
+  },
+  {
+   "id": "09e13e46b408",
+   "titulo": "Câmara começa a analisar PEC do ajuste fiscal",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-10T21:39:00-03:00"
+  },
+  {
+   "id": "d0c8ee971c8d",
+   "titulo": "ADPF questiona Corregedoria sobre apuração ligada a Mendonça",
+   "resumo": "A Associação Nacional dos Delegados de Polícia Federal (ADPF) vai pedir à Corregedoria-Geral da corporação que explique o procedimento aberto para examinar falhas em relatórios sobre o ministro do Supremo Tribunal Federal (STF) André Mendon…",
+   "link": "https://oantagonista.com.br/brasil/adpf-questiona-corregedoria-sobre-apuracao-ligada-a-mendonca/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55660730936_4d33194e2d_o-e1795778951405.jpg",
+   "data": "2026-12-10T21:31:16-03:00"
+  },
+  {
+   "id": "80b31a85d154",
+   "titulo": "Após atritos na campanha, Nunes Marques diz que Lula é “líder reconhecido” pelo diálogo",
+   "resumo": "Nunes Marques afirmou que Lula tem “fé inabalável na democracia” durante a cerimônia de diplomação no TSE. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/apos-atritos-na-campanha-nunes-marques-elogia-lula-diplomacao/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/10212759/lula-nunes-marques-960x540.jpg",
+   "data": "2026-12-10T21:30:03-03:00"
+  },
+  {
+   "id": "311ba25f1f10",
+   "titulo": "Vieira critica investigação da PF sobre delegados que apuraram caso Mendonça",
+   "resumo": "O senador Alessandro Vieira (MDB-SE) criticou a investigação que deve ser instaurada pela Corregedoria da Polícia Federal (PF) contra delegados responsáveis pelo inquérito que concluiu não haver indícios de crime envolvendo o ministro André…",
+   "link": "https://oantagonista.com.br/brasil/vieira-critica-investigacao-da-pf-contra-delegados-que-apuraram-caso-mendonca/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/55207976570_41da37d326_k.jpg",
+   "data": "2026-12-10T21:16:52-03:00"
+  },
+  {
+   "id": "8951c945efab",
+   "titulo": "Edinho Silva nega aval do governo a doação privada em campanhas",
+   "resumo": "O presidente do PT, Edinho Silva, afirmou nesta quinta-feira, 10, que o governo Lula não participou de acordo para restabelecer o financiamento privado de campanhas eleitorais. Segundo ele, o partido também não adotou posição oficial sobre …",
+   "link": "https://oantagonista.com.br/brasil/edinho-silva-nega-aval-do-governo-a-doacao-privada-em-campanhas/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55231825738_c98fc25255_3k-e1795606025876.jpg",
+   "data": "2026-12-10T21:12:31-03:00"
+  },
+  {
+   "id": "40862fd56072",
+   "titulo": "Posse presidencial: Senacon diz que encontrou diárias em Brasília até 8.000% acima do valor de mercado",
+   "resumo": "",
+   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/posse-presidencial-senacon-diz-que-encontrou-diarias-em-brasilia-ate-8000percent-acima-do-valor-de-mercado.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/1w3gVAPSbpxRu_CWFJ8sfKvtO0I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/B/W/az78j7TYAFx5wGqF6tFw/df1-hoteis-cheios-00002-frame-0.jpeg",
+   "data": "2026-12-10T21:09:34-03:00"
+  },
+  {
+   "id": "757692179655",
+   "titulo": "Marinho afirma ter barrado “elefante” em projeto sobre alteração da 6×1",
+   "resumo": "O ministro do Trabalho, Luiz Marinho, classificou como um “elefante” a tentativa de parlamentares de incluir na PEC (proposta de emenda à Constituição) do ajuste fiscal um item que alteraria o fim da jornada 6×1. Em vídeo divulgado nas rede…",
+   "link": "https://oantagonista.com.br/brasil/marinho-afirma-ter-barrado-elefante-em-projeto-sobre-alteracao-da-6x1/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2025/12/55014356458_80c541635b_k.jpg",
+   "data": "2026-12-10T20:45:43-03:00"
+  },
+  {
+   "id": "77b9f41a29f0",
+   "titulo": "Cannabis: associações pressionam Anvisa por regulamentação",
+   "resumo": "Catorze associações de pacientes que usam derivados de Cannabis enviaram ao Ministério da Saúde e à Anvisa um pedido para que a agência coloque em prática o programa experimental destinado a organizações do setor. A carta foi elaborada após…",
+   "link": "https://oantagonista.com.br/brasil/cannabis-associacoes-pressionam-anvisa-por-regulamentacao/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Como-e-uma-folha-de-maconha-1.jpg",
+   "data": "2026-12-10T20:44:50-03:00"
+  },
+  {
+   "id": "39f05e8c53af",
+   "titulo": "Movimento indígena se divide sobre nomes para o novo mandato de Lula",
+   "resumo": "Sete federações indígenas da Amazônia divulgaram nota conjunta contra a entrega, ao governo federal, de uma lista de nomes para chefiar a política indigenista em um quarto mandato de Luiz Inácio Lula da Silva. O texto foi publicado depois q…",
+   "link": "https://oantagonista.com.br/brasil/movimento-indigena-se-divide-sobre-nomes-para-o-novo-mandato-de-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Opera-Instantaneo_2026-12-10_201229_oglobo.globo_.com-1.png",
+   "data": "2026-12-10T20:14:19-03:00"
+  },
+  {
+   "id": "b4c1865f94c6",
+   "titulo": "Lula diz que enviará projeto para regular supersalários de servidores",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-e…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-10T19:40:00-03:00"
+  },
+  {
+   "id": "563afa669d5b",
+   "titulo": "“Lula tem fé inabalável na democracia”, diz Nunes Marques",
+   "resumo": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, afirmou nesta quinta-feira, 10, que o presidente Lula (PT) tem uma “fé inabalável na democracia e no Brasil”. A declaração foi dada durante cerimônia de diplo…",
+   "link": "https://oantagonista.com.br/brasil/lula-tem-fe-inabalavel-na-democracia-diz-nunes-marques/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/55577193888_785b5c76a6_3k-e1791806853267.jpg",
+   "data": "2026-12-10T19:33:45-03:00"
+  },
+  {
+   "id": "dc8e70417e00",
+   "titulo": "Ipsos-Ipec: 38% avaliam governo Lula como ótimo ou bom, 34% consideram ruim ou péssimo e, para 27%, é regular",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/10/ipsos-ipec-avaliacao-governo-lula-dezembro.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/57s7EwWXEezCkC0AJJVeXolW2EI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/0/cCyVbEQ4y6xwqptMKNCA/55666256810-323a4c7e50-k.jpg",
+   "data": "2026-12-10T19:13:59-03:00"
+  },
+  {
+   "id": "55140ec25ca3",
+   "titulo": "Lula e Alckmin são diplomados para novo mandato presidencial",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-10T19:03:00-03:00"
+  },
+  {
+   "id": "2dd7cc2c37ea",
+   "titulo": "Diplomação vira palanque para Lula defender urnas e atacar adversários",
+   "resumo": "A diplomação de Lula (PT) e Geraldo Alckmin (PSB), nesta quinta-feira, 10 de dezembro, serviu de palco para o presidente retomar um dos principais embates políticos de seu terceiro mandato: a contestação do sistema eleitoral brasileiro. Dia…",
+   "link": "https://oantagonista.com.br/brasil/diplomacao-vira-palanque-para-lula-defender-urnas-e-atacar-adversarios/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/foto-canva-2026-12-10T185202.096.png",
+   "data": "2026-12-10T18:55:38-03:00"
+  },
+  {
+   "id": "a6b196a571e3",
+   "titulo": "Câmara do Rio aprova taxa diária para turistas",
+   "resumo": "A Câmara Municipal do Rio de Janeiro aprovou nesta quinta-feira, 10, o projeto de lei que cria uma taxa para turistas hospedados na capital fluminense. Batizada de Taxa VIA Sustentável (Visitação, Identidade e Ambiente), a cobrança será de …",
+   "link": "https://oantagonista.com.br/brasil/camara-do-rio-aprova-taxa-diaria-para-turistas/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/vista-da-zona-sul-do-rio-de-janeiro-a-partir-do-corcovado-c1.jpg",
+   "data": "2026-12-10T18:54:33-03:00"
+  },
+  {
+   "id": "ae81a0f9b55c",
+   "titulo": "Diplomado, Lula promete enviar projeto contra supersalários ao Congresso",
+   "resumo": "O presidente Lula e o vice-presidente Geraldo Alckmin foram diplomados nesta quinta-feira, 10 de dezembro, pelo Tribunal Superior Eleitoral (TSE), em Brasília. Durante a cerimônia, que oficializou a eleição da chapa para o próximo mandato, …",
+   "link": "https://oantagonista.com.br/brasil/diplomado-lula-promete-enviar-projeto-contra-supersalarios-ao-congresso/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/foto-canva-2026-12-10T184123.098.png",
+   "data": "2026-12-10T18:46:11-03:00"
+  },
+  {
+   "id": "7bd681889dfe",
+   "titulo": "Senado muda PL que taxa plataformas digitais e texto voltará à Câmara",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-muda-pl-que-taxa-plataformas-digitais-e-texto-voltara-camara\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-muda-pl-que-taxa-plataformas-digitais-e-texto-voltara-camara",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-10T17:35:00-03:00"
+  },
+  {
+   "id": "b596e783961b",
+   "titulo": "Como votou cada senador no PL que aumenta impostos sobre big techs e títulos do agro",
+   "resumo": "Senado aprova projeto de lei do pacote fiscal de Lula que aumenta impostos sobre big techs e títulos do agro. Veja como votou cada senador.",
+   "link": "https://www.gazetadopovo.com.br/republica/como-votou-cada-senador-no-pl-que-aumenta-impostos-sobre-big-techs-e-titulos-do-agro/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/10171023/como-votou-senador-aumento-impostos-960x540.jpg",
+   "data": "2026-12-10T17:11:41-03:00"
   },
   {
    "id": "f39b54ef8d15",
@@ -177,15 +465,6 @@
    "data": "2026-12-10T15:07:00-03:00"
   },
   {
-   "id": "06f560756233",
-   "titulo": "Moraes arquiva investigação contra 25 rondonienses ligados ao 8 de Janeiro",
-   "resumo": "Decisão foi quase simultânea ao voto para declarar constitucional a lei da dosimetria. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-arquiva-investigacao-contra-25-rondonienses-ligados-ao-8-de-janeiro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/10150546/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-67-960x540.jpg",
-   "data": "2026-12-10T15:06:13-03:00"
-  },
-  {
    "id": "a8baba4e3be9",
    "titulo": "Eduardo Bolsonaro fará dois pedidos a Valdemar em conversa no EUA",
    "resumo": "Ex-deputado Eduardo Bolsonaro se reunirá com o presidente do PL, Valdemar Costa Neto, nos próximos dias em Miami, nos Estados Unidos",
@@ -193,213 +472,6 @@
    "fonte": "Metrópoles",
    "imagem": "https://images.metroimg.com/2022/02/01194801/Eduardo-Bolsonaro-e-Valdemar-Costa-Neto-e1796924995175.jpg",
    "data": "2026-12-10T15:02:10-03:00"
-  },
-  {
-   "id": "6bd31c6a0798",
-   "titulo": "Para viabilizar aprovação da PEC do ajuste fiscal, relator retira previsão de uso de receitas do pré-sal em fundo",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/10/para-viabilizar-aprovacao-da-pec-do-ajuste-fiscal-relator-retira-previsao-de-uso-de-receitas-do-pre-sal-em-fundo.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/Gizx_QLqafUdYRDeu-xYAtjVkYs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/y/vRn7ZVStqJjXAAopqFGw/ton-molina-2.jpg",
-   "data": "2026-12-10T14:56:17-03:00"
-  },
-  {
-   "id": "a9d5a18982ef",
-   "titulo": "ASSISTA: Senado discute projeto que taxa big techs e aumenta imposto sobre bancos",
-   "resumo": "ASSISTA: Senado discute projeto que taxa big techs e aumenta imposto sobre bancos Mais cedo, senadores aprovaram com mudanças PEC do Ajuste Fiscal, que estabelece medidas para conter o crescimento dos gastos públicos.",
-   "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "",
-   "data": "2026-12-10T14:52:27-03:00"
-  },
-  {
-   "id": "5edda28da327",
-   "titulo": "Camilo defende doações eleitorais de empresas: “Não estamos liberando 100%”",
-   "resumo": "O senador Camilo Santana (PT-CE), relator da PEC do ajuste fiscal do governo Lula (PT), defendeu nesta quinta-feira, 10, a retomada das doações de empresas a campanhas eleitorais como forma de compensar o corte de 30% dos recursos do fundo …",
-   "link": "https://oantagonista.com.br/brasil/camilo-defende-doacoes-eleitorais-de-empresas-nao-estamos-liberando-100/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2023/01/Camilo-Santana-1-scaled.jpg",
-   "data": "2026-12-10T14:49:58-03:00"
-  },
-  {
-   "id": "62b4c12e5d92",
-   "titulo": "Moraes dá 5 dias para PGR opinar sobre visita de Marinho a Bolsonaro",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), deu prazo de cinco dias à Procuradoria-Geral da República (PGR), nesta quinta-feira, 10, para se manifestar sobre o recurso da defesa do ex-presidente Jair Bolsonaro (PL) co…",
-   "link": "https://oantagonista.com.br/brasil/moraes-da-5-dias-a-pgr-para-opinar-sobre-visita-de-marinho-a-bolsonaro/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2025/09/54578251611_8e85cc8253_k.jpg",
-   "data": "2026-12-10T14:28:56-03:00"
-  },
-  {
-   "id": "833b9683d162",
-   "titulo": "Moraes arquiva queixa-crime contra Russomanno por acusação de erro médico",
-   "resumo": "Ministro não viu dolo em acusações contrariadas por laudos. Deputado admitiu erro posteriormente. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-arquiva-queixa-crime-contra-russomanno-por-acusacao-de-erro-medico/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/10141313/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-66-960x540.jpg",
-   "data": "2026-12-10T14:14:23-03:00"
-  },
-  {
-   "id": "f0907debc18b",
-   "titulo": "Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado",
-   "resumo": "Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado Senadores aprovaram proposta após relator anunciar série de mudanças no texto. Entre elas, a alteração de regras de financiamento de fundo de investimentos. A Câmara dos…",
-   "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "",
-   "data": "2026-12-10T14:14:04-03:00"
-  },
-  {
-   "id": "ce0140bfa6c9",
-   "titulo": "Mendonça nega prisão domiciliar ao 'Careca do INSS' e a ex-presidente do órgão",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/10/mendonca-nega-prisao-domiciliar-ao-careca-do-inss-e-a-ex-presidente-do-orgao.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/INipXHHBZ21VVOZ47BxbspegXUw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/Q/s/gIL7YBSMiRBBhDShKlOA/design-sem-nome-2-.png",
-   "data": "2026-12-10T14:07:41-03:00"
-  },
-  {
-   "id": "a0e8c3e257ec",
-   "titulo": "Gonet defende investigação de instituto ligado a Mendonça",
-   "resumo": "O procurador-geral da República, Paulo Gonet, defendeu a investigação do Instituto Iter, fundado pelo ministro André Mendonça, no inquérito sobre suposta venda de influência em tribunais superiores. Assinado em 2 de dezembro, o parecer foi …",
-   "link": "https://oantagonista.com.br/brasil/gonet-defende-investigacao-de-instituto-ligado-a-mendonca/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55698458002_5cda20d237_3k-e1796921248547.jpg",
-   "data": "2026-12-10T13:49:22-03:00"
-  },
-  {
-   "id": "571df4e7aba7",
-   "titulo": "“É o país sendo negociado nos bastidores”, diz advogada sobre ajuste fiscal",
-   "resumo": "No programa Última Análise desta quarta-feira (09), os convidados analisam negociações escusas de Lula por trás de ajuste fiscal.",
-   "link": "https://www.gazetadopovo.com.br/republica/e-o-pais-negociado-nos-bastidores-diz-advogada-sobre-lula-iv/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/07152816/lula-alcolumbre-1-960x540.jpg",
-   "data": "2026-12-10T13:28:39-03:00"
-  },
-  {
-   "id": "2be121330cd7",
-   "titulo": "Paulo Gonet defende gravação de conversas entre presos e advogados no STF",
-   "resumo": "Paulo Gonet contraria OAB e defende que o STF permita o monitoramento de conversas entre presos e advogados em unidades federais. Entenda os argumentos.",
-   "link": "https://www.gazetadopovo.com.br/republica/paulo-gonet-defende-gravacao-de-conversas-entre-presos-e-advogados-no-stf/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/10132527/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-63-1-960x540.jpg",
-   "data": "2026-12-10T13:25:24-03:00"
-  },
-  {
-   "id": "0c1cad3800fa",
-   "titulo": "Fux retira pedido de julgamento presencial sobre escala 5×2 no STF",
-   "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), retirou nesta quinta-feira, 10, o pedido de destaque que havia interrompido o julgamento virtual sobre a implementação da escala de trabalho 5×2. Agora, a análise poderá ser retomada. …",
-   "link": "https://oantagonista.com.br/brasil/fux-retira-pedido-de-julgamento-presencial-sobre-escala-5x2-no-stf/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55549422900_2901aba5d8_4k-scaled-e1790675608729.jpg",
-   "data": "2026-12-10T13:20:46-03:00"
-  },
-  {
-   "id": "84216ad06da5",
-   "titulo": "Senado aprova ajuste fiscal do governo após negociações; texto segue para análise da Câmara",
-   "resumo": "Relator Camilo Santana retirou dispositivos sobre a escala de trabalho 5x2 e alterou regras de financiamento de fundo de investimentos. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/senado-aprova-ajuste-fiscal-primeiro-turno-mudancas-camilo-santana/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/10125254/camilo-santana-com-davi-alcolumbre-foto-geraldo-magela-agenda-senado-960x540.jpg",
-   "data": "2026-12-10T13:13:09-03:00"
-  },
-  {
-   "id": "9a0c45a2157c",
-   "titulo": "Senado aprova PEC do ajuste fiscal: como votaram os senadores nos dois turnos",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-como-votaram-os-senadores.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/S2uv3Jv94Zuz-zbktdRTbEu7zYQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/8/65yd5lQQaHHbLJpsH9bQ/globo-canal-4-20261208-2000-frame-97195.jpeg",
-   "data": "2026-12-10T13:05:25-03:00"
-  },
-  {
-   "id": "997d1fdfddd2",
-   "titulo": "Senado aprova PEC do ajuste fiscal após mudanças no texto; entenda como ficou a proposta",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-em-primeiro-turno-apos-recuo-sobre-5x2-e-financiamento-de-fundo-de-investimentos.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/S2uv3Jv94Zuz-zbktdRTbEu7zYQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/8/65yd5lQQaHHbLJpsH9bQ/globo-canal-4-20261208-2000-frame-97195.jpeg",
-   "data": "2026-12-10T12:41:17-03:00"
-  },
-  {
-   "id": "2400778d888f",
-   "titulo": "Fux desiste de plenário físico para julgar 5×2 e Dino pede sessão a Fachin",
-   "resumo": "Flávio Dino libera ações para julgamento definitivo e Edson Fachin decidirá a data; nova jornada de trabalho entra em vigor em 16 de dezembro. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/fux-desiste-plenario-fisico-julgar-5x2-dino-pede-sessao-a-fachin/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/10123159/stf-sessao-15-09-2026-foto-rosinei-coutinho-stf-960x540.jpg",
-   "data": "2026-12-10T12:38:11-03:00"
-  },
-  {
-   "id": "c13cdc291344",
-   "titulo": "Eurodeputado diz que governo Lula está “nas mãos do narcosocialismo”",
-   "resumo": "Eurodeputado do Vox fez a acusação contra o governo Lula ao comentar a tentativa de assassinato contra o presidente da Colômbia",
-   "link": "https://www.gazetadopovo.com.br/mundo/eurodeputado-diz-governo-lula-esta-maos-narcosocialismo/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/10122109/vox.acusa_.lula_-960x540.jpg",
-   "data": "2026-12-10T12:22:23-03:00"
-  },
-  {
-   "id": "f3304d6107f5",
-   "titulo": "PGR defende que Polícia Federal investigue instituto ligado a André Mendonça",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/10/pgr-defende-abertura-de-investigacao-da-pf-contra-instituto-ligado-a-andre-mendonca.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/ldgzRjZcSJRT4qHvZV9lPdJVX-Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/G/SlZ1oxRQS5e696yBBlfQ/55590654107-4186887e84-k.jpg",
-   "data": "2026-12-10T12:20:15-03:00"
-  },
-  {
-   "id": "e0063b798090",
-   "titulo": "Relator anuncia mudanças no texto da PEC do ajuste fiscal",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/10/relator-anuncia-ajustes-na-pec-do-ajuste-fiscal.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/unPKAg-wNO7LR_R4cUXHnAoyMjo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/c/Qy4gR6SVm256SM1UBqDg/camilo-santana-dnok.jpg",
-   "data": "2026-12-10T11:57:23-03:00"
-  },
-  {
-   "id": "fb3d20665f65",
-   "titulo": "Pacote fiscal vira vale-tudo no Congresso: veja o que entrou e o que já saiu da proposta",
-   "resumo": "Vaivém no pacote fiscal no Congresso passa por vapes, imposto do pecado, mudanças na escala 5x2 e doações empresariais a campanhas",
-   "link": "https://www.gazetadopovo.com.br/economia/pacote-fiscal-pl-pec-camara-senado/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/10113234/congresso-nacional-vaivem-pacote-fiscal-960x540.jpg",
-   "data": "2026-12-10T11:55:18-03:00"
-  },
-  {
-   "id": "b023ae4b1e17",
-   "titulo": "22 estados e o DF têm leis que obrigam condomínios a denunciarem violência conta a mulher",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/10/22-estados-e-o-df-tem-leis-que-obrigam-condominios-a-denunciarem-violencia-conta-a-mulher.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/gPEY7ccdVNFjE_tqZHMZTmYOGIw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/0/NHutjcSlehkm6Eo1cmOQ/edicao-imagens-g1-20-.png",
-   "data": "2026-12-10T11:00:00-03:00"
-  },
-  {
-   "id": "5b73135c9c51",
-   "titulo": "Senado fixa CBS em 10,5% e fica abaixo dos 11,3% calculados pelo TCU",
-   "resumo": "Imposto que substituirá PIS e Cofins pode ser reduzido no futuro e terá acompanhamento contínuo. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/economia/senado-fixa-cbs-10-5-abaixo-11-3-calculados-pelo-tcu/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/10100319/real-notas-dinheiro-foto-marcello-casal-jr-agencia-brasil-1-960x540.jpg",
-   "data": "2026-12-10T10:35:30-03:00"
-  },
-  {
-   "id": "9d66c629f1ad",
-   "titulo": "Valdemar viaja aos EUA para se encontrar com Eduardo Bolsonaro na tentativa de debelar crise no PL",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/10/valdemar-viaja-aos-eua-para-se-encontrar-com-eduardo-bolsonaro-na-tentativa-de-debelar-crise-no-pl.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/lqM-__QXGx1owfOsQSFPdd9_Q3Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/h/stWLHkTaKtdr1CCbAYAw/pl-imprensa-mcajr-abr-2311222328.jpg",
-   "data": "2026-12-10T10:29:30-03:00"
-  },
-  {
-   "id": "dea030c8ea0f",
-   "titulo": "Um deputado do PT de MG na Secom?",
-   "resumo": "O deputado federal Reginaldo Lopes (PT-MG, foto) avisou a aliados na noite de quarta-feira, 9, ter sido chamado pelo presidente Lula (PT) para chefiar a Secretaria de Comunicação Social (Secom) da Presidência no próximo governo, publicou a …",
-   "link": "https://oantagonista.com.br/brasil/um-deputado-do-pt-de-mg-na-secom/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Reginaldo-Lopes.jpg",
-   "data": "2026-12-10T09:22:09-03:00"
   },
   {
    "id": "65623974acf8",
@@ -418,42 +490,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-09T23:26:00-03:00"
-  },
-  {
-   "id": "7a3b16bdd20c",
-   "titulo": "Erika Hilton espera conversa com Lula antes de decidir se vai para o PT",
-   "resumo": "A deputada federal Erika Hilton (PSOL-SP) aguarda uma reunião com o presidente Luiz Inácio Lula da Silva (PT) para decidir se deixa o partido atual e se filia à legenda do presidente. Ela confirmou a expectativa nesta quarta-feira, 9, um di…",
-   "link": "https://oantagonista.com.br/brasil/erika-hilton-espera-conversa-com-lula-antes-de-decidir-se-vai-para-o-pt/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Erika-Hilton-e-Lula.png",
-   "data": "2026-12-09T21:55:56-03:00"
-  },
-  {
-   "id": "4e7589f9452b",
-   "titulo": "Após vencer eleições, Lula dá golpe na escala 6×1",
-   "resumo": "Acabar com a escala 6×1 foi uma das promessas trabalhistas exploradas por Lula durante a campanha eleitoral. Mas uma mudança incluída na PEC do ajuste fiscal pelo relator, senador Camilo Santana (PT-CE), abre caminho para que trabalhadores …",
-   "link": "https://oantagonista.com.br/brasil/apos-vencer-eleicoes-lula-da-golpe-na-escala-6x1/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55693260056_3f6334368b_o-1-e1796641909942.jpg",
-   "data": "2026-12-09T21:51:46-03:00"
-  },
-  {
-   "id": "3343e24a47ce",
-   "titulo": "Trabuco ganha apelido de “senhor tributo”, diz líder da oposição",
-   "resumo": "O líder da oposição na Câmara, Cabo Gilberto Silva (PL-PB), ironizou nesta quarta-feira, 9, o futuro ministro da Fazenda, Luiz Carlos Trabuco, ao afirmar que ele já começa a ganhar um apelido entre os brasileiros: “senhor tributo”. A declar…",
-   "link": "https://oantagonista.com.br/brasil/trabuco-ganha-apelido-de-senhor-tributo-diz-lider-da-oposicao/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/cabo-gilberto-silva-3-1.jpg",
-   "data": "2026-12-09T21:32:42-03:00"
-  },
-  {
-   "id": "35ec92a1753c",
-   "titulo": "Caso Master: PGR deve pedir para investigar Toffoli, Moraes e Nunes Marques",
-   "resumo": "O procurador-geral da República, Paulo Gonet, indicou na noite desta quarta-feira, 9, que deve se manifestar a favor de pedidos de investigação mirando os ministros Dias Toffoli, Alexandre de Moraes e Kassio Nunes Marques, citados como even…",
-   "link": "https://oantagonista.com.br/brasil/caso-master-pgr-deve-pedir-para-investigar-toffoli-moraes-e-nunes-marques/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55251167765_21601cc0d6_k.jpg",
-   "data": "2026-12-09T21:31:33-03:00"
   },
   {
    "id": "e3e190f0a16b",
@@ -481,42 +517,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-09T17:40:00-03:00"
-  },
-  {
-   "id": "4073f5bd2d90",
-   "titulo": "Senado aprova proposta que torna feminicídio e estupro imprescritíveis",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-09T17:13:00-03:00"
-  },
-  {
-   "id": "74afb5e3ef9e",
-   "titulo": "Comissão do Senado aprova CBS de 10,5% para 2027",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-do-senado-aprova-cbs-de-105-para-2027\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/ima…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-do-senado-aprova-cbs-de-105-para-2027",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-09T15:43:00-03:00"
-  },
-  {
-   "id": "6c174a0f5c57",
-   "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-08T22:09:00-03:00"
-  },
-  {
-   "id": "58f14b604842",
-   "titulo": "Entenda o que muda com a PEC que reduz a maioridade penal",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/ass…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-08T20:57:00-03:00"
   }
  ]
 }
