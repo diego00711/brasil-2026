@@ -1,10 +1,379 @@
 {
- "atualizado": "2026-12-12T01:06:22.205636-03:00",
+ "atualizado": "2026-12-12T17:38:10.060424-03:00",
  "total": 57,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
+  {
+   "id": "d119e6b15e0f",
+   "titulo": "Cleitinho corta patrocínio de R$ 15 mi de estatal ao Carnaval de BH",
+   "resumo": "Governador eleito do Estado anunciou que retirará recursos da Codemge destinados à festa de 2027 e buscará patrocínio privado",
+   "link": "https://www.poder360.com.br/poder-brasil/cleitinho-corta-patrocinio-de-r-15-mi-de-estatal-ao-carnaval-de-bh/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-12T17:28:14-03:00"
+  },
+  {
+   "id": "7b2e60a4fcb8",
+   "titulo": "Lula deixa anúncio de novos ministros para depois da cúpula do G20",
+   "resumo": "Lula adia anúncio de novos ministros para depois da cúpula do G20 e avança nas negociações com partidos para definir a composição do governo",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-deixa-anuncio-de-novos-ministros-para-depois-da-cupula-do-g20/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/12171231/lula-live-janones-960x540.jpg",
+   "data": "2026-12-12T17:25:14-03:00"
+  },
+  {
+   "id": "353cd17d917f",
+   "titulo": "Palmeiras perde e deixa Copa Intercontinental com R$ 11,2 milhões",
+   "resumo": "Clube brasileiro foi eliminado nos pênaltis pelo Mamelodi Sundowns, que agora encara o PSG na decisão",
+   "link": "https://www.poder360.com.br/poder-sportsmkt/palmeiras-perde-e-deixa-copa-intercontinental-com-r-112-milhoes/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-12T17:18:21-03:00"
+  },
+  {
+   "id": "5a1706e0490f",
+   "titulo": "Entidade judaica questiona convite a Roger Waters para posse de Lula e pede providências à PGR",
+   "resumo": "Entidade judaica aciona PGR e comitê organizador contra show de Roger Waters na posse de Lula em Brasília. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/entidade-judaica-questiona-convite-a-roger-waters-para-posse-de-lula-e-pede-providencias-a-pgr/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04165440/roger-waters-lula-960x540.jpg",
+   "data": "2026-12-12T17:05:14-03:00"
+  },
+  {
+   "id": "1703f1b36d11",
+   "titulo": "Cleitinho corta verba de estatal para o Carnaval de BH",
+   "resumo": "O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), anunciou neste sábado, 12, o cancelamento de um patrocínio de R$ 15 milhões da estatal Codemge (Companhia de Desenvolvimento de Minas Gerais) para o Carnaval de Belo Hor…",
+   "link": "https://oantagonista.com.br/brasil/cleitinho-corta-verba-de-estatal-para-o-carnaval-de-bh/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/Cleitinho-Azevedo.jpg",
+   "data": "2026-12-12T17:05:14-03:00"
+  },
+  {
+   "id": "12b23d4215e3",
+   "titulo": "Estado dos EUA decreta emergência depois de ataques cibernéticos",
+   "resumo": "Governador de Maryland atribuiu incidentes de segurança ao uso de IA e aponta crescimento de 60% em ataques recentes",
+   "link": "https://www.poder360.com.br/poder-internacional/estado-dos-eua-decreta-emergencia-depois-de-ataques-ciberneticos/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-12T16:54:58-03:00"
+  },
+  {
+   "id": "4f10693d9919",
+   "titulo": "Família Bolsonaro negocia com Valdemar maior controle sobre estrutura do PL",
+   "resumo": "Valdemar Costa Neto se reúne com Flávio e Eduardo Bolsonaro nos EUA para discutir mudanças no PL em meio a divergências internas.",
+   "link": "https://www.gazetadopovo.com.br/republica/familia-bolsonaro-negocia-com-valdemar-maior-controle-sobre-estrutura-do-pl/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/12164105/flavio-eduardo-valdemar-960x540.jpg",
+   "data": "2026-12-12T16:53:30-03:00"
+  },
+  {
+   "id": "ab017905657c",
+   "titulo": "Cleitinho cancela repasse de R$ 15 milhões ao carnaval de Belo Horizonte",
+   "resumo": "Governador eleito de Minas Gerais, Cleitinho Azevedo veta verba de estatal para blocos e prioriza dívida bilionária. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/brasil/cleitinho-cancela-repasse-de-r-15-milhoes-ao-carnaval-de-belo-horizonte/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/07171111/Cleitinho_2134x1200-960x540.jpg",
+   "data": "2026-12-12T16:37:13-03:00"
+  },
+  {
+   "id": "2cdadd2ab074",
+   "titulo": "Hackers roubam dados de 575 mil passageiros de aéreas europeias",
+   "resumo": "Ao menos 3 companhias de baixo custo foram afetadas: Ryanair, Wizz Air e Jet2",
+   "link": "https://www.poder360.com.br/poder-internacional/hackers-roubam-dados-de-575-mil-passageiros-de-aereas-europeias/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-12T16:34:52-03:00"
+  },
+  {
+   "id": "4ef5b2044247",
+   "titulo": "Dino quer estender súmula contra pautas-bomba ao Judiciário; entenda o impacto",
+   "resumo": "Proposta pode ampliar limitação sobre penduricalhos. Ministro antecipou entendimento contrário a contestações. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/dino-quer-estender-sumula-contra-pautas-bomba-ao-judiciario-entenda-o-impacto/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/12153751/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-83-960x540.jpg",
+   "data": "2026-12-12T16:29:43-03:00"
+  },
+  {
+   "id": "5b1109402fc4",
+   "titulo": "Sarney segue internado em São Luís sem previsão de alta",
+   "resumo": "Ex-presidente de 96 anos está em bom estado geral e recebe tratamento para infecção do trato urinário",
+   "link": "https://www.poder360.com.br/poder-brasil/sarney-segue-internado-em-sao-luis-sem-previsao-de-alta/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-12T16:28:17-03:00"
+  },
+  {
+   "id": "beb501fc47fb",
+   "titulo": "AGU pede rejeição de ação da CNI sobre nova jornada de trabalho",
+   "resumo": "A Advocacia-Geral da União (AGU) pediu ao Supremo Tribunal Federal (STF) que rejeite a ação da Confederação Nacional da Indústria (CNI) contra as regras do governo para a implementação da nova jornada de trabalho. Em manifestação enviada ne…",
+   "link": "https://oantagonista.com.br/brasil/agu-pede-rejeicao-de-acao-da-cni-sobre-nova-jornada-de-trabalho/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2024/10/dji_0990-scaled-e1728415463158.jpg",
+   "data": "2026-12-12T16:14:08-03:00"
+  },
+  {
+   "id": "0abdbd964207",
+   "titulo": "AGU pede ao Supremo que rejeite ação sobre o fim da 6 X 1",
+   "resumo": "Governo pede rejeição de pedido da CNI; emenda reduz jornada para 42 horas semanais a partir de 16 de dezembro",
+   "link": "https://www.poder360.com.br/poder-governo/agu-pede-ao-supremo-que-rejeite-acao-sobre-o-fim-da-6-x-1/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-12T15:55:04-03:00"
+  },
+  {
+   "id": "858aea9cab78",
+   "titulo": "Figurante de “Batman” é preso por roubar dados do governo dos EUA",
+   "resumo": "Joe Rittenhouse foi conselheiro do Departamento de Estado e responde por furto de dados de passaportes e vistos",
+   "link": "https://www.poder360.com.br/poder-internacional/figurante-de-batman-e-preso-por-roubar-dados-do-governo-dos-eua/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-12T15:47:51-03:00"
+  },
+  {
+   "id": "5d94dac51c69",
+   "titulo": "EUA têm plano para invadir Cuba ainda em 2026, diz revista",
+   "resumo": "Segundo jornais norte-americanos, governo Trump pressiona até 6 líderes cubanos, como Díaz-Canel, a se exilarem na Turquia",
+   "link": "https://www.poder360.com.br/poder-internacional/eua-tem-plano-para-invadir-cuba-ainda-em-2026-diz-revista/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-12T15:40:30-03:00"
+  },
+  {
+   "id": "2f7e7fabe6e9",
+   "titulo": "José Sarney é hospitalizado no Maranhão",
+   "resumo": "O ex-presidente José Sarney, 96 anos, foi internado nesta semana em um hospital de São Luís, no Maranhão, para tratar uma infecção",
+   "link": "https://www.gazetadopovo.com.br/republica/jose-sarney-e-hospitalizado-no-maranhao/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/10/07211556/jose-sarney-960x540.jpg",
+   "data": "2026-12-12T15:06:50-03:00"
+  },
+  {
+   "id": "cc50975e9f5b",
+   "titulo": "Queriam que Janja recebesse dinheiro do Vorcaro, diz Lula sobre posse",
+   "resumo": "Presidente comenta críticas ao financiamento da estrutura do evento durante live com André Janones e a primeira-dama",
+   "link": "https://www.poder360.com.br/poder-governo/queriam-que-janja-recebesse-dinheiro-do-vorcaro-diz-lula-sobre-posse/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/yLVTvlPIfzw/hqdefault.jpg",
+   "data": "2026-12-12T14:59:06-03:00"
+  },
+  {
+   "id": "27753cf5b477",
+   "titulo": "Lula critica empresários: “Não sabem o que é jornada de trabalho”",
+   "resumo": "Presidente afirma que setor não sabe o que é acordar às 5h da manhã e entra na Justiça para \"atrapalhar\" o que foi votado, em referência aos questionamentos no Supremo sobre a implementação das novas regras do fim da 6 X 1",
+   "link": "https://www.poder360.com.br/poder-governo/lula-critica-empresarios-nao-sabem-o-que-e-a-jornada-de-trabalho/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/MtdPDrhX708/hqdefault.jpg",
+   "data": "2026-12-12T14:57:59-03:00"
+  },
+  {
+   "id": "0135c4bd8a44",
+   "titulo": "Flávio Bolsonaro pede a Fachin que tire caso de emendas de Dino",
+   "resumo": "O senador Flávio Bolsonaro (PL-RJ) pediu ao presidente do Supremo Tribunal Federal (STF), Edson Fachin, que derrube a suspensão de 14 emendas de sua autoria ao Orçamento de 2027, no valor de R$ 79,3 milhões. A defesa também quer retirar o c…",
+   "link": "https://oantagonista.com.br/brasil/flavio-bolsonaro-pede-a-fachin-que-tire-caso-de-emendas-de-dino/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/156a0214-d77d-4853-a232-544d6538dece-scaled.jpg",
+   "data": "2026-12-12T14:56:32-03:00"
+  },
+  {
+   "id": "000ab9381c9d",
+   "titulo": "Lula deixa anúncio de novos ministros para depois de viagem",
+   "resumo": "Lula (PT) adiou para a próxima semana o anúncio de novos ministros do governo. Durante transmissão ao lado do deputado André Janones (Rede-MG), neste sábado, 12, o petista disse que divulgará os nomes depois de retornar de uma viagem aos Es…",
+   "link": "https://oantagonista.com.br/brasil/lula-deixa-anuncio-de-novos-ministros-para-depois-de-viagem/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/lula-e-janones.png",
+   "data": "2026-12-12T14:37:04-03:00"
+  },
+  {
+   "id": "8a370b195579",
+   "titulo": "Lula participa de live neste sábado (12)",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/ao-vivo/lula-live-dezembro.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/bBMyq1K4Gzw16g21Mo-dEkA97RQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/T/F5yFvJSxK0RDu1EipP9w/captura-de-tela-2026-12-12-113955.png",
+   "data": "2026-12-12T13:46:17-03:00"
+  },
+  {
+   "id": "04ea8e864423",
+   "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-12T13:46:00-03:00"
+  },
+  {
+   "id": "01830242c491",
+   "titulo": "Lula contesta pedidos de adiamento da escala 5x2",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/im…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-12T13:26:00-03:00"
+  },
+  {
+   "id": "2ea1ff7e1a0e",
+   "titulo": "Lula diz ter ligado para Gonet contra adiamento da escala 5×2",
+   "resumo": "Lula criticou neste sábado, 12, o parecer da Procuradoria-Geral da República (PGR) que pediu ao Supremo Tribunal Federal (STF) mais prazo para a implementação da primeira etapa do fim da escala 6×1. O petista afirmou que não há motivo para …",
+   "link": "https://oantagonista.com.br/brasil/lula-diz-ter-ligado-para-gonet-contra-adiamento-da-escala-5x2/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Lula-e-Janones-em-live.png",
+   "data": "2026-12-12T13:18:32-03:00"
+  },
+  {
+   "id": "c1f9f36e46d7",
+   "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-eb…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-12T13:06:00-03:00"
+  },
+  {
+   "id": "b074855f76ff",
+   "titulo": "Janja anuncia novos artistas para shows da posse de Lula",
+   "resumo": "A primeira-dama Janja da Silva anunciou neste sábado, 12, novos artistas confirmados para os shows da posse de Lula, em Brasília. A programação, batizada de “Festival do Brasil”, terá apresentações de Zeca Pagodinho, Maria Rita, MC Cabelinh…",
+   "link": "https://oantagonista.com.br/brasil/janja-anuncia-novos-artistas-para-shows-da-posse-de-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Janja-Janones-e-Lula.png",
+   "data": "2026-12-12T12:41:57-03:00"
+  },
+  {
+   "id": "a611f2763c54",
+   "titulo": "Partidos vão ao STF contra arredondamento do TSE que beneficiou PSOL e Rede",
+   "resumo": "Corte eleitoral decidiu aplicar norma da ABNT e federação ultrapassou cláusula de barreira. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/partidos-vao-ao-stf-contra-arredondamento-do-tse-que-beneficiou-psol-rede/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/12115419/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-81-960x540.jpg",
+   "data": "2026-12-12T12:23:04-03:00"
+  },
+  {
+   "id": "8c3edd992c95",
+   "titulo": "Ao lado de Lula, Janja anuncia shows de Zeca Pagodinho, Maria Rita e Xamã na posse; veja lista",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/12/em-live-com-lula-e-janones-janja-anuncia-atracoes-da-posse-presidencial.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/TR05FZmniB57VBLH_UnMuu1enqI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/F/DEPd68RGCiOPacbAT6XQ/janjapalooza-frame-3819.jpeg",
+   "data": "2026-12-12T12:22:51-03:00"
+  },
+  {
+   "id": "b895cc75f4bc",
+   "titulo": "Lula aparece com olhos avermelhados em live após cirurgia; entenda o procedimento",
+   "resumo": "",
+   "link": "https://g1.globo.com/saude/noticia/2026/12/12/lula-olhos-vermelhos-live-entenda-blefaroplastia.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/OBpGaTujEoHqucbZVHvWNpO-jns=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/n/USRZflQWAyAmEYnrY4jA/captura-de-tela-2026-12-12-122112.png",
+   "data": "2026-12-12T12:05:23-03:00"
+  },
+  {
+   "id": "39cc5bc07ac7",
+   "titulo": "Lula fala em 'reforma política' e 'reforma do Judiciário' e diz que enviará projeto contra supersalários",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/12/lula-fala-em-reforma-politica-e-reforma-do-judiciario-e-diz-que-enviara-projeto-contra-supersalarios.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/o7iYbBRBwzLG19vaqmG2iagkxoE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/D/DJPcFIQYuQ33jsyH6l9Q/h1040-yt-live-lula-sabado-12122026-frame-137918.jpeg",
+   "data": "2026-12-12T12:04:45-03:00"
+  },
+  {
+   "id": "9cee418cdb2d",
+   "titulo": "Nunes diz que fim da escala 6×1 pode elevar custo do transporte em SP",
+   "resumo": "O prefeito de São Paulo, Ricardo Nunes (MDB), deve anunciar na segunda quinzena de dezembro o valor da passagem de ônibus para 2027. A tarifa atual é de R$ 5,30, e o cálculo, segundo o prefeito, está sendo afetado pelas incertezas sobre a r…",
+   "link": "https://oantagonista.com.br/brasil/nunes-diz-que-fim-da-escala-6x1-pode-elevar-custo-do-transporte-em-sp/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Ricardo-Nunes-em-onibus.png",
+   "data": "2026-12-12T12:04:31-03:00"
+  },
+  {
+   "id": "1b03b4c32a0c",
+   "titulo": "Em live, Lula fala em reforma política e do Judiciário e diz que enviará projeto contra supersalários",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/ZsTIFDnw0im1wvyRKGu1IKoWuXg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/m/kpv80XQDKq1bxPtmZUOw/whatsapp-image-2026-12-12-at-11.38.04.jpeg",
+   "data": "2026-12-12T11:38:02-03:00"
+  },
+  {
+   "id": "4672fd557f76",
+   "titulo": "Carlos diz o que Eduardo Bolsonaro “mudou no STF”",
+   "resumo": "Carlos Bolsonaro (foto) atribuiu à atuação do irmão Eduardo Bolsonaro nos Estados Unidos mudanças na composição e na correlação de forças do Supremo Tribunal Federal (STF). Em publicação no X, o senador eleito afirmou neste sábado, 12, que …",
+   "link": "https://oantagonista.com.br/brasil/carlos-diz-o-que-eduardo-bolsonaro-mudou-no-stf/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/tribuna_16x9_corte_2133x1200.jpg",
+   "data": "2026-12-12T11:36:08-03:00"
+  },
+  {
+   "id": "1be633496ba0",
+   "titulo": "Conib aciona PGR contra convite a Roger Waters para posse de Lula",
+   "resumo": "A Confederação Israelita do Brasil (Conib) pediu à Procuradoria-Geral da República (PGR) e à organização da posse de Lula que reconsiderem o convite ao músico britânico Roger Waters para se apresentar na festa de 5 de janeiro. A entidade af…",
+   "link": "https://oantagonista.com.br/brasil/conib-aciona-pgr-contra-convite-a-roger-waters-para-posse-de-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/roger-waters.jpg",
+   "data": "2026-12-12T10:54:22-03:00"
+  },
+  {
+   "id": "87766c54af48",
+   "titulo": "Eduardo Bolsonaro confirma pedido de expulsão de Ana Campagnolo do PL",
+   "resumo": "O ex-deputado federal Eduardo Bolsonaro (foto) confirmou ter pedido ao presidente do PL, Valdemar Costa Neto, a expulsão da deputada estadual Ana Campagnolo (PL-SC). Em entrevista ao Correio da Manhã, ele defendeu que a parlamentar deixe a …",
+   "link": "https://oantagonista.com.br/brasil/eduardo-bolsonaro-confirma-pedido-de-expulsao-de-ana-campagnolo-do-pl/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/enhance_upscale_image_04.png",
+   "data": "2026-12-12T10:03:03-03:00"
+  },
+  {
+   "id": "7bd2e80f8d01",
+   "titulo": "Resumo da semana: dinheiro de Maduro é rastreado e encontra rede internacional de corrupção",
+   "resumo": "Os principais assuntos da semana estão reunidos no especial de melhores momentos do Gazeta Agora. Acompanhe.",
+   "link": "https://www.gazetadopovo.com.br/republica/resumo-da-semana-dinheiro-de-maduro-e-rastreado-e-encontra-rede-internacional-de-corrupcao/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/11155306/thumb-gazeta-agora_cortes-1-14-960x540.jpg",
+   "data": "2026-12-12T09:31:00-03:00"
+  },
+  {
+   "id": "0fadf02c1c8a",
+   "titulo": "“Não falei mais com ela”, diz Flávio Bolsonaro sobre Michelle",
+   "resumo": "O senador Flávio Bolsonaro (PL-RJ) disse nesta sexta-feira, 11, que não mantém mais contato com a madrasta, Michelle Bolsonaro, e a criticou por divergências durante sua campanha presidencial. “Durante a campanha, ela me trouxe problemas. N…",
+   "link": "https://oantagonista.com.br/brasil/nao-falei-mais-com-ela-diz-flavio-bolsonaro-sobre-michelle/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Captura-de-Tela-2026-11-20-as-08.15.12-e1795176297380.png",
+   "data": "2026-12-12T08:54:13-03:00"
+  },
+  {
+   "id": "59d5908e8cd7",
+   "titulo": "STJ impõe nova derrota a Thiago Brennand",
+   "resumo": "A Quinta Turma do Superior Tribunal de Justiça (STJ) manteve a condenação de Thiago Brennand a um ano e oito meses de prisão, em regime inicial semiaberto, pela agressão à modelo Alliny Helena Gomes em uma academia de São Paulo. Por unanimi…",
+   "link": "https://oantagonista.com.br/brasil/stj-impoe-nova-derrota-a-thiago-brennand/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/07/Captura-de-Tela-2026-07-11-as-17.53.06.png",
+   "data": "2026-12-12T08:42:01-03:00"
+  },
+  {
+   "id": "bb5226cb788a",
+   "titulo": "Em encontro com Valdemar, Flávio e Eduardo defendem PL mais ideológico",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/12/valdemar-encontra-eduardo-e-flavio-nos-eua-em-meio-a-racha-no-pl.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/oGNkrQXkyL_b-KeUQjj9hA5g31E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/5/i2jI5HQJAN7FfLBShWjA/valdemar-bolsonaro-1200px.jpg",
+   "data": "2026-12-12T08:23:44-03:00"
+  },
+  {
+   "id": "d099173760fb",
+   "titulo": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/12/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/Zdfa0UknuEWc9cAGj8_wv5rjX-w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/1/EZzeXRRpeb0XrHD8RAmw/padilha-fonteles.png",
+   "data": "2026-12-12T02:00:00-03:00"
+  },
+  {
+   "id": "845ea9026cb4",
+   "titulo": "Dono de laboratório citado em denúncia ao MPF se tornou o maior importador de tirzepatida do país em 2026",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/12/dono-de-laboratorio-citado-em-denuncia-ao-mpf-se-tornou-o-maior-importador-de-tirzepatida-do-pais-em-2026.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/YUcwcAoJRy8dYoehErgxjRTOO0s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/R/hlbYC5TPml45YBzJm4Bw/print-poata-2.png",
+   "data": "2026-12-12T02:00:00-03:00"
+  },
   {
    "id": "91d62486384f",
    "titulo": "Justiça avalia transferir investigações contra Lulinha para a primeira instância",
@@ -13,15 +382,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/12004308/Lulinha-Roberta-e-Lula-1-960x540.jpg",
    "data": "2026-12-12T00:43:00-03:00"
-  },
-  {
-   "id": "0749b1078fd4",
-   "titulo": "Políticos de esquerda criticam Gonet por defender adiar 5 X 2",
-   "resumo": "Em parecer enviado ao STF, Gonet pediu uma extensão do prazo para as empresas se adaptarem à nova legislação",
-   "link": "https://www.poder360.com.br/poder-congresso/politicos-de-esquerda-criticam-gonet-por-defender-adiar-5-x-2/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/erika-hilton-x.jpg",
-   "data": "2026-12-12T00:24:46-03:00"
   },
   {
    "id": "d6bd480c6474",
@@ -69,15 +429,6 @@
    "data": "2026-12-12T00:00:00-03:00"
   },
   {
-   "id": "e235c1ece739",
-   "titulo": "Carlos Alberto de Nóbrega se aposenta e “SBT” encerra “A Praça é Nossa”",
-   "resumo": "Humorista comandou o programa no SBT por 39 anos; exibição continuará na grade com reprises",
-   "link": "https://www.poder360.com.br/poder-midia/carlos-alberto-de-nobrega-se-aposenta-e-sbt-encerra-a-praca-e-nossa/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-11T23:19:31-03:00"
-  },
-  {
    "id": "41a5a3d0296f",
    "titulo": "André Mendonça classifica investigação contra instituto como tentativa de coação",
    "resumo": "Ministro André Mendonça nega irregularidades no Instituto Iter e afirma que pedido de investigação de Flávio Dino é uma tentativa de intimidação no STF.",
@@ -96,195 +447,6 @@
    "data": "2026-12-11T22:52:46-03:00"
   },
   {
-   "id": "f4b2bdf3be1f",
-   "titulo": "Flávio e Eduardo pedem a Valdemar comando de fundação do PL",
-   "resumo": "Encontro nos EUA tenta conter racha interno após atritos entre Eduardo Bolsonaro e Nikolas Ferreira, que divergem sobre rumos do partido",
-   "link": "https://www.poder360.com.br/poder-partidos-politicos/flavio-e-eduardo-pedem-a-valdemar-comando-de-fundacao-do-pl/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/Reuniao-do-PL-com-os-irmaos-Bolsonaro-11-dez-2026.png",
-   "data": "2026-12-11T22:40:32-03:00"
-  },
-  {
-   "id": "3eab01a4299a",
-   "titulo": "DF e mais 3 Estados entram em alerta por alta em casos de covid",
-   "resumo": "A incidência de casos graves de covid-19 é maior entre crianças menores de 2 anos e a mortalidade é mais elevada entre os idosos",
-   "link": "https://www.poder360.com.br/poder-saude/df-e-mais-3-estados-entram-em-alerta-por-alta-em-casos-de-covid/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-11T22:31:00-03:00"
-  },
-  {
-   "id": "6c18b9127135",
-   "titulo": "Fachin diz que cuida da imagem do STF ao não colocar crise “debaixo do tapete”",
-   "resumo": "Declaração de Fachin ocorre em meio ao desgaste causado pelas investigações sobre menções a ministros no caso Master.",
-   "link": "https://www.gazetadopovo.com.br/republica/fachin-diz-que-cuida-da-imagem-do-stf-ao-nao-colocar-crise-debaixo-do-tapete/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/11221438/fachin-1-960x540.jpg",
-   "data": "2026-12-11T22:16:11-03:00"
-  },
-  {
-   "id": "0f8af2d87429",
-   "titulo": "Veja fotos da promulgação do pacote fiscal de Lula no Congresso",
-   "resumo": "Cerimônia foi realizada no plenário do Senado nesta 6ª feira (11.dez); ministro Bruno Moretti e presidentes das duas Casas participaram do evento",
-   "link": "https://www.poder360.com.br/poder-congresso/veja-fotos-da-promulgacao-do-pacote-fiscal-de-lula-no-congresso/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/Design-sem-nome-2026-12-11T202600.017.jpg",
-   "data": "2026-12-11T21:55:33-03:00"
-  },
-  {
-   "id": "b2f827f2cda5",
-   "titulo": "Alcolumbre enquadra o Senado como instituição de ciência e inovação",
-   "resumo": "Um ato assinado em 3 de novembro pelo presidente do Senado, Davi Alcolumbre (União-AP), incluiu a Casa na categoria de Instituição Científica, Tecnológica e de Inovação (ICT) pública. É a mesma natureza jurídica de Fiocruz, Embrapa e univer…",
-   "link": "https://oantagonista.com.br/brasil/alcolumbre-enquadra-o-senado-como-instituicao-de-ciencia-e-inovacao/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/55590198696_2e6daf222f_b.jpg",
-   "data": "2026-12-11T21:53:35-03:00"
-  },
-  {
-   "id": "38994a9084f5",
-   "titulo": "Flávio critica Michelle por não apoiar Marinho para o Senado",
-   "resumo": "Senador afirma que madrasta contraria orientação de Jair Bolsonaro e diz que ela \"não é tão jairzista assim\"",
-   "link": "https://www.poder360.com.br/poder-congresso/flavio-critica-michelle-por-nao-apoiar-marinho-para-o-senado/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-11T21:50:10-03:00"
-  },
-  {
-   "id": "547cc1b52ff6",
-   "titulo": "Governo do Rio devolverá à União prédio histórico do antigo Dops",
-   "resumo": "A decisão atende a uma recomendação feita pelo Ministério Público Federal",
-   "link": "https://www.poder360.com.br/poder-brasil/governo-do-rio-devolvera-a-uniao-predio-historico-do-antigo-dops/",
-   "fonte": "Poder360",
-   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712052&o=node",
-   "data": "2026-12-11T21:45:08-03:00"
-  },
-  {
-   "id": "f598312d89b8",
-   "titulo": "Brasil cumprimenta Eisenkot e diz que espera que novo governo de Israel trabalhe pela paz no Oriente Médio",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/11/brasil-cumprimenta-eisenkot-e-diz-que-espera-que-novo-governo-de-israel-trabalhe-pela-paz-no-oriente-medio.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/C794MgrHvep6Mgr5YZ_jKsN64d4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/3/8vDdDkQVO5n8eEAHz9NQ/videoframe-6566358.png",
-   "data": "2026-12-11T21:39:13-03:00"
-  },
-  {
-   "id": "96e587b99675",
-   "titulo": "Lula oferece o Ministério das Cidades a Kassab, presidente do PSD",
-   "resumo": "Reeleito para um novo e último mandato, Lula ofereceu o Ministério das Cidades ao presidente do PSD, Gilberto Kassab, para o governo que formará após a eleição de 2026. A informação é de aliados do petista. O convite foi feito durante reuni…",
-   "link": "https://oantagonista.com.br/brasil/lula-oferece-o-ministerio-das-cidades-a-kassab-presidente-do-psd/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/02/55061836951_f56abee387_k.jpg",
-   "data": "2026-12-11T21:34:26-03:00"
-  },
-  {
-   "id": "06922b466746",
-   "titulo": "77% das indústrias querem adiar reforma tributária, diz CNI",
-   "resumo": "Pesquisa mostra que 71% dos empresários temem impactos na produção e nas vendas com as novas regras; na 4ª feira (9.dez), o Senado aprovou uma alíquota de referência de 10,5% para a CBS em 2027",
-   "link": "https://www.poder360.com.br/reforma-tributaria-2027/77-das-industrias-querem-adiar-reforma-tributaria-diz-cni/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-11T21:26:37-03:00"
-  },
-  {
-   "id": "3df6346b47c9",
-   "titulo": "Ex-sócio de Vorcaro, Augusto Lima é internado em Brasília",
-   "resumo": "Lima está detido desde 28 de novembro; STF julgaria nesta 6ª feira (11.dez) a manutenção de sua prisão preventiva, mas o julgamento foi cancelado após caso voltar a André Mendonça",
-   "link": "https://www.poder360.com.br/poder-justica/ex-socio-de-vorcaro-augusto-lima-e-internado-em-brasilia/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-11T21:19:16-03:00"
-  },
-  {
-   "id": "97d982379a72",
-   "titulo": "Mendonça se emociona ao dizer que arrisca a vida ao enfrentar poderosos",
-   "resumo": "O ministro André Mendonça (foto), do Supremo Tribunal Federal (STF), se emocionou nesta sexta-feira, 11, ao dizer que arrisca a própria vida e imagem ao enfrentar poderosos. A declaração foi feita durante um evento da Associação Brasileira …",
-   "link": "https://oantagonista.com.br/brasil/mendonca-se-emociona-ao-dizer-que-arrisca-a-vida-ao-enfrentar-poderosos/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55590654107_48edf41a55_5k-scaled-e1795199328508.jpg",
-   "data": "2026-12-11T21:15:49-03:00"
-  },
-  {
-   "id": "8119324b22f6",
-   "titulo": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
-   "resumo": "",
-   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/ov8aFtPjC5biW2Mcvz8f1kRvWYw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/i/eB4dIcS8WIYruYDIV8Xw/videoframe-6056786.png",
-   "data": "2026-12-11T21:03:04-03:00"
-  },
-  {
-   "id": "feb18735b270",
-   "titulo": "Lula convida Kassab e Domingos Neto para Cidades e Agricultura",
-   "resumo": "Os convites foram feitos durante reunião no Palácio da Alvorada nesta 6ª feira (11.dez)",
-   "link": "https://www.poder360.com.br/poder-governo/lula-convida-kassab-e-domingos-neto-para-cidades-e-agricultura/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-11T20:48:05-03:00"
-  },
-  {
-   "id": "43b4871ff600",
-   "titulo": "PGR pede ao STF novo prazo para início da escala 5×2",
-   "resumo": "Em manifestação enviada ao Supremo Tribunal Federal nesta sexta-feira, 11, o procurador-geral da República, Paulo Gonet, defendeu que a primeira etapa da mudança na jornada de trabalho comece em outra data. O início está previsto para a pró…",
-   "link": "https://oantagonista.com.br/brasil/pgr-pede-ao-stf-novo-prazo-para-inicio-da-escala-5x2/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55501157982_407dc603d4_6k-scaled-e1789157295746.jpg",
-   "data": "2026-12-11T20:46:21-03:00"
-  },
-  {
-   "id": "b93d323120e8",
-   "titulo": "Irmão de Cleitinho recusa convite para posse de Lula",
-   "resumo": "O deputado federal eleito Gleidson Azevedo (Republicanos-MG, à direita) divulgou um vídeo nesta sexta-feira, 11, no qual recusa o convite para a posse do presidente Lula (PT), marcada para 5 de janeiro, em Brasília. No vídeo, o irmão do gov…",
-   "link": "https://oantagonista.com.br/brasil/irmao-de-cleitinho-recusa-convite-para-posse-de-lula/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/imagem_16x9_2133x1200.jpg",
-   "data": "2026-12-11T20:43:58-03:00"
-  },
-  {
-   "id": "1279113a203a",
-   "titulo": "Caso Lulinha pode deixar STF e ir para primeira instância",
-   "resumo": "PGR tem questionado competência de André Mendonça na condução de dois inquéritos contra o filho do presidente Lula.",
-   "link": "https://www.gazetadopovo.com.br/republica/caso-lulinha-pode-deixar-stf-e-ir-para-primeira-instancia/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/10/18121522/Lulinha-Roberta-e-Lula-1-960x540.jpg",
-   "data": "2026-12-11T20:40:00-03:00"
-  },
-  {
-   "id": "b1f517deebf5",
-   "titulo": "PGR recomenda adiar primeira etapa do fim da escala 6×1",
-   "resumo": "Gonet considera insuficiente o prazo para empresas se adaptarem à jornada de 42 horas semanais, que começará a valer em 16 de dezembro.",
-   "link": "https://www.gazetadopovo.com.br/economia/pgr-recomenda-adiar-primeira-etapa-do-fim-da-escala-6x1/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/11203350/pgr-paulo-gonet-960x540.jpg",
-   "data": "2026-12-11T20:35:51-03:00"
-  },
-  {
-   "id": "54fa3c1617df",
-   "titulo": "Defesa de Flávio Bolsonaro pede ao STF derrubada de bloqueio de emendas parlamentares e troca de relator",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/11/defesa-de-flavio-bolsonaro-pede-ao-stf-troca-de-relator-de-investigacao-e-derrubada-de-bloqueio-de-emendas-parlamentares.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/3x9LEw1tYiFB5wpDPyDJtZEJa1c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/X/FruFC6RRGeZAVckADOyQ/afp-20261031-d4zg6zt-v1-midres-usbrazilpolitics.jpg",
-   "data": "2026-12-11T20:18:21-03:00"
-  },
-  {
-   "id": "dc7c065681c1",
-   "titulo": "Volta das doações de empresas nas eleições tem articulação do Centrão, da direita e da esquerda",
-   "resumo": "A volta das doações empresariais nas eleições foi articulada por partidos do Centrão e setores da direita e da esquerda no Congresso",
-   "link": "https://www.gazetadopovo.com.br/republica/volta-das-doacoes-de-empresas-nas-eleicoes-tem-articulacao-do-centrao-da-direita-e-da-esquerda/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/11190124/plenario_congresso_2134x1200-960x540.jpg",
-   "data": "2026-12-11T20:15:09-03:00"
-  },
-  {
-   "id": "2bfde576d88e",
-   "titulo": "“Quero que o PL seja inquestionavelmente de direita”, diz Flávio",
-   "resumo": "O senador Flávio Bolsonaro (PL-RJ) reafirmou nesta sexta, 11, seu interesse em permanecer no Partido Liberal (PL), apesar das recentes polêmicas envolvendo integrantes da sigla. “Eu quero ficar no partido, eu quero arrumar a casa, eu quero …",
-   "link": "https://oantagonista.com.br/brasil/quero-que-o-pl-seja-inquestionavelmente-de-direita-diz-flavio/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Captura-de-Tela-2026-11-20-as-08.15.12-e1795176297380.png",
-   "data": "2026-12-11T20:10:02-03:00"
-  },
-  {
    "id": "9d0a18842416",
    "titulo": "Congresso promulga emenda constitucional do ajuste fiscal",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/image…",
@@ -292,141 +454,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-11T20:08:00-03:00"
-  },
-  {
-   "id": "7bdd81046408",
-   "titulo": "SBT encerra ‘A Praça É Nossa’; Carlos Alberto de Nóbrega deixa a TV",
-   "resumo": "O SBT tirará de produção “A Praça É Nossa”, humorístico que estreou em 1987 e é o de maior tempo no ar na televisão brasileira. O último episódio inédito será exibido na quinta-feira, 17 de dezembro. Aos 90 anos, o apresentador Carlos Alber…",
-   "link": "https://oantagonista.com.br/brasil/sbt-encerra-a-praca-e-nossa-carlos-alberto-de-nobrega-deixa-a-t/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Opera-Instantaneo_2026-12-11_200706_oglobo.globo_.com-1.png",
-   "data": "2026-12-11T20:04:55-03:00"
-  },
-  {
-   "id": "dc40f1394d7c",
-   "titulo": "Fachin diz que não coloca problemas do STF “debaixo do tapete”",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, negou nesta sexta-feira, 11, ter colocado problemas envolvendo ministros da Corte “para debaixo do tapete”. Fachin defendeu sua atuação e afirmou que a preservação da imagem do t…",
-   "link": "https://oantagonista.com.br/brasil/fachin-diz-que-nao-coloca-problemas-do-stf-debaixo-do-tapete/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55530105183_ed6aa5adce_6k-scaled.jpg",
-   "data": "2026-12-11T19:40:37-03:00"
-  },
-  {
-   "id": "631c5726b3e4",
-   "titulo": "Mendonça rebate Dino e se emociona ao falar sobre enfrentar poderosos",
-   "resumo": "Mendonça rebateu Dino e afirmou que enfrentar poderosos \"implica arriscar a própria vida e a própria imagem\".",
-   "link": "https://www.gazetadopovo.com.br/republica/mendonca-rebate-dino-e-se-emociona-ao-falar-sobre-enfrentar-poderosos/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/11191453/mendonca-stf-1-960x540.jpg",
-   "data": "2026-12-11T19:16:29-03:00"
-  },
-  {
-   "id": "b876bb4fea03",
-   "titulo": "Escala 5x2: PGR defende mais tempo para a implementação da redução da jornada de trabalho",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/11/escala-5x2-pgr-defende-mais-tempo-para-a-implementacao-da-reducao-da-jornada-de-trabalho.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/Iiqf8ArloI_ViRM8Ss6gZkiNcvk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/z/f178v0Q3ylKb8N5eVm7Q/55116503940-31582aec16-k.jpg",
-   "data": "2026-12-11T19:12:43-03:00"
-  },
-  {
-   "id": "9c7bd47e7798",
-   "titulo": "Congresso promulga ajuste fiscal com presente para partidos e campanhas",
-   "resumo": "O Congresso Nacional promulgou nesta sexta-feira, 11, a Emenda Constitucional 143, que institui novos mecanismos de contenção de despesas públicas e autoriza o financiamento de campanhas eleitorais por empresas. A promulgação foi conduzida …",
-   "link": "https://oantagonista.com.br/brasil/congresso-promulga-ajuste-fiscal-com-presente-para-partidos-e-campanhas/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/foto-canva-2026-12-11T185240.444.png",
-   "data": "2026-12-11T18:54:09-03:00"
-  },
-  {
-   "id": "aae70ed62af6",
-   "titulo": "PSOL vai ao STF contra retomada de doações empresariais a campanhas",
-   "resumo": "O PSOL vai acionar o Supremo Tribunal Federal (STF) para questionar a retomada do financiamento empresarial de campanhas eleitorais, aprovada nesta sexta-feira, 11, pelo Congresso Nacional na Proposta de Emenda à Constituição (PEC) do ajust…",
-   "link": "https://oantagonista.com.br/brasil/psol-vai-ao-stf-contra-retomada-de-doacoes-empresariais-a-campanhas/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/motta-Vinicius-Loures.jpg",
-   "data": "2026-12-11T18:51:00-03:00"
-  },
-  {
-   "id": "75fcb66ac11d",
-   "titulo": "20 deputados e 8 senadores do PL votaram a favor do pacote de ajuste fiscal; veja quem são",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/11/deputados-e-senadores-do-pl-votaram-a-favor-do-pacote-de-ajuste-fiscal-veja-quem-sao.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/QF8ROMer-yz-utFLOAq7NlHJgkM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/t/XqtL8yS6asgD3w00KtlA/img20261211110124930.jpg",
-   "data": "2026-12-11T18:42:44-03:00"
-  },
-  {
-   "id": "3513b38ee6af",
-   "titulo": "Tarifa hora certa: conta de luz terá cobrança por horário de consumo, decide Aneel",
-   "resumo": "",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/fq6m2hNcTNHlKMeNHAH2oHz18T0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/g/rlGFMqQlCMTexPBUWVTg/foto-g1-86-.png",
-   "data": "2026-12-11T18:42:34-03:00"
-  },
-  {
-   "id": "09976b575e0e",
-   "titulo": "Damares cobra CGU por contratos suspeitos no governo Lula",
-   "resumo": "A senadora Damares Alves (Republicanos-DF) cobrou explicações da Controladoria-Geral da União (CGU) sobre a continuidade de contratos bilionários do governo federal com empresas investigadas por suspeitas de fraude em licitações. Em requeri…",
-   "link": "https://oantagonista.com.br/brasil/damares-cobra-cgu-por-contratos-suspeitos-no-governo-lula/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/55195532525_69a5dc3b90_k.jpg",
-   "data": "2026-12-11T18:36:54-03:00"
-  },
-  {
-   "id": "18a408e67fa7",
-   "titulo": "Reunião nos EUA discute consolidação do bolsonarismo no PL",
-   "resumo": "O senador Flávio Bolsonaro (PL-RJ) divulgou nesta sexta-feira, 11, detalhes da reunião realizada com o presidente do PL, Valdemar Costa Neto, e o ex-deputado Eduardo Bolsonaro (PL-SP), nos Estados Unidos. Em nota divulgada nas redes, Flávio…",
-   "link": "https://oantagonista.com.br/brasil/reuniao-nos-eua-discute-consolidacao-do-bolsonarismo-no-pl/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-tela-2026-12-11-181418-2.png",
-   "data": "2026-12-11T18:19:53-03:00"
-  },
-  {
-   "id": "19c8b3d0e96f",
-   "titulo": "Desidratada em relação ao texto original, PEC do ajuste fiscal é promulgada pelo Congresso",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/11/desidratada-em-relacao-ao-texto-original-pec-do-ajuste-fiscal-e-promulgada-pelo-congresso.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/QF8ROMer-yz-utFLOAq7NlHJgkM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/t/XqtL8yS6asgD3w00KtlA/img20261211110124930.jpg",
-   "data": "2026-12-11T17:58:46-03:00"
-  },
-  {
-   "id": "761578d36fa9",
-   "titulo": "Motta supera deputado do PL em pesquisa sobre comando da Câmara",
-   "resumo": "Pesquisa da Gerp aponta 39% das intenções de voto para o atual presidente da Casa, contra 28% do deputado do PL.",
-   "link": "https://www.gazetadopovo.com.br/republica/motta-supera-deputado-do-pl-em-pesquisa-sobre-comando-da-camara/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/11175257/motta-960x540.jpg",
-   "data": "2026-12-11T17:53:57-03:00"
-  },
-  {
-   "id": "270f0c3b932e",
-   "titulo": "Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos",
-   "resumo": "Senado aprova PEC do Ajuste Fiscal em 2º turno Nos últimos dias, a Câmara dos Deputados e o Senado se debruçaram sobre o pacote de ajuste fiscal proposto pelo governo do presidente Luiz Inácio Lula da Silva (PT) para tentar reequilibrar as …",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/11/congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-gastos-e-o-projeto-que-aumenta-impostos.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "",
-   "data": "2026-12-11T17:45:22-03:00"
-  },
-  {
-   "id": "bc4495157217",
-   "titulo": "Como cada deputado votou na PEC do ajuste fiscal de Lula",
-   "resumo": "A Câmara aprovou a PEC do ajuste fiscal do governo Lula (PT) em dois turnos. Veja como cada deputado votou.",
-   "link": "https://www.gazetadopovo.com.br/republica/como-cada-deputado-votou-na-pec-do-ajuste-fiscal-de-lula/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/11172343/camara-pec-ajuste-fiscal-como-votou-deputado-960x540.jpg",
-   "data": "2026-12-11T17:28:17-03:00"
-  },
-  {
-   "id": "7ed837de2c60",
-   "titulo": "“Taxa da internet”: novo imposto do governo Lula deve encarecer compras online, Uber e delivery",
-   "resumo": "Associada a mudanças previstas na reforma tributária, imposto sobre big techs pode elevar preços de serviços digitais em 21% até 2033",
-   "link": "https://www.gazetadopovo.com.br/economia/imposto-cide-digital-big-techs-servicos-digitais/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/11121423/imposto-big-techs-servicos-digitais-uber-99-ifood-960x540.jpg",
-   "data": "2026-12-11T17:15:00-03:00"
   },
   {
    "id": "0809c0b7d307",
@@ -483,15 +510,6 @@
    "data": "2026-12-10T17:35:00-03:00"
   },
   {
-   "id": "f39b54ef8d15",
-   "titulo": "Senado aprova PEC do ajuste fiscal; texto segue para Câmara",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/ab…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-10T15:07:00-03:00"
-  },
-  {
    "id": "a8baba4e3be9",
    "titulo": "Eduardo Bolsonaro fará dois pedidos a Valdemar em conversa no EUA",
    "resumo": "Ex-deputado Eduardo Bolsonaro se reunirá com o presidente do PL, Valdemar Costa Neto, nos próximos dias em Miami, nos Estados Unidos",
@@ -499,24 +517,6 @@
    "fonte": "Metrópoles",
    "imagem": "https://images.metroimg.com/2022/02/01194801/Eduardo-Bolsonaro-e-Valdemar-Costa-Neto-e1796924995175.jpg",
    "data": "2026-12-10T15:02:10-03:00"
-  },
-  {
-   "id": "65623974acf8",
-   "titulo": "Senado aprova regulação do streaming, que vai à sanção presidencial",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-regulacao-do-streaming-que-vai-sancao-presidencial\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-regulacao-do-streaming-que-vai-sancao-presidencial",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-10T08:36:00-03:00"
-  },
-  {
-   "id": "55c663199974",
-   "titulo": "Câmara aprova projeto de pacote fiscal do governo",
-   "resumo": "<p><strong>O plenário da Câmara dos Deputados aprovou na noite desta quarta-feira (9) o projeto de lei que institui parte do novo pacote fiscal apresentado pelo governo federal. <a href=\"https://agenciabrasil.ebc.com.br/politica/noticia/202…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-09T23:26:00-03:00"
   }
  ]
 }
