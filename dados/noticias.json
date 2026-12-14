@@ -1,18 +1,414 @@
 {
- "atualizado": "2026-12-13T21:48:34.990705-03:00",
- "total": 52,
+ "atualizado": "2026-12-14T12:31:48.260931-03:00",
+ "total": 51,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
   {
-   "id": "41a81e725339",
-   "titulo": "Senadores querem ouvir Vorcaro antes do recesso do Congresso",
-   "resumo": "Magno Malta e Eduardo Girão enviaram ofício a Mendonça para ouvir fundador do Master na cadeia",
-   "link": "https://www.poder360.com.br/poder-congresso/senadores-querem-ouvir-vorcaro-antes-do-recesso-do-congresso/",
+   "id": "01909cc20fe3",
+   "titulo": "STF tem 5 votos a 1 para barrar delegados da PF em gabinetes de ministros",
+   "resumo": "O Supremo Tribunal Federal (STF) formou nesta segunda-feira, 14, placar de 5 a 1 a favor da proposta do ministro Gilmar Mendes para impedir a atuação de delegados da Polícia Federal (PF) e militares das Forças Armadas nos gabinetes dos mini…",
+   "link": "https://oantagonista.com.br/brasil/stf-tem-5-votos-a-1-para-barrar-delegados-da-pf-em-gabinetes-de-ministros/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55505636467_e7fea20d39_5k-1-scaled.jpg",
+   "data": "2026-12-14T12:26:36-03:00"
+  },
+  {
+   "id": "522231203b10",
+   "titulo": "Justiça manda SBT suspender demissões",
+   "resumo": "Decisão impede desligamentos de 164 funcionários até 16 de dezembro",
+   "link": "https://www.poder360.com.br/poder-midia/justica-manda-sbt-suspender-demissoes/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-13T21:02:29-03:00"
+   "data": "2026-12-14T12:25:57-03:00"
+  },
+  {
+   "id": "2ca3af10a35e",
+   "titulo": "Lula e líderes mundiais chegam para cúpula do G20; SIGA",
+   "resumo": "",
+   "link": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/KQWTUWkYwB0qHp-uzEcaGPJT9Y8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/r/SQfVWXRo2IT9IvEoPLBw/2026-12-14t125908z-1943524248-rc2o7pa6xoa1-rtrmadp-3-g20-summit.jpg",
+   "data": "2026-12-14T12:20:33-03:00"
+  },
+  {
+   "id": "03cc8ac54e97",
+   "titulo": "Durigan descarta compra do BRB pela Caixa Econômica Federal",
+   "resumo": "Ministro diz que banco concluiu estudos sobre a operação e discutirá alternativas com a governadora do DF, Celina Leão",
+   "link": "https://www.poder360.com.br/poder-economia/durigan-descarta-compra-do-brb-pela-caixa-economica-federal/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-14T12:11:24-03:00"
+  },
+  {
+   "id": "1c002b7ae715",
+   "titulo": "Veja imagens do incêndio e do desabamento em SP",
+   "resumo": "Fogo atingiu mais de 30 lojas na região da Rua 25 de Março, no centro da capital paulista; uma pessoa ficou ferida",
+   "link": "https://www.poder360.com.br/poder-brasil/veja-imagens-do-incendio-e-do-desabamento-em-sp/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/incendio-25-de-marco-1.jpg",
+   "data": "2026-12-14T12:03:52-03:00"
+  },
+  {
+   "id": "80d0c2fa9c0d",
+   "titulo": "Congresso prepara votação de Orçamento e 34 vetos de Lula antes do recesso",
+   "resumo": "O Congresso Nacional inicia nesta segunda-feira, 14, a última semana de trabalhos legislativos de 2026 com uma agenda concentrada na votação de propostas orçamentárias e na análise de vetos do presidente Lula (PT). Uma das principais delibe…",
+   "link": "https://oantagonista.com.br/brasil/congresso-prepara-votacao-de-orcamento-e-34-vetos-de-lula-antes-do-recesso/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2025/11/54950241209_5aa258eb78_k.jpg",
+   "data": "2026-12-14T12:03:35-03:00"
+  },
+  {
+   "id": "1b794e5202ca",
+   "titulo": "STF analisa denúncias contra Van Hattem e Juscelino Filho nesta terça-feira",
+   "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) analisa nesta terça-feira, 15, duas denúncias apresentadas pela Procuradoria-Geral da República (PGR) contra o deputado federal Marcel van Hattem (Novo-RS) e o ex-ministro das Comunicações …",
+   "link": "https://oantagonista.com.br/brasil/stf-analisa-denuncias-contra-van-hattem-e-juscelino-filho-nesta-terca-feira/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55700316062_741772eaee_6k-scaled-e1797019023302.jpg",
+   "data": "2026-12-14T11:52:38-03:00"
+  },
+  {
+   "id": "f39a13cf38b3",
+   "titulo": "Governador eleito do ES, Lorenzo Pazolini recebe ameaça de morte no X e polícia cumpre mandado em Vila Velha",
+   "resumo": "",
+   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/governador-eleito-do-es-lorenzo-pazolini-recebe-ameaca-de-morte-no-x-e-policia-cumpre-mandado-em-vila-velha.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/Zl8ISplzqnH5PI9rldqRnfWtNCg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/r/mjQtDoRsWNUA8ObAGr4w/thumb-fotos-2026-09-29t220440.471.jpg",
+   "data": "2026-12-14T11:44:01-03:00"
+  },
+  {
+   "id": "313a659a7408",
+   "titulo": "Prédio corre risco de desabar após incêndio no centro de SP",
+   "resumo": "Corpo de Bombeiros controlou as chamas na madrugada desta 2ª feira; 20 imóveis da região foram interditados",
+   "link": "https://www.poder360.com.br/poder-brasil/predio-corre-risco-de-desabar-apos-incendio-no-centro-de-sp/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/Captura-de-Tela-2026-12-14-as-11.10.00.png",
+   "data": "2026-12-14T11:41:24-03:00"
+  },
+  {
+   "id": "0461a61596be",
+   "titulo": "Defesa Civil avalia imóveis afetados por incêndio em São Paulo",
+   "resumo": "Bombeiros ainda trabalham para controlar as chamas na 25 de Março; um dos prédios afetados corre o risco de desabamento",
+   "link": "https://www.poder360.com.br/poder-brasil/defesa-civil-avalia-imoveis-afetados-por-incendio-em-sao-paulo/",
+   "fonte": "Poder360",
+   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712264&o=node",
+   "data": "2026-12-14T11:39:32-03:00"
+  },
+  {
+   "id": "4f89d67d3eea",
+   "titulo": "Amin é nomeado pelo CNJ para integrar o Fonaref",
+   "resumo": "Diretor do curso de direito do UniCEUB, Daniel Amin Ferraz (foto) foi nomeado pelo presidente do Conselho Nacional de Justiça (CNJ), Edson Fachin, para integrar o Fórum Nacional de Recuperação Empresarial e Falências (Fonaref). O colegiado …",
+   "link": "https://oantagonista.com.br/brasil/amin-e-nomeado-pelo-cnj-para-integrar-o-fonaref/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-Tela-2026-12-14-as-11.18.53-e1797259045555.png",
+   "data": "2026-12-14T11:37:45-03:00"
+  },
+  {
+   "id": "fe3f5e51c843",
+   "titulo": "Mercado reduz projeção de deficit primário para R$ 52,8 bi em 2026",
+   "resumo": "Estimativa era de R$ 53,4 bi; para 2027, projeção de rombo nas contas públicas caiu de R$ 45,3 bilhões para R$ 34,7 bilhões",
+   "link": "https://www.poder360.com.br/poder-economia/mercado-reduz-projecao-de-deficit-primario-para-r-528-bi-em-2026/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-14T11:34:43-03:00"
+  },
+  {
+   "id": "33483d8f7198",
+   "titulo": "Senadores que expuserem escolha na eleição para a presidência da Casa podem ter voto questionado",
+   "resumo": "Oposição fica presa ao voto secreto na disputa pelo comando do Senado se não aprovar mudanças no regimento em 2026. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/senadores-que-expuserem-escolha-na-eleicao-para-a-presidencia-da-casa-podem-ter-voto-questionado/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/10/27183612/rogerio-marinho-960x540.jpg",
+   "data": "2026-12-14T11:33:41-03:00"
+  },
+  {
+   "id": "e6da9b768bf1",
+   "titulo": "Resposta da PGR para relatórios da PF sobre ministros do STF deve ficar para fevereiro, após o recesso",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/14/resposta-da-pgr-sobre-relaorios-da-pf-sobre-ministros-do-stf-deve-ficar-para-fevereiro-apos-o-recesso.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/Iiqf8ArloI_ViRM8Ss6gZkiNcvk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/z/f178v0Q3ylKb8N5eVm7Q/55116503940-31582aec16-k.jpg",
+   "data": "2026-12-14T11:31:47-03:00"
+  },
+  {
+   "id": "cb4384f7c4c1",
+   "titulo": "Ajuste nas contas pode abrir espaço para juros menores, diz Ibre",
+   "resumo": "Carta avalia que um plano confiável para controlar a dívida pode compensar o impacto inicial das medidas sobre a economia",
+   "link": "https://www.poder360.com.br/poder-economia/ajuste-nas-contas-pode-abrir-espaco-para-juros-menores-diz-ibre/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-14T11:21:05-03:00"
+  },
+  {
+   "id": "67198a7a793d",
+   "titulo": "Fux e Mendonça se rebelam contra Gilmar e Moraes",
+   "resumo": "Uma proposta administrativa sobre quem pode trabalhar ou não nos gabinetes do Supremo Tribunal Federal (STF) virou o mais novo capítulo da disputa interna entre as alas alinhadas a Alexandre de Moraes e a André Mendonça. Uma briga que começ…",
+   "link": "https://oantagonista.com.br/brasil/fux-e-mendonca-se-rebelam-contra-gilmar-mendes-e-alexandre-de-moraes/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55634938630_abeea54af4_4k-scaled-e1795182883575.jpg",
+   "data": "2026-12-14T11:18:29-03:00"
+  },
+  {
+   "id": "8a9a77cf77ea",
+   "titulo": "Dirigente do PT orienta trabalhadores a denunciar empresas que mantiverem 6×1",
+   "resumo": "O secretário nacional de Comunicação do PT, Éden Valadares, orientou nesta segunda-feira, 14, trabalhadores a denunciarem empresas que mantiverem a escala de trabalho 6×1 a partir de quarta-feira, 16, data prevista para o início da transiçã…",
+   "link": "https://oantagonista.com.br/brasil/dirigente-do-pt-orienta-trabalhadores-a-denunciar-empresas-que-mantiverem-6x1/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/foto-canva-2026-12-10T181509.608.png",
+   "data": "2026-12-14T11:11:38-03:00"
+  },
+  {
+   "id": "92fce53ee0a6",
+   "titulo": "Em recado a Lula, governo Milei destaca vínculos de PCC e CV com Hezbollah",
+   "resumo": "Em carta, governo Milei relatou que designou como terroristas oito organizações; designação do PCC e CV já havia sido anunciada em 2025",
+   "link": "https://www.gazetadopovo.com.br/mundo/recado-lula-governo-milei-destaca-vinculos-pcc-cv-hezbollah/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/14110747/milei.pcc_.cv_-960x540.jpg",
+   "data": "2026-12-14T11:09:12-03:00"
+  },
+  {
+   "id": "adf2c9377c3b",
+   "titulo": "Gabinete de Moraes se converteu em cartório e delegacia, diz Fux",
+   "resumo": "Ao rejeitar proibição de policiais em gabinetes, ministro chamou inquérito das fake news de “estrutura cartorária paralela”",
+   "link": "https://www.poder360.com.br/poder-justica/gabinete-de-moraes-se-converteu-em-cartorio-e-delegacia-diz-fux/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-14T11:07:15-03:00"
+  },
+  {
+   "id": "897671ced9cb",
+   "titulo": "Malta e Girão pedem urgência a Mendonça para ouvir Vorcaro na prisão",
+   "resumo": "Os senadores Magno Malta (PL-ES) e Eduardo Girão (Novo-CE) pediram ao ministro André Mendonça, do Supremo Tribunal Federal (STF), que autorize com urgência uma oitiva do ex-banqueiro Daniel Vorcaro pela Comissão de Segurança Pública (CSP) d…",
+   "link": "https://oantagonista.com.br/brasil/malta-e-girao-pedem-urgencia-a-mendonca-para-ouvir-vorcaro-na-prisao/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/image-1-1-1.jpg",
+   "data": "2026-12-14T10:57:54-03:00"
+  },
+  {
+   "id": "a123e99167dd",
+   "titulo": "Rio Grande do Sul tem aviso de grande perigo de tempestades",
+   "resumo": "Segundo o Instituto Nacional de Meteorologia, são esperadas chuva, vento e queda de granizo para toda a Região Sul",
+   "link": "https://www.poder360.com.br/poder-brasil/rio-grande-do-sul-tem-aviso-de-grande-perigo-de-tempestades/",
+   "fonte": "Poder360",
+   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712245&o=node",
+   "data": "2026-12-14T10:55:53-03:00"
+  },
+  {
+   "id": "b6cb68a7560a",
+   "titulo": "Brasil tem 9,4 milhões de condutores com mais de 70 anos registrados, 57% a mais que há cinco anos",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/14/condutores-idosos-brasil.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/rCCAF9h4w2ftY-ZM0NlX8GjbYhE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/z/Y48jQuRRASfnwaivkp4w/img-2539-1-.jpg",
+   "data": "2026-12-14T10:45:49-03:00"
+  },
+  {
+   "id": "1e079603e678",
+   "titulo": "Gabinete de Moraes se converteu em “cartório e delegacia”, diz Fux",
+   "resumo": "Ao abrir divergência sobre a proposta de Gilmar Mendes para vedar a nomeação de delegados da Polícia Federal ou militares das Forças Armadas em gabinetes do STF, o ministro Luiz Fux afirmou que o gabinete do colega Alexandre de Moraes se co…",
+   "link": "https://oantagonista.com.br/brasil/gabinete-de-moraes-se-converteu-em-cartorio-e-delegacia-diz-fux/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55616162549_9aeb2a9da8_3k.jpg",
+   "data": "2026-12-14T10:45:18-03:00"
+  },
+  {
+   "id": "ef4e939fff94",
+   "titulo": "Governo Lula tem avaliação negativa maior que positiva em 8 de 9 áreas, aponta Ipsos-Ipec",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/14/avaliacao-governo-lula-areas-ipsos-ipec.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/cs5tiVo_A9QWp0Tkv0x6mtqMiew=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/A/6oQWURQvyONBmibIBdXA/2026-12-04t184910z-416940908-rc261paqil2u-rtrmadp-3-uruguay-brazil-lula.jpg",
+   "data": "2026-12-14T10:43:25-03:00"
+  },
+  {
+   "id": "8ed0fd6a6846",
+   "titulo": "Escala 5×2: Moraes vota com Dino contra adiamento; acompanhe o placar",
+   "resumo": "Relator votou antecipadamente na véspera da sessão virtual e rejeitou pedidos. Acompanhe o julgamento na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/escala-5x2-moraes-acompanha-dino-contra-adiamento-acompanhe-o-placar/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/14103424/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-93-960x540.jpg",
+   "data": "2026-12-14T10:42:51-03:00"
+  },
+  {
+   "id": "3b08abb7aeb3",
+   "titulo": "Mendonça cobra urgência por código de conduta para o STF",
+   "resumo": "No despacho em que pediu vista de proposta do decano Gilmar Mendes para vetar policiais em gabinetes do Supremo Tribunal Federal (STF), alegando direcionamento por causa das investigações do caso do Banco Master, André Mendonça (à esquerda …",
+   "link": "https://oantagonista.com.br/brasil/mendonca-cobra-urgencia-por-codigo-de-conduta-para-o-stf/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55687208172_aa669c2b6e_5k-scaled-e1797254541821.jpg",
+   "data": "2026-12-14T10:23:02-03:00"
+  },
+  {
+   "id": "de5aa71d57b8",
+   "titulo": "Anthropic não tem modelos perigosos demais, diz CEO",
+   "resumo": "Dario Amodei disse que Mark Zuckerberg e Jensen Huang não compreendem a complexidade e a imprevisibilidade dos sistemas",
+   "link": "https://www.poder360.com.br/poder-tech/anthropic-nao-tem-modelos-perigosos-demais-diz-ceo/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-14T10:23:02-03:00"
+  },
+  {
+   "id": "56bc23882e44",
+   "titulo": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/5e96bLmBsoT1_0BeLqTaA2Chjgc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/0/4XKhKcTx2JZVBBdyP6HA/55696056288-5765fb384d-k.jpg",
+   "data": "2026-12-14T10:12:23-03:00"
+  },
+  {
+   "id": "5ffaad054f75",
+   "titulo": "Mendonça antecipa oposição à proposta de Gilmar contra policiais no STF",
+   "resumo": "Ministro pediu vista, suspendendo votação, mas adiantou entendimento contrário por meio de esclarecimentos. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/mendonca-antecipa-oposicao-a-proposta-de-gilmar-contra-policiais-no-stf/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/14100404/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-92-960x540.jpg",
+   "data": "2026-12-14T10:06:52-03:00"
+  },
+  {
+   "id": "4ce5d871e6bd",
+   "titulo": "Multas por dirigir com CNH vencida somam R$ 60 milhões em 2026; veja prazo para renovação",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/14/multas-cnh-vencida-prazo-renovacao.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/b98RmkCr32MOfypnLD82kI6AriA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/r/vmffDEQVuWtVkOQxYGcQ/mg-1050.jpg",
+   "data": "2026-12-14T10:05:31-03:00"
+  },
+  {
+   "id": "2baaad927a18",
+   "titulo": "Após disputa durante a gestão Netanyahu, novo governo de Israel diz esperar “diálogo” com Lula",
+   "resumo": "Acusado de ser antissemita pela gestão Netanyahu, Lula parabenizou o novo governo de Israel, que respondeu nesta segunda-feira (14)",
+   "link": "https://www.gazetadopovo.com.br/mundo/apos-disputa-durante-gestao-netanyahu-novo-governo-israel-diz-esperar-dialogo-lula/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/14095628/lula.israel-960x540.jpg",
+   "data": "2026-12-14T09:57:20-03:00"
+  },
+  {
+   "id": "3ce2316623cc",
+   "titulo": "Moraes acompanha Dino para manter início da redução da jornada em 16 de dezembro",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, acompanhou o voto do colega Flávio Dino para manter em 16 de dezembro o início da redução da jornada de trabalho de 44 para 42 horas semanais e a adoção de dois dias de descanso r…",
+   "link": "https://oantagonista.com.br/brasil/moraes-acompanha-dino-para-manter-inicio-da-reducao-da-jornada-em-16-de-dezembro/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55700101434_3e05fc72a3_4k-scaled-e1797252927741.jpg",
+   "data": "2026-12-14T09:56:14-03:00"
+  },
+  {
+   "id": "007768014110",
+   "titulo": "Lula adiou anúncio de nova equipe por indefinições de última hora, como nos ministros do Republicanos",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/14/lula-adiou-anuncio-de-nova-equipe-por-indefinicoes-de-ultima-hora-como-nos-ministros-do-republicanos.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/xUHY2-ckpD0tSBr3kHVC55gKCNo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/H/Dx6sHATeOCfNSgYD0E4Q/55706305425-c31c2c618e-k.jpg",
+   "data": "2026-12-14T09:40:47-03:00"
+  },
+  {
+   "id": "947c79aff683",
+   "titulo": "Crusoé: Cleitinho rouba a cena no fim de semana com pagode e corrida",
+   "resumo": "O senador e governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos, foto), roubou a cena no final de semana ao abrir o festival O Último Samba do Ano, realizado no sábado, 12, na área externa do Mineirinho, em Belo Horizonte. El…",
+   "link": "https://oantagonista.com.br/brasil/crusoe-cleitinho-rouba-a-cena-no-fim-de-semana-com-pagode-e-corrida/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/show-cantor-no-palco-2133x1200-1.jpg",
+   "data": "2026-12-14T09:23:39-03:00"
+  },
+  {
+   "id": "ecc67e852bcb",
+   "titulo": "Mendonça pede vista de proposta de Gilmar contra delegados no STF",
+   "resumo": "O ministro do Supremo Tribunal Federal (STF) André Mendonça (foto) paralisou com um pedido de vista o julgamento em plenário virtual sobre proposta do decano Gilmar Mendes para vedar a nomeação de delegados da Polícia Federal ou militares d…",
+   "link": "https://oantagonista.com.br/brasil/mendonca-pede-vista-proposta-de-gilmar-contra-delegados-no-stf/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55674563417_8aa27c6f58_4k-scaled-e1797250925593.jpg",
+   "data": "2026-12-14T09:22:21-03:00"
+  },
+  {
+   "id": "6655a715327c",
+   "titulo": "Ação no STF busca garantir pagamento de horas extras acumuladas por policiais civis; entenda",
+   "resumo": "Entidade questiona supressão de duas horas no banco dos plantonistas e pede possibilidade de conversão em dinheiro. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/acao-no-stf-busca-garantir-pagamento-de-horas-extras-acumuladas-por-policiais-civis-entenda/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/14092048/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-91-960x540.jpg",
+   "data": "2026-12-14T09:21:22-03:00"
+  },
+  {
+   "id": "2ad20072a44d",
+   "titulo": "Moraes acompanha Dino para manter prazo de implementação da escala 5x2; placar é 2x0",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/nTaQkZ8O7uT6kouojAhx3qvMNu0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/0/HTDAGVRT2yY42WYepLcw/55663116704-ad8050d746-k.jpg",
+   "data": "2026-12-14T09:10:49-03:00"
+  },
+  {
+   "id": "3e6052dd81a9",
+   "titulo": "Fux acusa Moraes de transformar gabinete em “cartório e delegacia”",
+   "resumo": "Ministro teceu críticas ao colega no voto em que rejeitou proposta de Gilmar contra policiais em gabinetes. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/fux-acusa-moraes-de-transformar-gabinete-em-cartorio-e-delegacia/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/14080614/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-90-960x540.jpg",
+   "data": "2026-12-14T08:07:12-03:00"
+  },
+  {
+   "id": "cc90c770a105",
+   "titulo": "Mendonça suspende votação de proposta de Gilmar para barrar policiais em gabinetes do STF",
+   "resumo": "Relator dos casos Master e INSS conta com o auxílio de delegados da PF e seria impactado com aprovação. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/mendonca-suspende-votacao-de-proposta-de-gilmar-para-barrar-policiais-em-gabinetes/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/14071243/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-89-960x540.jpg",
+   "data": "2026-12-14T07:13:43-03:00"
+  },
+  {
+   "id": "a1bdd7b0ce80",
+   "titulo": "Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20",
+   "resumo": "",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/14/lula-e-trump-as-arestas-entre-os-presidentes-que-irao-se-encontrar-no-g20.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/5gv4-egdl86eq9ShS7LYk5LlJK4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/B/t/RruWXUTIWCtTu7Bf1sgw/2025-10-26t080955z-476235525-rc2kjhayjr35-rtrmadp-3-asean-summit.jpg",
+   "data": "2026-12-14T06:57:01-03:00"
+  },
+  {
+   "id": "ea74f8d40a51",
+   "titulo": "Fachin, Dino, Zanin, Toffoli e Moraes votam para proibir delegados em gabinetes do STF; Mendonça suspendeu julgamento",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/14/fachin-vota-para-proibir-delegados-em-gabinetes-do-stf-mendonca-ve-direcionamento-e-suspende-julgamento.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/fqnC_axQ1XfLogGRVpZm1kQEXyY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/Q/NLJUuzQQSIX1iBGqn2ng/mendonca.jpg",
+   "data": "2026-12-14T06:41:43-03:00"
+  },
+  {
+   "id": "729896502306",
+   "titulo": "Ministros do STF organizam ofensiva para afastar Mendonça do caso Master",
+   "resumo": "Ministros do STF tentam afastar André Mendonça da relatoria do caso Master alegando parcialidade. Saiba como a disputa pode anular provas e mudar o processo.",
+   "link": "https://www.gazetadopovo.com.br/republica/ministros-do-stf-organizam-ofensiva-para-afastar-mendonca-do-caso-master/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/14010226/Andre-Mendonca-e-Alexandre-de-Moraes-1-960x540.jpg",
+   "data": "2026-12-14T01:02:23-03:00"
+  },
+  {
+   "id": "81eb630f4122",
+   "titulo": "STF retoma julgamento de ações que questionam regras da escala 5x2 nesta segunda",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/14/stf-retoma-julgamento-de-acoes-que-questionam-regras-da-escala-5x2-nesta-segunda.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/T0WHSqk1NHEKdtcUwFIjSQjltFI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/u/v4va3PRZeM58Bsdwd24w/55686445356-1521575889-6k.jpg",
+   "data": "2026-12-14T00:00:01-03:00"
+  },
+  {
+   "id": "d12eae6d2b01",
+   "titulo": "Jovens de 16 anos podem ganhar o direito de dirigir no Brasil",
+   "resumo": "Alexandre Garcia comenta sobre a possibilidade da Câmara dos Deputados liberar CNH para jovens de 16 e 17 anos. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/jovens-de-16-anos-podem-ganhar-o-direito-de-dirigir-no-brasil/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/09/15155611/Marcello-Casal-Jr_Agencia-Brasil-960x540.jpg",
+   "data": "2026-12-13T22:17:26-03:00"
+  },
+  {
+   "id": "a7f40132e3eb",
+   "titulo": "Motta pode pautar redução da maioridade penal na última semana de votações da Câmara",
+   "resumo": "Hugo Motta decide nesta terça se leva ao plenário da Câmara PEC que reduz de 18 para 16 anos a maioridade penal",
+   "link": "https://www.gazetadopovo.com.br/republica/motta-pode-pautar-reducao-da-maioridade-penal-na-ultima-semana-de-votacoes-da-camara/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/13215021/hugo-motta-maioridade-penal-960x540.jpg",
+   "data": "2026-12-13T21:57:10-03:00"
   },
   {
    "id": "81f93a738e9e",
@@ -22,393 +418,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/11193210/Andre-Mendonca-e-Alexandre-de-Moraes-960x540.jpg",
    "data": "2026-12-13T21:01:36-03:00"
-  },
-  {
-   "id": "a208273ac83b",
-   "titulo": "Jordy diz que vitória de Marinho pode destravar impeachment de ministros do STF",
-   "resumo": "Carlos Jordy (PL-RJ) afirma que a eleição de Rogério Marinho no Senado pode destravar processos de impeachment de ministros do STF",
-   "link": "https://www.gazetadopovo.com.br/republica/jordy-diz-que-vitoria-de-marinho-pode-destravar-impeachment-de-ministros-do-stf/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/10183618/carlos-jordy-960x540.jpg",
-   "data": "2026-12-13T20:41:16-03:00"
-  },
-  {
-   "id": "5cbc68181de2",
-   "titulo": "Lula chega aos EUA para cúpula do G20",
-   "resumo": "Presidente deve se reunir com líderes da China, do Canadá e do México",
-   "link": "https://www.poder360.com.br/poder-governo/lula-chega-aos-eua-para-cupula-do-g20/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/DnmStZI2maU/hqdefault.jpg",
-   "data": "2026-12-13T20:36:33-03:00"
-  },
-  {
-   "id": "a905d7044476",
-   "titulo": "Sarney apresenta melhora, mas segue internado sem previsão de alta",
-   "resumo": "Ex-presidente de 96 anos recebe tratamento para infecção do trato urinário",
-   "link": "https://www.poder360.com.br/poder-brasil/sarney-apresenta-melhora-mas-segue-internado-sem-previsao-de-alta/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-13T20:15:26-03:00"
-  },
-  {
-   "id": "6d45ec803293",
-   "titulo": "ICE usa Papai Noel para ameaçar imigrantes em situação ilegal",
-   "resumo": "Imagem criada com ajuda de IA mostra personagem com colete da agência e incentiva autodeportação",
-   "link": "https://www.poder360.com.br/poder-internacional/ice-usa-papai-noel-para-ameacar-imigrantes-em-situacao-ilegal/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/Ice-usa-mensagem-natalina-para-ameacar-imigrantes-13-dez-2026.png",
-   "data": "2026-12-13T20:07:24-03:00"
-  },
-  {
-   "id": "9752d339eff4",
-   "titulo": "Ana Campagnolo compara filhos de Bolsonaro a Stalin",
-   "resumo": "A deputada estadual Ana Campagnolo (PL-SC) comparou os métodos de liderança dos filhos de Jair Bolsonaro aos do ditador soviético Josef Stalin e os acusou de tentarem impedir sua candidatura em 2026. Afirmou ainda que não deve mais nada a E…",
-   "link": "https://oantagonista.com.br/brasil/ana-campagnolo-compara-filhos-de-bolsonaro-a-stalin/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-Tela-2026-12-08-as-16.01.12-e1796757273199.png",
-   "data": "2026-12-13T20:02:22-03:00"
-  },
-  {
-   "id": "cebc0cb0f3dc",
-   "titulo": "Cleitinho aparece com jaqueta do Missão",
-   "resumo": "O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), apareceu neste domingo, 13, usando uma jaqueta do partido Missão, ligado ao Movimento Brasil Livre (MBL). Como mostramos na semana passada, Cleitinho disse que Renan San…",
-   "link": "https://oantagonista.com.br/brasil/cleitinho-aparece-com-jaqueta-do-missao/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Cleitinho-com-jaqueta-do-Missao.png",
-   "data": "2026-12-13T19:27:39-03:00"
-  },
-  {
-   "id": "dd3bf20579b8",
-   "titulo": "Prazo para regularizar CNH vencida termina em janeiro e idosos mantêm renovação automática",
-   "resumo": "Motoristas com CNH vencida têm até 8 de janeiro para regularizar a renovação; idosos seguem na regra automática. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/brasil/prazo-para-regularizar-cnh-vencida-termina-em-janeiro-e-idosos-mantem-renovacao-automatica/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/09/15155514/CNH_Roberto-Dziura-Jr-960x540.jpeg",
-   "data": "2026-12-13T19:14:49-03:00"
-  },
-  {
-   "id": "6c086122b485",
-   "titulo": "Às vésperas de julgamento no STF, Dino vota contra adiamento da escala 5×2",
-   "resumo": "Flávio Dino vota contra adiamento da escala 5x2, e STF julga nesta semana ações que questionam a transição",
-   "link": "https://www.gazetadopovo.com.br/republica/as-vesperas-de-julgamento-no-stf-dino-vota-contra-adiamento-da-escala-5x2/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/13185221/dino-stf-escala52-960x540.jpg",
-   "data": "2026-12-13T19:12:58-03:00"
-  },
-  {
-   "id": "c1ff9f98a16d",
-   "titulo": "Lula chega em Miami, nos EUA, para participar da cúpula do G20",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/13/lula-chega-em-miami-nos-eua-para-participar-da-cupula-do-g20.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/xUHY2-ckpD0tSBr3kHVC55gKCNo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/H/Dx6sHATeOCfNSgYD0E4Q/55706305425-c31c2c618e-k.jpg",
-   "data": "2026-12-13T18:55:08-03:00"
-  },
-  {
-   "id": "cb0898718779",
-   "titulo": "Saiba o que passa a ser proibido nas praias do Rio",
-   "resumo": "Operação Tolerância Zero mobilizará 2.000 agentes municipais por fim de semana para reforçar a segurança durante o verão",
-   "link": "https://www.poder360.com.br/poder-seguranca-publica/saiba-o-que-passa-a-ser-proibido-nas-praias-do-rio/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-13T18:50:19-03:00"
-  },
-  {
-   "id": "32c2db28f161",
-   "titulo": "Mega-Sena acumula e próximo sorteio pode pagar R$ 16 milhões",
-   "resumo": "Números sorteados neste domingo foram 14, 16, 25, 33, 34 e 35",
-   "link": "https://www.poder360.com.br/poder-brasil/mega-sena-acumula-e-proximo-sorteio-pode-pagar-r-16-milhoes/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-13T18:48:40-03:00"
-  },
-  {
-   "id": "635e6a6295bf",
-   "titulo": "Dino antecipa voto pela manutenção da 5 X 2 a partir do dia 16",
-   "resumo": "Relator contraria pedido de adiamento da PGR; julgamento no STF começa na 2ª feira e novas regras passam a valer na 4ª feira",
-   "link": "https://www.poder360.com.br/poder-justica/dino-antecipa-voto-pela-manutencao-da-5-x-2-a-partir-do-dia-16/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-13T18:43:02-03:00"
-  },
-  {
-   "id": "5a71ba969fab",
-   "titulo": "Chineses sobem em telhado da BYD em protesto por salários",
-   "resumo": "Montadora diz que são funcionários de empresas terceirizadas e que vai apurar as demandas apresentadas por eles",
-   "link": "https://www.poder360.com.br/poder-economia/chineses-sobem-em-telhado-da-byd-em-protesto-por-salarios/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-13T18:25:17-03:00"
-  },
-  {
-   "id": "d3015a3c22f6",
-   "titulo": "OAB pede ao Supremo suspensão de regras de emendas do ajuste fiscal",
-   "resumo": "Ordem dos Advogados do Brasil pede liminar ao Supremo contra regras de precatórios e benefícios do ajuste fiscal. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/economia/oab-pede-ao-supremo-suspensao-de-regras-de-emendas-do-ajuste-fiscal/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/13172230/OAB-Nacional-1-960x540.jpg",
-   "data": "2026-12-13T18:13:19-03:00"
-  },
-  {
-   "id": "9077cc9a9486",
-   "titulo": "Dino vota para manter início da redução da jornada em 16 de dezembro",
-   "resumo": "O ministro Flávio Dino (foto), do Supremo Tribunal Federal (STF), votou para manter em 16 de dezembro o início da redução da jornada de trabalho de 44 para 42 horas semanais e a adoção de dois dias de descanso remunerado. O magistrado també…",
-   "link": "https://oantagonista.com.br/brasil/dino-vota-para-manter-inicio-da-reducao-da-jornada-em-16-de-dezembro/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55645169806_b599a49db9_3k.jpg",
-   "data": "2026-12-13T18:11:39-03:00"
-  },
-  {
-   "id": "91318c623d2a",
-   "titulo": "Emenda do ajuste fiscal faz Constituição Federal dobrar de tamanho",
-   "resumo": "Com a emenda do ajuste fiscal, a Constituição Federal de 1988 dobrou de tamanho. Entenda por que o texto constitucional cresce tanto no Brasil.",
-   "link": "https://www.gazetadopovo.com.br/republica/emenda-do-ajuste-fiscal-faz-constituicao-federal-dobrar-de-tamanho/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/13180824/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-86-1-960x540.jpg",
-   "data": "2026-12-13T18:08:20-03:00"
-  },
-  {
-   "id": "4e80b94f1583",
-   "titulo": "Aval a embaixador dos EUA pode depender de reunião Lula-Trump no G20",
-   "resumo": "Concessão de agrément a Daniel Perez deve ficar para 2027, mas eventual encontro pode amenizar o cenário",
-   "link": "https://www.poder360.com.br/poder-governo/aval-a-embaixador-dos-eua-pode-depender-de-reuniao-lula-trump-no-g20/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-13T18:00:45-03:00"
-  },
-  {
-   "id": "8048ccb9508c",
-   "titulo": "Dino antecipa voto e propõe manter início da escala 5x2 no dia 16, com jornada de 8 horas e 24 minutos durante transição",
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), antecipou seu voto no julgamento sobre a escala 5x2, que será realizado no plenário virtual da Corte nesta segunda (14) e na terça-feira (15). Dino reafirmou as diretrizes de sua de…",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/13/dino-antecipa-voto-e-propoe-manter-inicio-da-escala-5x2-para-dia-16-com-jornada-de-8-horas-e-24-minutos-durante-transicao.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "",
-   "data": "2026-12-13T17:50:13-03:00"
-  },
-  {
-   "id": "7c03ef08fc1b",
-   "titulo": "Brasil registra seis colisões entre aviões e pássaros por dia",
-   "resumo": "Só na última sexta-feira (11), Guarulhos, Congonhas e Viracopos sofreram interrupções operacionais após colisões de pássaros com aeronaves. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/brasil/brasil-registra-seis-colisoes-entre-avioes-e-passaros-por-dia/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/13164227/Aeroporto-de-Guarulhos-960x540.jpg",
-   "data": "2026-12-13T17:14:08-03:00"
-  },
-  {
-   "id": "56d1f48a59e6",
-   "titulo": "Com jaqueta do Missão, Cleitinho mostra preparativos para correr 22 km",
-   "resumo": "Governador eleito de Minas Gerais compartilhou vídeo em que mostra os preparativos para completar a corrida em 2 horas",
-   "link": "https://www.poder360.com.br/poder-gente/com-jaqueta-do-missao-cleitinho-mostra-preparativos-para-correr-22-km/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/ZeGj69ZU8x0/hqdefault.jpg",
-   "data": "2026-12-13T16:49:06-03:00"
-  },
-  {
-   "id": "c2ee34db8602",
-   "titulo": "Presidente do IBGE defende criação de 'big tech' pública nacional englobando Correios, Telebras, Serpro e Dataprev",
-   "resumo": "",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/13/presidente-do-ibge-defende-criacao-de-big-tech-publica-nacional-englobando-correios-telebras-serpro-e-dataprev.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/i3lrM3Rgo_mWTaZN5e1QV2Yegks=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/q/6/AcgTX4TVqh5oFnJpApbw/marcio-pochmann.jpg",
-   "data": "2026-12-13T16:11:15-03:00"
-  },
-  {
-   "id": "51a12b8e11de",
-   "titulo": "Lula vai ao G20 e terá reunião com sindicalistas nos EUA",
-   "resumo": "Lula (PT) embarcou neste domingo, 13, para Miami, nos Estados Unidos, onde participará da cúpula do G20, marcada para segunda-feira, 14, e terça-feira, 15. O presidente terá uma reunião bilateral com o líder da China, Xi Jinping, e um encon…",
-   "link": "https://oantagonista.com.br/brasil/lula-vai-ao-g20-e-tera-reuniao-com-sindicalistas-nos-eua/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Lula-e-Alckmin.png",
-   "data": "2026-12-13T15:55:24-03:00"
-  },
-  {
-   "id": "63131abffa6a",
-   "titulo": "Mendonça valida acordo que flexibiliza arcabouço fiscal na DPU",
-   "resumo": "Ministro encaminhou ao plenário decisão que concederá verba extra para expansão do órgão. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/mendonca-homologa-acordo-bilionario-que-flexibiliza-arcabouco-fiscal-para-a-dpu/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/13144811/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-87-960x540.jpg",
-   "data": "2026-12-13T15:17:10-03:00"
-  },
-  {
-   "id": "d001c24752d4",
-   "titulo": "Moraes trava 7 recursos em 75 segundos e adia pena a deputados do PL",
-   "resumo": "Ministro registrou pedidos de vista, postergando desfecho e início do cumprimento da pena. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-trava-sete-recursos-em-75-segundos-em-acao-contra-deputados-do-pl/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/13104336/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-85-960x540.jpg",
-   "data": "2026-12-13T15:05:04-03:00"
-  },
-  {
-   "id": "2b082825b465",
-   "titulo": "“Acho muito difícil o Flávio liderar de longe”, diz Tereza Cristina",
-   "resumo": "A senadora Tereza Cristina (PP-MS), candidata à presidência do Senado, disse considerar “muito difícil” que Flávio Bolsonaro (PL) consiga liderar a oposição ao governo Lula à distância. Em entrevista ao Estadão, ela disse que será necessári…",
-   "link": "https://oantagonista.com.br/brasil/acho-muito-dificil-o-flavio-liderar-de-longe-diz-tereza-cristina/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55645310983_56db2860c3_4k-scaled.jpg",
-   "data": "2026-12-13T14:55:11-03:00"
-  },
-  {
-   "id": "41e31e2ee554",
-   "titulo": "Constituição dobra de tamanho em relação a texto de 1988 após acréscimo da emenda do ajuste fiscal",
-   "resumo": "Maior parte das emendas diz respeito a tributação e orçamento e usam atos transitórios para reformas. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/ajuste-fiscal-faz-constituicao-dobrar-de-tamanho-em-relacao-a-1988/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/13132124/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-86-960x540.jpg",
-   "data": "2026-12-13T14:07:41-03:00"
-  },
-  {
-   "id": "290566b72376",
-   "titulo": "Vieira vê ‘acordo de grande impunidade’ para blindar STF no caso Master",
-   "resumo": "O senador Alessandro Vieira (MDB-SE) afirmou que há uma articulação entre integrantes dos Três Poderes para evitar a responsabilização de autoridades envolvidas no caso Banco Master, nas fraudes do INSS e em desvios de emendas parlamentares…",
-   "link": "https://oantagonista.com.br/brasil/vieira-ve-acordo-de-grande-impunidade-para-blindar-stf-no-caso-master/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/55236617124_67c9d167cd_o-1-e1777393453405.jpg",
-   "data": "2026-12-13T13:13:46-03:00"
-  },
-  {
-   "id": "3c9f2c152d8d",
-   "titulo": "Lula viaja a Miami para o G20 e levará discurso contrário ao de Trump",
-   "resumo": "Presidente brasileiro terá reunião com Sheinbaum e Carney sobre comércio e diz que também se encontrará com Xi Jinping e sindicalistas dos EUA",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-viaja-a-miami-para-o-g20-e-levara-discurso-contrario-ao-de-trump/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/13121054/01M9QYMJ28KA8CG4W69MANM55V-960x540.jpg",
-   "data": "2026-12-13T12:10:58-03:00"
-  },
-  {
-   "id": "179093c87735",
-   "titulo": "Josias Teófilo na Crusoé: O reverso da cultura brasileira oficial",
-   "resumo": "Se o leitor tiver a oportunidade de ouvir o programa de jazz da Rádio Cultura de madrugada no carro, vai entender uma certa atmosfera cosmopolita na capital paulista. Essa atmosfera está muito bem representada na obra de dois grandes artist…",
-   "link": "https://oantagonista.com.br/brasil/josias-teofilo-na-crusoe-o-reverso-da-cultura-brasileira-oficial/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Gemini_Generated_Image_ektauaektauaekta.jpeg",
-   "data": "2026-12-13T12:00:00-03:00"
-  },
-  {
-   "id": "f460f49f3b75",
-   "titulo": "MPE pede rejeição das contas de campanha de Jair Renan",
-   "resumo": "O Ministério Público Eleitoral (MPE) pediu a desaprovação das contas de campanha de Jair Renan Bolsonaro (PL-SC), deputado federal eleito, e a devolução de R$ 558,4 mil aos cofres públicos. O órgão aponta irregularidades em despesas com com…",
-   "link": "https://oantagonista.com.br/brasil/mpe-pede-rejeicao-das-contas-de-campanha-de-jair-renan/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/02/capa-noticia-2133x1200-8.jpg",
-   "data": "2026-12-13T11:53:55-03:00"
-  },
-  {
-   "id": "fbea19c6da73",
-   "titulo": "Marinho cobra STF para manter prazo do fim da escala 6×1",
-   "resumo": "O ministro do Trabalho, Luiz Marinho (foto), defendeu que o Supremo Tribunal Federal (STF) mantenha o dia 16 de dezembro como início da transição para o fim da escala 6×1. A manifestação foi feita após a Procuradoria-Geral da República (PGR…",
-   "link": "https://oantagonista.com.br/brasil/marinho-cobra-stf-para-manter-prazo-do-fim-da-escala-6x1/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2025/12/55014493235_d5a729eae9_k.jpg",
-   "data": "2026-12-13T11:46:03-03:00"
-  },
-  {
-   "id": "b89ed575d64a",
-   "titulo": "Preso por matar prefeito de Rio Bonito diz ter agido por vingança",
-   "resumo": "Valdemir Macedo (foto), preso sob suspeita de matar o prefeito de Rio Bonito (RJ), Marcos Abrahão (União Brasil), confessou o crime e atribuiu o homicídio a desavenças pessoais com o político. Apesar da confissão, a Polícia Civil investiga …",
-   "link": "https://oantagonista.com.br/brasil/preso-por-matar-prefeito-de-rio-bonito-diz-ter-agido-por-vinganca/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/morte-de-prefeito.png",
-   "data": "2026-12-13T10:51:08-03:00"
-  },
-  {
-   "id": "a6a328ff3cad",
-   "titulo": "Tereza Cristina diz que não rejeitará votos do PT na disputa pela presidência do Senado",
-   "resumo": "Senadora também avaliou como \"muito difícil\" liderança de Flávio dos Estados Unidos. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/tereza-cristina-diz-aceitar-votos-do-pt-para-a-presidencia-do-senado/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/13095633/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-84-960x540.jpg",
-   "data": "2026-12-13T10:12:38-03:00"
-  },
-  {
-   "id": "18535706ca6b",
-   "titulo": "Nunes Marques rejeita recurso de Bolsonaro contra inelegibilidade",
-   "resumo": "O presidente do Tribunal Superior Eleitoral (TSE), Kassio Nunes Marques (foto), votou para rejeitar o recurso de Jair Bolsonaro (PL) contra sua inelegibilidade por oito anos. Relator do caso, o ministro abriu na sexta-feira, 11, o julgament…",
-   "link": "https://oantagonista.com.br/brasil/nunes-marques-rejeita-recurso-de-bolsonaro-contra-inelegibilidade/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55294950427_baf0cef474_k.jpg",
-   "data": "2026-12-13T10:07:05-03:00"
-  },
-  {
-   "id": "44e7df775fcc",
-   "titulo": "Dennys Xavier na Crusoé: O Estado e a peculiar aritmética da austeridade",
-   "resumo": "Outro dia, escrevi aqui, na Crusoé, sobre uma peculiaridade da economia política contemporânea: quando governos anunciam cortes de gastos, convém verificar se estão, de fato, reduzindo despesas ou apenas desacelerando o ritmo de sua expansã…",
-   "link": "https://oantagonista.com.br/brasil/dennys-xavier-na-crusoe-o-estado-e-a-peculiar-aritmetica-da-austeridade/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55693260056_3f6334368b_o-1-1.jpg",
-   "data": "2026-12-13T10:00:00-03:00"
-  },
-  {
-   "id": "657864d6e453",
-   "titulo": "Lula embarca neste domingo para o G20 nos EUA; presidente terá reuniões com Xi Jinping e sindicalistas americanos",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/13/lula-embarca-neste-domingo-para-o-g20-nos-eua-presidente-tera-reunioes-com-xi-jinping-e-sindicalistas-americanos.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/xUHY2-ckpD0tSBr3kHVC55gKCNo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/H/Dx6sHATeOCfNSgYD0E4Q/55706305425-c31c2c618e-k.jpg",
-   "data": "2026-12-13T09:10:16-03:00"
-  },
-  {
-   "id": "da40e484bc23",
-   "titulo": "Ministros avaliam que debate sobre maioridade penal deve chegar ao STF",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/13/ministros-avaliam-que-debate-sobre-maioridade-penal-deve-chegar-ao-stf.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/SWlmFJy-pAoghx8WnHPr0AJr4xE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/j/FyZ71AQrACgfpnfIuq5A/img20260528103530485.jpg",
-   "data": "2026-12-13T02:00:00-03:00"
-  },
-  {
-   "id": "05a9ffd5cc7b",
-   "titulo": "STF entra na reta final do ano dividido, pressionado pelo caso Master e na expectativa de Código de Ética",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/13/stf-entra-na-reta-final-do-ano-dividido-pressionado-pelo-caso-master-e-na-expectativa-de-codigo-de-etica.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/kFpCPV2IWaojdfR_iyHpDUiU8Zc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/6/YVHiG0Rwm2KpjfomN2Iw/stf.jpg",
-   "data": "2026-12-13T02:00:00-03:00"
-  },
-  {
-   "id": "0d53cea813b7",
-   "titulo": "Nova Lima (MG), Niterói (RJ) e Vitória (ES) lideram entre cidades com maior separação entre brancos e negros, diz pesquisa",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/13/estudo-separacao-brancos-negros.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/SpXeloJqp1ALcDm7BEHJkMyx1sQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/u/yfUHHdQdmhRdXthY6vag/261210-info-mapa-cidades-com-maior-indice-de-separacao-racial-do-br.png",
-   "data": "2026-12-13T00:00:00-03:00"
-  },
-  {
-   "id": "d6e4e0601ae5",
-   "titulo": "Ajuste fiscal mira concessões de benefícios sociais por decisão judicial; entenda",
-   "resumo": "",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/qUQAJZQdnQK65ZMxiOBcksrSjTc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/e/vxQIkUTNeJuZOa5471NA/58685ddf-9bca-46e3-9b3f-2e2fd43fa298.jpg",
-   "data": "2026-12-13T00:00:00-03:00"
-  },
-  {
-   "id": "38759ef63022",
-   "titulo": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/6dpx3O_w0QPMn5egMCHqawpC5TU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/t/rt7UcKRKCJya0YZrv9UA/53581640931-d70325bb62-k.jpg",
-   "data": "2026-12-12T22:19:27-03:00"
-  },
-  {
-   "id": "c28e31e0d1bf",
-   "titulo": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2; STF se prepara para julgar pedido de adiamento",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2-stf-se-prepara-para-julgar-pedido-de-adiamento.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/H5nUdlCoHADCtlaVNQG0yGw0xnY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/A/mxjeu8S1WQabsAW9e9BA/globo-canal-4-20261001-2000-frame-112737.jpeg",
-   "data": "2026-12-12T19:00:48-03:00"
-  },
-  {
-   "id": "8a370b195579",
-   "titulo": "Lula participa de live neste sábado (12)",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/ao-vivo/lula-live-dezembro.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/bBMyq1K4Gzw16g21Mo-dEkA97RQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/T/F5yFvJSxK0RDu1EipP9w/captura-de-tela-2026-12-12-113955.png",
-   "data": "2026-12-12T13:46:17-03:00"
   },
   {
    "id": "04ea8e864423",
@@ -438,15 +447,6 @@
    "data": "2026-12-12T13:06:00-03:00"
   },
   {
-   "id": "8c3edd992c95",
-   "titulo": "Ao lado de Lula, Janja anuncia shows de Zeca Pagodinho, Maria Rita e Xamã na posse; veja lista",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/12/em-live-com-lula-e-janones-janja-anuncia-atracoes-da-posse-presidencial.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/TR05FZmniB57VBLH_UnMuu1enqI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/F/DEPd68RGCiOPacbAT6XQ/janjapalooza-frame-3819.jpeg",
-   "data": "2026-12-12T12:22:51-03:00"
-  },
-  {
    "id": "9d0a18842416",
    "titulo": "Congresso promulga emenda constitucional do ajuste fiscal",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/image…",
@@ -463,15 +463,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-11T15:35:00-03:00"
-  },
-  {
-   "id": "0a80c70f4fd9",
-   "titulo": "Ajuste Fiscal: Câmara conclui votação de projeto que taxa big techs",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ajuste-fiscal-camara-conclui-votacao-de-projeto-que-taxa-big-techs\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ajuste-fiscal-camara-conclui-votacao-de-projeto-que-taxa-big-techs",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-11T10:22:00-03:00"
   }
  ]
 }
