@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T09:35:44.901826-03:00",
+ "gerado_em": "2026-12-16T03:28:57.516007-03:00",
  "fonte": "TSE — resultados.tse.jus.br",
  "presidente_br": {
   "uf": "BR",
@@ -4529,7 +4529,7 @@
   "RR": {
    "uf": "RR",
    "apurado": "100,00",
-   "atualizado_tse": "14/12/2026 13:49:29",
+   "atualizado_tse": "15/12/2026 17:21:07",
    "votos_validos": "319413",
    "candidatos": [
     {
@@ -4539,7 +4539,7 @@
      "coligacao": "PL / NOVO",
      "votos": 220809,
      "percentual": "69,13",
-     "eleito": false,
+     "eleito": true,
      "campo": "direita"
     },
     {
@@ -4590,7 +4590,7 @@
     "coligacao": "PL / NOVO",
     "votos": 220809,
     "percentual": "69,13",
-    "eleito": false,
+    "eleito": true,
     "campo": "direita"
    }
   },
@@ -4783,7 +4783,7 @@
   "SE": {
    "uf": "SE",
    "apurado": "100,00",
-   "atualizado_tse": "04/10/2026 22:08:19",
+   "atualizado_tse": "15/12/2026 13:17:56",
    "votos_validos": "1227008",
    "candidatos": [
     {
@@ -4810,7 +4810,7 @@
      "nome": "DR. HELTON",
      "numero": "50",
      "partido": "PSOL",
-     "coligacao": "PSOL / REDE",
+     "coligacao": "PSOL** / REDE**",
      "votos": 37081,
      "percentual": "3,02",
      "eleito": false,
