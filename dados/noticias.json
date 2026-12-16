@@ -1,18 +1,423 @@
 {
- "atualizado": "2026-12-16T14:54:15.574320-03:00",
- "total": 46,
+ "atualizado": "2026-12-16T20:57:43.423873-03:00",
+ "total": 52,
  "fontes_com_falha": [
   "Revista Oeste"
  ],
  "noticias": [
   {
-   "id": "09cb1222aea4",
-   "titulo": "Deltan perdeu mandato de deputado com interpretação controversa da lei",
-   "resumo": "Eleito em 2022, ex-procurador foi acusado de sair do Ministério Público para escapar de uma investigação, só que o processo não havia sido formalmente aberto",
-   "link": "https://www.poder360.com.br/poder-justica/deltan-perdeu-mandato-de-deputado-com-interpretacao-controversa-da-lei/",
+   "id": "8a2f6a099137",
+   "titulo": "Van Hattem denuncia “golpe” de Dino contra suplente de senador eleito do Novo",
+   "resumo": "O senador eleito Marcel van Hattem (Novo-RS) classificou como “golpe” a decisão do ministro Flávio Dino, do Supremo Tribunal Federal (STF), que suspendeu a diplomação de Mauricio Baggio Rizzi, primeiro suplente da chapa do senador eleito La…",
+   "link": "https://oantagonista.com.br/brasil/van-hattem-denuncia-golpe-de-dino-contra-suplente-de-senador-eleito-do-novo/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/img20261112103133070.jpg",
+   "data": "2026-12-16T20:55:44-03:00"
+  },
+  {
+   "id": "3c19083a6735",
+   "titulo": "Com chuvas, Tietê transborda e trânsito ultrapassa 1,2 mil km em SP",
+   "resumo": "Como consequência das chuvas, a prefeitura suspendeu o rodízio municipal e o trânsito na marginal Tietê foi interrompido pela CET",
+   "link": "https://www.poder360.com.br/poder-brasil/com-chuvas-tiete-transborda-e-transito-ultrapassa-12-mil-km-em-sp/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-16T14:52:47-03:00"
+   "data": "2026-12-16T20:51:16-03:00"
+  },
+  {
+   "id": "d7d34076a689",
+   "titulo": "BYD cancela contrato com construtora após protesto em Camaçari",
+   "resumo": "Montadora paralisa obra e dá 48 horas para Falcão Engenharia solucionar queixas de trabalhadores chineses sobre salários atrasados e condições precárias",
+   "link": "https://www.poder360.com.br/poder-china/byd-cancela-contrato-com-construtora-apos-protesto-em-camacari/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-16T20:50:58-03:00"
+  },
+  {
+   "id": "c11db4f67d60",
+   "titulo": "Prazo do pedido de vista de Dino termina e deixa julgamento sobre Moraes à espera de Fachin",
+   "resumo": "O fim do prazo de vista de Flávio Dino libera julgamento envolvendo Alexandre de Moraes no caso Banco Master, mas retomada depende de Fachin",
+   "link": "https://www.gazetadopovo.com.br/republica/prazo-do-pedido-de-vista-de-dino-termina-e-deixa-julgamento-sobre-moraes-a-espera-de-fachin/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/16190403/Moraes_STF-caso-master-960x540.jpg",
+   "data": "2026-12-16T20:50:07-03:00"
+  },
+  {
+   "id": "9badc252a3e3",
+   "titulo": "Câmara aprova projeto que proíbe bancos de negar serviços a políticos",
+   "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira, 16, um projeto de lei que proíbe bancos de recusar a abertura de contas ou a concessão de crédito a pessoas expostas politicamente (PEPs), inclusive aquelas que sejam alvo de investigações …",
+   "link": "https://oantagonista.com.br/brasil/camara-aprova-projeto-que-proibe-bancos-de-negar-servicos-a-politicos/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/motta-Vinicius-Loures.jpg",
+   "data": "2026-12-16T20:49:04-03:00"
+  },
+  {
+   "id": "afc3da20d9d8",
+   "titulo": "Novo vê perseguição política de Flávio Dino contra senadores eleitos pelo partido",
+   "resumo": "O Novo questiona decisões de Dino envolvendo diplomação, imunidade parlamentar e processos judiciais contra representantes eleitos.",
+   "link": "https://www.gazetadopovo.com.br/republica/novo-ve-perseguicao-politica-de-flavio-dino-contra-senadores-eleitos-pelo-partido/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/27163059/dino-stf-960x540.jpg",
+   "data": "2026-12-16T20:47:14-03:00"
+  },
+  {
+   "id": "fd5e43c56f23",
+   "titulo": "Lula prepara troca de líderes no Congresso; veja quem pode assumir",
+   "resumo": "Alencar Santana (PT), Carlos Zarattini (PT) e Marcelo Castro (MDB) estão entre os cotados para assumir postos de articulação política",
+   "link": "https://www.poder360.com.br/poder-congresso/lula-prepara-troca-de-lideres-no-congresso-veja-quem-pode-assumir/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-16T20:40:07-03:00"
+  },
+  {
+   "id": "6a53d3201b79",
+   "titulo": "Parecer do marco da IA mantém pagamento por direitos autorais",
+   "resumo": "Aguinaldo Ribeiro propõe conselho com 3 ministérios e ANPD; votação depende de conversa com Hugo Motta",
+   "link": "https://www.poder360.com.br/poder-congresso/parecer-do-marco-da-ia-mantem-pagamento-por-direitos-autorais/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-16T20:39:08-03:00"
+  },
+  {
+   "id": "4230dd61037a",
+   "titulo": "Defesa pede ao STF a redução de pena do general Braga Netto para 14 anos",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/16/defesa-pede-ao-stf-a-reducao-de-pena-do-general-braga-netto-para-14-anos.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/kLyWJZ9Mtmrx_Eu79VVpTiSEY6k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/4/P/sP5oQcSraHMhcTan7abQ/age20241215006.jpg",
+   "data": "2026-12-16T20:29:10-03:00"
+  },
+  {
+   "id": "e392ae39fdde",
+   "titulo": "Governo prorroga por 2 meses imposto sobre exportação de petróleo",
+   "resumo": "Tributo de 12% desagrada o setor e é alvo de disputas judiciais; cobrança seria encerrada em 31 de dezembro",
+   "link": "https://www.poder360.com.br/poder-economia/governo-prorroga-por-2-meses-imposto-sobre-exportacao-de-petroleo/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-16T20:28:11-03:00"
+  },
+  {
+   "id": "f3a80a9eb036",
+   "titulo": "Câmara aprova PL que proíbe recusa de abertura de conta a políticos",
+   "resumo": "<p>A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei (PL) 2730/2023 que estabelece punição a bancos e instituições financeiras que discriminem pessoas politicamente expostas. Na prática,<strong> a medida proíbe que ess…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-16T20:27:00-03:00"
+  },
+  {
+   "id": "48a857b670f2",
+   "titulo": "Marco Aurélio de Carvalho é cotado para Justiça e pode assumir em março",
+   "resumo": "Advogado do grupo Prerrogativas tem apoio do PT de São Paulo e de movimentos sociais, mas enfrenta resistência no Supremo",
+   "link": "https://www.poder360.com.br/poder-governo/marco-aurelio-carvalho-e-cotado-para-justica-e-pode-assumir-em-marco/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-16T20:23:53-03:00"
+  },
+  {
+   "id": "18a043a73ba6",
+   "titulo": "Saiba como cada deputado votou para proibir que bancos barrem políticos",
+   "resumo": "Por 410 votos a 19, deputados reincluem investigados sem condenação definitiva na regra; texto segue para sanção presidencial",
+   "link": "https://www.poder360.com.br/poder-congresso/saiba-como-cada-deputado-votou-para-proibir-que-bancos-barrem-politicos/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/como-votou-proibir-bancos-barrar-politicos-16-dez-2026-scaled.png",
+   "data": "2026-12-16T20:21:27-03:00"
+  },
+  {
+   "id": "ac42575a1b81",
+   "titulo": "Governo adia decisão sobre tarifa zero para óleo de dendê importado",
+   "resumo": "Política tarifária afeta produtores nacionais, que pediam o fim da isenção estabelecida em 2023",
+   "link": "https://www.poder360.com.br/poder-agro/governo-mantem-tarifa-zero-para-oleo-de-dende-estrangeiro/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-16T20:07:28-03:00"
+  },
+  {
+   "id": "3c6b4baf4528",
+   "titulo": "Dino suspende diplomação de suplente do senador eleito Lahesio Bonfim",
+   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), suspendeu nesta quarta-feira, 16, a diplomação de Mauricio Baggio Rizzi, primeiro suplente da chapa do senador eleito Lahesio Rodrigues Bonfim (Novo-MA). Dino deferiu parcialmente u…",
+   "link": "https://oantagonista.com.br/brasil/dino-suspende-diplomacao-de-suplente-do-senador-eleito-lahesio-bonfim/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55504523943_372853c355_3k-e1790597855168.jpg",
+   "data": "2026-12-16T20:06:07-03:00"
+  },
+  {
+   "id": "8954cf8a25d6",
+   "titulo": "PL dos Mercados Digitais é aprovado no Senado e segue para sanção",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-16T20:06:00-03:00"
+  },
+  {
+   "id": "50a5e97c602a",
+   "titulo": "TSE julgará deputado condenado por corrupção que tenta ser diplomado",
+   "resumo": "Jean Oliveira pede ao ministro André Mendonça para suspender decisão do TRE-RO que desconstituiu seu registro; deputado foi eleito em outubro, mas não recebeu diploma",
+   "link": "https://www.poder360.com.br/poder-justica/tse-julgara-deputado-condenado-por-corrupcao-que-tenta-ser-diplomado/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-16T19:54:48-03:00"
+  },
+  {
+   "id": "112b2107e178",
+   "titulo": "Nunes Marques pauta julgamento sobre Deltan para 5ª feira",
+   "resumo": "TSE analisará validade do registro do senador eleito depois de decisões opostas de Dino e Fux sobre diplomação",
+   "link": "https://www.poder360.com.br/poder-justica/nunes-marques-pauta-julgamento-sobre-deltan-para-5a-feira/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-16T19:53:00-03:00"
+  },
+  {
+   "id": "06b568058c22",
+   "titulo": "A pedido de Fachin, Nunes Marques pauta julgamento de Deltan no TSE",
+   "resumo": "TSE julgará registro de candidatura de Deltan Dallagnol em meio ao impasse no Supremo sobre a diplomação do senador eleito.",
+   "link": "https://www.gazetadopovo.com.br/republica/a-pedido-de-fachin-nunes-marques-pauta-julgamento-de-deltan-no-tse/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/16190819/deltan-dallagnol-960x540.jpg",
+   "data": "2026-12-16T19:50:17-03:00"
+  },
+  {
+   "id": "999163a90e49",
+   "titulo": "Um em cada quatro formandos em medicina fica abaixo do nível esperado no Enamed",
+   "resumo": "O Enamed avaliou 26,8 mil concluintes; 58 cursos tiveram notas insatisfatórias e 52 serão submetidos à supervisão do MEC.",
+   "link": "https://www.gazetadopovo.com.br/republica/um-em-cada-quatro-formandos-em-medicina-fica-abaixo-do-nivel-esperado-no-enamed/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/28153145/enamed-1-1-960x540.jpg",
+   "data": "2026-12-16T19:43:58-03:00"
+  },
+  {
+   "id": "6f3b9a72af92",
+   "titulo": "Novo denuncia ‘escalada judicial’ contra três senadores eleitos",
+   "resumo": "O partido Novo denunciou nesta quarta-feira, 16, uma “escalada de decisões e iniciativas judiciais” contra três senadores eleitos em outubro. Os episódios envolvem Lahesio Bonfim, Deltan Dallagnol e Marcel van Hattem. Nesta quarta, o minist…",
+   "link": "https://oantagonista.com.br/brasil/novo-denuncia-escalada-judicial-contra-tres-senadores-eleitos/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55530238541_4dec3839db_5k-scaled.jpg",
+   "data": "2026-12-16T19:38:02-03:00"
+  },
+  {
+   "id": "eb85f43dff41",
+   "titulo": "Nunes Marques atende a Fachin e pauta caso Deltan no TSE",
+   "resumo": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, decidiu colocar em julgamento na quinta-feira, 17, a validade do registro de candidatura do senador eleito Deltan Dallagnol (Novo-PR). Nunes Marques atendeu a…",
+   "link": "https://oantagonista.com.br/brasil/nunes-marques-atende-a-fachin-e-pauta-caso-deltan-no-tse/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/55577193888_785b5c76a6_3k-e1791806853267.jpg",
+   "data": "2026-12-16T19:24:57-03:00"
+  },
+  {
+   "id": "29429f4064f2",
+   "titulo": "MDB declara apoio à reeleição de Alcolumbre no Senado",
+   "resumo": "O MDB declarou apoio nesta quarta-feira, 16, à reeleição do senador Davi Alcolumbre à Presidência do Senado Federal. O parlamentar do Amapá disputa a permanência no comando da Casa para o biênio 2027–2029, com eleição prevista para fevereir…",
+   "link": "https://oantagonista.com.br/brasil/mdb-declara-apoio-a-reeleicao-de-alcolumbre-no-senado/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55672730727_df012d2426_4k-scaled.jpg",
+   "data": "2026-12-16T19:17:32-03:00"
+  },
+  {
+   "id": "c46e762bfea9",
+   "titulo": "Indústria terá de rever quase 5 mil acordos com o fim da escala 6×1",
+   "resumo": "Indústria terá de rever acordos sobre jornada e horas extras; MTE identificou 4.950 instrumentos incompatíveis com o fim da escala 6x1.",
+   "link": "https://www.gazetadopovo.com.br/republica/industria-tera-de-rever-quase-5-mil-acordos-com-o-fim-da-escala-6x1/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04164310/industria-foto-tomaz-silva-agencia-brasil-1-960x540.jpg",
+   "data": "2026-12-16T19:15:36-03:00"
+  },
+  {
+   "id": "3965f898e773",
+   "titulo": "Nunes Marques arquiva ação de Flávio contra Lula por fala sobre “enforcar traidores”",
+   "resumo": "Flávio acusou Lula de suposta ameaça e incitação ao crime após petista dizer que \"traidores da pátria\" mereciam o enforcamento.",
+   "link": "https://www.gazetadopovo.com.br/republica/nunes-marques-arquiva-acao-de-flavio-contra-lula-por-fala-sobre-enforcar-traidores/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/16190012/flavio-lula-960x540.jpg",
+   "data": "2026-12-16T19:01:04-03:00"
+  },
+  {
+   "id": "8acdb8a8f08c",
+   "titulo": "Câmara aprova regras para produção e venda de suplementos alimentares",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-regras-para-producao-e-venda-de-suplementos-alimentares\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-e…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-regras-para-producao-e-venda-de-suplementos-alimentares",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-16T19:01:00-03:00"
+  },
+  {
+   "id": "83d77639ab7d",
+   "titulo": "Motta recebe apoio de 15 partidos para manter presidência da Câmara",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-recebe-apoio-de-15-partidos-para-manter-presidencia-da-camara\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-recebe-apoio-de-15-partidos-para-manter-presidencia-da-camara",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-16T18:52:00-03:00"
+  },
+  {
+   "id": "4c80453bfb5b",
+   "titulo": "Em guerra com filhos de Bolsonaro, Campagnolo se reúne com Valdemar",
+   "resumo": "Em meio a atritos com a família Bolsonaro, a deputada estadual Ana Campagnolo (PL-SC) publicou uma foto nesta quarta-feira, 16, com o presidente do PL, Valdemar Costa Neto. O encontro ocorre após o ex-deputado Eduardo Bolsonaro (PL-SP) pedi…",
+   "link": "https://oantagonista.com.br/brasil/em-guerra-com-filhos-de-bolsonaro-campagnolo-se-reune-com-valdemar/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-tela-2026-12-16-183816-1.png",
+   "data": "2026-12-16T18:46:14-03:00"
+  },
+  {
+   "id": "3bd172e1e01f",
+   "titulo": "Câmara aprova projeto que proíbe a recusa de abertura de conta e crédito a políticos, inclusive investigados",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-proibe-a-recusa-de-abertura-de-conta-e-credito-a-politicos-inclusive-investigados.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/PgXCeP5biaQduoxDqnTYZAWpK0A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/7/zTlJErQBOksJUf0WamIQ/kayo-magalhaes.jpg",
+   "data": "2026-12-16T18:41:22-03:00"
+  },
+  {
+   "id": "9790ec86da90",
+   "titulo": "Senado aprova política nacional de economia circular",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-politica-nacional-de-economia-circular\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/asse…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-politica-nacional-de-economia-circular",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-16T18:33:00-03:00"
+  },
+  {
+   "id": "aa3721d1bb5b",
+   "titulo": "Tabata acusa Câmara de usar pauta das mulheres como “moeda de troca”",
+   "resumo": "A deputada reeleita Tabata Amaral reclamou nesta quarta-feira, 16, sobre a decisão do presidente da Câmara, Hugo Motta (Republicanos-PB), de deixar para a próxima legislatura a votação da Proposta de Emenda à Constituição (PEC) que reduz a …",
+   "link": "https://oantagonista.com.br/brasil/tabata-acusa-camara-de-usar-pauta-das-mulheres-como-moeda-de-troca/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2025/10/54871230418_b0629b13b7_k.jpg",
+   "data": "2026-12-16T18:30:38-03:00"
+  },
+  {
+   "id": "055c2899c11b",
+   "titulo": "Nunes Marques atende pedido de Fachin e vai julgar caso de Deltan no TSE nesta quinta",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/16/nunes-marques-atende-pedido-de-fachin-e-vai-incluir-o-caso-do-deltan-na-pauta-de-quinta-do-tse.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/9wHPpjXmvTtT6xvNKXctuRVjfl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/M/CBOzy3TXqi80tcM5otRA/55461989581-dcd063a0ae-k.jpg",
+   "data": "2026-12-16T18:30:29-03:00"
+  },
+  {
+   "id": "b9f58881d32e",
+   "titulo": "PGR vê provas suficientes contra Moro em ação por suposta calúnia contra Gilmar",
+   "resumo": "Gonet se manifestou contra pedido de Moro para a realização de novas diligências no processo por suposta calúnia contra Gilmar.",
+   "link": "https://www.gazetadopovo.com.br/republica/pgr-ve-provas-suficientes-contra-moro-em-acao-por-suposta-calunia-contra-gilmar/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/16182646/sergio-moro-2-960x540.jpg",
+   "data": "2026-12-16T18:28:55-03:00"
+  },
+  {
+   "id": "b7dc80e53629",
+   "titulo": "Oposição pede que Fachin não tire férias para evitar novas decisões sobre Dallagnol",
+   "resumo": "Rogério Marinho e parlamentares da oposição criticam atuação de Flávio Dino, anunciam medidas contra o ministro e cobram Edson Fachin",
+   "link": "https://www.gazetadopovo.com.br/republica/oposicao-pede-que-fachin-nao-tire-ferias-para-evitar-novas-decisoes-sobre-dallagnol/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/16180946/Design-sem-nome-7-960x540.jpg",
+   "data": "2026-12-16T18:14:56-03:00"
+  },
+  {
+   "id": "05c8c67d8448",
+   "titulo": "Nem o whey escapa: Câmara aperta o cerco aos suplementos",
+   "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira, 16, o projeto que estabelece novas regras para a fabricação, a comercialização e a fiscalização de suplementos alimentares no Brasil. A proposta, de autoria do deputado Pedro Paulo (PSD-RJ)…",
+   "link": "https://oantagonista.com.br/brasil/nem-o-whey-escapa-camara-aperta-o-cerco-aos-suplementos/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/08/Supplement_store_managing_digita…_2K_202608130901-1.jpeg",
+   "data": "2026-12-16T18:11:58-03:00"
+  },
+  {
+   "id": "0f71761461ae",
+   "titulo": "TRE-PR informa que cumprirá decisão de Fux sobre diplomação de Deltan",
+   "resumo": "O Tribunal Regional Eleitoral do Paraná (TRE-PR) informou que foi notificado sobre a liminar do ministro Luiz Fux, do Supremo Tribunal Federal (STF), e que diplomará o senador eleito Deltan Dallagnol (Novo) na próxima quinta-feira, 17. A so…",
+   "link": "https://oantagonista.com.br/brasil/tre-pr-informa-que-cumprira-decisao-de-fux-sobre-diplomacao-de-deltan/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55630791026_2a47b99d1f_k.jpg",
+   "data": "2026-12-16T17:55:58-03:00"
+  },
+  {
+   "id": "07ef8d90cc2c",
+   "titulo": "Ranking dos Políticos aponta manobras de Alcolumbre para continuar no poder",
+   "resumo": "O presidente do Senado, Davi Alcolumbre (União-AP), articula sua recondução ao comando da Casa por mais dois anos, mas enfrenta questionamentos sobre transparência na condução do Legislativo. A eleição está marcada para 1º de fevereiro de 2…",
+   "link": "https://oantagonista.com.br/brasil/ranking-dos-politicos-aponta-manobras-de-alcolumbre-para-continuar-no-poder/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/55591802936_48ff5c60aa_k.jpg",
+   "data": "2026-12-16T17:49:25-03:00"
+  },
+  {
+   "id": "521acc3189b4",
+   "titulo": "Decisão de Fux sobre diplomação de Deltan é novo episódio da guerra de decisões individuais entre ministros do STF; entenda",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/16/decisao-de-fux-sobre-diplomacao-de-deltan-e-novo-episodio-da-guerra-de-decisoes-individuais-entre-ministros-do-stf-entenda.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/KPVCX04idLuwOIN8I_7iFa7pyM8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/9/qqADZyR9AV9mrkPmYiAg/fux-dino.png",
+   "data": "2026-12-16T17:48:04-03:00"
+  },
+  {
+   "id": "78335da1eb51",
+   "titulo": "Disputa sobre Andrei Rodrigues no STF expõe tentativa de conter possível queda do chefe da PF",
+   "resumo": "Maioria é favorável a afastamento de Andrei do comando da PF, Gilmar falta a sessão da Turma e diz que caso deve ir ao plenário do STF.",
+   "link": "https://www.gazetadopovo.com.br/republica/disputa-sobre-andrei-rodrigues-no-stf-expoe-tentativa-de-conter-possivel-queda-do-chefe-da-pf/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/25140422/img_7799-960x540.jpg",
+   "data": "2026-12-16T17:45:38-03:00"
+  },
+  {
+   "id": "fa2692678408",
+   "titulo": "Crusoé: Moro, van Hattem e o apequenamento do STF",
+   "resumo": "O que os casos de Sergio Moro e Marcel van Hattem têm em comum? Além deles, é evidente que outras pessoas estão sendo investigadas e julgadas pelo Supremo Tribunal Federal, STF, por expressarem opiniões. A Constituição garante o direito fun…",
+   "link": "https://oantagonista.com.br/brasil/crusoe-moro-van-hattem-e-o-apequenamento-do-stf/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-tela-2026-12-16-174321-1.png",
+   "data": "2026-12-16T17:44:32-03:00"
+  },
+  {
+   "id": "235b8e4319e1",
+   "titulo": "Fachin recebe alta de hospital e preside sessão do STF",
+   "resumo": "O ministro Edson Fachin, presidente do STF, passou a noite no hospital para realizar exames após um quadro de dor abdominal.",
+   "link": "https://www.gazetadopovo.com.br/republica/fachin-recebe-alta-de-hospital-e-preside-sessao-do-stf/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/16171448/fachin-stf-960x540.jpg",
+   "data": "2026-12-16T17:19:53-03:00"
+  },
+  {
+   "id": "189c55c0f3f2",
+   "titulo": "Motta adia votação do PL da Misoginia por falta de acordo entre líderes",
+   "resumo": "Hugo Motta adiou a votação do PL da Misoginia após resistência de bancadas e falta de consenso entre líderes partidários na Câmara.",
+   "link": "https://www.gazetadopovo.com.br/republica/motta-adia-votacao-do-pl-da-misoginia-por-falta-de-acordo-entre-lideres/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/09/28210239/hugo-motta-daniel-vorcaro-960x540.jpg",
+   "data": "2026-12-16T16:56:08-03:00"
+  },
+  {
+   "id": "8cea9af2dfa0",
+   "titulo": "Motta atende ao governo e deixa votação da maioridade penal para 2027",
+   "resumo": "Colégio de Líderes da Câmara decidiu não colocar em votação a PEC que reduz de 18 para 16 anos a idade penal para todos os crimes. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/motta-atende-governo-deixa-votacao-maioridade-penal-para-2027/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/16160942/hugo-motta-foto-kayo-magalhaes-camara-960x540.jpg",
+   "data": "2026-12-16T16:29:15-03:00"
+  },
+  {
+   "id": "dc11207a6658",
+   "titulo": "Senado aprova projeto de regulamentação econômica das big techs, sem moderação de conteúdo",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/DHePY4cSaBIre8Ds9TrNp_zNzA4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/C/LJjgzASN6GAT7qv0yVdQ/globo-canal-4-20261117-2000-frame-88954.jpeg",
+   "data": "2026-12-16T16:17:53-03:00"
+  },
+  {
+   "id": "d119223fca8b",
+   "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-16T16:07:00-03:00"
+  },
+  {
+   "id": "89366b964080",
+   "titulo": "É #FAKE que Janja tenha sido excluída de foto oficial com primeiras-damas do G20",
+   "resumo": "",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/16/e-fake-que-janja-tenha-sido-excluida-de-foto-oficial-com-primeiras-damas-do-g20.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/cDrJh2Y089wlmRdnNsTE1lNxDm0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/P/XmFcDhSj2vTL8S8LBEvA/2026-12-15t004447z-1397805254-rc2t7pa7h5vo-rtrmadp-3-g20-summit-spouses.jpg",
+   "data": "2026-12-16T15:07:36-03:00"
   },
   {
    "id": "4c9309e97bc0",
@@ -24,33 +429,6 @@
    "data": "2026-12-16T14:47:24-03:00"
   },
   {
-   "id": "84e5e44f2aaa",
-   "titulo": "Fux suspende decisão de Dino e libera diplomação de Dallagnol",
-   "resumo": "Nova decisão em outro processo abre novo capítulo na guerra de liminares do Supremo. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/fux-suspende-decisao-de-dino-e-libera-diplomacao-de-dallagnol/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/16141539/Fux-suspende-decisao-de-Dino-e-libera-diplomacao-de-Dallagnol-960x540.jpg",
-   "data": "2026-12-16T14:44:06-03:00"
-  },
-  {
-   "id": "9e47b82a7ea3",
-   "titulo": "Governo fecha acordo com centrão para reeleger Motta à presidência da Câmara e isola PL",
-   "resumo": "Aliança de 15 partidos reúne 366 deputados, tem votos suficientes para garantir a presidência da Câmara em primeiro turno. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/governo-acordo-centrao-reeleger-motta-presidencia-camara-isola-pl/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/16144248/hugo-motta-evento-16-12-2026-foto-marina-ramos-camara-960x540.jpg",
-   "data": "2026-12-16T14:43:06-03:00"
-  },
-  {
-   "id": "c64b3eb7b3be",
-   "titulo": "Câmara rejeita pedido de urgência de PL que abre margem para aumentar Fundo Partidário",
-   "resumo": "Em votação simbólica, a Câmara rejeitou um pedido de urgência de um projeto de lei do líder do Republicanos, deputado Augusto Coutinho (PE), que muda o lugar do Fundo Partidário no Orçamento da União. Hoje o dinheiro que sustenta a máquina …",
-   "link": "https://oantagonista.com.br/brasil/camara-rejeita-pedido-de-urgencia-de-pl-que-abre-margem-para-aumentar-fundo-partidario/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/55339529378_6fd77f28ac_k.jpg",
-   "data": "2026-12-16T14:33:06-03:00"
-  },
-  {
    "id": "c5f1fb251c8e",
    "titulo": "Câmara rejeita urgência para projeto que abre caminho para turbinar Fundo Partidário",
    "resumo": "",
@@ -60,67 +438,13 @@
    "data": "2026-12-16T14:32:54-03:00"
   },
   {
-   "id": "b116e3457a6f",
-   "titulo": "Canetada de Dino não encerra caso Deltan; entenda o histórico da disputa jurídica",
-   "resumo": "Decisão do caso Deltan depende do TSE, que adiou o julgamento após primeiro turno e não tem data para apreciação. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/parana/canetada-de-dino-nao-encerra-caso-deltan-entenda-historico-disputa-juridica/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/10/02160026/52764810086_78ae47c0ce_o-960x540.jpg",
-   "data": "2026-12-16T14:31:43-03:00"
-  },
-  {
-   "id": "346c5a511450",
-   "titulo": "As comprometedoras ligações de Ibaneis para Vorcaro",
-   "resumo": "O ex-governador do Distrito Federal Ibaneis Rocha (foto) telefonou para o ex-banqueiro Daniel Vorcaro minutos antes de sancionar a lei que autorizou o BRB, banco público de Brasília, a comprar o Banco Master, a principal tentativa de salvar…",
-   "link": "https://oantagonista.com.br/brasil/as-comprometedoras-ligacoes-de-ibaneis-para-vorcaro/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55172304977_097a6a6edf_6k-scaled-e1797441457524.jpg",
-   "data": "2026-12-16T14:29:18-03:00"
-  },
-  {
-   "id": "3a04f9ad9e5f",
-   "titulo": "Impedimento de diplomação de Deltan é uma bizarrice judicial",
-   "resumo": "Faltando menos de 24 horas para a cerimônia no Tribunal Regional Eleitoral (TRE) do Paraná, o senhor ministro do Supremo Tribunal Federal (STF) Flávio Dino decidiu suspender a diplomação de Deltan Dallagnol (Novo) ao Senado. Para isso, no e…",
-   "link": "https://oantagonista.com.br/brasil/impedimento-de-diplomacao-de-deltan-e-uma-bizarrice-judicial/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55645469589_44783852bb_3k.jpg",
-   "data": "2026-12-16T14:28:13-03:00"
-  },
-  {
-   "id": "07bc9129308b",
-   "titulo": "Fux suspende decisão de Dino e determina diplomação de Deltan Dallagnol",
-   "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), suspendeu nesta quarta-feira, 16, a decisão do colega Flávio Dino que impedia a diplomação do senador eleito Deltan Dallagnol (Novo-PR). O magistrado determinou ao Tribunal Regional El…",
-   "link": "https://oantagonista.com.br/brasil/fux-suspende-decisao-de-dino-e-determina-diplomacao-de-deltan-dallagnol/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2024/05/52718376123_366b406613_o-scaled.jpg",
-   "data": "2026-12-16T14:25:06-03:00"
-  },
-  {
-   "id": "4e2f2c1bf5ed",
-   "titulo": "Fux contraria Dino e autoriza diplomação de Deltan como senador",
-   "resumo": "Cerimônia será na 5ª feira (17.dez), no Congresso Nacional; análise do caso no TSE foi adiada em outubro",
-   "link": "https://www.poder360.com.br/poder-justica/fux-contraria-dino-e-autoriza-diplomacao-de-deltan-como-senador/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-16T14:24:57-03:00"
-  },
-  {
    "id": "4ab33dd755c3",
-   "titulo": "Secretário-geral da ONU cita Tancredo Neves em seu último encontro com jornalistas: 'Paciência, paciência, paciência...'",
+   "titulo": "Secretário-geral da ONU cita Tancredo Neves em seu último encontro com jornalistas: 'Paciência, paciência, paciência...'; VÍDEO",
    "resumo": "",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/16/secretario-geral-da-onu-cita-tancredo-neves-em-ultimo-encontro-com-jornalistas-paciencia-paciencia-paciencia.ghtml",
    "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/iFQvAsc_sXrsTOohPIXRNLzLQbw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/H/FwEl3BTW6jbdXpKrTSVQ/afp-20261214-e2hr6xh-v1-highres-selectionofnextunsecretarygeneral.jpg",
+   "imagem": "https://s2-g1.glbimg.com/_9GF6c4pqKV8Xd0R-zvvdCVSoRQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/0/0/bXg7f5SQyplAGAoQLGpQ/imagem-tancredo-2.jpg",
    "data": "2026-12-16T14:23:38-03:00"
-  },
-  {
-   "id": "e079bce6de97",
-   "titulo": "Câmara aprova urgência para o Marco Legal de sistemas de IA",
-   "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira, 16, o regime de urgência para a tramitação do projeto que estabelece o Marco Legal da Inteligência Artificial no Brasil. De autoria do senador Rodrigo Pacheco (PSD-MG), o PL 2.338/2023 esta…",
-   "link": "https://oantagonista.com.br/brasil/camara-aprova-urgencia-para-o-marco-legal-de-sistemas-de-ia/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/motta-Vinicius-Loures.jpg",
-   "data": "2026-12-16T14:23:04-03:00"
   },
   {
    "id": "f069f87a206b",
@@ -130,33 +454,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/JNsP1ukfk2kSyj-_z56k2F2ljQ4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/M/INRa9jRRWJGwhAvJ4z0w/videoframe-1208605.png",
    "data": "2026-12-16T14:20:00-03:00"
-  },
-  {
-   "id": "0e992a229687",
-   "titulo": "Deltan critica “fraude eleitoral” de Dino e diz que vai recorrer",
-   "resumo": "Senador eleito afirma que a decisão de suspender diplomação desrespeita os 2,9 milhões de votos que recebeu no Paraná",
-   "link": "https://www.poder360.com.br/poder-congresso/deltan-critica-fraude-eleitoral-de-dino-e-diz-que-vai-recorrer/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/Post-Deltan-Dino-1080.png",
-   "data": "2026-12-16T14:14:51-03:00"
-  },
-  {
-   "id": "ee56e8eac26b",
-   "titulo": "Suspeição de Zanin deu a Dino oportunidade para suspender diplomação de Dallagnol",
-   "resumo": "Ex-advogado de Lula na Lava Jato foi sorteado inicialmente, mas decidiu devolver processo para redistribuição. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/suspeicao-de-zanin-deu-a-dino-oportunidade-para-suspender-diplomacao-de-dallagnol/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/16140812/Suspeicao-de-Zanin-deu-a-Dino-oportunidade-para-suspender-diplomacao-de-Dallagnol-960x540.jpg",
-   "data": "2026-12-16T14:08:56-03:00"
-  },
-  {
-   "id": "1321f5182e31",
-   "titulo": "Novo pedirá impeachment de Dino após ministro impedir posse de Deltan",
-   "resumo": "O presidente do Novo, Eduardo Ribeiro, classificou como uma “perseguição política” a decisão do ministro Flávio Dino, do Supremo Tribunal Federal (STF), que impediu a diplomação de Deltan Dallagnol. Além disso, a sigla anunciou que vai apre…",
-   "link": "https://oantagonista.com.br/brasil/novo-pedira-impeachment-de-dino-apos-ministro-impedir-posse-de-deltan/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2023/09/Deltan-Dallagnol-17.mai_.2023-scaled.jpg",
-   "data": "2026-12-16T14:03:48-03:00"
   },
   {
    "id": "68d9bf484efa",
@@ -175,249 +472,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/ftuiA3ybWPYHg9hYrJhltpuXkP4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/k/4D1M2LSkABtw7CEhrAEQ/luiz-silveira-stf.jpg",
    "data": "2026-12-16T13:56:46-03:00"
-  },
-  {
-   "id": "236722d87be2",
-   "titulo": "Itamaraty acelera acordo com Canadá nos termos do Mercosul",
-   "resumo": "Segundo o secretário de Assuntos Econômicos, o governo não deve iniciar outra negociação, mas aproveitar ajustes anteriores",
-   "link": "https://www.poder360.com.br/poder-internacional/itamaraty-acelera-acordo-com-canada-nos-termos-do-mercosul/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-16T13:43:20-03:00"
-  },
-  {
-   "id": "0d1b31a8aab8",
-   "titulo": "PEC do fim da reeleição pode ficar para 2027",
-   "resumo": "Apesar da pressa do presidente do Senado, Davi Alcolumbre (União-AP), a PEC que acaba com o instituto da reeleição pode ser votada apenas no início do ano que vem. Nesta quarta-feira, o relator da proposta, senador Marcelo Castro (MDB-PI), …",
-   "link": "https://oantagonista.com.br/brasil/pec-do-fim-da-reeleicao-pode-ficar-para-2027/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Davi-Alcolumbre-e1796997532318.jpg",
-   "data": "2026-12-16T13:39:27-03:00"
-  },
-  {
-   "id": "d5962ae81325",
-   "titulo": "Torres pede corte de quase 11 anos na pena com base na Lei da Dosimetria",
-   "resumo": "A defesa do ex-ministro da Justiça Anderson Torres pediu nesta quarta-feira, 16, ao ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), a redução da pena de 24 anos de prisão para 13 anos, 1 mês e 10 dias, com base na Lei da Do…",
-   "link": "https://oantagonista.com.br/brasil/torres-pede-corte-de-quase-11-anos-na-pena-com-base-na-lei-da-dosimetria/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2025/06/8144f2e9-4941-4b51-973a-2ffcae5e3699.jpg",
-   "data": "2026-12-16T13:31:06-03:00"
-  },
-  {
-   "id": "5c6287821229",
-   "titulo": "Fachin recebe alta hospitalar",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, recebeu alta hospitalar nesta quarta-feira, 16. Fachin sentiu uma indisposição na terça, 15, e, por recomendação médica, dirigiu-se ao Hospital DF Star, em Brasília, para a reali…",
-   "link": "https://oantagonista.com.br/brasil/fachin-recebe-alta-hospitalar/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55700012633_2c282d9a7d_3k.jpg",
-   "data": "2026-12-16T13:30:51-03:00"
-  },
-  {
-   "id": "8968f01cce27",
-   "titulo": "Setenta organizações pedem 15 dias para Câmara votar PL da IA",
-   "resumo": "Carta aberta pede divulgação prévia do parecer e nova audiência pública; urgência está na pauta do plenário",
-   "link": "https://www.poder360.com.br/poder-congresso/setenta-organizacoes-pedem-15-dias-para-camara-votar-pl-da-ia/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-16T13:25:22-03:00"
-  },
-  {
-   "id": "f094acb9c030",
-   "titulo": "Brasil deve evitar relação neocolonial em data centers, diz ex-OMC",
-   "resumo": "Roberto Azevêdo, que comandou a organização de 2013 a 2020, defende que o país busque acordos de transferência de tecnologia",
-   "link": "https://www.poder360.com.br/poder-tech/brasil-deve-evitar-relacao-neocolonial-em-data-centers-diz-azevedo/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-16T13:22:32-03:00"
-  },
-  {
-   "id": "abc191b85074",
-   "titulo": "Ao vivo: Senado retoma votação sobre quarentena em agências reguladoras",
-   "resumo": "Projeto reduz prazo para dirigentes partidários e participantes de campanhas assumirem cargos em autarquias",
-   "link": "https://www.poder360.com.br/poder-congresso/ao-vivo-senado-retoma-votacao-sobre-quarentena-em-agencias-reguladoras/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/X9W6H4A_k4g/hqdefault.jpg",
-   "data": "2026-12-16T13:00:14-03:00"
-  },
-  {
-   "id": "c2eca65720d5",
-   "titulo": "Ao vivo: STF julga ação que questiona critérios para a esterilização voluntária",
-   "resumo": "Ação questiona exigências de idade mínima de 25 anos e autorização do cônjuge para realização do procedimento",
-   "link": "https://www.poder360.com.br/poder-justica/ao-vivo-stf-julga-acao-que-questiona-criterios-para-a-esterilizacao-voluntaria/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/h48qzuTV-Qo/hqdefault.jpg",
-   "data": "2026-12-16T13:00:12-03:00"
-  },
-  {
-   "id": "68847f27f74c",
-   "titulo": "Leia 5 manifestações de organizações sobre o PL da IA",
-   "resumo": "Documentos da indústria, da saúde e de outros setores tratam do prazo de votação, da classificação de riscos e dos direitos autorais",
-   "link": "https://www.poder360.com.br/poder-integras/leia-5-manifestacoes-de-organizacoes-sobre-o-pl-da-ia/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-16T12:55:04-03:00"
-  },
-  {
-   "id": "845a1eef5548",
-   "titulo": "PGR barra viagem de amiga de Lulinha ao exterior por suposto risco de fuga",
-   "resumo": "Procuradoria rejeita pedido de Roberta Luchsinger e defende manutenção da proibição de deixar o Brasil. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/pgr-barra-viagem-amiga-lulinha-exterior-suposto-risco-fuga/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/10/20000620/Lula-Roberta-960x540.jpg",
-   "data": "2026-12-16T12:53:14-03:00"
-  },
-  {
-   "id": "11e27ffa7c76",
-   "titulo": "Entidades pedem 15 dias para Câmara votar projeto de IA",
-   "resumo": "Carta de mais de 60 organizações pede acesso ao parecer e nova audiência pública; urgência está na pauta do plenário",
-   "link": "https://www.poder360.com.br/poder-congresso/entidades-pedem-15-dias-para-camara-votar-projeto-de-ia/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-16T12:50:06-03:00"
-  },
-  {
-   "id": "11affd275a84",
-   "titulo": "PP de Ciro Nogueira diz ter “orgulho” de bloco com PT por Motta",
-   "resumo": "O Progressistas (PP), comandado pelo senador Ciro Nogueira, declarou ter “orgulho” de participar do bloco que articula a reeleição de Hugo Motta (Republicanos-PB) à Presidência da Câmara. A legenda integra uma aliança de 15 partidos que tam…",
-   "link": "https://oantagonista.com.br/brasil/pp-ciro-nogueira-orgulho-bloco-pt-reeleicao-hugo-motta/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/img20261216110804593.jpg",
-   "data": "2026-12-16T12:43:42-03:00"
-  },
-  {
-   "id": "84fae56582ac",
-   "titulo": "Como Motta se tornou o elo que faltava no escândalo do Banco Master",
-   "resumo": "No programa Última Análise desta terça-feira (15), os convidados falam a respeito de conexão entre Moraes, Vorcaro e Ibaneis no caso Master.",
-   "link": "https://www.gazetadopovo.com.br/republica/como-motta-se-tornou-o-elo-que-faltava-no-escandalo-do-banco-master/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/13215021/hugo-motta-maioridade-penal-960x540.jpg",
-   "data": "2026-12-16T12:31:42-03:00"
-  },
-  {
-   "id": "2a1d6f4f179e",
-   "titulo": "Lula coloca o PT na articulação pela reeleição de Hugo Motta",
-   "resumo": "O presidente Lula colocou o PT na articulação pela reeleição de Hugo Motta (Republicanos-PB) à Presidência da Câmara. Nesta quarta-feira, 16, durante o anúncio de um bloco de 15 partidos em apoio à candidatura, o líder do governo na Casa, P…",
-   "link": "https://oantagonista.com.br/brasil/lula-coloca-o-pt-na-articulacao-pela-reeleicao-de-hugo-motta/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/foto-canva-2026-12-16T122632.464.png",
-   "data": "2026-12-16T12:29:27-03:00"
-  },
-  {
-   "id": "0098e1e881a0",
-   "titulo": "Deltan Dallagnol chama suspensão de diplomação por Flávio Dino de 'fraude eleitoral' e diz que vai recorrer",
-   "resumo": "",
-   "link": "https://g1.globo.com/pr/parana/noticia/2026/12/16/deltan-dallagnol-chama-suspensao-de-diplomacao-de-fraude-eleitoral.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/VhRedBZz9wbe0qOHehEbWuw0itw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/j/J7M7DATQKcoXBZwLsosA/deltan-dallagnol.jpeg",
-   "data": "2026-12-16T12:27:02-03:00"
-  },
-  {
-   "id": "68bd392f5257",
-   "titulo": "Câmara aprova Desenrola 3.0 e compra de até R$ 15 bilhões em dívidas pelo governo",
-   "resumo": "Projeto permite que governo compre carteiras de débitos de bancos, empresas e concessionárias para facilitar renegociações. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/economia/camara-aprova-desenrola-3-0-compra-ate-15-bilhoes-dividas/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/16120038/camara-sessao-15-12-2026-foto-kayo-magalhaes-camara-960x540.jpg",
-   "data": "2026-12-16T12:17:29-03:00"
-  },
-  {
-   "id": "b4ce352c115b",
-   "titulo": "Motta junta Lula e Centrão por reeleição, mas não convence todos",
-   "resumo": "O presidente da Câmara, Hugo Motta (Republicanos-PB), reuniu nesta quarta-feira, 16, representantes de 15 partidos da base do governo Lula e do Centrão para anunciar um bloco de apoio à sua reeleição no comando da Casa. A aliança reúne lege…",
-   "link": "https://oantagonista.com.br/brasil/motta-junta-lula-e-centrao-por-reeleicao-mas-nao-convence-todos/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/foto-canva-2026-12-16T121545.990.png",
-   "data": "2026-12-16T12:16:52-03:00"
-  },
-  {
-   "id": "4fbdcfd40778",
-   "titulo": "Saúde é prioridade dos brasileiros para o quarto mandato de Lula, aponta Ipsos-Ipec",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/16/lula-4-prioridade-braileiros-ipsos-ipec.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/erBbZYp7UVhjf4oRiCTtXjKQjTI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/h/YY2DJHR1uTF2GTnDl2Zw/2026-12-14t172205z-1588759743-rc2t7payx9w4-rtrmadp-3-g20-summit.jpg",
-   "data": "2026-12-16T12:06:52-03:00"
-  },
-  {
-   "id": "3b74122e775b",
-   "titulo": "Deltan Dallagnol acusa Dino de “fraude eleitoral” e promete recorrer para garantir vitória nas urnas",
-   "resumo": "O ministro do STF Flávio Dino suspendeu a diplomação de Deltan Dallagnol, senador eleito no Paraná. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/parana/deltan-dallagnol-acusa-dino-de-fraude-eleitoral-e-promete-recorrer-para-garantir-vitoria-nas-urnas/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/10/01165517/Deltan-Dallagno-Senado-960x540.jpg",
-   "data": "2026-12-16T11:59:10-03:00"
-  },
-  {
-   "id": "a36b4de347a2",
-   "titulo": "Toffoli rejeita queixa-crime de Ratinho contra Erika Hilton por post sobre trabalho escravo",
-   "resumo": "Ministro aplicou imunidade parlamentar e não viu caracterizadas calúnia ou difamação. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/toffoli-rejeita-queixa-crime-de-ratinho-contra-erika-hilton-por-post-sobre-trabalho-escravo/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/16114929/Toffoli-rejeita-queixa-crime-de-Ratinho-contra-Erika-Hilton-por-post-sobre-trabalho-escravo-960x540.jpg",
-   "data": "2026-12-16T11:50:46-03:00"
-  },
-  {
-   "id": "eccdcb00880e",
-   "titulo": "Governo ameaça punição dura a empresas que descumprirem nova escala 5×2",
-   "resumo": "Luiz Marinho alerta que empresas que mantiverem jornadas incompatíveis terão de pagar horas extras e poderão ser punidas por fraude trabalhista. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/economia/ministro-ameaca-punicao-dura-empresas-descumprirem-nova-escala-5x2/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/16112744/carteira-de-trabalho-foto-ana-volpe-agencia-senado-2-960x540.jpg",
-   "data": "2026-12-16T11:28:33-03:00"
-  },
-  {
-   "id": "85277755753d",
-   "titulo": "Defesa de Anderson Torres pede redução de pena de 24 para 13 anos após decisão do STF sobre Lei da Dosimetria",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/16/defesa-de-anderson-torres-pede-reducao-de-pena-de-24-para-13-anos-apos-decisao-do-stf-sobre-lei-da-dosimetria.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/x21mc3di7tUrZzqampxem5d75KE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/a/o/AB5OXAQViMgZJBi9l6yw/afp-20250610-49t399k-v1-highres-brazilpoliticsjusticebolsonarocoup.jpg",
-   "data": "2026-12-16T11:15:49-03:00"
-  },
-  {
-   "id": "fcb78352f97e",
-   "titulo": "Fim da escala 6x1: ministro do Trabalho diz que seria 'mesquinharia' empresa reduzir vale alimentação ou refeição",
-   "resumo": "",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/16/fim-da-escala-6x1-ministro-do-trabalho-diz-que-seria-mesquinharia-empresa-reduzir-vale-alimentacao-ou-refeicao.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/uT-w_OVKHKMqiTqk_yhO-ZmWSDQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/4/yoJqeUQae4kwmAa6tkzA/fotojet-32-.jpg",
-   "data": "2026-12-16T11:06:11-03:00"
-  },
-  {
-   "id": "53de0c31d56e",
-   "titulo": "Governo sanciona ajuste fiscal que aumenta impostos e prevê R$ 22 bi em 2027",
-   "resumo": "Lei eleva tributação de bancos, grandes plataformas digitais e investimentos financeiros e se soma a outras medidas de corte de gastos. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/economia/governo-sanciona-ajuste-fiscal-aumenta-impostos-preve-22-bi-2027/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/16104524/real-notas-foto-marcello-casal-jr-agencia-brasil-3-960x540.jpg",
-   "data": "2026-12-16T10:56:52-03:00"
-  },
-  {
-   "id": "c5a27b6891fa",
-   "titulo": "Após caso Figueiredo, Fachin devolve a Moraes desdobramento do inquérito das fake news com 11 denunciados",
-   "resumo": "Inquérito-mãe tramitou por sete anos e deixou herdeiros que estão sob análise individual do presidente do STF. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/apos-caso-figueiredo-fachin-devolve-a-moraes-outro-desdobramento-do-inquerito-das-fake-news/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/16104148/Apos-caso-Figueiredo-Fachin-devolve-a-Moraes-outro-desdobramento-do-inquerito-das-fake-news-960x540.jpg",
-   "data": "2026-12-16T10:44:35-03:00"
-  },
-  {
-   "id": "31eb9a867e9e",
-   "titulo": "Partidos se unem pela reeleição de Motta para Presidência da Câmara e isolam PL",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/16/partidos-se-unem-pela-reeleicao-de-motta-para-presidencia-da-camara-e-isolam-pl.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/v6ICuTovzxghfauDXgtU6q0HAuY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/C/ioYAUhQ2KM543xZqMEmw/55686257835-ffbc12b765-k.jpg",
-   "data": "2026-12-16T10:34:05-03:00"
-  },
-  {
-   "id": "da0b603fa663",
-   "titulo": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
-   "resumo": "",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/AmpZ8fpPHycZg-kULXkr5mXXYMY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/M/9on4B8SoOnygH6fK6UpA/captura-de-tela-2026-12-16-104343.png",
-   "data": "2026-12-16T10:33:33-03:00"
   }
  ]
 }
