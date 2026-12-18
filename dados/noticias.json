@@ -1,97 +1,457 @@
 {
- "atualizado": "2026-12-18T06:25:39.695183-03:00",
+ "atualizado": "2026-12-18T13:10:19.881270-03:00",
  "total": 66,
  "fontes_com_falha": [],
  "noticias": [
   {
-   "id": "f7c23512f167",
-   "titulo": "Saiba quais ações estão na pauta da Câmara nesta 6ª feira",
-   "resumo": "Deputados analisam projeto que estabelece regras para o desenvolvimento e o uso da inteligência artificial",
-   "link": "https://www.poder360.com.br/poder-congresso/saiba-quais-acoes-estao-na-pauta-da-camara-nesta-6a-feira/",
+   "id": "41e603e7d15c",
+   "titulo": "Justiça amplia prazo de recuperação extrajudicial da Braskem",
+   "resumo": "Petroquímica terá proteção contra cobranças judiciais até junho de 2027, mas não poderá usar prazo adicional para obter novas adesões",
+   "link": "https://www.poder360.com.br/poder-energia/justica-amplia-prazo-de-recuperacao-extrajudicial-da-braskem/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-18T06:15:53-03:00"
+   "data": "2026-12-18T13:06:27-03:00"
   },
   {
-   "id": "4997e80358e0",
-   "titulo": "Plenário do STF: saiba quais ações estão na pauta desta 6ª feira",
-   "resumo": "Supremo realiza sessão extraordinária de encerramento dos trabalhos de 2026; plenário virtual analisa ação sobre propaganda eleitoral",
-   "link": "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-6a-feira-9/",
+   "id": "1c000c2be3fc",
+   "titulo": "Presidente da Fenecap cobra reunião e dorme no Ministério da Gestão",
+   "resumo": "Federação representa estudantes e egressos de cursos como administração pública, gestão pública e políticas públicas",
+   "link": "https://www.poder360.com.br/poder-governo/presidente-da-fenecap-cobra-reuniao-e-dorme-no-ministerio-da-gestao/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-18T06:15:26-03:00"
+   "data": "2026-12-18T12:58:28-03:00"
   },
   {
-   "id": "4de402e9f6af",
-   "titulo": "Governo Lula: leia a agenda de ministros do governo nesta 6ª feira",
-   "resumo": "Ministros acompanham Lula em compromissos em São Paulo; Dario Durigan participa de reunião sobre a reestruturação do BRB",
-   "link": "https://www.poder360.com.br/poder-governo/governo-lula-leia-a-agenda-de-ministros-do-governo-nesta-6a-feira-20/",
+   "id": "ad61a4879689",
+   "titulo": "CNC reafirma preocupação com prazos da reforma tributária",
+   "resumo": "Medida entra em vigor em 1º de janeiro de 2027; entidade diz que seria melhor um assegurar “prazo razoável”",
+   "link": "https://www.poder360.com.br/reforma-tributaria-2027/cnc-reafirma-preocupacao-com-prazos-da-reforma-tributaria/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-18T06:15:16-03:00"
+   "data": "2026-12-18T12:55:26-03:00"
   },
   {
-   "id": "555a0903d348",
-   "titulo": "Agenda de Lula: leia os compromissos do presidente nesta 6ª feira",
-   "resumo": "Presidente participa da ExpoCatadores, entrega moradias do Minha Casa, Minha Vida e vai a ato de filiação de políticos do Psol ao PT",
-   "link": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-6a-feira-9/",
+   "id": "69039faf4018",
+   "titulo": "Leia a íntegra da nota em que Fachin cobra do TSE decisão sobre Deltan",
+   "resumo": "Presidente do STF cobra conclusão do julgamento no TSE e pede aos ministros do Supremo que não tomem novas decisões individuais sobre o caso",
+   "link": "https://www.poder360.com.br/poder-integras/leia-a-integra-da-nota-em-que-fachin-cobra-do-tse-decisao-sobre-deltan/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-18T06:15:15-03:00"
+   "data": "2026-12-18T12:52:59-03:00"
   },
   {
-   "id": "e429b5bd2fd5",
-   "titulo": "Câmara aprova Estatuto do Aprendiz; entenda o que muda",
-   "resumo": "Projeto altera cálculo das cotas obrigatórias e regras dos contratos de aprendizagem; texto segue para sanção de Lula",
-   "link": "https://www.poder360.com.br/poder-economia/camara-aprova-estatuto-do-aprendiz-entenda-o-que-muda/",
+   "id": "68359610b260",
+   "titulo": "Lula sanciona lei que amplia incentivos fiscais e beneficia catadores de recicláveis",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/TSy6HI8a2uP1rniz8qz4OfYfsKo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/z/AoddNiSzK1W6xxiNiB0A/55715818163-374057b9cb-k.jpg",
+   "data": "2026-12-18T12:45:25-03:00"
+  },
+  {
+   "id": "426291e5aa1a",
+   "titulo": "Governo entrega 2.254 moradias em dez cidades de oito estados",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-18T12:41:00-03:00"
+  },
+  {
+   "id": "b209caf5fa5d",
+   "titulo": "Fachin dá 90 dias para ministros do STF analisarem proposta de código de ética",
+   "resumo": "Proposta prevê regras de conduta para integrantes do Supremo; ministros poderão apresentar sugestões até março de 2027. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/fachin-90-dias-ministros-stf-analisarem-proposta-codigo-etica/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/18122004/edson-fachin-foto-alejandro-zambrana-stf-960x540.jpg",
+   "data": "2026-12-18T12:40:16-03:00"
+  },
+  {
+   "id": "aa17a6760fec",
+   "titulo": "Crusoé: Defesa de Bolsonaro reclama do redimensionamento de penas por Moraes",
+   "resumo": "O advogado Paulo Cunha Bueno, responsável pela defesa de Jair Bolsonaro, reclamou do redimensionamento de penas realizado pelo ministro do Supremo Tribunal Federal Alexandre de Moraes. Em dois dias, o magistrado reduziu as penas de 67 conde…",
+   "link": "https://oantagonista.com.br/brasil/crusoe-defesa-de-bolsonaro-reclama-do-redimensionamento-de-penas-por-moraes/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/54580497286_f6ca906124_k.jpg",
+   "data": "2026-12-18T12:39:30-03:00"
+  },
+  {
+   "id": "bcf634c3decb",
+   "titulo": "Satélites indicam mais duas manchas de óleo no litoral do Nordeste",
+   "resumo": "Registros foram identificados no mar próximo à costa da Paraíba; governo investiga a origem da poluição em 3 Estados",
+   "link": "https://www.poder360.com.br/poder-sustentavel/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste/",
    "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/estatudo-aprendiz-regras-empresas-17-dez-2026-1-scaled.png",
-   "data": "2026-12-18T06:00:58-03:00"
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/mapa-nordeste-oleo.jpeg",
+   "data": "2026-12-18T12:29:48-03:00"
   },
   {
-   "id": "453339dfc04f",
-   "titulo": "Saiba quais indicadores saem nesta 6ª feira",
-   "resumo": "Banco Central divulga dados do setor externo brasileiro; Japão, Reino Unido, Rússia, Canadá e Argentina também publicam indicadores",
-   "link": "https://www.poder360.com.br/poder-economia/saiba-quais-indicadores-saem-nesta-6a-feira-3/",
+   "id": "ffdb3b541f41",
+   "titulo": "Lula revê plano para o Itamaraty e Audo Faleiro ganha força na disputa",
+   "resumo": "Embaixador cotado é próximo do presidente e visto como capaz de conduzir as reformas que causam queixas no ministério",
+   "link": "https://www.poder360.com.br/poder-governo/lula-reve-plano-para-o-itamaraty-e-audo-faleiro-ganha-forca-na-disputa/",
    "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/indicadores-17dez2026.png",
-   "data": "2026-12-18T06:00:36-03:00"
+   "imagem": "https://static.poder360.com.br/uploads/2025/10/lula-reuniao-trump-malasia-tarifaco-26out2025-4.jpg",
+   "data": "2026-12-18T12:17:43-03:00"
   },
   {
-   "id": "8612446e1188",
-   "titulo": "STF é desaprovado por 58% e aprovado por 28%, diz PoderData",
-   "resumo": "Trabalho do Supremo é desaprovado por 87% dos eleitores de Flávio Bolsonaro e aprovado por 54% dos que votaram em Lula",
-   "link": "https://www.poder360.com.br/poderdata/stf-e-desaprovado-por-58-e-aprovado-por-28-diz-poderdata/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/pd-avaliacao-poderes-stf-camara-senado-14-dez-2026-04-scaled.png",
-   "data": "2026-12-18T06:00:24-03:00"
-  },
-  {
-   "id": "caf6011f508c",
-   "titulo": "Senado é desaprovado por 64% e aprovado por 19%, diz PoderData",
-   "resumo": "Avaliação negativa da Casa comandada por Davi Alcolumbre supera 50% em todos os estratos demográficos e chega a 80% entre os que têm ensino superior",
-   "link": "https://www.poder360.com.br/poderdata/senado-e-desaprovado-por-64-e-aprovado-por-19-diz-poderdata/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/pd-avaliacao-poderes-stf-camara-senado-14-dez-2026-03-scaled.png",
-   "data": "2026-12-18T06:00:21-03:00"
-  },
-  {
-   "id": "f035fedd93bb",
-   "titulo": "Trabalho dos deputados federais é desaprovado por 65%, diz PoderData",
-   "resumo": "Congressistas da Casa comandada por Hugo Motta são aprovados por 16% dos eleitores; saldo negativo de aprovação é de 49 p.p.",
-   "link": "https://www.poder360.com.br/poderdata/trabalho-dos-deputados-federais-e-desaprovado-por-65-diz-poderdata/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/pd-avaliacao-poderes-stf-camara-senado-14-dez-2026-01-scaled.png",
-   "data": "2026-12-18T06:00:21-03:00"
-  },
-  {
-   "id": "e4ec9a968c20",
-   "titulo": "Ajuste deveria ter sido mais rápido e com mais força, diz Durigan",
-   "resumo": "Ministro da Fazenda afirma que agenda econômica foi vitoriosa, apesar de \"privilégios ocultos\" e \"resistência da esquerda\"",
-   "link": "https://www.poder360.com.br/poder-economia/ajuste-deveria-ter-sido-mais-rapido-e-com-mais-forca-diz-durigan/",
+   "id": "3a4055eea0f1",
+   "titulo": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é de R$ 14.100",
+   "resumo": "Há reserva para negros, quilombolas, indígenas e pessoas com deficiência",
+   "link": "https://www.poder360.com.br/poder-governo/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-18T05:45:58-03:00"
+   "data": "2026-12-18T12:12:41-03:00"
+  },
+  {
+   "id": "29fdfb7ff832",
+   "titulo": "Entenda por que o Congresso dos EUA aprovou proibição de carros chineses",
+   "resumo": "Congressistas citam riscos à segurança nacional e à competitividade da indústria automotiva; texto estabelece restrições até pelo menos 2042 e segue para sanção de Trump",
+   "link": "https://www.poder360.com.br/poder-china/entenda-por-que-o-congresso-dos-eua-aprovou-proibicao-de-carros-chineses/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-18T12:12:24-03:00"
+  },
+  {
+   "id": "22baf6be4406",
+   "titulo": "Primeira delação que atinge PT no Master ficou travada no STF por dois meses durante eleição",
+   "resumo": "PGR deu sinal verde à colaboração em setembro, mas STF só homologou em novembro. Fundador da Reag cita Jaques Wagner em empréstimo e propina.",
+   "link": "https://www.gazetadopovo.com.br/republica/primeira-delacao-que-atinge-pt-no-master-ficou-travada-no-stf-por-dois-meses-durante-eleicao/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/09/12155537/jaques-wagner-3-1-960x540.jpg",
+   "data": "2026-12-18T12:04:05-03:00"
+  },
+  {
+   "id": "989df881d198",
+   "titulo": "GOL obtém garantia bancária para crédito de R$ 2,7 bi do BNDES",
+   "resumo": "Recursos do Fundo Nacional da Aviação Civil reforçam caixa da companhia diante da pressão sobre custos com combustíveis",
+   "link": "https://www.poder360.com.br/poder-economia/gol-obtem-garantia-bancaria-para-credito-de-r-27-bi-do-bndes/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-18T11:50:02-03:00"
+  },
+  {
+   "id": "27bcdf7d19e4",
+   "titulo": "BC liquida BK Bank por violações graves a regras do setor",
+   "resumo": "Nota do BC não cita a Operação Carbono Oculto, que investiga a fintech por lavagem no setor de combustíveis",
+   "link": "https://www.poder360.com.br/poder-economia/bc-liquida-bk-bank-por-violacoes-graves-a-regras-do-setor/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-18T11:44:06-03:00"
+  },
+  {
+   "id": "93e81cba73a6",
+   "titulo": "Em dois dias, Moraes reduz pena de 67 condenados pelos atos de 8 de janeiro",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou, nesta sexta-feira, 18, novos despachos em 30 execuções penais para o recálculo das penas impostas aos condenados por crimes contra o Estado Democrático de Direit…",
+   "link": "https://oantagonista.com.br/brasil/em-dois-dias-moraes-reduz-pena-de-67-condenados-pelos-atos-de-8-de-janeiro/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55700101434_3e05fc72a3_4k-scaled-e1797252927741.jpg",
+   "data": "2026-12-18T11:41:30-03:00"
+  },
+  {
+   "id": "fc03b17d3fda",
+   "titulo": "Alcolumbre adia para 2027 votação do fim da reeleição e indicações para agências reguladoras",
+   "resumo": "Falta de acordo entre senadores impediu votação de mudanças nos mandatos políticos e nas regras para indicação de dirigentes. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/alcolumbre-adia-2027-fim-reeleicao-indicacoes-agencias-reguladoras/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/18113904/davi-alcolumbre-foto-carlos-moura-agencia-senado-1-960x540.jpg",
+   "data": "2026-12-18T11:39:28-03:00"
+  },
+  {
+   "id": "fd97599c83ec",
+   "titulo": "STF derruba proteção a juízes contra acusações de prevaricação em recuo de Toffoli",
+   "resumo": "Liminar permaneceu em vigor por cinco anos até conclusão que derrubou blindagem. Entenda na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/stf-derruba-protecao-a-juizes-contra-acusacoes-de-prevaricacao-em-recuo-de-toffoli/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/18113600/STF-derruba-protecao-a-juizes-contra-acusacoes-de-prevaricacao-em-recuo-de-Toffoli-960x540.jpg",
+   "data": "2026-12-18T11:38:05-03:00"
+  },
+  {
+   "id": "b0c833460049",
+   "titulo": "STF determina bloqueio de bens de Ibaneis e Rueda no caso Master",
+   "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal (STF) , determinou o bloqueio de contas bancárias, aplicações financeiras e bens do ex-governador do Distrito Federal Ibaneis Rocha (MDB) e do presidente nacional do União Brasil, Anton…",
+   "link": "https://revistaoeste.com/politica/stf-determina-bloqueio-de-bens-de-ibaneis-e-rueda-no-caso-master/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Bloqueio-de-bens-de-Ibaneis.webp",
+   "data": "2026-12-18T11:36:18-03:00"
+  },
+  {
+   "id": "fa65935b533c",
+   "titulo": "Relator do Orçamento criou ação para permitir que Mesa Diretora destine R$ 40 milhões para reforma de anexo da Câmara",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/18/relator-do-orcamento-criou-acao-para-permitir-que-mesa-diretora-destine-r-40-milhoes-para-reforma-de-anexo-da-camara.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/e7FI385Oq8JKDHbDtybR0556vxc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/j/oPTj5GQOe4hBOjGVeV1A/55649722208-e6bfae1a34-k.jpg",
+   "data": "2026-12-18T11:35:33-03:00"
+  },
+  {
+   "id": "ffaa322cf22f",
+   "titulo": "Ajuste gradual das contas públicas não seria suficiente para conter alta na dívida, estima órgão do Senado",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/vxsOnwpo8ssy1JGMi4Tlx6vXaH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/WiBDy1SpqYHc85vyiGnA/54040227534-0491894320-k.jpg",
+   "data": "2026-12-18T11:30:00-03:00"
+  },
+  {
+   "id": "0e9cb4e61e6e",
+   "titulo": "Fachin propõe 90 dias para ministros analisarem Código de Ética do STF",
+   "resumo": "Nesta sexta-feira, 18, o presidente do Supremo Tribunal Federal (STF), Edson Fachin , propôs que os ministros analisem o Código de Ética do STF em até 90 dias. O anúncio ocorreu durante a cerimônia de encerramento do Ano Judiciário de 2026.…",
+   "link": "https://revistaoeste.com/politica/fachin-propoe-prazo-de-90-dias-para-ministros-analisarem-codigo-de-conduta-do-stf/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/08/55168457633_18ae55751b_k.jpg",
+   "data": "2026-12-18T11:05:29-03:00"
+  },
+  {
+   "id": "649fc3e80e6f",
+   "titulo": "Arrecadação federal sobe para R$ 253,9 bilhões em novembro, recorde para este mês",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/PSS_88CNTENTUQF3XmaK0HguQl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/S/v8sVggTJGTe7sBArHDyQ/fachada-da-receita-federal.jpg",
+   "data": "2026-12-18T11:00:01-03:00"
+  },
+  {
+   "id": "f94572594226",
+   "titulo": "Gilmar Mendes critica excesso de decisões individuais no STF: 'Comprometem seriedade da Corte'",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/18/gilmar-critica-guerra-de-decisoes-individuais-e-diz-que-embates-comprometem-seriedade-da-corte.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/y1D6O-SnDgFEzVIz9o71tKOGRhM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/o/lYfJSlQ5GgvJolfsLGDw/55604225138-5263c876bf-k.jpg",
+   "data": "2026-12-18T10:58:15-03:00"
+  },
+  {
+   "id": "14165da99c97",
+   "titulo": "Mendonça bloqueia bens de Ibaneis e presidente do União Brasil por suspeita de ligação com Master",
+   "resumo": "PF apura se presidente do União Brasil teria recebido R$ 15,4 milhões por intermediar encontro entre Vorcaro e cúpula do BRB. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/mendonca-bloqueia-bens-ibaneis-rueda-suspeita-ligacao-master/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/18103314/antonio-rueda-foto-reproducao-youtube-uniao-brasil-960x540.jpg",
+   "data": "2026-12-18T10:55:27-03:00"
+  },
+  {
+   "id": "43ed4e9c6f29",
+   "titulo": "Mendonça manda bloquear contas de Ibaneis e Rueda",
+   "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal, determinou o bloqueio de contas bancárias, aplicações financeiras e bens de Ibaneis Rocha (MDB, foto), ex-governador do Distrito Federal, e de Antonio Rueda, deputado federal eleito e …",
+   "link": "https://oantagonista.com.br/brasil/mendonca-manda-bloquear-contas-de-ibaneis-e-rueda/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Ibaneis-2.jpg",
+   "data": "2026-12-18T10:52:58-03:00"
+  },
+  {
+   "id": "d1e803275e2f",
+   "titulo": "Guerra no STF: Fachin cobra cumprimento de decisões e respeito a competências",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, usou o discurso de encerramento do ano judiciário para pedir que cada instituição respeite os limites da outra. A fala veio logo depois de dois dias em que decisões individuais d…",
+   "link": "https://oantagonista.com.br/brasil/guerra-no-stf-fachin-cobra-cumprimento-de-decisoes-e-respeito-a-competencias/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/55603645624_41b8552a60_k.jpg",
+   "data": "2026-12-18T10:41:58-03:00"
+  },
+  {
+   "id": "9dfd8d714f8a",
+   "titulo": "Fachin fala em 'ano de asperezas' no STF, pede debate civilizado e anuncia estudo sobre Código de Ética",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/18/fachin-discurso.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/5rrj_iFLqHsJAwKKEbibfNqFNK4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/u/Sx78uHRAayauIbpB0AJQ/55631489082-d00a059e0d-k.jpg",
+   "data": "2026-12-18T10:25:49-03:00"
+  },
+  {
+   "id": "2b9a8a93e95a",
+   "titulo": "Crusoé: Por que Nikolas deu ‘unfollow’ em filhos de Bolsonaro",
+   "resumo": "O deputado federal reeleito Nikolas Ferreira (PL-MG) explicou na quinta-feira, 17, por que deixou de seguir, nas redes sociais, todos os filhos do ex-presidente Jair Bolsonaro (PL), com exceção do senador Flávio Bolsonaro. “Continuo seguind…",
+   "link": "https://oantagonista.com.br/brasil/crusoe-por-que-nikolas-deu-unfollow-em-filhos-de-bolsonaro/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/img20261123195948689.jpg",
+   "data": "2026-12-18T10:10:02-03:00"
+  },
+  {
+   "id": "3de6b8e92212",
+   "titulo": "Às vésperas do recesso, Câmara cancela sessão que votaria marco da IA e regras para emendas",
+   "resumo": "Cancelamento ocorre às vésperas do recesso parlamentar, no dia 23. Sessão da próxima segunda-feira (21) ainda é incerta. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/camara-cancela-sessao-votaria-marco-ia-regras-para-emendas/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/18100855/camara-sessao-11-12-2026-foto-bruno-spada-camara-2-960x540.jpg",
+   "data": "2026-12-18T10:09:17-03:00"
+  },
+  {
+   "id": "88f09b18db58",
+   "titulo": "Mendonça mantém suspensas até março de 2027 multas por descumprimento da NR-1",
+   "resumo": "Ministro considerou ausência de informações sobre acordo em conciliações conduzidas pela AGU. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/mendonca-mantem-suspensas-ate-marco-de-2027-multas-por-descumprimento-da-nr-1/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/18100430/Mendonca-mantem-suspensas-ate-marco-de-2027-multas-por-descumprimento-da-NR-1-960x540.jpg",
+   "data": "2026-12-18T10:05:34-03:00"
+  },
+  {
+   "id": "ad3d606123b1",
+   "titulo": "Congresso joga contra o mesmo ajuste fiscal que aprovou",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/18/congresso-joga-contra-o-mesmo-ajuste-fiscal-que-aprovou.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/lvoWDbkP0gqyTpjG5We0BOVt1UY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/A/1G1AGKS460BpIlx8sygQ/vinicius-loures.jpg",
+   "data": "2026-12-18T10:02:50-03:00"
+  },
+  {
+   "id": "3a58321f5bcd",
+   "titulo": "IBGE: evangélicos praticam mais a religião e atraem fiéis de outras crenças",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/18/ibge-evangelicos-praticam-mais-a-religiao-e-atraem-fieis-de-outras-crencas.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/8jiurpGlEiOBXaNMi9tTZea8-zE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/S/N/p34qh1Scmu3mOZAjizYg/jesus-marcha.jpg",
+   "data": "2026-12-18T10:00:01-03:00"
+  },
+  {
+   "id": "d2110675afff",
+   "titulo": "Filho do presidente da Caixa negociou contrato com Vorcaro antes de operação com Master",
+   "resumo": "O advogado Carlos Vieira Filho, filho do presidente da Caixa Econômica Federal, Carlos Vieira, negociou em 2024 um contrato com o banqueiro Daniel Vorcaro, ex-controlador do Banco Master. Pela minuta, o escritório QVQR, do qual ele é sócio,…",
+   "link": "https://revistaoeste.com/politica/filho-do-presidente-da-caixa-vorcaro-master/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/filho-do-presidente-da-Caixa-negocia-com-Vorcaro.avif",
+   "data": "2026-12-18T09:45:19-03:00"
+  },
+  {
+   "id": "e393aa62f0cd",
+   "titulo": "Lula planeja viajar ainda mais durante o 4º mandato",
+   "resumo": "O presidente Luiz Inácio Lula da Silva pretende intensificar a agenda de viagens internacionais durante seu quarto mandato, que começa em janeiro de 2027. Segundo o portal Metrópoles, o petista já comunicou a intenção a integrantes da cúpul…",
+   "link": "https://revistaoeste.com/politica/lula-planeja-viajar-ainda-mais-durante-o-4o-mandato/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Lula_Deficit-publico.jpeg",
+   "data": "2026-12-18T09:35:12-03:00"
+  },
+  {
+   "id": "040ac9ec13dd",
+   "titulo": "Fachin cobra fim da guerra de liminares sobre Deltan e avisa que poderá intervir",
+   "resumo": "Presidente do Supremo cobrou conclusão do julgamento no TSE suspenso por André Mendonça. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/fachin-cobra-fim-da-guerra-de-liminares-no-caso-deltan-e-avisa-que-podera-intervir/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/18091434/Fachin-cobra-fim-da-guerra-de-liminares-sobre-Deltan-e-avisa-que-podera-intervir-960x540.jpg",
+   "data": "2026-12-18T09:14:57-03:00"
+  },
+  {
+   "id": "d4c3d07bb155",
+   "titulo": "Crusoé: Fachin tenta conter “guerra de liminares” com carta aos ministros",
+   "resumo": "O presidente do Supremo Tribunal Federal, Edson Fachin, divulgou nesta sexta-feira, 18, uma carta para tentar conter a nova “guerra de liminares” travada entre os ministros da Corte. No documento, Fachin pede aos colegas que, “em gesto de r…",
+   "link": "https://oantagonista.com.br/brasil/crusoe-fachin-tenta-conter-guerra-de-liminares-com-carta-aos-ministros/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Edson-Fachin.jpg",
+   "data": "2026-12-18T09:13:30-03:00"
+  },
+  {
+   "id": "e1820c5ec36d",
+   "titulo": "Caso Deltan: em carta, Fachin pede que ministros evitem decisões individuais",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF) , Edson Fachin , fez um apelo aos demais ministros da Corte para que evitem tomar decisões individuais e privilegiem o entendimento e a defesa da “colegialidade” da instituição. O posicionament…",
+   "link": "https://revistaoeste.com/politica/caso-deltan-em-carta-fachin-pede-que-ministros-evitem-decisoes-individuais/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/06_ed354.jpg",
+   "data": "2026-12-18T09:10:18-03:00"
+  },
+  {
+   "id": "156a2386dade",
+   "titulo": "PF prende homem apontado como operador de propinas a Ibaneis",
+   "resumo": "Leonardo Valverde é apontado pela PF como intermediário entre ex-governador do DF e Daniel Vorcaro. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/pf-prende-homem-apontado-operador-propinas-ibaneis/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/18090956/ibaneis-rocha-foto-jose-cruz-agencia-brasil-1-960x540.jpg",
+   "data": "2026-12-18T09:10:17-03:00"
+  },
+  {
+   "id": "2f12e54685e8",
+   "titulo": "Crusoé: “A nossa última trincheira é essa eleição para o Senado”",
+   "resumo": "O senador Flávio Bolsonaro (PL-RJ, foto) prestou solidariedade ao senador eleito pelo Paraná Deltan Dallagnol (Novo-PR), cuja candidatura está sob ameaça do Tribunal Superior Eleitoral (TSE), durante a live semanal de quinta-feira, 17. O TS…",
+   "link": "https://oantagonista.com.br/brasil/crusoe-a-nossa-ultima-trincheira-e-essa-eleicao-para-o-senado/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-Tela-2026-12-18-as-07.44.56.png",
+   "data": "2026-12-18T08:56:17-03:00"
+  },
+  {
+   "id": "f51802b7e3fb",
+   "titulo": "Flávio cobra voto aberto na eleição para presidente do Senado",
+   "resumo": "O senador Flávio Bolsonaro (PL-RJ) publicou dois vídeos nas redes sociais para cobrar transparência na eleição para a presidência do Senado . Nas gravações, ele pede que os parlamentares declarem publicamente em quem pretendem votar. + Ente…",
+   "link": "https://revistaoeste.com/politica/flavio-cobra-voto-aberto-na-eleicao-para-presidente-do-senado/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/09/flavio-3.jpg",
+   "data": "2026-12-18T08:47:21-03:00"
+  },
+  {
+   "id": "95c043e9a678",
+   "titulo": "Crusoé: Descontrolado",
+   "resumo": "As eleições de 2026 foram marcadas por uma intervenção sem precedentes dos tribunais brasileiros. Flávio Dino, ministro do Supremo Tribunal Federal (STF), atuou para manter uma publicação com fake news sobre Flávio Bolsonaro, rival do presi…",
+   "link": "https://oantagonista.com.br/brasil/crusoe-descontrolado/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/CSE-Web-Capa-2.png",
+   "data": "2026-12-18T08:32:22-03:00"
+  },
+  {
+   "id": "d97221be825d",
+   "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/D15aO_ohIG9u7XZn54pgmudTREI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/q/a/X1EaGlTLWbAybQZcOacw/ato20231229002.jpg",
+   "data": "2026-12-18T08:29:35-03:00"
+  },
+  {
+   "id": "30717bc18cc7",
+   "titulo": "Após caso Deltan, Fachin pede em carta que ministros evitem decisões individuais",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/18/apos-caso-deltan-fachin-pede-em-carta-que-ministros-evitem-decisoes-individuais.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/ko03RrOBvEwUR9wXhkWazq6SYeY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/A/4763TTTmWMndwHwBxNHA/55712386851-6c4aae2937-k.jpg",
+   "data": "2026-12-18T08:18:09-03:00"
+  },
+  {
+   "id": "c4103a84c208",
+   "titulo": "Mendonça revoga medidas de Moraes e manda retirar tornozeleira de auditor da Receita",
+   "resumo": "Ministro entendeu que avanço da investigação não identificou vínculo de Ricardo Mansano com vazamentos. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/mendonca-revoga-medidas-de-moraes-e-manda-retirar-tornozeleira-de-auditor-da-receita/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/18080806/Mendonca-revoga-medidas-de-Moraes-e-manda-retirar-tornozeleira-de-auditor-da-Receita-960x540.jpg",
+   "data": "2026-12-18T08:11:30-03:00"
+  },
+  {
+   "id": "5240b5b8342d",
+   "titulo": "Advogado de Trump ironiza Lula após jornal apontar oferta de exílio a líderes de Cuba: “Fará se sentirem em casa”",
+   "resumo": "Martin De Luca ironizou Lula, ao dizer que “o Brasil seria um lugar muito mais agradável do que a Turquia” para o exílio dos líderes cubanos",
+   "link": "https://www.gazetadopovo.com.br/mundo/advogado-trump-ironiza-lula-apos-jornal-apontar-oferta-exilio-lideres-cuba/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/18080537/luca.exilio.lula_-960x540.jpg",
+   "data": "2026-12-18T08:06:39-03:00"
+  },
+  {
+   "id": "558c6e90b13e",
+   "titulo": "Desabamento deixa pelo menos 3 mortos em SP",
+   "resumo": "Um policial militar e seus dois filhos, de três e cinco anos, morreram na madrugada desta sexta-feira, 18, após o sobrado em que moravam no Itaim Paulista, na Zona Leste de São Paulo, desabar. Outras duas pessoas da mesma família –um adoles…",
+   "link": "https://oantagonista.com.br/brasil/desabamento-deixa-pelo-menos-3-mortos-em-sp/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/desabamento-16x9-2133x1200-1.jpg",
+   "data": "2026-12-18T08:06:34-03:00"
+  },
+  {
+   "id": "212c98561cdf",
+   "titulo": "Congresso blinda R$ 1,5 bilhão do Fundo Partidário contra cortes",
+   "resumo": "O Congresso Nacional aprovou uma regra que protege os recursos do Fundo Partidário contra bloqueios orçamentários em 2027. A medida impede que o governo federal contingencie os valores destinados à manutenção das legendas, em meio às tentat…",
+   "link": "https://oantagonista.com.br/brasil/congresso-blinda-r-15-bilhao-do-fundo-partidario-contra-cortes/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/01/plenario-do-Congresso-Nacional.jpg",
+   "data": "2026-12-18T07:45:42-03:00"
+  },
+  {
+   "id": "b217321f8c16",
+   "titulo": "Milei alfineta Lula e esquerda em fórum em Miami: “Precisamos tirar do continente”",
+   "resumo": "Milei fez referência a Lula sem citá-lo diretamente: “No G20, direcionei claramente o olhar para alguém que pratica o populismo”",
+   "link": "https://www.gazetadopovo.com.br/mundo/milei-alfineta-lula-esquerda-forum-miami-precisamos-tirar-continente/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/15102704/lula.milei_.g20-960x540.jpg",
+   "data": "2026-12-18T07:36:51-03:00"
+  },
+  {
+   "id": "928b74fd3033",
+   "titulo": "Erika Hilton anuncia troca do Psol pelo PT",
+   "resumo": "A deputada federal Erika Hilton (Psol-SP) anunciou nesta quinta-feira, 17, que vai deixar o Psol e se filiar ao PT. Ela comunicou a decisão em uma carta publicada nas redes sociais, depois de uma reunião com o presidente Luiz Inácio Lula da…",
+   "link": "https://revistaoeste.com/politica/erika-hilton-anuncia-troca-do-psol-pelo-pt/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/03/populismo.jpg",
+   "data": "2026-12-18T07:02:22-03:00"
   },
   {
    "id": "0bee37b66501",
@@ -99,35 +459,8 @@
    "resumo": "",
    "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/18/sp-primavera-recorde-chuvas-cemaden.ghtml",
    "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/RZTbi0ssV3BTbpQkbF8t17a9xqw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/2/swgBXdS6OWFkIHL7S7tQ/fotojet-2026-10-16t082134.116.jpg",
+   "imagem": "https://s2-g1.glbimg.com/N4K8AgqBpWsfzFdVJ-a41Jce_P0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/w/UtsRY1TKu6cQ0ZFYpWlQ/a37a016a-a2a0-4a56-938e-31bdc03dd842-1-.png",
    "data": "2026-12-18T02:00:00-03:00"
-  },
-  {
-   "id": "9af8114de8a3",
-   "titulo": "Conflito entre STF e TSE trava posse de Deltan Dallagnol no Senado",
-   "resumo": "Entenda o conflito jurídico entre ministros do STF e TSE que mantém indefinida a posse de Deltan Dallagnol no Senado e expõe crise nos tribunais superiores.",
-   "link": "https://www.gazetadopovo.com.br/republica/conflito-entre-stf-e-tse-trava-posse-de-deltan-dallagnol-no-senado/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/18015114/deltan-2-960x540.jpg",
-   "data": "2026-12-18T01:51:11-03:00"
-  },
-  {
-   "id": "3e50125ac330",
-   "titulo": "Ministros do STF articulam apoio para reeleger Davi Alcolumbre no Senado",
-   "resumo": "Ministros do STF agem nos bastidores para reeleger Davi Alcolumbre no Senado e evitar o avanço de pedidos de impeachment. Entenda a articulação política.",
-   "link": "https://www.gazetadopovo.com.br/republica/ministros-do-stf-articulam-apoio-para-reeleger-davi-alcolumbre-no-senado/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/18012209/alcolumbre-senado-960x540.jpg",
-   "data": "2026-12-18T01:22:02-03:00"
-  },
-  {
-   "id": "f8602b58f0a4",
-   "titulo": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas",
-   "resumo": "Congresso aprova Orçamento de 2027 com recorde de emendas parlamentares e projetos da LDO. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/comissao-do-congresso-aprova-orcamento-de-2027-com-r-687-bilhoes-em-emendas-e-adia-cortes/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/17233849/orcamento-alcolumbre-braga-960x540.jpg",
-   "data": "2026-12-18T00:32:28-03:00"
   },
   {
    "id": "2abfb5af15b4",
@@ -139,24 +472,6 @@
    "data": "2026-12-18T00:30:00-03:00"
   },
   {
-   "id": "72cb43fbf432",
-   "titulo": "Alcolumbre descarta votação este ano do fim da reeleição e de mudanças nas indicações para agências reguladoras",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/18/alcolumbre-descarta-votacao-este-ano-do-fim-da-reeleicao-e-de-mudancas-nas-indicacoes-para-agencias-reguladoras.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/9Q6LxzVawJn1Ti-4MaAzZd_Hi8M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/V/3IqEXUS9CFsX0BcdDKlg/55661050889-c38007fac4-k.jpg",
-   "data": "2026-12-18T00:23:06-03:00"
-  },
-  {
-   "id": "f770085069a9",
-   "titulo": "Câmara cria bancada cristã e aumenta participação de lideranças religiosas com voto e fala em reunião de líderes",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/18/camara-cria-bancada-crista-e-aumenta-participacao-de-liderancas-religiosas-com-voto-e-fala-em-reuniao-de-lideres.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/PgXCeP5biaQduoxDqnTYZAWpK0A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/7/zTlJErQBOksJUf0WamIQ/kayo-magalhaes.jpg",
-   "data": "2026-12-18T00:00:01-03:00"
-  },
-  {
    "id": "5d1a00b17b78",
    "titulo": "Câmara dos Deputados aumenta verba e libera novos gastos",
    "resumo": "A Mesa Diretora da Câmara dos Deputados aprovou um aumento de R$ 32 mil na verba mensal destinada ao pagamento de funcionários dos gabinetes parlamentares. A partir de fevereiro de 2027, o limite passará de R$ 165,8 mil para R$ 197,9 mil po…",
@@ -164,24 +479,6 @@
    "fonte": "Revista Oeste",
    "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Camara_Hugo-Motta.jpeg",
    "data": "2026-12-17T23:58:06-03:00"
-  },
-  {
-   "id": "24d1999bc019",
-   "titulo": "TSE oficializa união entre PSB e PDT em federação partidária",
-   "resumo": "A federação entre PSB e PDT terá duração mínima de quatro anos, com atuação conjunta nas eleições e no Congresso Nacional.",
-   "link": "https://www.gazetadopovo.com.br/republica/tse-oficializa-uniao-entre-psb-e-pdt-em-federacao-partidaria/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/17230003/Design-sem-nome-10-960x540.jpg",
-   "data": "2026-12-17T23:18:38-03:00"
-  },
-  {
-   "id": "dc79cecb7699",
-   "titulo": "Leonardo Valverde, investigado como elo entre Ibaneis e Vorcaro, é preso em Brasília",
-   "resumo": "",
-   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/leonardo-valverde-investigado-como-elo-entre-ibaneis-e-vorcaro-e-detido.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/u4sRdS5t4NizMNVusD4YC-TU-K8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/Q/18YrykSkqKfGYaOChvig/valverde.png",
-   "data": "2026-12-17T23:14:40-03:00"
   },
   {
    "id": "87e56dbd169e",
@@ -202,15 +499,6 @@
    "data": "2026-12-17T22:55:11-03:00"
   },
   {
-   "id": "03ee20bb4871",
-   "titulo": "Congresso aprova Orçamento que permite a Lula deixar R$ 65 bilhões fora da meta fiscal",
-   "resumo": "O Congresso Nacional aprovou, nesta quinta-feira, 17, o Orçamento da União de 2027, que permite ao governo do presidente Luiz Inácio Lula da Silva desconsiderar R$ 64,8 bilhões em despesas no cálculo da meta fiscal. O texto segue para sançã…",
-   "link": "https://revistaoeste.com/politica/orcamento-de-2027-lula-gastos-meta-fiscal/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/05/congresso.jpg",
-   "data": "2026-12-17T22:54:25-03:00"
-  },
-  {
    "id": "eb0811b27055",
    "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@…",
@@ -218,60 +506,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-17T22:41:00-03:00"
-  },
-  {
-   "id": "97d752eebd0a",
-   "titulo": "Congresso aprova orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
-   "resumo": "Congresso aprova LDO de 2027 com proteção a agências reguladoras e sistema para acompanhar emendas O Congresso Nacional aprovou nesta quinta-feira (17) o orçamento da União para 2027, o primeiro ano do novo mandato do presidente Luiz Inácio…",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "",
-   "data": "2026-12-17T22:39:39-03:00"
-  },
-  {
-   "id": "1d242bd2d27a",
-   "titulo": "Congresso aprova LDO de 2027 com proteção a agências reguladoras e sistema para acompanhar emendas",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-ldo-de-2027-com-protecao-a-agencias-reguladoras-e-sistema-para-acompanhar-emendas.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/9Vi8LEyNc02o6xOl8ZIA3oDr4OA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/P/I/MtVOiVTlGpdVAlCMidCw/45734985075-f30a90631e-o.jpg",
-   "data": "2026-12-17T22:38:50-03:00"
-  },
-  {
-   "id": "0db747a415d4",
-   "titulo": "Douglas Ruas define secretariado",
-   "resumo": "O governador eleito do Rio de Janeiro, Douglas Ruas (PL) , concluiu nesta quinta-feira, 17, a formação de seu secretariado para 2027. A equipe terá 23 secretários, 18% menos que as 28 pastas da atual estrutura estadual. Os dois últimos nome…",
-   "link": "https://revistaoeste.com/politica/douglas-ruas-define-secretariado/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Ruas_secretariado_RJ.jpeg",
-   "data": "2026-12-17T22:13:36-03:00"
-  },
-  {
-   "id": "47a7a0c4ded9",
-   "titulo": "Gilmar pede convocação urgente do plenário para conter “guerra de liminares” no STF",
-   "resumo": "Gilmar reforça críticas a Fux e pede que Fachin convoque sessão para debater regras contra guerra de liminares no STF.",
-   "link": "https://www.gazetadopovo.com.br/republica/gilmar-pede-convocacao-urgente-do-plenario-para-conter-guerra-de-liminares-no-stf/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/17220658/gilmar-mendes-2-960x540.jpg",
-   "data": "2026-12-17T22:07:50-03:00"
-  },
-  {
-   "id": "2a048cd8f097",
-   "titulo": "Reviravoltas no caso de Deltan Dallagnol agravam crise interna no STF e chegam ao TSE",
-   "resumo": "Decisões conflitantes no STF e no TSE mantêm indefinida a posse do senador eleito Deltan Dallagnol e expõem guerra de liminares.",
-   "link": "https://www.gazetadopovo.com.br/republica/reviravoltas-no-caso-de-deltan-dallagnol-agravam-crise-interna-no-stf-e-chegam-ao-tse/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/17181449/deltan-960x540.jpg",
-   "data": "2026-12-17T21:50:42-03:00"
-  },
-  {
-   "id": "f2f3e5864fed",
-   "titulo": "Fux derruba ordem do TSE e restabelece diplomação de Deltan",
-   "resumo": "Fux derrubou ordem do ministro Floriano de Azevedo Marques, do TSE, e restabeleceu diplomação de Deltan Dallagnol.",
-   "link": "https://www.gazetadopovo.com.br/republica/fux-derruba-ordem-do-tse-e-restabelece-diplomacao-de-deltan/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/17210512/fux-960x540.jpg",
-   "data": "2026-12-17T21:46:56-03:00"
   },
   {
    "id": "e5522ac3c5bb",
@@ -283,24 +517,6 @@
    "data": "2026-12-17T21:45:49-03:00"
   },
   {
-   "id": "ed6d827f26af",
-   "titulo": "Congresso derruba vetos de Lula a reajustes de servidores após aprovar ajuste fiscal",
-   "resumo": "Após acordo com o governo, Congresso restabelece reajustes de servidores federais e mantém restrições a pagamentos retroativos.",
-   "link": "https://www.gazetadopovo.com.br/republica/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-apos-aprovar-ajuste-fiscal/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/17211158/55714719183_f0c18db4e2_b-960x540.jpg",
-   "data": "2026-12-17T21:36:19-03:00"
-  },
-  {
-   "id": "a4a7a5277a0d",
-   "titulo": "Intervenções da ala política do STF na eleição do Senado podem ajudar Alcolumbre",
-   "resumo": "Mobilização de ministros do STF indicaria busca por apoio ao senador Davi Alcolumbre à reeleição no comando do Senado.",
-   "link": "https://www.gazetadopovo.com.br/republica/intervencoes-da-ala-politica-do-stf-na-eleicao-do-senado-podem-ajudar-alcolumbre/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/24183554/alcolumbre-senado-960x540.jpg",
-   "data": "2026-12-17T21:20:00-03:00"
-  },
-  {
    "id": "b076830ed454",
    "titulo": "Fux restabelece validade da diplomação de Deltan Dallagnol",
    "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), decidiu na noite desta quinta-feira, 17, restabelecer a validade da diplomação do senador eleito Deltan Dallagnol (Novo-PR). Fux determinou que a decisão do ministro Floriano de Azeved…",
@@ -308,42 +524,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55549422900_2901aba5d8_4k-scaled-e1790675608729.jpg",
    "data": "2026-12-17T21:05:48-03:00"
-  },
-  {
-   "id": "6c8fc22d5457",
-   "titulo": "Guerra de liminares: Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-fux-suspende-decisao-do-tse-e-restabelece-diplomacao-de-deltan-dallagnol.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/-tD1x0jYA4rQZ-WIGACouBjz7yk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/R/TELd8jRuOoWUPPcBBIiQ/antonio-augusto.jpg",
-   "data": "2026-12-17T20:55:06-03:00"
-  },
-  {
-   "id": "eef066c4db21",
-   "titulo": "Dino dá 24 horas para TRE-PR explicar diplomação de Deltan",
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de 24 horas para que o TRE-PR (Tribunal Regional Eleitoral do Paraná) apresente explicações sobre a diplomação do senador eleito Deltan Dallagnol (Novo-PR), realizada nest…",
-   "link": "https://oantagonista.com.br/brasil/dino-da-24-horas-para-tre-pr-explicar-diplomacao-de-deltan/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/d992996a-1934-4899-a1e4-91ea6245bd13.jpg",
-   "data": "2026-12-17T20:48:57-03:00"
-  },
-  {
-   "id": "a40c68b254c5",
-   "titulo": "Prefeita de Vitória, Cris Samorini supera 70% de aprovação",
-   "resumo": "A administração da prefeita de Vitória, Cris Samorini (PP), conta com a aprovação de 71,8% dos moradores da capital capixaba, segundo levantamento do instituto Paraná Pesquisas divulgado nesta quinta-feira, 17. Outros 20,5% desaprovam a ges…",
-   "link": "https://revistaoeste.com/politica/prefeita-de-vitoria-cris-samorini-supera-70-de-aprovacao/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/prefeita-vitoria.jpg",
-   "data": "2026-12-17T20:48:10-03:00"
-  },
-  {
-   "id": "64b510d0e72e",
-   "titulo": "Ministro que suspendeu diplomação de Deltan foi colega de Moraes na USP",
-   "resumo": "Floriano de Azevedo Marques Neto, o ministro do Tribunal Superior Eleitoral que suspendeu a diplomação de Deltan Dallagnol (Novo-PR) para o Senado, formou-se em Direito na USP em 1990. É da mesma turma de Alexandre de Moraes e José Antônio …",
-   "link": "https://revistaoeste.com/politica/ministro-que-suspendeu-diplomacao-de-deltan-foi-colega-de-moraes-na-usp/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/image.jpeg",
-   "data": "2026-12-17T20:41:48-03:00"
   },
   {
    "id": "940f5a05daac",
@@ -355,51 +535,6 @@
    "data": "2026-12-17T20:31:00-03:00"
   },
   {
-   "id": "8d564702472c",
-   "titulo": "Banco Central liquida fintech investigada por ligação com o PCC",
-   "resumo": "O Banco Central (BC) decretou, nesta quinta-feira, 17, a liquidação extrajudicial da BK Instituição de Pagamento, conhecida como BK Bank. De acordo com a Receita Federal, a fintech teria funcionado como uma espécie de banco paralelo de uma …",
-   "link": "https://revistaoeste.com/politica/bc-liquida-bk-bank-fintech-investigada-pcc/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/BK-Bank.jpg",
-   "data": "2026-12-17T20:25:16-03:00"
-  },
-  {
-   "id": "2a79441635e6",
-   "titulo": "“Rasgam o diploma”: Deltan reage a ordem do TSE e promete lutar até o fim pelo mandato",
-   "resumo": "Deltan Dallagnol classifica decisão de ministro do TSE como \"ilegal\", promete recorrer e e pede mobilização dos eleitores paranaenses.",
-   "link": "https://www.gazetadopovo.com.br/republica/deltan-reage-ordem-tse-diplomacao-e-promete-lutar-ate-o-fim-pelo-mandato/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/17201619/deltan-1-960x540.jpg",
-   "data": "2026-12-17T20:24:03-03:00"
-  },
-  {
-   "id": "1dc62d0258ca",
-   "titulo": "Gleisi acusa Deltan de “estelionato eleitoral”",
-   "resumo": "A deputada federal Gleisi Hoffmann (PT-PR) criticou nesta quinta-feira, 17, o senador eleito Deltan Dallagnol (Novo-PR) após o o Tribunal Superior Eleitoral (TSE) formar maioria para negar o registro de candidatura do ex-procurador. Gleisi …",
-   "link": "https://oantagonista.com.br/brasil/gleisi-acusa-deltan-de-estelionato-eleitoral/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/img20260210132138454.jpg",
-   "data": "2026-12-17T20:22:23-03:00"
-  },
-  {
-   "id": "0e795fcea99a",
-   "titulo": "Michelle Bolsonaro declara apoio a Rogério Marinho para presidência do Senado",
-   "resumo": "Michelle Bolsonaro muda de posição e declara apoio a Rogério Marinho para a presidência do Senado após redefinir a estratégia.",
-   "link": "https://www.gazetadopovo.com.br/republica/michelle-bolsonaro-declara-apoio-a-rogerio-marinho-para-presidencia-do-senado/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/10/01093742/michelle-bolsonaro-foto-andre-borges-efe-960x540.jpg",
-   "data": "2026-12-17T20:09:19-03:00"
-  },
-  {
-   "id": "901a7174dd64",
-   "titulo": "Diretor do BC relata pressão de políticos em defesa do Master",
-   "resumo": "O diretor de Fiscalização do Banco Central , Ailton de Aquino Santos, relatou pressão de políticos em favor do Banco Master, de Daniel Vorcaro . Mensagens extraídas pela Polícia Federal de celulares apreendidos na Operação Compliance Zero m…",
-   "link": "https://revistaoeste.com/politica/diretor-do-bc-relata-pressao-de-politicos-em-defesa-do-master/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Master_BC.jpg",
-   "data": "2026-12-17T20:00:32-03:00"
-  },
-  {
    "id": "9a5bd7dd3e54",
    "titulo": "Lula destaca papel das Forças Armadas na defesa da democracia",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0…",
@@ -407,132 +542,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-17T19:53:00-03:00"
-  },
-  {
-   "id": "42c18fd00147",
-   "titulo": "Erika Hilton deixa o PSOL e anuncia filiação ao PT",
-   "resumo": "A deputada federal Erika Hilton anunciou nesta quinta-feira, 17, que vai deixar o PSOL e se filiar ao Partido dos Trabalhadores (PT). A decisão foi tomada após uma reunião com o presidente Lula (PT), em Brasília. Em anúncio nas redes, a par…",
-   "link": "https://oantagonista.com.br/brasil/erika-hilton-deixa-o-psol-e-anuncia-filiacao-ao-pt/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-tela-2026-12-17-194324-1.png",
-   "data": "2026-12-17T19:47:05-03:00"
-  },
-  {
-   "id": "c59d061cf5a7",
-   "titulo": "Deltan: “Ministro amigo de Moraes sequestra os votos do Paraná”",
-   "resumo": "O senador eleito Deltan Dallagnol (Novo-PR) criticou nesta quinta-feira, 17, a decisão do ministro Floriano de Azevedo Marques, que acolheu recurso apresentado pelas coligações Paraná Para Todos e Federação Brasil da Esperança, e suspendeu …",
-   "link": "https://oantagonista.com.br/brasil/deltan-ministro-amigo-de-moraes-sequestra-os-votos-do-parana/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2024/05/52718376123_366b406613_o-scaled.jpg",
-   "data": "2026-12-17T19:31:39-03:00"
-  },
-  {
-   "id": "3eb015e00209",
-   "titulo": "Ministros do TST discutem durante julgamento sobre horas extras de portuários",
-   "resumo": "O presidente do Tribunal Superior do Trabalho (TST), ministro Luiz Philippe Vieira de Mello Filho, repreendeu o colega Evandro Valadão durante a sessão desta quinta-feira, 17. O magistrado também questionou a manifestação do ministro Alexan…",
-   "link": "https://revistaoeste.com/politica/ministros-do-tst-discutem-durante-julgamento-sobre-horas-extras-de-portuarios/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Ministros-do-TST-discutem-durante-julgamento-sobre-horas-extras-de-portuarios.jpeg",
-   "data": "2026-12-17T19:29:31-03:00"
-  },
-  {
-   "id": "8ac4680ab086",
-   "titulo": "Congresso derruba 13 vetos de Lula incluindo reajustes para o Poder Judiciário e regras de portes de armas para policiais",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/DQUqkjtqFUmxTtUXG66Y_W6DsBA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/w/sB1BL7SUuNBfCSC6ksPg/globo-canal-4-20261203-2000-frame-129363.jpeg",
-   "data": "2026-12-17T19:25:28-03:00"
-  },
-  {
-   "id": "67c71d39d8a2",
-   "titulo": "Congresso derruba veto e permite a 91% dos municípios receberem emendas mesmo sem prestar contas",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/lvoWDbkP0gqyTpjG5We0BOVt1UY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/A/1G1AGKS460BpIlx8sygQ/vinicius-loures.jpg",
-   "data": "2026-12-17T19:24:10-03:00"
-  },
-  {
-   "id": "6763327643ec",
-   "titulo": "Durigan diz que deixa Fazenda “sem dever nada a nenhum setor” e defende novo ajuste fiscal",
-   "resumo": "Em tom de despedida, Dario Durigan faz balanço de sua gestão na Fazenda e defende ajuste fiscal. Leia na Gazeta do Povo",
-   "link": "https://www.gazetadopovo.com.br/republica/durigan-diz-que-deixa-fazenda-sem-dever-nada-a-nenhum-setor-e-defende-novo-ajuste-fiscal/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/05165049/durigan-960x540.jpg",
-   "data": "2026-12-17T19:21:45-03:00"
-  },
-  {
-   "id": "89e3fe46cba8",
-   "titulo": "Erika Hilton confirma filiação ao PT após encontro com Lula: 'O futuro é nosso'",
-   "resumo": "",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/erika-hilton-confirma-filiacao-ao-pt-apos-encontro-com-lula-o-futuro-e-nosso.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/EzIxz7HG85RJwmH_Bab9jz2Y9ck=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/y/vkm9LzRMKBetZgoXW7vw/lula-e-erika.jpeg",
-   "data": "2026-12-17T19:07:13-03:00"
-  },
-  {
-   "id": "875d6525df0b",
-   "titulo": "Dino relata ação contra senador eleito que já classificou como “inimigo político”",
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), classificou como “notório e confesso inimigo político” o então prefeito de São Pedro dos Crentes e hoje senador eleito pelo Maranhão, Lahesio Bonfim (Novo-MA). A afirmação consta de…",
-   "link": "https://oantagonista.com.br/brasil/dino-relata-acao-contra-senador-eleito-que-ja-classificou-como-inimigo-politico/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/4cf070ed-2706-48ea-8865-ed819ada657e.jpg",
-   "data": "2026-12-17T19:02:25-03:00"
-  },
-  {
-   "id": "901fce1eca08",
-   "titulo": "Michelle declara apoio a Marinho na disputa pela Presidência do Senado",
-   "resumo": "A ex-primeira-dama Michelle Bolsonaro (PL) declarou apoio à candidatura do senador Rogério Marinho (PL-RN) à Presidência da Casa. A eleição ocorrerá em fevereiro de 2027. Em postagem nesta quinta, 17, Michelle afirmou que sua candidatura do…",
-   "link": "https://oantagonista.com.br/brasil/michelle-declara-apoio-a-marinho-na-disputa-pela-presidencia-do-senado/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-tela-2026-12-17-183224-1.png",
-   "data": "2026-12-17T18:45:33-03:00"
-  },
-  {
-   "id": "55d4a9fdba75",
-   "titulo": "TSE impõe novo revés a Deltan e suspende diplomação",
-   "resumo": "A disputa em torno da candidatura de Deltan Dallagnol (Novo-PR) ganhou um novo capítulo nesta quinta-feira, 17. O Tribunal Superior Eleitoral (TSE) suspendeu os efeitos da diplomação do senador eleito e impediu sua posse até a conclusão do …",
-   "link": "https://oantagonista.com.br/brasil/tse-impoe-novo-reves-a-deltan-e-suspende-diplomacao/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2023/08/img20230530222353093-scaled.jpg",
-   "data": "2026-12-17T18:41:59-03:00"
-  },
-  {
-   "id": "b83f80ef5019",
-   "titulo": "Dino pede ao TRE-PR explicações sobre diplomação e 'documento' entregue a Deltan Dallagnol",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/17/dino-pede-que-tre-pr-explique-documento-entregue-a-dallagnol-apos-decisoes-sobre-diplomacao.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/O1jJ91jPSWkPIe9ztCIQFOo5ySs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/L/PphbWeQSSASiwVofJG9g/deltan-dallagnol-manifesta-diplomacao-senador.png",
-   "data": "2026-12-17T18:19:54-03:00"
-  },
-  {
-   "id": "6065cb3ba9eb",
-   "titulo": "Moraes reduz penas de 37 condenados pelo 8 de Janeiro",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou nesta quinta-feira, 17, a redução da pena de 37 condenados pelos atos golpistas do 8 de Janeiro. A decisão foi tomada após o Supremo concluir na terça, 15, o julg…",
-   "link": "https://oantagonista.com.br/brasil/moraes-reduz-penas-de-37-condenados-pelo-8-de-janeiro/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Alexandre-de-Moraes-e1797007476385.jpg",
-   "data": "2026-12-17T18:02:01-03:00"
-  },
-  {
-   "id": "d205629b3c76",
-   "titulo": "PGR denuncia três pessoas por auxiliar fuga de Ramagem",
-   "resumo": "A Procuradoria-Geral da República (PGR) denunciou três pessoas por auxiliar na fuga do ex-deputado federal Alexandre Ramagem para os Estados Unidos. Ramagem deixou o Brasil em setembro de 2025, antes de ser condenado a 16 anos de prisão por…",
-   "link": "https://oantagonista.com.br/brasil/pgr-denuncia-tres-pessoas-por-auxiliar-fuga-de-ramagem/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2025/09/50725702948_e0f627d24c_o-scaled.jpg",
-   "data": "2026-12-17T17:44:25-03:00"
-  },
-  {
-   "id": "be3e4f51f2f2",
-   "titulo": "“Gilmar ficou impressionado com a assertividade de Cleitinho”, diz Aécio",
-   "resumo": "O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos-MG), reuniu-se com o ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), para discutir as dificuldades financeiras do estado nas negociações com a União. O encontro…",
-   "link": "https://oantagonista.com.br/brasil/gilmar-ficou-impressionado-com-a-assertividade-de-cleitinho-diz-aecio/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/08/55308397384_30da567e08_k.jpg",
-   "data": "2026-12-17T17:14:37-03:00"
   },
   {
    "id": "8d9a069f71f4",
@@ -587,15 +596,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-16T20:06:00-03:00"
-  },
-  {
-   "id": "8acdb8a8f08c",
-   "titulo": "Câmara aprova regras para produção e venda de suplementos alimentares",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-regras-para-producao-e-venda-de-suplementos-alimentares\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-e…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-regras-para-producao-e-venda-de-suplementos-alimentares",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-16T19:01:00-03:00"
   }
  ]
 }
