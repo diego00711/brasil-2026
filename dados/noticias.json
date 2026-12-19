@@ -1,8 +1,233 @@
 {
- "atualizado": "2026-12-19T03:06:15.392165-03:00",
+ "atualizado": "2026-12-19T10:07:29.291773-03:00",
  "total": 66,
  "fontes_com_falha": [],
  "noticias": [
+  {
+   "id": "645550a64539",
+   "titulo": "STF mantém atividades durante recesso",
+   "resumo": "Os ministros do Supremo Tribunal Federal (STF) devem manter os gabinetes em atividade durante o recesso e poderão decidir pedidos urgentes nos processos que relatam. O presidente da Corte, Edson Fachin , ficará responsável pelas demandas de…",
+   "link": "https://revistaoeste.com/politica/stf-mantem-atividades-durante-recesso/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2024/07/STF-edited.jpg",
+   "data": "2026-12-19T10:03:03-03:00"
+  },
+  {
+   "id": "b42c9967f3ee",
+   "titulo": "Apenas 4 em cada 10 brasileiros conhecem alguma etnia indígena",
+   "resumo": "Para 92% dos brasileiros, existe racismo contra indígenas, diz pesquisa",
+   "link": "https://www.poder360.com.br/poder-brasil/apenas-4-em-cada-10-brasileiros-conhecem-alguma-etnia-indigena/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-19T10:00:35-03:00"
+  },
+  {
+   "id": "2f38e373c64f",
+   "titulo": "Pessimismo com o futuro quase dobra ao longo de Lula 3",
+   "resumo": "Taxa dos que esperam uma piora na própria vida nos próximos 6 meses passou de 19% para 37%; percentual de otimistas caiu de 46% para 33%",
+   "link": "https://www.poder360.com.br/poderdata/pessimismo-com-o-futuro-quase-dobra-ao-longo-de-lula-3/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/pd-perspectiva-futuro-16-dez-2026-01-scaled.png",
+   "data": "2026-12-19T10:00:05-03:00"
+  },
+  {
+   "id": "25b2eb78b5ab",
+   "titulo": "Brasil compra 16 caças Gripen por R$ 12,2 bilhões",
+   "resumo": "Entregas serão realizadas até 2036; aeronaves se somarão às 36 encomendadas em 2014",
+   "link": "https://www.poder360.com.br/poder-brasil/brasil-compra-16-cacas-gripen-por-r-122-bilhoes/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-19T09:55:03-03:00"
+  },
+  {
+   "id": "e4773d322316",
+   "titulo": "Maristela Basso na Crusoé: A ética não se terceiriza",
+   "resumo": "O debate sobre a elaboração de um código de ética para os ministros do Supremo Tribunal Federal (STF) suscita uma questão que antecede a redação do documento: a ética pode ser imposta de fora ou deve nascer de dentro? Defendo que o código s…",
+   "link": "https://oantagonista.com.br/brasil/maristela-basso-na-crusoe-a-etica-nao-se-terceiriza/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55699844670_07e36a2a95_3k-e1796994561694.jpg",
+   "data": "2026-12-19T09:51:00-03:00"
+  },
+  {
+   "id": "a68b1ad78aaa",
+   "titulo": "STF aprova, por unanimidade, proposta contra ‘pautas-bomba’",
+   "resumo": "O Supremo Tribunal Federal (STF) aprovou por unanimidade, nesta sexta-feira, 18, uma súmula vinculante que dificulta a aprovação de propostas legislativas capazes de aumentar os gastos públicos ou reduzir a arrecadação sem indicar seus impa…",
+   "link": "https://revistaoeste.com/politica/stf-aprova-por-unanimidade-proposta-contra-pautas-bomba/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/08/55340421417_457753d9c2_k.jpg",
+   "data": "2026-12-19T09:45:17-03:00"
+  },
+  {
+   "id": "0133cc73c0c9",
+   "titulo": "Fundações de amparo à pesquisa: não basta ter projeto, é preciso ter propósito",
+   "resumo": "O valor da ciência é óbvio e inquestionável, mas a velocidade com que se esquece desse valor é de deixar qualquer um de queixo caído",
+   "link": "https://www.poder360.com.br/poder-brasil/fundacoes-de-amparo-a-pesquisa-nao-basta-ter-projeto-e-preciso-ter-proposito/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-19T09:40:58-03:00"
+  },
+  {
+   "id": "17a8a8e19eee",
+   "titulo": "“Moraes não quer ser vítima de sátira”",
+   "resumo": "O escritor Ricardo Lísias acusa o ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), de censurar seu livro Diário da Cadeia: com trechos da obra inédita Impeachment. A obra, publicada em 2017, teve sua circulação restringida p…",
+   "link": "https://oantagonista.com.br/brasil/moraes-nao-quer-ser-vitima-de-satira/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Ricardo-Lisias.png",
+   "data": "2026-12-19T09:31:28-03:00"
+  },
+  {
+   "id": "c651c0fc4bbe",
+   "titulo": "Resumo da semana: Sérgio Moro enfrenta nova ofensiva no caso envolvendo Gilmar Mendes",
+   "resumo": "Os principais assuntos da semana estão reunidos no especial de melhores momentos do Gazeta Agora. Acompanhe.",
+   "link": "https://www.gazetadopovo.com.br/republica/resumo-da-semana-sergio-moro-enfrenta-nova-ofensiva-no-caso-envolvendo-gilmar-mendes/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/18163646/thumb-gazeta-agora_cortes-1-15-960x540.jpg",
+   "data": "2026-12-19T09:30:00-03:00"
+  },
+  {
+   "id": "81b830489f3e",
+   "titulo": "Investimentos em ESG crescem 21% em 2025 em portos, aeroportos e hidrovias",
+   "resumo": "Levantamento aponta R$ 2,1 bilhões em investimentos no biênio e iniciativas que alcançaram 4,48 milhões de pessoas",
+   "link": "https://www.poder360.com.br/poder-governo/investimentos-em-esg-crescem-21-em-2025-em-portos-aeroportos-e-hidrovias/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-19T09:20:30-03:00"
+  },
+  {
+   "id": "995666c2ceea",
+   "titulo": "STF tem maioria para aprovar proposta de Gilmar que barra pautas-bomba",
+   "resumo": "Julgamento estava em plenário virtual desde 11 de dezembro; o governo federal defendeu regras apresentadas por ministro",
+   "link": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-aprovar-proposta-de-gilmar-que-barra-pautas-bomba/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-19T09:10:31-03:00"
+  },
+  {
+   "id": "8734a07807f4",
+   "titulo": "Crusoé: Fachin dá 90 dias para ministros discutirem código de conduta do STF",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, estabeleceu um prazo de 90 dias para que os ministros analisem a proposta de criação de um código de conduta para integrantes da Corte. O documento foi elaborado pela ministra Cá…",
+   "link": "https://oantagonista.com.br/brasil/crusoe-fachin-da-90-dias-para-ministros-discutirem-codigo-de-conduta-do-stf/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55529616397_79712ec7cf_4k-scaled.jpg",
+   "data": "2026-12-19T09:04:11-03:00"
+  },
+  {
+   "id": "2763b4f21623",
+   "titulo": "Quem pode se vacinar contra mpox em São Paulo?",
+   "resumo": "Vacinação é direcionada a grupos prioritários e pessoas expostas ao vírus; Estado recebeu 4.530 doses em 2026",
+   "link": "https://www.poder360.com.br/poder-brasil/quem-pode-se-vacinar-contra-mpox-em-sao-paulo/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-19T09:00:09-03:00"
+  },
+  {
+   "id": "9449fad7c2ff",
+   "titulo": "Republicanos pode afastar ministros de Lula para evitar desgaste",
+   "resumo": "A possibilidade de integrar o próximo governo de Lula (PT) abriu uma nova divergência dentro do Republicanos. Uma ala do partido defende que dirigentes e parlamentares que aceitarem convites para ocupar ministérios se licenciem da legenda o…",
+   "link": "https://oantagonista.com.br/brasil/republicanos-pode-afastar-ministros-de-lula-para-evitar-desgaste/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/08/OA-Post-Brasil-93.png",
+   "data": "2026-12-19T08:54:49-03:00"
+  },
+  {
+   "id": "abfccfc245ec",
+   "titulo": "Bares, restaurantes e lojas divulgam mudanças com fim da 6 X 1",
+   "resumo": "Na 1ª etapa, a jornada máxima semanal cai de 44 para 42 horas e os trabalhadores passam a ter direito a 2 dias de descanso semanal",
+   "link": "https://www.poder360.com.br/poder-economia/bares-restaurantes-e-lojas-divulgam-mudancas-com-fim-da-6-x-1/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/restaurantes-fim-6-13.jpeg",
+   "data": "2026-12-19T08:53:28-03:00"
+  },
+  {
+   "id": "0e71d15e3ffe",
+   "titulo": "Resistência de ministros pode dificultar código de conduta de Fachin no STF",
+   "resumo": "A tentativa do presidente do Supremo Tribunal Federal (STF), Edson Fachin, de estabelecer um código de conduta para os ministros enfrenta um desafio político dentro da própria Corte: conseguir o apoio dos colegas para aprovar regras que pod…",
+   "link": "https://oantagonista.com.br/brasil/resistencia-de-ministros-pode-dificultar-codigo-de-conduta-de-fachin-no-stf/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55701704380_b03075fbe6_5k-scaled-e1797416937150.jpg",
+   "data": "2026-12-19T08:47:04-03:00"
+  },
+  {
+   "id": "485c8b5a2131",
+   "titulo": "Rejeição à Câmara chega a 65% e ao Senado, a 64%, aponta pesquisa",
+   "resumo": "A maioria dos brasileiros desaprova a atuação do Congresso Nacional e do Supremo Tribunal Federal (STF), segundo levantamento do instituto PoderData divulgado em 18 de dezembro. A Câmara dos Deputados registra 65% de desaprovação, enquanto …",
+   "link": "https://oantagonista.com.br/brasil/rejeicao-a-camara-chega-a-65-e-ao-senado-a-64-aponta-pesquisa-1/",
+   "fonte": "O Antagonista",
+   "imagem": "",
+   "data": "2026-12-19T08:39:29-03:00"
+  },
+  {
+   "id": "edfc8562d5d6",
+   "titulo": "“Sol artificial” comercial da China bate novo recorde mundial",
+   "resumo": "Trata-se também da 1ª vez que o recorde é alcançado por um dispositivo desenvolvido e construído por uma empresa comercial",
+   "link": "https://www.poder360.com.br/poder-china/sol-artificial-comercial-da-china-bate-novo-recorde-mundial/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-19T08:30:54-03:00"
+  },
+  {
+   "id": "7a4ca988e8b6",
+   "titulo": "SP terá Liga das Nações de Vôlei pela 1ª vez no Ibirapuera em 2027",
+   "resumo": "Parceria com a Confederação Brasileira de Vôlei garante etapas do masculino e do feminino em junho e julho",
+   "link": "https://www.poder360.com.br/poder-brasil/sp-tera-liga-das-nacoes-de-volei-pela-1a-vez-no-ibirapuera-em-2027/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-19T08:20:14-03:00"
+  },
+  {
+   "id": "08a1d6e48886",
+   "titulo": "Fux abre mão de folga em meio à crise no STF",
+   "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), desistiu de tirar férias durante o recesso do Judiciário e decidiu continuar trabalhando até o fim de janeiro. A decisão ocorre em meio ao clima de tensão entre ministros da Corte, agr…",
+   "link": "https://oantagonista.com.br/brasil/fux-abre-mao-de-folga-em-meio-a-crise-no-stf/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55603959716_97f02c857e_3k-e1797448718491.jpg",
+   "data": "2026-12-19T08:06:58-03:00"
+  },
+  {
+   "id": "040f3a70e4f2",
+   "titulo": "Bolsonaro pede a Moraes que libere visita de 9 familiares na noite de Natal",
+   "resumo": "A defesa de Jair Bolsonaro (PL) pediu ao ministro Alexandre de Moraes , do Supremo Tribunal Federal (STF), que autorize nove familiares a participar da ceia de Natal na casa onde o ex-presidente cumpre prisão domiciliar, em Brasília. Os adv…",
+   "link": "https://revistaoeste.com/politica/bolsonaro-pede-a-moraes-que-libere-visita-de-9-familiares-na-noite-de-natal/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Bolsonaro-1.jpg",
+   "data": "2026-12-19T07:55:13-03:00"
+  },
+  {
+   "id": "4bb8a353bd03",
+   "titulo": "“Petistas de primeira classe”, diz Lula sobre Boulos e Erika Hilton",
+   "resumo": "Lula (PT) chamou Guilherme Boulos e Erika Hilton de “petistas de primeira classe” durante a cerimônia de filiação dos dois ao partido, nesta sexta-feira, 18, em São Bernardo do Campo (SP). O presidente também disse que aguardou o momento em…",
+   "link": "https://oantagonista.com.br/brasil/petistas-de-primeira-classe-diz-lula-sobre-boulos-e-erika-hilton/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Boulos-e-Lula.png",
+   "data": "2026-12-19T07:24:07-03:00"
+  },
+  {
+   "id": "304c47c252d1",
+   "titulo": "Wilson Pedroso na Crusoé: O Congresso tem medo de quem julga",
+   "resumo": "Nesta segunda, 14 de dezembro, o governo anunciou o envio ao Congresso de um projeto para limitar os supersalários no serviço público. O teto hoje é de 46,3 mil reais por mês. Em 2025, segundo levantamento do Instituto Brasileiro de Economi…",
+   "link": "https://oantagonista.com.br/brasil/wilson-pedroso-na-crusoe-o-congresso-tem-medo-de-quem-julga/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Camara-jpeg.jpg",
+   "data": "2026-12-19T07:04:00-03:00"
+  },
+  {
+   "id": "7ae5d4e52214",
+   "titulo": "Pesquisa aponta pessimismo com quarto mandato de Lula",
+   "resumo": "O pessimismo em relação ao quarto mandato de Lula (PT) supera o otimismo entre brasileiros de todas as faixas etárias acima dos 24 anos. A avaliação é mais negativa entre pessoas de 41 a 59 anos, das quais 50% têm expectativas pessimistas s…",
+   "link": "https://oantagonista.com.br/brasil/pesquisa-aponta-pessimismo-com-quarto-mandato-de-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/1000016477-scaled-e1796057285895.jpg",
+   "data": "2026-12-19T07:00:36-03:00"
+  },
+  {
+   "id": "5550a06184aa",
+   "titulo": "Bittar defende CPI para investigar a criação de terras indígenas e unidades de conservação",
+   "resumo": "Três anos depois de concluir os trabalhos da Comissão Parlamentar de Inquérito (CPI) das ONGs, o senador Marcio Bittar (PL-AC) defende uma nova investigação no Congresso Nacional sobre os processos que deram origem às unidades de conservaçã…",
+   "link": "https://revistaoeste.com/politica/bittar-cpi-investigar-criacao-de-terras-indigenas-e-unidades-de-conservacao/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2023/09/FUP20230905100-1-scaled.jpg",
+   "data": "2026-12-19T06:30:00-03:00"
+  },
   {
    "id": "b26b3e99458f",
    "titulo": "Blocão de Hugo Motta exclui PL da cúpula da Câmara e isola partido",
@@ -67,15 +292,6 @@
    "data": "2026-12-18T22:59:00-03:00"
   },
   {
-   "id": "fc5b41d09402",
-   "titulo": "Poeta Antonio Secchin toma posse na ABL em sessão solene",
-   "resumo": "Aos 74 anos, poeta ocupa cadeira de número 19 na academia e foi eleito para o mandato anual da presidência",
-   "link": "https://www.poder360.com.br/poder-cultura/poeta-antonio-secchin-toma-posse-na-abl-em-sessao-solene/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/YpYdCgRv98o/hqdefault.jpg",
-   "data": "2026-12-18T22:46:54-03:00"
-  },
-  {
    "id": "0a21ea8dbfb1",
    "titulo": "STF aprova regra que proíbe “pautas-bomba” no Congresso sem previsão orçamentária",
    "resumo": "Decisão barra projetos que aumentem despesas ou reduzam receitas públicas sem medidas de compensação. Leia na Gazeta do Povo.",
@@ -83,15 +299,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/18224426/stf-plenario-960x540.jpg",
    "data": "2026-12-18T22:45:03-03:00"
-  },
-  {
-   "id": "dbbd0663da16",
-   "titulo": "Lula critica relação “promíscua” dos partidos com o dinheiro público",
-   "resumo": "Presidente condenou financiamento público dos partidos; sua campanha à reeleição recebeu R$ 126,2 milhões dos 2 fundos",
-   "link": "https://www.poder360.com.br/poder-governo/lula-condena-relacao-promiscua-dos-partidos-com-o-dinheiro-publico/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-18T22:43:26-03:00"
   },
   {
    "id": "2fb0f55998b2",
@@ -103,15 +310,6 @@
    "data": "2026-12-18T22:31:11-03:00"
   },
   {
-   "id": "1423c3778ac9",
-   "titulo": "Erika Hilton diz que PT receberá “soldados e soldadas valorosos”",
-   "resumo": "Deputada defende ampliar a atuação da militância nas ruas e enfrentar a extrema direita durante o 4º mandato de Lula",
-   "link": "https://www.poder360.com.br/poder-partidos-politicos/erika-hilton-diz-que-pt-recebera-soldados-e-soldadas-valorosos/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-18T22:25:27-03:00"
-  },
-  {
    "id": "2b836fd1e30a",
    "titulo": "Relatório do Senado aponta volta da fome em território Yanomami e questiona gasto bilionário",
    "resumo": "O documento registra relatos de insegurança alimentar, desnutrição infantil e falhas na distribuição de alimentos nas comunidades Yanomami.",
@@ -119,15 +317,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/18215510/55695313338_ed89a46f69_b-960x540.jpg",
    "data": "2026-12-18T22:02:11-03:00"
-  },
-  {
-   "id": "c528a32d3040",
-   "titulo": "Ao se filiar ao PT, Boulos diz ter revisto sua visão sobre a esquerda",
-   "resumo": "Ministro diz que a experiência nos movimentos sociais o fez rever suas posições políticas e reconhecer a importância do diálogo",
-   "link": "https://www.poder360.com.br/poder-partidos-politicos/ao-se-filiar-ao-pt-boulos-diz-ter-revisto-sua-visao-sobre-a-esquerda/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-18T21:55:58-03:00"
   },
   {
    "id": "cfee7c00c087",
@@ -148,24 +337,6 @@
    "data": "2026-12-18T21:34:44-03:00"
   },
   {
-   "id": "e86f4272650c",
-   "titulo": "Lula anuncia Alencar Santana como líder do Governo na Câmara",
-   "resumo": "Deputado do PT-SP foi escolhido durante ato de filiação de Boulos e outros 14 ex-integrantes do Psol",
-   "link": "https://www.poder360.com.br/poder-governo/lula-anuncia-alencar-santana-como-lider-do-governo-na-camara/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-18T21:29:54-03:00"
-  },
-  {
-   "id": "7dad895d6971",
-   "titulo": "Edinho diz que Psol cometeu “erro político” ao rejeitar federação",
-   "resumo": "Presidente do PT defendeu a união da esquerda em ato de filiação de Boulos e Erika Hilton; bancada petista terá 74 deputados em 2027",
-   "link": "https://www.poder360.com.br/poder-partidos-politicos/edinho-diz-que-psol-cometeu-erro-politico-ao-rejeitar-federacao/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-18T21:28:14-03:00"
-  },
-  {
    "id": "aa4e8cbdf6be",
    "titulo": "TRE-PR justifica diplomação de Deltan a Flávio Dino",
    "resumo": "O presidente do Tribunal Superior Eleitoral do Paraná, o desembargador Luciano Carrasco Falavinha Souza, prestou esclarecimentos nesta sexta-feira, 18, ao ministro Flávio Dino, do Supremo Tribunal Federal (STF), a respeito da diplomação do …",
@@ -184,24 +355,6 @@
    "data": "2026-12-18T21:19:00-03:00"
   },
   {
-   "id": "9ad1feb64ddc",
-   "titulo": "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF",
-   "resumo": "PGR apontou duplicidade de investigações e ausência de novas provas no caso que envolvia Bolsonaro e Sergio Moro",
-   "link": "https://www.poder360.com.br/poder-justica/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-18T21:18:16-03:00"
-  },
-  {
-   "id": "ab2425f76daa",
-   "titulo": "Ministros do STF decidem por plantão coletivo durante o recesso",
-   "resumo": "Todos os 10 integrantes da Corte continuarão a trabalhar; Fachin ficará na presidência até 31 de janeiro, sem revezar com Moraes",
-   "link": "https://www.poder360.com.br/poder-justica/ministros-do-stf-decidem-por-plantao-coletivo-durante-o-recesso/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-18T21:10:05-03:00"
-  },
-  {
    "id": "81710d60bdcd",
    "titulo": "Rompimento com Motta faz PL perder vice-presidência da Câmara e comando de comissões",
    "resumo": "PL tenta evitar o isolamento na Câmara após perder vice-presidência da Casa para o blocão de Hugo Motta. Leia na Gazeta do Povo.",
@@ -218,15 +371,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/18132717/Petroleiro-russo-frota-fantasma-960x540.jpeg",
    "data": "2026-12-18T21:04:01-03:00"
-  },
-  {
-   "id": "2fba24c603a8",
-   "titulo": "Boulos e outros 14 ex-Psol se filiam ao PT em ato com Lula",
-   "resumo": "Integrantes da Revolução Solidária oficializam saída da antiga legenda após divergências sobre a estratégia partidária",
-   "link": "https://www.poder360.com.br/poder-partidos-politicos/boulos-e-outros-14-ex-psol-se-filiam-ao-pt-em-ato-com-lula/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/evento-filiacao-psol-18dez2026-1.jpg",
-   "data": "2026-12-18T21:00:44-03:00"
   },
   {
    "id": "45ede9903784",
@@ -254,24 +398,6 @@
    "fonte": "Revista Oeste",
    "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/marcel-van-hattem-diplomado-senador.jpg",
    "data": "2026-12-18T20:45:03-03:00"
-  },
-  {
-   "id": "4d3f6314d177",
-   "titulo": "Fux desiste de folga durante o recesso do STF",
-   "resumo": "Ministro comunicou decisão a Edson Fachin, que permanecerá no comando do Supremo até 31 de janeiro, sem revezar com Moraes",
-   "link": "https://www.poder360.com.br/poder-justica/fux-desiste-de-ferias-durante-recesso-do-stf/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/Fux-fica-trabalhando-plantao-18dez2026.jpeg",
-   "data": "2026-12-18T20:37:12-03:00"
-  },
-  {
-   "id": "64b1da6f1cda",
-   "titulo": "Padre Kelmon debocha de Soraya Thronicke após despedida do Senado",
-   "resumo": "Padre Kelmon, que foi chamado de “candidato padre” pela senadora Soraya Thronicke (PSB) nos debates presidenciais de 2022, publicou um vídeo em tom de deboche sobre a parlamentar após seu discurso de despedida no Senado. Na postagem, o ex-p…",
-   "link": "https://oantagonista.com.br/brasil/padre-kelmon-debocha-de-soraya-thronicke-apos-despedida-do-senado/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/02/Captura-de-tela-2026-02-16-140149.png",
-   "data": "2026-12-18T20:26:45-03:00"
   },
   {
    "id": "0930fbfc22b1",
@@ -310,78 +436,6 @@
    "data": "2026-12-18T19:52:47-03:00"
   },
   {
-   "id": "f2149f2a3089",
-   "titulo": "Lula defende IA em linguagem popular: ‘Quero falando nós quer, nós vai’",
-   "resumo": "Na terça-feira 15, o presidente Luiz Inácio Lula da Silva defendeu, durante entrevista coletiva depois da cúpula do G20, na Flórida, nos Estados Unidos, que as ferramentas de inteligência artificial também se comuniquem em português. Ao exe…",
-   "link": "https://revistaoeste.com/politica/lula-defende-ia-em-linguagem-popular-quero-falando-nos-quer-nos-vai/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/lula-g20.jpg",
-   "data": "2026-12-18T19:50:57-03:00"
-  },
-  {
-   "id": "54d125424083",
-   "titulo": "Erika Hilton coloca nome à disposição do PT para disputar prefeitura de SP",
-   "resumo": "Antes mesmo do evento de filiação ao PT (Partido dos Trabalhadores), a deputada federal Erika Hilton colocou seu nome à disposição da sigla para disputar a prefeitura de São Paulo nas eleições de 2028. “Estou colocando meu nome à disposição…",
-   "link": "https://oantagonista.com.br/brasil/erika-hilton-coloca-nome-a-disposicao-do-pt-para-disputar-prefeitura-de-sp/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Erika-Hilton-e-Lula.png",
-   "data": "2026-12-18T19:45:04-03:00"
-  },
-  {
-   "id": "54210dd8495e",
-   "titulo": "Bolsonaro pede autorização para ceia de Natal com Jair Renan e parentes de Michelle",
-   "resumo": "Lista apresentada pela defesa de Bolsonaro inclui Jair Renan e familiares de Michelle, mas não cita Carlos Bolsonaro.",
-   "link": "https://www.gazetadopovo.com.br/republica/bolsonaro-pede-autorizacao-para-ceia-de-natal-com-jair-renan-e-parentes-de-michelle/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/18194235/jair-bolsonaro-960x540.jpg",
-   "data": "2026-12-18T19:43:24-03:00"
-  },
-  {
-   "id": "17ae39f29f39",
-   "titulo": "Fachin defende cordialidade no Supremo",
-   "resumo": "Na sessão que marcou o fim do ano judiciário nesta sexta-feira, 18, o presidente do Supremo Tribunal Federal (STF) , Edson Fachin, fez um apelo aos seus pares. Para o próximo ano, defendeu cordialidade dentro da Corte, mesmo em casos de div…",
-   "link": "https://revistaoeste.com/politica/fachin-defende-cordialidade-no-supremo/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/02/FTA20260202194.jpg",
-   "data": "2026-12-18T19:39:04-03:00"
-  },
-  {
-   "id": "55055e24a508",
-   "titulo": "Lula se refere a Tarcísio como “plagiador de projetos”",
-   "resumo": "O presidente Lula (PT) afirmou nesta sexta-feira, 18, que o governador de São Paulo, Tarcísio de Freitas (Republicanos-SP), é um “plagiador de projetos”. Sem citar mencionar diretamente o nome de Tarcísio, a referência foi feita durante ent…",
-   "link": "https://oantagonista.com.br/brasil/lula-se-refere-a-tarcisio-como-plagiador-de-projetos/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55713947931_583310b522_5k-scaled.jpg",
-   "data": "2026-12-18T19:16:34-03:00"
-  },
-  {
-   "id": "b587ec118f2f",
-   "titulo": "“Somos mais de 8 milhões de milicianos”, diz Janones",
-   "resumo": "O deputado federal André Janones (Avante-MG) ironizou nesta sexta-feira, 18, a classificação do canal de WhatsApp “Exército do Lula” como uma “milícia digital”. Na semana passada, o parlamentar orientou os seguidores do canal a processar jo…",
-   "link": "https://oantagonista.com.br/brasil/somos-mais-de-8-milhoes-de-milicianos-diz-janones/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55706127125_90c0ce8a64_3k-e1797356554617.jpg",
-   "data": "2026-12-18T18:41:22-03:00"
-  },
-  {
-   "id": "3de8fc8d6d16",
-   "titulo": "Michelle leva imagem de Bolsonaro à cerimônia de diplomação",
-   "resumo": "A ex-primeira-dama Michelle Bolsonaro (PL) foi diplomada senadora pelo Tribunal Regional Eleitoral do Distrito Federal (TRE-DF) nesta sexta-feira, 18. Michelle subiu ao palco segurando uma imagem do ex-presidente Jair Bolsonaro (PL). A plat…",
-   "link": "https://oantagonista.com.br/brasil/michelle-leva-imagem-de-bolsonaro-a-cerimonia-de-diplomacao/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/07/WhatsApp-Image-2026-07-25-at-12.38.06-1.jpeg",
-   "data": "2026-12-18T18:24:05-03:00"
-  },
-  {
-   "id": "e51023d5fc31",
-   "titulo": "Nikolas admite concorrer à presidência da Câmara",
-   "resumo": "O deputado federal Nikolas Ferreira (PL-MG) colocou seu nome à disposição para disputar a presidência da Câmara dos Deputados em 2027 e negou que esteja brigado com integrantes da família Bolsonaro. O parlamentar defendeu a ideia de que o P…",
-   "link": "https://revistaoeste.com/politica/nikolas-admite-concorrer-a-presidencia-da-camara/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Nik.jpg",
-   "data": "2026-12-18T17:57:49-03:00"
-  },
-  {
    "id": "44a3aef3b452",
    "titulo": "Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’",
    "resumo": "",
@@ -391,51 +445,6 @@
    "data": "2026-12-18T17:55:59-03:00"
   },
   {
-   "id": "1f9610d28f00",
-   "titulo": "Valdemar vê apoio de Michelle como sinal de vitória de Marinho",
-   "resumo": "O presidente do PL, Valdemar Costa Neto, afirmou nesta sexta, 18, que o apoio da senadora eleita Michelle Bolsonaro (PL-DF) à candidatura de Rogério Marinho (PL-RN) à Presidência do Senado significa que o bloco “vencerá a eleição”. Valdemar…",
-   "link": "https://oantagonista.com.br/brasil/valdemar-ve-apoio-de-michelle-como-sinal-de-vitoria-de-marinho/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55424834885_8f14ce330b_6k-scaled-e1796732443238.jpg",
-   "data": "2026-12-18T17:54:04-03:00"
-  },
-  {
-   "id": "e44cbe7e781d",
-   "titulo": "Fux homologa acordo entre União e GDF para manter BRB público",
-   "resumo": "O ministro do Supremo Tribunal Federal (STF) Luiz Fux homologou nesta sexta-feira, 18, o acordo entre a União e o Governo do Distrito Federal (GDF) para socorrer o Banco de Brasília (BRB). Com a decisão, o banco continuará público e sob o c…",
-   "link": "https://oantagonista.com.br/brasil/fux-homologa-acordo-entre-uniao-e-gdf-para-manter-brb-publico/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55546720946_cffcff9e4c_3k-e1790688785825.jpg",
-   "data": "2026-12-18T17:40:33-03:00"
-  },
-  {
-   "id": "0ab126a1d6a3",
-   "titulo": "Câmara pagou quase R$ 20 mi em auxílio-mudança a deputados reeleitos",
-   "resumo": "Dos 293 deputados federais reeleitos em 2022 que permanecem na Câmara, 249 (85%) receberam o auxílio-mudança em dobro, apesar de continuarem no cargo. Os pagamentos somaram R$ 19,6 milhões. Os parlamentares receberam uma parcela pelo encerr…",
-   "link": "https://revistaoeste.com/politica/camara-pagou-quase-r-20-mi-em-auxilio-mudanca-a-deputados-reeleitos/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Camara-gasta-milhoes-com-auxilio-moradia.jpg",
-   "data": "2026-12-18T17:35:21-03:00"
-  },
-  {
-   "id": "a9f60c9ae314",
-   "titulo": "Nunes nomeia coordenador do MBL como subprefeito da Vila Mariana",
-   "resumo": "O coordenador nacional do Movimento Brasil Livre (MBL), Renato Battista (foto, à direita), foi nomeado nesta sexta, 18, pelo prefeito Ricardo Nunes (MDB), como subprefeito da Vila Mariana, na zona sul da capital. Battista foi candidato a de…",
-   "link": "https://oantagonista.com.br/brasil/nunes-nomeia-coordenador-do-mbl-como-subprefeito-da-vila-mariana/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-tela-2026-12-18-170841-1.png",
-   "data": "2026-12-18T17:12:02-03:00"
-  },
-  {
-   "id": "76d7af8cff40",
-   "titulo": "Moraes manda soltar Márcio Canella, deputado diplomado por procuração",
-   "resumo": "O desembargador eleitoral Guilherme Calmon negou nesta sexta-feira, 18, um pedido do Ministério Público (MPE) para impedir a diplomação do deputado estadual eleito Márcio Canella (União), preso desde outubro por suspeita de integrar um grup…",
-   "link": "https://oantagonista.com.br/brasil/moraes-manda-soltar-marcio-canella-deputado-diplomado-por-procuracao/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/capa-noticia-2133x1200-4.jpg",
-   "data": "2026-12-18T16:48:02-03:00"
-  },
-  {
    "id": "c951a036e8b5",
    "titulo": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc…",
@@ -443,15 +452,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-18T16:45:00-03:00"
-  },
-  {
-   "id": "33478459bbce",
-   "titulo": "Lula defende escolha de Trabuco para a Fazenda: “Conheço o caráter desse homem”",
-   "resumo": "O presidente Lula (PT) defendeu nesta sexta-feira, 18, a escolha por Luiz Carlos Trabuco para comandar o Ministério da Fazenda. Segundo o petista, ele conhece o “caráter” do homem. “Muita gente estranhou quando eu convoquei um banqueiro par…",
-   "link": "https://oantagonista.com.br/brasil/lula-defende-escolha-de-trabuco-para-a-fazenda-conheco-o-carater-desse-homem/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55715950328_810af50ae0_k.jpg",
-   "data": "2026-12-18T16:27:35-03:00"
   },
   {
    "id": "f602ea810a7f",
