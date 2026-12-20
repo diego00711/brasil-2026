@@ -1,8 +1,206 @@
 {
- "atualizado": "2026-12-20T03:09:23.397837-03:00",
+ "atualizado": "2026-12-20T10:12:01.980581-03:00",
  "total": 66,
  "fontes_com_falha": [],
  "noticias": [
+  {
+   "id": "d5506d342f23",
+   "titulo": "Haddad: “Entreguei além das expectativas que o Lula tinha”",
+   "resumo": "O ex-ministro Fernando Haddad (PT) afirmou que entregou resultados acima do esperado por Lula quando comandou os ministérios da Educação e da Fazenda. Em entrevista à Folha de S.Paulo, publicada neste sábado, 19, ele disse que deve sua traj…",
+   "link": "https://oantagonista.com.br/brasil/haddad-entreguei-alem-das-expectativas-que-o-lula-tinha/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/08/55459445953_5ffd1fb7c7_k-1.jpg",
+   "data": "2026-12-20T10:04:11-03:00"
+  },
+  {
+   "id": "dabafb488675",
+   "titulo": "49% são a favor e 41% são contra cotas em universidades",
+   "resumo": "PoderData mostra que a rejeição às cotas raciais em universidades públicas atingiu o maior patamar desde 2020",
+   "link": "https://www.poder360.com.br/poderdata/49-sao-a-favor-e-41-sao-contra-cotas-em-universidades/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/pd-cotas-18-dez-2026-01-scaled.png",
+   "data": "2026-12-20T10:00:51-03:00"
+  },
+  {
+   "id": "1f5741854f04",
+   "titulo": "Brasil é racista para 58%, mas só 11% admitem preconceito",
+   "resumo": "PoderData mostra que 85% negam ter preconceito contra negros; diferença entre a percepção e a autodeclaração é de 47 pontos",
+   "link": "https://www.poder360.com.br/poderdata/brasil-e-racista-para-58-mas-so-11-admitem-preconceito/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/pd-preconceito-18-dez-2026-08-scaled.png",
+   "data": "2026-12-20T10:00:46-03:00"
+  },
+  {
+   "id": "2d6f29ad4c13",
+   "titulo": "Cai de 72% para 58% taxa dos que veem racismo no Brasil",
+   "resumo": "PoderData mostra que percentual dos que negam existir preconceito contra negros subiu de 19% para 33% em pouco mais de 1 ano",
+   "link": "https://www.poder360.com.br/poderdata/cai-de-72-para-58-taxa-dos-que-veem-racismo-no-brasil/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/pd-preconceito-18-dez-2026-08-scaled.png",
+   "data": "2026-12-20T10:00:33-03:00"
+  },
+  {
+   "id": "2b40a7a8a011",
+   "titulo": "10% dos eleitores de Lula desaprovam seu governo",
+   "resumo": "Pesquisa PoderData divulgada neste domingo, 20, mostra que 10% dos eleitores de Luiz Inácio Lula da Silva no segundo turno das eleições de 2026 desaprovam seu governo. Outros 86% aprovam a administração petista, enquanto 5% não souberam res…",
+   "link": "https://revistaoeste.com/politica/10-dos-eleitores-de-lula-desaprovam-seu-governo/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/10/apoiadores-de-lula.jpg",
+   "data": "2026-12-20T10:00:18-03:00"
+  },
+  {
+   "id": "71b215538707",
+   "titulo": "Clarita Maia na Crusoé: Há futuro para um Brasil sem segurança econômica e industrial?",
+   "resumo": "A cada 100 reais gastos em produtos industriais no Brasil em 2025, mais de 28 foram para bens importados. É o maior patamar desde 2003, início da série da Confederação Nacional da Indústria, CNI. O dado foi apresentado nesta quarta,16, na C…",
+   "link": "https://oantagonista.com.br/brasil/clarita-maia-na-crusoe-ha-futuro-para-um-brasil-sem-seguranca-economica-e-industrial/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-tela-2026-12-18-212949-1.png",
+   "data": "2026-12-20T10:00:00-03:00"
+  },
+  {
+   "id": "77fce7996a7f",
+   "titulo": "Papa pede combate ao tráfico de pessoas após naufrágio na Itália",
+   "resumo": "Embarcação que partiu da Líbia afundou perto da ilha italiana de Lampedusa; 15 imigrantes morreram, entre eles 7 crianças",
+   "link": "https://www.poder360.com.br/poder-internacional/papa-pede-combate-ao-trafico-de-pessoas-apos-naufragio-na-italia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-20T09:59:17-03:00"
+  },
+  {
+   "id": "830f2a3fa168",
+   "titulo": "Tereza Cristina aposta em votos da esquerda para superar “direita raiz” na disputa pelo Senado",
+   "resumo": "Tereza Cristina defende candidatura única da direita contra Alcolumbre, que já conta com o apoio do PT, MDB e da federação União Brasil-PP.",
+   "link": "https://www.gazetadopovo.com.br/republica/tereza-cristina-aposta-em-votos-da-esquerda-para-superar-direita-raiz-na-disputa-pelo-senado/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/27151636/Rogerio-Marinho-e-Tereza-Cristina-2-960x540.jpg",
+   "data": "2026-12-20T09:57:17-03:00"
+  },
+  {
+   "id": "68baf4a35d7d",
+   "titulo": "Papa celebra libertação de presos em Cuba e trégua da Rússia",
+   "resumo": "Governo cubano anunciou indulto a 709 presos, enquanto russos e ucranianos acertaram 3 tréguas temporárias para o fim de ano",
+   "link": "https://www.poder360.com.br/poder-internacional/papa-celebra-libertacao-de-presos-em-cuba-e-tregua-da-russia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-20T09:52:02-03:00"
+  },
+  {
+   "id": "33ea0124c1a2",
+   "titulo": "Cantareira ganha, em 7 dias, volume equivalente a 20 dias de captação",
+   "resumo": "Manancial acumulou mais 51,1 bilhões de litros de água em uma semana e atingiu 73,6% de sua capacidade útil neste domingo (20.dez)",
+   "link": "https://www.poder360.com.br/poder-brasil/cantareira-ganha-em-7-dias-volume-equivalente-a-20-dias-de-captacao/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-20T09:44:46-03:00"
+  },
+  {
+   "id": "8fb1c445e938",
+   "titulo": "Campo de Búzios supera 1 milhão e 300 mil barris de petróleo por dia",
+   "resumo": "Novo recorde foi alcançado depois que a P-78 atingiu 212 mil barris de óleo em 1 dia",
+   "link": "https://www.poder360.com.br/poder-energia/campo-de-buzios-supera-1-milhao-e-300-mil-barris-de-petroleo-por-dia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-20T09:30:03-03:00"
+  },
+  {
+   "id": "4a2d373e8cfc",
+   "titulo": "Governo abre consulta pública sobre mobilidade aérea avançada e drones",
+   "resumo": "Política Nacional recebe contribuições até 12 de fevereiro de 2027 e apresenta diretrizes para o transporte de passageiros e cargas",
+   "link": "https://www.poder360.com.br/poder-governo/governo-abre-consulta-publica-sobre-mobilidade-aerea-avancada-e-drones/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-20T09:00:40-03:00"
+  },
+  {
+   "id": "5b3c17dc0185",
+   "titulo": "Tereza Cristina descarta acordo com Alcolumbre na disputa pelo comando do Senado",
+   "resumo": "A senadora Tereza Cristina (PP-MS) afirmou que seu perfil “mais moderado” pode lhe garantir votos de parlamentares de centro e centro-esquerda na disputa pela presidência do Senado. Em entrevista ao g1, ela defendeu que a oposição avalie, j…",
+   "link": "https://oantagonista.com.br/brasil/tereza-cristina-descarta-acordo-com-alcolumbre-na-disputa-pelo-comando-do-senado/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/07/55310798968_3c652a4a77_o-scaled.jpg",
+   "data": "2026-12-20T09:00:33-03:00"
+  },
+  {
+   "id": "2439e3362b67",
+   "titulo": "Após saída de Boulos e Erika Hilton, Sâmia diz que Psol não vai morrer",
+   "resumo": "Sem citar nomes, deputada afirma que mudança já era esperada e que novos líderes vão surgir dentro do partido",
+   "link": "https://www.poder360.com.br/poder-congresso/apos-saida-de-boulos-e-erika-hilton-samia-diz-que-psol-nao-vai-morrer/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/samia-bonfim-psol-pt-post-x.png",
+   "data": "2026-12-20T09:00:01-03:00"
+  },
+  {
+   "id": "c0f47b48a15f",
+   "titulo": "Brasil e França treinam operações aeronavais na Amazônia",
+   "resumo": "Militares dos 2 países trocaram experiências em Belém (PA) e simularam uma evacuação aeromédica a partir do Navio de Apoio Oceânico “Iguatemi”",
+   "link": "https://www.poder360.com.br/poder-brasil/brasil-e-franca-treinam-operacoes-aeronavais-na-amazonia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-20T08:50:43-03:00"
+  },
+  {
+   "id": "75e58a280105",
+   "titulo": "Transparência Internacional critica “seletividade judicial” contra Deltan",
+   "resumo": "A Transparência Internacional – Brasil criticou a atuação da Justiça Eleitoral no caso de Deltan Dallagnol e apontou risco de decisões seletivas sobre direitos políticos. Em nota publicada neste sábado, 19, a organização afirmou que a dispu…",
+   "link": "https://oantagonista.com.br/brasil/transparencia-internacional-critica-seletividade-judicial-contra-deltan/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-tela-2026-12-17-161312-1-scaled.png",
+   "data": "2026-12-20T08:40:53-03:00"
+  },
+  {
+   "id": "3f7125bb8629",
+   "titulo": "O lamentável estado do combate à corrupção no Brasil",
+   "resumo": "É lamentável para o povo brasileiro acompanhar o atual contexto de combate à corrupção no país. Para as instituições brasileiras, o século 21 tem sido, a meu ver, extremamente melancólico. Registramos, dentro deste período, os cinco maiores…",
+   "link": "https://revistaoeste.com/politica/ives-gandra-o-lamentavel-estado-do-combate-a-corrupcao-no-brasil/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/c-corrupcao.jpg",
+   "data": "2026-12-20T08:00:00-03:00"
+  },
+  {
+   "id": "602497baff6b",
+   "titulo": "PF nega ter imposto sigilo de 100 anos a visitas a Vorcaro",
+   "resumo": "A Polícia Federal afirmou que não tomou nenhuma decisão específica para manter sob sigilo, por até 100 anos, a relação de pessoas que visitaram Daniel Vorcaro enquanto ele esteve preso na Superintendência da corporação em Brasília. Em respo…",
+   "link": "https://oantagonista.com.br/brasil/pf-diz-que-nao-decidiu-impor-sigilo-de-100-anos-a-visitas-a-vorcaro/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/image-1-1-1.jpg",
+   "data": "2026-12-20T07:37:28-03:00"
+  },
+  {
+   "id": "08e7e444ab8e",
+   "titulo": "Emendas Pix bancam festas de Natal e Ano-Novo pelo país",
+   "resumo": "Congressistas destinaram R$ 8,1 milhões em emendas Pix para financiar shows e estruturas de festas de Natal e Ano-Novo em 28 municípios em 2026. O levantamento é da Folha de S.Paulo, com dados do portal Transferegov. Os recursos foram desti…",
+   "link": "https://oantagonista.com.br/brasil/emendas-pix-bancam-festas-de-natal-e-ano-novo-pelo-pais/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/familia-solta-fogos-de-artificio-barulhentos-no-proprio-quin-destaque.jpg",
+   "data": "2026-12-20T06:57:45-03:00"
+  },
+  {
+   "id": "0d6115759b4e",
+   "titulo": "Nova taxa sobre big techs pode encarecer compras e serviços digitais",
+   "resumo": "Pedir comida pelo celular, solicitar uma corrida por aplicativo ou fazer compras pela internet pode ficar mais caro em 2027. Sancionada na última terça-feira, 15, a chamada Cide-Digital (Lei 15.588) cria uma cobrança de 5% sobre a receita b…",
+   "link": "https://revistaoeste.com/politica/nova-taxa-sobre-ibig-techs-i-pode-encarecer-compras-e-servicos-digitais/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/05/celular.webp",
+   "data": "2026-12-20T06:31:00-03:00"
+  },
+  {
+   "id": "d8426d306670",
+   "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/uiVV03yx4FjXMMhKoC_iPIWiKkg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/m/f/TU6pltQwOQgKnZFArJgA/2025-02-05t195251z-1-lynxmpel140yl-rtroptp-4-macro-receita-barreirinhas.jpg",
+   "data": "2026-12-20T05:00:00-03:00"
+  },
+  {
+   "id": "b3f27ad0ab6e",
+   "titulo": "Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná?",
+   "resumo": "",
+   "link": "https://g1.globo.com/pr/parana/noticia/2026/12/20/diplomado-mas-com-maioria-no-tse-para-ser-cassado-como-fica-o-mandato-de-deltan-dallagnol-no-parana.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/QrZyTQm--P5vwGGX15qXu2o1LpU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/A/7snoAJTkeRWhntLzeoag/snapshot-20261217205321.jpg",
+   "data": "2026-12-20T05:00:00-03:00"
+  },
   {
    "id": "6623f40e887e",
    "titulo": "BRB, da expansão ao colapso: entenda como o banco do DF cresceu, entrou em crise e agora tenta se salvar",
@@ -31,42 +229,6 @@
    "data": "2026-12-20T00:00:00-03:00"
   },
   {
-   "id": "b20d5b77584e",
-   "titulo": "Padilha rebate Zanatta por fala sobre vacinação contra covid-19",
-   "resumo": "Ministro da Saúde diz que mais de 95% das crianças de até 2 anos internadas pela doença nas últimas 8 semanas não estavam vacinadas",
-   "link": "https://www.poder360.com.br/poder-saude/padilha-rebate-zanatta-por-fala-sobre-vacinacao-contra-covid-19/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/6ZJW6cG86KY/hqdefault.jpg",
-   "data": "2026-12-19T23:48:58-03:00"
-  },
-  {
-   "id": "01191f0756af",
-   "titulo": "Piscinão de R$ 145 milhões alaga antes da inauguração em SP",
-   "resumo": "Obra da gestão Tarcísio no Morumbi atrasa e fica para o início de 2027; governo diz que estrutura já opera",
-   "link": "https://www.poder360.com.br/poder-brasil/piscinao-de-r-145-milhoes-alaga-antes-da-inauguracao-em-sp/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/piscinao-morumbi-governo-saopaulo.png",
-   "data": "2026-12-19T23:23:02-03:00"
-  },
-  {
-   "id": "d3e5c6122597",
-   "titulo": "Governo Trump prepara deportação de 4.400 refugiados da Somália",
-   "resumo": "Marco Rubio diz que grupo representa “risco à política externa”; decisão atinge cidadãos sem residência permanente, o \"green card\"",
-   "link": "https://www.poder360.com.br/poder-internacional/governo-trump-prepara-deportacao-de-4-400-refugiados-da-somalia/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-19T23:11:46-03:00"
-  },
-  {
-   "id": "a50986c54d48",
-   "titulo": "EUA atacam barco perto da Colômbia; 3 pessoas são resgatadas",
-   "resumo": "Comando Sul dos EUA afirma que embarcação estava envolvida no narcotráfico; sobreviventes estão em condição estável",
-   "link": "https://www.poder360.com.br/poder-internacional/eua-atacam-barco-perto-da-colombia-3-pessoas-sao-resgatadas/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/comando-sul-eua-ataque-barco-colombia.png",
-   "data": "2026-12-19T23:01:48-03:00"
-  },
-  {
    "id": "750c0ee7bb72",
    "titulo": "Flávio critica Orçamento de 2027 e alerta para alta de impostos",
    "resumo": "O senador Flávio Bolsonaro (PL-RJ) divulgou um vídeo nas redes sociais com críticas ao Orçamento de 2027 aprovado pelo Congresso Nacional . O parlamentar, que está nos Estados Unidos, disse que o país \"não vai aguentar mais quatro anos do p…",
@@ -74,60 +236,6 @@
    "fonte": "Revista Oeste",
    "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Flavio-1.jpg",
    "data": "2026-12-19T22:50:38-03:00"
-  },
-  {
-   "id": "e30745be898e",
-   "titulo": "Janones rebate Roberto Freire por críticas ao “Exército do Lula”",
-   "resumo": "Ex-ministro questionou estratégia de comunicação dos aliados do petista; na resposta, deputado ironiza atuação da oposição e da imprensa",
-   "link": "https://www.poder360.com.br/poder-congresso/janones-rebate-roberto-freire-por-criticas-ao-exercito-do-lula/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/roberto-freire-lula-exercito-janones-19de2026.png?utm_source=chatgpt.com",
-   "data": "2026-12-19T22:42:33-03:00"
-  },
-  {
-   "id": "3aa3a325b3ee",
-   "titulo": "Ex-candidato do PT pede que Fachin leve caso Dallagnol ao plenário do STF",
-   "resumo": "Defesa de ex-candidato do PT quer suspensão da liminar de Fux que garantiu a diplomação do senador eleito",
-   "link": "https://www.poder360.com.br/poder-justica/ex-candidato-do-pt-pede-que-fachin-leve-caso-dallagnol-ao-plenario-do-stf/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-19T22:25:01-03:00"
-  },
-  {
-   "id": "9f435eb1e294",
-   "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
-   "resumo": "Novo colegiado poderá interromper pagamentos diante de suspeitas de irregularidades e fraudes em créditos reconhecidos pela Justiça",
-   "link": "https://www.poder360.com.br/poder-justica/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios/",
-   "fonte": "Poder360",
-   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712996&o=node",
-   "data": "2026-12-19T21:55:52-03:00"
-  },
-  {
-   "id": "2cbfeecd6102",
-   "titulo": "Adnet questiona Tarcísio sobre corte de verba contra enchentes em SP",
-   "resumo": "Humorista questionou queda no orçamento para combate a alagamentos; governador classificou informação como falsa",
-   "link": "https://www.poder360.com.br/poder-brasil/adnet-questiona-tarcisio-sobre-corte-de-verba-contra-enchentes-em-sp/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/Captura-de-Tela-2026-12-19-as-21.06.21.png",
-   "data": "2026-12-19T21:24:07-03:00"
-  },
-  {
-   "id": "b2c5eb2736ae",
-   "titulo": "Lula posta vídeo de trabalhadores celebrando escala 5 X 2 ao som de Anitta",
-   "resumo": "Na legenda, Lula afirmou que a 1ª semana do novo regime representa um \"momento histórico para milhões de trabalhadores\"",
-   "link": "https://www.poder360.com.br/poder-governo/lula-posta-video-de-trabalhadores-celebrando-escala-5-x-2-ao-som-de-anitta/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-19T21:13:07-03:00"
-  },
-  {
-   "id": "58a22459e505",
-   "titulo": "Ex-ministro de Israel é derrubado por jato de água da polícia em protesto",
-   "resumo": "Itamar Ben-Gvir foi atingido por um canhão de água durante manifestação contra o governo de Gadi Eisenkot na rodovia Ayalon, em Tel Aviv",
-   "link": "https://www.poder360.com.br/poder-internacional/ex-ministro-de-israel-e-derrubado-por-jato-de-agua-da-policia-em-protesto/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-19T20:39:45-03:00"
   },
   {
    "id": "1b57f92b5e99",
@@ -301,15 +409,6 @@
    "data": "2026-12-19T15:09:08-03:00"
   },
   {
-   "id": "174b1299a5d3",
-   "titulo": "Psol cometeu ‘erro político’ ao recusar federação com PT, diz Edinho Silva",
-   "resumo": "O presidente nacional do Partido dos Trabalhadores, Edinho Silva , afirmou que o Psol cometeu um “erro político” ao não aceitar uma federação com o PT. A declaração do ex-prefeito de Araraquara (SP) e ex-ministro foi dada durante o ato polí…",
-   "link": "https://revistaoeste.com/politica/psol-cometeu-erro-politico-ao-recusar-federacao-com-pt-diz-edinho-silva/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/09/pt_edinho-silva.jpeg",
-   "data": "2026-12-19T14:45:57-03:00"
-  },
-  {
    "id": "99b8f83e816f",
    "titulo": "Moraes já recalculou a pena de 107 condenados pelos atos de 8 de janeiro de 2023",
    "resumo": "Decisões sobre a aplicação da Lei da Dosimetria começaram a ser tomadas na quinta-feira (17). Leia mais na Gazeta do Povo.",
@@ -317,15 +416,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/19143341/Alexandre-de-Moraes-Valter-Campanato-Arquivo-Agencia-Brasil-960x540.jpg",
    "data": "2026-12-19T14:42:09-03:00"
-  },
-  {
-   "id": "025c49866880",
-   "titulo": "Lula chama emendas de ‘assalto’; governo acelerou repasses durante votações",
-   "resumo": "O presidente Luiz Inácio Lula da Silva classificou como “quase um assalto” o volume de recursos destinados às emendas parlamentares no Orçamento de 2027, aprovado pelo Congresso Nacional na quinta-feira, 17. Durante discurso em São Bernardo…",
-   "link": "https://revistaoeste.com/politica/lula-chama-emendas-de-assalto-governo-acelerou-repasses-durante-votacoes/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/lula-sbc.jpg",
-   "data": "2026-12-19T14:40:13-03:00"
   },
   {
    "id": "bb4f5a35e84c",
@@ -337,24 +427,6 @@
    "data": "2026-12-19T14:39:25-03:00"
   },
   {
-   "id": "e9cb4e4bb629",
-   "titulo": "Justiça manda governo Lula dar detalhes de show de Roger Waters na posse",
-   "resumo": "A Justiça Federal do Rio determinou que o governo Lula apresente detalhes sobre os recursos visuais previstos para o show de Roger Waters na festa de posse presidencial, marcada para 5 de janeiro. A decisão atende a uma ação que questiona p…",
-   "link": "https://oantagonista.com.br/brasil/justica-manda-governo-lula-dar-detalhes-de-show-de-roger-waters-na-posse/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/roger-waters.jpg",
-   "data": "2026-12-19T14:32:48-03:00"
-  },
-  {
-   "id": "2629a70db0b4",
-   "titulo": "João Gabriel Archegas critica taxação das big techs: ‘Princípio do poluidor-pagador’",
-   "resumo": "Nesta semana, o governo Lula sancionou o projeto de lei que institui a taxação de 5% sobre a receita bruta das big techs . A proposta, votada às pressas pelo Congresso Nacional cria a CIDE-Digital, com objetivo de tributar as grandes plataf…",
-   "link": "https://revistaoeste.com/politica/joao-gabriel-archegas-critica-taxacao-das-ibig-techs-i-principio-do-poluidor-pagador/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/06/Captura-de-Tela-2025-06-30-as-11.08.12.jpg",
-   "data": "2026-12-19T14:00:00-03:00"
-  },
-  {
    "id": "f0b27d383f17",
    "titulo": "Congresso derruba veto e torna obrigatório Cadastro Nacional de Torcedores",
    "resumo": "Sistema de cadastro de torcedores será mantido pelo governo federal e implementado em parceria com os estados. Leia na Gazeta do Povo.",
@@ -362,15 +434,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/19132356/cadastro-torcedores-960x540.jpg",
    "data": "2026-12-19T13:42:59-03:00"
-  },
-  {
-   "id": "26f6a190b8a0",
-   "titulo": "TRE-PR detalha cronologia de ordens conflitantes sobre diplomação de Deltan",
-   "resumo": "O Tribunal Regional Eleitoral do Paraná (TRE-PR) afirmou que só recebeu a decisão de Flávio Dino, do Supremo Tribunal Federal (STF), contra a diplomação de Deltan Dallagnol (Novo-PR) quando a cerimônia já estava em andamento. Segundo o pres…",
-   "link": "https://oantagonista.com.br/brasil/tre-pr-detalha-cronologia-de-ordens-conflitantes-sobre-diplomacao-de-deltan/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Deltan-2.jpg",
-   "data": "2026-12-19T13:21:07-03:00"
   },
   {
    "id": "969246fed362",
@@ -391,33 +454,6 @@
    "data": "2026-12-19T13:07:40-03:00"
   },
   {
-   "id": "6dae3fe7dde8",
-   "titulo": "Lula anuncia novo líder do governo na Câmara",
-   "resumo": "Lula (PT) anunciou nesta sexta-feira, 18, o deputado federal Alencar Santana (PT-SP) como futuro líder do governo na Câmara dos Deputados. Ele substituirá Paulo Pimenta (PT-RS), cotado para assumir o Ministério da Previdência em 2027. O anú…",
-   "link": "https://oantagonista.com.br/brasil/lula-anuncia-novo-lider-do-governo-na-camara/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Lula-e-Santana.png",
-   "data": "2026-12-19T12:28:24-03:00"
-  },
-  {
-   "id": "471b3846f030",
-   "titulo": "PGR pede início da cobrança de multas de Collor na Lava Jato",
-   "resumo": "A Procuradoria-Geral da República (PGR) pediu ao Supremo Tribunal Federal (STF) o início da cobrança das multas e da indenização impostas ao ex-presidente Fernando Collor (foto) e a dois empresários condenados por corrupção e lavagem de din…",
-   "link": "https://oantagonista.com.br/brasil/pgr-pede-inicio-da-cobranca-de-multas-de-collor-na-lava-jato/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2025/05/7139992109_313bd53dec_o-scaled.jpg",
-   "data": "2026-12-19T12:12:37-03:00"
-  },
-  {
-   "id": "27b7375c43bd",
-   "titulo": "Ex-ministro do TCU é preso por perseguir e ameaçar médica",
-   "resumo": "O ex-ministro substituto do Tribunal de Contas da União (TCU) André Luís de Carvalho foi preso em flagrante na noite de sexta-feira, 18, em Brasília, acusado de perseguir e ameaçar uma médica após desentendimentos em um parque para cães no …",
-   "link": "https://oantagonista.com.br/brasil/ex-ministro-do-tcu-e-preso-por-perseguir-e-ameacar-medica/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/ex-ministro-TCU.png",
-   "data": "2026-12-19T11:56:44-03:00"
-  },
-  {
    "id": "bd7e5f780c98",
    "titulo": "Deputado estadual eleito preso é diplomado por procuração no Rio",
    "resumo": "Márcio Canella estava em Bangu 8 desde 15 de outubro, quando foi preso durante a oitava fase da Operação Unha e Carne. Leia na Gazeta do Povo.",
@@ -425,24 +461,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/19111959/Marcio-Canella--960x540.jpg",
    "data": "2026-12-19T11:36:52-03:00"
-  },
-  {
-   "id": "9165310caf12",
-   "titulo": "Catadora diz que Lula repetiu promessa de 2005; Janones convoca “Exército” para defender presidente",
-   "resumo": "“Em 2005, o senhor falou a mesma coisa para mim. Você se lembra?”, perguntou a catadora a Lula. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/catadora-lula-promessa-2005-janones-convoca-exercito/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/19105454/Lula-catadora-960x540.jpg",
-   "data": "2026-12-19T11:12:15-03:00"
-  },
-  {
-   "id": "72f823a510ba",
-   "titulo": "Crusoé: PL regulamenta pagamentos de penduricalhos acima do teto",
-   "resumo": "O deputado Doutor Luizinho (PP-RJ, foto) apresentou na quarta-feira, 17, à Câmara dos Deputados um projeto de lei que define quais pagamentos ficam fora do teto do serviço público. O texto lista 30 tipos de verba que poderão ser somados ao …",
-   "link": "https://oantagonista.com.br/brasil/crusoe-pl-regulamenta-pagamentos-de-penduricalhos-acima-do-teto/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2023/09/Doutor-Luizinho-outubro-de-2022-scaled.jpg",
-   "data": "2026-12-19T10:58:53-03:00"
   },
   {
    "id": "320471d96a08",
@@ -533,24 +551,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-18T14:24:00-03:00"
-  },
-  {
-   "id": "6b3efaed4cc1",
-   "titulo": "Dosimetria: Moraes reduz pena de prisão de 'Débora do Batom' para 9 anos e seis meses",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/18/moraes-reduz-para-9-anos-e-seis-meses-pena-de-prisao-para-debora-do-batom.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/0XdVDiOh-wdQBcc7WuWA4Yv5HdQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/x/O/PiQv68TRChuuSyNVop9Q/mulher-batom-estatua-8-de-janeiro-1-.jpeg",
-   "data": "2026-12-18T14:14:18-03:00"
-  },
-  {
-   "id": "1ab51d0b3c80",
-   "titulo": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/18/moraes-manda-arquivar-inquerito-sobre-suspeita-de-interferencia-de-bolsonaro-na-pf.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/c8ZsUyqizkASItUb_3tuj9mlRmE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/H/AQRe33QGuJBzJrb7sOVg/55708675436-80cbce0380-k.jpg",
-   "data": "2026-12-18T13:58:31-03:00"
   },
   {
    "id": "426291e5aa1a",
