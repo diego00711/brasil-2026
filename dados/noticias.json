@@ -1,43 +1,502 @@
 {
- "atualizado": "2026-12-22T05:45:35.890539-03:00",
+ "atualizado": "2026-12-22T13:39:05.026149-03:00",
  "total": 66,
  "fontes_com_falha": [],
  "noticias": [
   {
-   "id": "d41832a0bc63",
-   "titulo": "Investimento em ativos fixos da China cai 8,9% em termos anuais",
-   "resumo": "Retração se ampliou em relação aos 8,1% registrados no período de janeiro a outubro",
-   "link": "https://www.poder360.com.br/poder-china/investimento-em-ativos-fixos-da-china-cai-89-em-termos-anuais/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-22T05:40:44-03:00"
+   "id": "92eb7ff50384",
+   "titulo": "Governo Lula libera R$ 30 bi da Saúde sem revelar indicações",
+   "resumo": "De 2023 a 2026, o governo Luiz Inácio Lula da Silva liberou R$ 28,9 bilhões em verbas extras da Saúde a Estados e municípios sem revelar as indicações políticas por trás dos repasses, que privilegiaram currais eleitorais de caciques do Cong…",
+   "link": "https://revistaoeste.com/politica/governo-lula-libera-r-30-bi-da-saude-sem-revelar-indicacoes/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/06/lula1.jpg",
+   "data": "2026-12-22T13:36:06-03:00"
   },
   {
-   "id": "9fbe331d62a3",
-   "titulo": "Ar “dentro da lei” não significa ar saudável",
-   "resumo": "Dados de cidades de Minas Gerais mostram essa contradição; em muitos casos, parâmetros estão acima do que a OMS considera seguro",
-   "link": "https://www.poder360.com.br/poder-saude/ar-dentro-da-lei-nao-significa-ar-saudavel/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/2024/12/selo-the-conversation.jpg",
-   "data": "2026-12-22T05:30:19-03:00"
+   "id": "341a13fce59e",
+   "titulo": "Lula começa 4º mandato sem maioria no Congresso e com crise fiscal à vista",
+   "resumo": "A falta de maioria no Congresso Nacional e o desequilíbrio das contas públicas devem estar entre os principais obstáculos de Luiz Inácio Lula da Silva nos primeiros cem dias do quarto mandato presidencial. O petista tomará posse em 5 de jan…",
+   "link": "https://revistaoeste.com/politica/primeiros-100-dias-de-lula-congresso-ajuste-fiscal/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/deficit-Lula.jpg",
+   "data": "2026-12-22T13:31:29-03:00"
   },
   {
-   "id": "3c60bdb19e89",
-   "titulo": "Trabalho noturno tem relação com risco de câncer de próstata e intestino",
-   "resumo": "A principal hipótese para explicar o fenômeno é a desregulação do ciclo circadiano, popularmente conhecido como relógio biológico",
-   "link": "https://www.poder360.com.br/poder-saude/trabalho-noturno-tem-relacao-com-risco-de-cancer-de-prostata-e-intestino/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-22T05:20:49-03:00"
+   "id": "75562bb3418b",
+   "titulo": "“Não houve lavagem de dinheiro”, diz Willer Tomaz sobre operação da PF",
+   "resumo": "O advogado Willer Tomaz divulgou nota nesta terça-feira, 22, rebatendo acusações da Polícia Federal (PF) segundo as quais ele estaria envolvido em um esquema de lavagem de dinheiro relacionado à exploração de bets ilegais. Na nota, Willer a…",
+   "link": "https://oantagonista.com.br/brasil/nao-houve-lavagem-de-dinheiro-diz-willer-tomaz-sobre-operacao-da-pf/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/foto-canva-38.png",
+   "data": "2026-12-22T13:24:51-03:00"
   },
   {
-   "id": "652e186db7f3",
-   "titulo": "Mendonça pede vista e suspende julgamento sobre “guerra de liminares”",
-   "resumo": "Gilmar Mendes e Luiz Fux divergiram sobre proposta de barrar interferência em processo de outro ministro do STF",
-   "link": "https://www.poder360.com.br/poder-justica/mendonca-pede-vista-e-suspende-julgamento-sobre-guerra-de-liminares/",
+   "id": "6effd7e8c9cd",
+   "titulo": "Marcos Pereira diz que recusou convite para ser ministro de Lula 'por respeito a eleitor de centro-direita'",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/22/marcos-pereira-diz-que-recusou-convite-para-ministro-de-lula-fui-convidado-mas-nao-pude-aceitar.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/rLgNcRzwwBLgc04Wv4sUYTJjU7k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/L/G/gF5GTgT7uttMNOB3xPvw/marcospereira.png",
+   "data": "2026-12-22T13:22:56-03:00"
+  },
+  {
+   "id": "e4f05aaec0eb",
+   "titulo": "Casos de mpox caem nos 5 Estados mais afetados, mas sobem no Sul e NE",
+   "resumo": "Brasil soma 3.379 infecções e 5 mortes em 2026; Ministério da Saúde lança painel nacional e reforça prevenção para festas",
+   "link": "https://www.poder360.com.br/poder-saude/casos-de-mpox-caem-nos-5-estados-mais-afetados-mas-sobem-no-sul-e-ne/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-22T04:52:35-03:00"
+   "data": "2026-12-22T13:22:41-03:00"
+  },
+  {
+   "id": "dda3e407f78e",
+   "titulo": "Motta confirma adiamento de projetos sobre misoginia e Simples para 2027",
+   "resumo": "O presidente da Câmara dos Deputados , Hugo Motta (Republicanos-PB), confirmou nesta segunda-feira, 21, que a Casa deixou para 2027 a votação do projeto que criminaliza a misoginia e da proposta de atualização do Simples Nacional. A decisão…",
+   "link": "https://revistaoeste.com/politica/motta-confirma-adiamento-de-projetos-sobre-misoginia-e-simples-para-2027/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/03/img20260304150122760.jpg",
+   "data": "2026-12-22T13:10:34-03:00"
+  },
+  {
+   "id": "17c4113c4573",
+   "titulo": "Justiça argentina condena 6 profissionais pela morte de Maradona",
+   "resumo": "Neurocirurgião recebeu pena de 10 anos de prisão; nenhum dos condenados será preso imediatamente",
+   "link": "https://www.poder360.com.br/poder-internacional/justica-argentina-condena-6-profissionais-pela-morte-de-maradona/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-22T13:10:15-03:00"
+  },
+  {
+   "id": "a1ab8d5a3fb4",
+   "titulo": "Justiça da Espanha arquiva ação de Lulinha contra Oswaldo Eustáquio",
+   "resumo": "Jornalista filmou o condomínio onde o filho de Lula vive; juíza entendeu que informações estão protegidas pela liberdade de informação",
+   "link": "https://www.poder360.com.br/poder-internacional/justica-da-espanha-arquiva-acao-de-lulinha-contra-oswaldo-eustaquio/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-22T13:07:44-03:00"
+  },
+  {
+   "id": "0fb65b9e7604",
+   "titulo": "Fachin admite problemas no STF e promete mudanças em meio à crise interna",
+   "resumo": "Em mensagem de Natal, presidente do Supremo promete enfrentar dificuldades internas e externas a partir de fevereiro. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/fachin-admite-problemas-stf-promete-mudancas-crise-interna/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/22123935/edson-fachin-foto-gustavo-moreno-stf-1-960x540.jpg",
+   "data": "2026-12-22T13:00:24-03:00"
+  },
+  {
+   "id": "5fcc88e4d7ac",
+   "titulo": "Fachin arquiva pedido de petistas para prender Eduardo Bolsonaro",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF) , ministro Edson Fachin, determinou o arquivamento de uma notícia-crime na qual dois integrantes do Partido dos Trabalhadores (PT) pediram a prisão preventiva do ex-deputado federal Eduardo Bol…",
+   "link": "https://revistaoeste.com/politica/fachin-arquiva-pedido-de-petistas-para-prender-eduardo-bolsonaro/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Eduardo.jpg",
+   "data": "2026-12-22T12:55:42-03:00"
+  },
+  {
+   "id": "bac9bdd1fdcc",
+   "titulo": "Roger Waters: Lula é homem do povo e Bolsonaros só querem enriquecer",
+   "resumo": "Cantor britânico diz que queria demonstrar apoio ao petista e comemorou sua volta à Presidência",
+   "link": "https://www.poder360.com.br/poder-gente/roger-waters-lula-e-homem-do-povo-e-bolsonaros-so-querem-enriquecer/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-22T12:54:25-03:00"
+  },
+  {
+   "id": "0357f0e1cf5a",
+   "titulo": "Advogado do Paraná é alvo de operação contra lavagem de dinheiro que também investiga escritório de Flávio Bolsonaro",
+   "resumo": "",
+   "link": "https://g1.globo.com/pr/parana/noticia/2026/12/22/operacao-lavagem-dinheiro-parana.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/rCvzO4lDMniyyLGyisk3z5xvN0I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/f/zgAqEFQzWx4jZhDA2WhQ/fundo-vermelho-g1-3-.png",
+   "data": "2026-12-22T12:53:25-03:00"
+  },
+  {
+   "id": "e243399a55ae",
+   "titulo": "Papa Leão XIV escolhe Dom Sergio para ser o novo Arcebispo de São Paulo",
+   "resumo": "O novo Arcebispo Metropolitano de São Paulo, o cardeal Sergio da Rocha, foi nomeado pelo papa Leão XIV (foto) nesta terça-feira, 22. Até então, ele ocupava a função de Arcebispo Metropolitano de São Salvador da Bahia e Primaz do Brasil. Dom…",
+   "link": "https://oantagonista.com.br/brasil/papa-leao-xiv-escolhe-dom-sergio-para-ser-o-novo-arcebispo-de-sao-paulo/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/papa-melhor.jpg",
+   "data": "2026-12-22T12:50:50-03:00"
+  },
+  {
+   "id": "b4e8f4a28564",
+   "titulo": "Papa Leão 14 nomeia dom Sérgio da Rocha arcebispo de São Paulo",
+   "resumo": "Cardeal substitui dom Odilo Scherer, que teve a renúncia aceita pelo pontífice depois de mais de 19 anos à frente da arquidiocese",
+   "link": "https://www.poder360.com.br/poder-brasil/papa-leao-14-nomeia-dom-sergio-da-rocha-arcebispo-de-sao-paulo/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-22T12:47:02-03:00"
+  },
+  {
+   "id": "97ff02a2d6d3",
+   "titulo": "Ministro defende frente ampla com lealdade a Lula no Congresso",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-22T12:43:00-03:00"
+  },
+  {
+   "id": "740f999f8063",
+   "titulo": "Deltan: “Eu nem assumi meu mandato no Senado e já fiz um milagre no STF”",
+   "resumo": "Senador eleito ironiza Gilmar Mendes por defender restrições a decisões individuais de ministros do Supremo",
+   "link": "https://www.poder360.com.br/poder-justica/deltan-eu-nem-assumi-meu-mandato-no-senado-e-ja-fiz-um-milagre-no-stf/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/2LTBHh5f2LU/hqdefault.jpg",
+   "data": "2026-12-22T12:39:36-03:00"
+  },
+  {
+   "id": "6b953c64b9b4",
+   "titulo": "Decisões individuais no STF: Zanin antecipa voto e acompanha Gilmar",
+   "resumo": "O ministro Cristiano Zanin, do Supremo Tribunal Federal (STF), decidiu antecipar seu voto e acompanhar o ministro Gilmar Mendes na análise da questão de ordem que discute os limites das decisões monocráticas. Agora, o placar está em 2×1 par…",
+   "link": "https://oantagonista.com.br/brasil/decisoes-individuais-no-stf-zanin-antecipa-voto-e-acompanha-gilmar/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55530747368_77fae4a06d_5k-scaled.jpg",
+   "data": "2026-12-22T12:37:12-03:00"
+  },
+  {
+   "id": "01d069512943",
+   "titulo": "Em recado de Natal, Fachin defende respeito e mudanças no STF",
+   "resumo": "Presidente do Supremo encerra 2026 com a Corte rachada; julgamento sobre \"guerra de liminares\" segue até janeiro",
+   "link": "https://www.poder360.com.br/poder-justica/em-recado-de-natal-fachin-defende-respeito-e-mudancas-no-stf/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-22T12:33:35-03:00"
+  },
+  {
+   "id": "08a746a6e1d0",
+   "titulo": "Ipsos-Ipec: preocupação com a inflação cresce, e otimismo pós-eleição perde força",
+   "resumo": "A preocupação dos brasileiros com a inflação aumentou, segundo uma pesquisa Ipsos-Ipec divulgada nesta terça-feira (22). O tema foi citado por 32% dos entrevistados entre os três problemas que mais os preocupam no país — três pontos percent…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/22/ipsos-ipec-preocupacao-com-a-inflacao-cresce.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "",
+   "data": "2026-12-22T12:29:05-03:00"
+  },
+  {
+   "id": "13e81c8171a8",
+   "titulo": "Zanin acompanha Gilmar para restringir decisões monocráticas apesar de vista de Mendonça",
+   "resumo": "Ministro antecipou voto após pedido de vista de André Mendonça. Fux divergiu e questionou a iniciativa de Gilmar Mendes. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/zanin-acompanha-gilmar-decisoes-monocraticas-vista-mendonca/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/22115057/cristiano-zanin-foto-carlos-moura-stf-960x540.jpg",
+   "data": "2026-12-22T12:20:05-03:00"
+  },
+  {
+   "id": "f4963275c338",
+   "titulo": "Gasto médio com presentes de Natal em SP cai 5,3% em 2026 ante 2025",
+   "resumo": "Consumidores pretendem gastar, em média, R$ 504 neste ano; no ano passado, o valor foi de R$ 532, segundo a FecomercioSP",
+   "link": "https://www.poder360.com.br/poder-economia/gasto-medio-com-presentes-de-natal-em-sp-cai-53-em-2026-ante-2025/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-22T12:13:42-03:00"
+  },
+  {
+   "id": "98f6cf05a431",
+   "titulo": "Carlos Bolsonaro diz que Flávio Bolsonaro foi “abandonado” por aliados",
+   "resumo": "Senador eleito critica silêncio de influenciadores e políticos; manifestação foi publicada no dia de operação da PF que mira seu irmão",
+   "link": "https://www.poder360.com.br/poder-partidos-politicos/carlos-bolsonaro-diz-que-flavio-bolsonaro-foi-abandonado-por-aliados/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/Imagem-22-12-2026-as-11.13.png",
+   "data": "2026-12-22T12:13:03-03:00"
+  },
+  {
+   "id": "88167b1bbfc7",
+   "titulo": "“Quem for do governo é para ser 100% governo”, diz ministro sobre Centrão",
+   "resumo": "O ministro de Relações Institucionais, José Guimarães, afirmou nesta terça-feira, 22, em conversa com jornalistas, que espera uma maior fidelidade dos partidos que porventura vierem a fazer parte do governo Lula 4. A expectativa é que até s…",
+   "link": "https://oantagonista.com.br/brasil/quem-for-do-governo-e-para-ser-100-governo-diz-ministro-sobre-centrao/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/55211488539_1f7e51eda2_k.jpg",
+   "data": "2026-12-22T12:11:56-03:00"
+  },
+  {
+   "id": "df5666178ef4",
+   "titulo": "FAB confirma viagem de Lulinha em voo de Haddad",
+   "resumo": "Fábio Luís Lula da Silva, o Lulinha, um dos filhos do presidente Luiz Inácio Lula da Silva (PT), integrou uma comitiva do então ministro da Fazenda, Fernando Haddad, em uma viagem a São Paulo a bordo de uma aeronave da Força Aérea Brasileir…",
+   "link": "https://revistaoeste.com/politica/fab-confirma-viagem-de-lulinha-em-voo-de-haddad/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/02/Lulinha-5.jpg",
+   "data": "2026-12-22T12:11:05-03:00"
+  },
+  {
+   "id": "9b30089501dd",
+   "titulo": "Caixa orienta apostadores a identificar bilhetes da Mega da Virada",
+   "resumo": "Banco recomenda escrever nome completo e CPF no verso do comprovante para evitar problemas no resgate do prêmio",
+   "link": "https://www.poder360.com.br/poder-brasil/caixa-orienta-apostadores-a-identificar-bilhetes-da-mega-da-virada/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-22T12:10:56-03:00"
+  },
+  {
+   "id": "2ae6a0cfc0c6",
+   "titulo": "PF apreende R$ 110 mil em hangar ligado a Willer Tomaz",
+   "resumo": "A Polícia Federal apreendeu nesta terça-feira, 22, cerca de 110,4 mil reais em espécie em um cofre encontrado no hangar utilizado pela empresa de aviação do advogado Willer Tomaz. Amigo pessoal de Flávio Bolsonaro (PL), ele foi um dos alvos…",
+   "link": "https://oantagonista.com.br/brasil/pf-apreende-r-110-mil-em-hangar-ligado-a-willer-tomaz/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/dinheiro-hangar-Willer-Tomaz.jpeg",
+   "data": "2026-12-22T12:07:37-03:00"
+  },
+  {
+   "id": "57995c1a236e",
+   "titulo": "Adesão de Michelle pode consolidar candidatura de Marinho contra Alcolumbre",
+   "resumo": "Michelle Bolsonaro declarou apoio a Rogério Marinho, enquanto Tereza Cristina mantém sua candidatura na disputa pela Presidência do Senado",
+   "link": "https://www.gazetadopovo.com.br/republica/adesao-de-michelle-pode-consolidar-candidatura-de-marinho-contra-alcolumbre/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/21163349/Marinho-Tereza-960x540.jpg",
+   "data": "2026-12-22T12:00:00-03:00"
+  },
+  {
+   "id": "3dfc33825b05",
+   "titulo": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-22T11:59:00-03:00"
+  },
+  {
+   "id": "9aee977886f3",
+   "titulo": "Erika Hilton propõe ônibus interestadual gratuito para vítimas de violência",
+   "resumo": "A deputada federal Erika Hilton (PSOL-SP) apresentou nesta segunda-feira, 21, um projeto de lei para garantir passagens gratuitas em ônibus interestaduais a mulheres em situação de violência de gênero. O PL 6802/2026 cria o programa Passage…",
+   "link": "https://oantagonista.com.br/brasil/erika-hilton-propoe-onibus-interestadual-gratuito-para-vitimas-de-violencia/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/08/capa-noticia-2133x1200-1.jpg",
+   "data": "2026-12-22T11:49:56-03:00"
+  },
+  {
+   "id": "899d2d13706a",
+   "titulo": "Recesso parlamentar começa nesta quarta-feira",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/imag…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-22T11:39:00-03:00"
+  },
+  {
+   "id": "bae108942d3e",
+   "titulo": "Voto de Gilmar contra Fux ignora decisões anteriores",
+   "resumo": "Programa Última Análise destaca julgamento no STF para estabelecer limites às decisões individuais dos ministros",
+   "link": "https://www.gazetadopovo.com.br/republica/voto-gilmar-fux-stf/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/17174009/gilmar-mendes-1-960x540.jpg",
+   "data": "2026-12-22T11:30:55-03:00"
+  },
+  {
+   "id": "1631c8fea24a",
+   "titulo": "Congresso aprova projeto contra obsolescência programada de produtos",
+   "resumo": "Projeto prevê acesso a peças, ferramentas e informações para consertos, além de multas de até R$ 50 mil em caso de descumprimento. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/congresso-aprova-projeto-contra-obsolescencia-programada-produtos/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/22112620/smartphone-foto-jonas-leupe-unsplash-960x540.jpg",
+   "data": "2026-12-22T11:26:52-03:00"
+  },
+  {
+   "id": "185bc17d4a01",
+   "titulo": "Moraes reduz penas de 220 condenados pelo 8 de janeiro",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), chegou nesta terça-feira, 22, a 220 revisões de penas de condenados pelos atos de 8 de janeiro de 2023. O magistrado assinou mais 50 decisões com base na Lei da Dosimetria, …",
+   "link": "https://revistaoeste.com/politica/moraes-reduz-penas-de-220-condenados-pelo-8-de-janeiro/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Moraes.jpg",
+   "data": "2026-12-22T11:24:23-03:00"
+  },
+  {
+   "id": "4a3a37d7b596",
+   "titulo": "Congresso derruba veto e reduz FGTS do 1º emprego para jovens",
+   "resumo": "Jovens de 18 a 29 anos que nunca tiveram carteira assinada poderão entrar no mercado formal com um depósito menor no Fundo de Garantia do Tempo de Serviço (FGTS). Na quinta-feira 17, o Congresso Nacional derrubou o veto do presidente Luiz I…",
+   "link": "https://revistaoeste.com/politica/congresso-derruba-veto-e-reduz-fgts-do-1o-emprego-para-jovens/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/04/carteira-de-trabalho.webp",
+   "data": "2026-12-22T11:13:29-03:00"
+  },
+  {
+   "id": "1cdbf374abb8",
+   "titulo": "Michelle mostra novas restrições na alimentação de Bolsonaro",
+   "resumo": "A ex-primeira-dama e senadora eleita, Michelle Bolsonaro (PL-DF), mostrou, na segunda-feira 21, novas adaptações na alimentação do ex-presidente Jair Bolsonaro. Em publicação nas redes sociais, ela exibiu o preparo de feijão coado, procedim…",
+   "link": "https://revistaoeste.com/politica/michelle-mostra-novas-restricoes-na-alimentacao-de-bolsonaro/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2022/05/age20220504048-1.jpg",
+   "data": "2026-12-22T11:03:46-03:00"
+  },
+  {
+   "id": "dd830c086200",
+   "titulo": "São Paulo distribui mais de 2,8 mil frascos de vacinas contra Mpox",
+   "resumo": "O estado de São Paulo distribuiu nesta semana mais 2.800 frascos do imunizante contra o vírus Mpox. A maior parte das doses (2 mil) foi encaminhada para a capital paulista, onde há maior número de pessoas com indicação para receber a vacina…",
+   "link": "https://oantagonista.com.br/brasil/sao-paulo-distribui-mais-de-28-mil-frascos-de-vacinas-contra-mpox/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2025/12/31711757-5c62-46c4-918c-dff9f635738b.jpg",
+   "data": "2026-12-22T11:02:04-03:00"
+  },
+  {
+   "id": "0dd48e71e41a",
+   "titulo": "Novo cobra de Fachin investigação contra Moraes antes do caso Dallagnol",
+   "resumo": "O Novo pediu ao presidente do Supremo Tribunal Federal (STF), Edson Fachin , que paute o pedido de investigação contra o ministro Alexandre de Moraes antes de resolver o impasse sobre a diplomação de Deltan Dallagnol (Novo-PR). A sigla quer…",
+   "link": "https://revistaoeste.com/politica/novo-cobra-de-fachin-investigacao-contra-moraes-antes-do-caso-dallagnol/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/novo-cobra-STF-por-Moraes.jpg",
+   "data": "2026-12-22T11:02:03-03:00"
+  },
+  {
+   "id": "2ebafdbce640",
+   "titulo": "Pedro Rousseff (PT) critica ‘esquerda cirandeira’ e defende penas mais duras",
+   "resumo": "O deputado federal eleito Pedro Rousseff (PT-MG) criticou setores da esquerda brasileira, que denominou “esquerda cirandeira”, e afirmou que votará a favor de projetos que endureçam as penas contra criminosos. + Leia mais notícias de Políti…",
+   "link": "https://revistaoeste.com/politica/pedro-rousseff-pt-critica-esquerda-cirandeira-e-defende-penas-mais-duras/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Pedro.jpg",
+   "data": "2026-12-22T10:54:41-03:00"
+  },
+  {
+   "id": "6e16d7d31b34",
+   "titulo": "Crusoé: O que o MDB tem a oferecer ao governo Lula?",
+   "resumo": "O MDB calcula que pode garantir ao governo Lula (PT) o apoio de 34 dos 36 deputados federais eleitos pelo partido em algumas votações na Câmara dos Deputados. As exceções são os deputados Alceu Moreira (RS) e Pezenti (SC), publicou a Folha …",
+   "link": "https://oantagonista.com.br/brasil/crusoe-o-que-o-mdb-tem-a-oferecer-ao-governo-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/img20260324135745903-scaled.jpg",
+   "data": "2026-12-22T10:35:46-03:00"
+  },
+  {
+   "id": "c14f991bad78",
+   "titulo": "Fachin sinaliza que não aguardará Mendonça para conter “guerra de decisões” no STF",
+   "resumo": "Presidente do Supremo promete buscar consenso entre ministros e afirma que pedido de vista não impede medidas para conter a disputa. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/fachin-sinaliza-nao-aguardara-mendonca-conter-guerra-decisoes-stf/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/22103344/edson-fachin-com-andre-mendonca-foto-gustavo-moreno-e-victor-piemonte-stf-960x540.jpg",
+   "data": "2026-12-22T10:34:06-03:00"
+  },
+  {
+   "id": "07b3cb92d7af",
+   "titulo": "O que liga Flávio Bolsonaro a Willer Tomaz, segundo as investigações até o momento",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/22/flavio-bolsonaro-willer-tomaz-investigacoes.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/eoc9S757pP5vh_vQQu2u5ISuipQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/L/wvw7fbQKqd3lBg6qlnFQ/design-sem-nome-36-.jpg",
+   "data": "2026-12-22T10:25:18-03:00"
+  },
+  {
+   "id": "65b5035ba2df",
+   "titulo": "O novo recado de Carluxo para Nikolas Ferreira",
+   "resumo": "O senador diplomado Carlos Bolsonaro (PL-SC) foi às redes sociais dar um novo recado ao deputado federal Nikolas Ferreira (PL-MG), após seu irmão, Flávio, ter sido alvo de uma operação da Polícia Federal (PF) nesta terça-feira, 22. Como mos…",
+   "link": "https://oantagonista.com.br/brasil/o-novo-recado-de-carluxo-para-nikolas-ferreira/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/tribuna_16x9_corte_2133x1200.jpg",
+   "data": "2026-12-22T10:20:20-03:00"
+  },
+  {
+   "id": "ae6db68aab4e",
+   "titulo": "'Guerra de liminares': apesar de vista de Mendonça, ministros podem votar em julgamento até 8 de janeiro",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/22/fachin-diz-que-julgamento-de-decisoes-individuais-continua-apesar-de-pedido-de-vista-de-mendonca.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/ko03RrOBvEwUR9wXhkWazq6SYeY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/A/4763TTTmWMndwHwBxNHA/55712386851-6c4aae2937-k.jpg",
+   "data": "2026-12-22T10:16:29-03:00"
+  },
+  {
+   "id": "666c95e89d8a",
+   "titulo": "A ‘mensagem de Natal’ de Fachin aos colegas do STF",
+   "resumo": "Em uma mensagem de final de ano dirigida aos integrantes do Supremo Tribunal Federal (STF), o presidente da Corte, Edson Fachin, disse que pretende exercer “plenamente” sua autoridade neste final de gestão. Além disso, na mensagem, ele afir…",
+   "link": "https://oantagonista.com.br/brasil/a-mensagem-de-natal-de-fachin-aos-colegas-do-stf/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55688610145_6c44ee5171_4k-scaled-e1796324671971.jpg",
+   "data": "2026-12-22T10:07:11-03:00"
+  },
+  {
+   "id": "76a209956cdf",
+   "titulo": "Senado aprova aumento das taxas da Justiça do Trabalho",
+   "resumo": "Projeto prevê reajuste anual pela inflação, aumenta cobranças de processos judiciais e cria fundo para modernizar a estrutura. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/senado-aprova-aumento-taxas-justica-do-trabalho/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/22095847/senado-sessao-21-12-2026-foto-jonas-pereira-agencia-senado-960x540.jpg",
+   "data": "2026-12-22T09:59:08-03:00"
+  },
+  {
+   "id": "3124c500029b",
+   "titulo": "O repasse milionário de Vorcaro para a cunhada de Hugo Motta",
+   "resumo": "Diálogos extraídos do celular de Daniel Vorcaro apontam que o banqueiro tratou como uma “prioridade absoluta” o repasse a título de empréstimo no valor de 43 milhões de reais do Banco Master a ETC Participações, empresa de propriedade de Bi…",
+   "link": "https://oantagonista.com.br/brasil/o-repasse-milionario-de-vorcaro-para-a-cunhada-de-hugo-motta/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/08/e5e3ef50-5a2f-4dee-8f5f-a6ab8c69baf3.jpg",
+   "data": "2026-12-22T09:52:25-03:00"
+  },
+  {
+   "id": "d34cb04ff73d",
+   "titulo": "“Decanato é conduta”, diz Fux sobre Gilmar Mendes",
+   "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), usou seu voto no julgamento sobre decisões monocráticas para criticar a conduta de Gilmar Mendes, integrante mais antigo da corte. “Antiguidade é fato do calendário; decanato é conduta…",
+   "link": "https://oantagonista.com.br/brasil/decanato-e-conduta-diz-fux-sobre-gilmar-mendes/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/03/55155601155_d6d6b6a56e_k.jpg",
+   "data": "2026-12-22T09:28:50-03:00"
+  },
+  {
+   "id": "e74091786f58",
+   "titulo": "Lula esnoba Milei e convida vice desafeta do presidente argentino para posse, diz portal",
+   "resumo": "A vice-presidente Victoria Villarruel se somaria a outros políticos argentinos convidados por Lula para sua posse. Leia na Gazeta do Povo",
+   "link": "https://www.gazetadopovo.com.br/mundo/lula-esnoba-milei-convida-vice-desafeta-presidente-argentino-posse-diz-portal/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/22090311/milei.vice_.lula_-960x540.jpg",
+   "data": "2026-12-22T09:25:18-03:00"
+  },
+  {
+   "id": "1665d3a6b563",
+   "titulo": "'Não devemos ter medo de reconhecer nossos problemas e ouvir críticas', diz Fachin",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/22/nao-devemos-ter-medo-de-reconhecer-nossos-problemas-e-ouvir-criticas-diz-fachin.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/5rrj_iFLqHsJAwKKEbibfNqFNK4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/u/Sx78uHRAayauIbpB0AJQ/55631489082-d00a059e0d-k.jpg",
+   "data": "2026-12-22T09:21:50-03:00"
+  },
+  {
+   "id": "f6bdfd0349de",
+   "titulo": "Quem é Willer Tomaz, advogado ligado a empresas alvo da PF em operação que também atinge escritório de Flávio Bolsonaro",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/22/quem-e-willer-tomaz-advogado-alvo-operacao-pf.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/3CYOZoY5X_U9NgbIBTAoqkQ3c-U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/o/qNbgf1SBuDN9BKsMc6YA/fotojet-3-.jpg",
+   "data": "2026-12-22T09:14:12-03:00"
+  },
+  {
+   "id": "fbda30edbec2",
+   "titulo": "Câmara aprova mudanças nas regras de distribuição de emendas de bancada",
+   "resumo": "Projeto permite dividir recursos de emendas de bancada entre diferentes municípios para financiar serviços de assistência social. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/camara-aprova-mudancas-regras-distribuicao-emendas-bancada/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/22084855/camara-dos-deputados-sessao-21-12-2026-foto-bruno-spada-camara-960x540.jpg",
+   "data": "2026-12-22T09:10:26-03:00"
+  },
+  {
+   "id": "a0868e618b3b",
+   "titulo": "Flávio Bolsonaro é alvo da PF por suspeita de lavagem de dinheiro no setor de apostas",
+   "resumo": "Operação investiga possível esquema de lavagem de dinheiro envolvendo o senador e o advogado Willer Tomaz. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-alvo-pf-suspeita-lavagem-dinheiro-setor-apostas/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/22080927/flavio-bolsonaro-foto-andre-borges-efe-1-960x540.jpg",
+   "data": "2026-12-22T08:18:43-03:00"
+  },
+  {
+   "id": "a1836141043b",
+   "titulo": "PF mira Willer Tomaz e escritório de Flávio Bolsonaro em operação contra lavagem de dinheiro",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/22/pf-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-que-envolve-empresas-e-plataformas-de-apostas.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/eoc9S757pP5vh_vQQu2u5ISuipQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/L/wvw7fbQKqd3lBg6qlnFQ/design-sem-nome-36-.jpg",
+   "data": "2026-12-22T07:45:06-03:00"
+  },
+  {
+   "id": "e80a00af7494",
+   "titulo": "Zanin vota para restringir decisões individuais de ministros; placar está 2x1, Mendonça pediu vista",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/22/mendonca-pede-vista-em-processos-para-restringir-decisoes-individuais-placar-esta-1x1.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/ldgzRjZcSJRT4qHvZV9lPdJVX-Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/G/SlZ1oxRQS5e696yBBlfQ/55590654107-4186887e84-k.jpg",
+   "data": "2026-12-22T07:19:08-03:00"
+  },
+  {
+   "id": "7fb0b99c663e",
+   "titulo": "Quaest: veja os índices de aprovação e desaprovação dos governadores dos 26 estados e do DF",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/22/quaest-veja-os-indices-de-aprovacao-e-desaprovacao-dos-governadores-dos-26-estados-e-do-df.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/tXGzBizJLFj3wjuwO7PCGN66F8g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/D/mqWBGOQkmTNfQahl3mkQ/1797932581875614.jpg",
+   "data": "2026-12-22T06:30:01-03:00"
   },
   {
    "id": "9dedb68303fb",
@@ -67,42 +526,6 @@
    "data": "2026-12-22T00:00:01-03:00"
   },
   {
-   "id": "9e68c41848c4",
-   "titulo": "Tarcísio anuncia novas medidas contra enchentes em SP",
-   "resumo": "O governador de São Paulo , Tarcísio de Freitas (Republicanos), anunciou nesta segunda-feira, 21, novas medidas para reduzir os impactos das enchentes na capital paulista e nos municípios do Alto Tietê. Entre as ações estão a instalação de …",
-   "link": "https://revistaoeste.com/politica/tarcisio-anuncia-novas-medidas-contra-enchentes-em-sp/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Tarcisio-anuncia-novas-medidas-contra-enchentes-em-SP.jpg",
-   "data": "2026-12-21T23:55:26-03:00"
-  },
-  {
-   "id": "39eac793d370",
-   "titulo": "Mendonça suspende julgamento sobre guerra de liminares após troca de farpas entre Fux e Gilmar",
-   "resumo": "Ministros teceram críticas mutuamente em seus votos. Questão de ordem pode redefinir rumos da crise. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/mendonca-suspende-julgamento-sobre-guerra-de-liminares-apos-contronto-direto-entre-fux-e-gilmar/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/21234922/Mendonca-suspende-julgamento-sobre-guerra-de-liminares-apos-confronto-direto-entre-Fux-e-Gilmar-960x540.jpg",
-   "data": "2026-12-21T23:50:41-03:00"
-  },
-  {
-   "id": "d0e0da649bb8",
-   "titulo": "Deputado do PT quer proibir presidentes de ficar com presentes de valor",
-   "resumo": "Projeto do PT determina que presentes recebidos por presidentes pertençam à União e prevê exceções para bens de baixo valor.",
-   "link": "https://www.gazetadopovo.com.br/republica/deputado-do-pt-quer-proibir-presidentes-de-ficar-com-presentes-de-valor/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/08/31205353/reginaldo-lopes-1-960x540.jpg",
-   "data": "2026-12-21T23:48:49-03:00"
-  },
-  {
-   "id": "0864b8a98816",
-   "titulo": "Ministro do Planejamento vai ao show da Xuxa no Rio; assista",
-   "resumo": "Bruno Moretti prestigiou a cantora no domingo (20.dez); estava acompanhado de Samara Castro, que atua na Secom",
-   "link": "https://www.poder360.com.br/poder-gente/ministro-do-planejamento-vai-ao-show-da-xuxa-no-rio-assista/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-21T23:46:30-03:00"
-  },
-  {
    "id": "8b668ccb5f30",
    "titulo": "Fux vota contra proposta de Gilmar Mendes para restringir decisões individuais no STF",
    "resumo": "",
@@ -110,78 +533,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/eQZl36M5ij1mCfwKiAR23Tur3SI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/i/H/B89oqeSIuPL6JyPVfuJA/afp-20250910-742k7dx-v1-midres-brazilpoliticsjusticetrial.jpg",
    "data": "2026-12-21T23:44:58-03:00"
-  },
-  {
-   "id": "7d8cfed84477",
-   "titulo": "Partido ligado a movimento que invadiu supermercados teve 0,1% dos votos na última eleição",
-   "resumo": "O Movimento de Lutas nos Bairros, Vilas e Favelas (MLB), responsável por invasões em dezenas de supermercados no último sábado, 19, é ligado ao partido Unidade Popular (UP). Criada em 2019, a legenda afirma em seu estatuto que tem como obje…",
-   "link": "https://revistaoeste.com/politica/partido-ligado-a-movimento-que-invadiu-supermercados-teve-01-dos-votos-na-ultima-eleicao/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/MLB.jpg",
-   "data": "2026-12-21T23:39:12-03:00"
-  },
-  {
-   "id": "b53798e9a3b6",
-   "titulo": "Leia o projeto que cria regras para presentes recebidos por presidentes",
-   "resumo": "Proposta de Reginaldo Lopes (PT-MG) determina que todos os itens recebidos em razão do cargo virem patrimônio público",
-   "link": "https://www.poder360.com.br/poder-integras/leia-o-projeto-que-cria-regras-para-presentes-recebidos-por-presidentes/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-21T23:34:01-03:00"
-  },
-  {
-   "id": "63beb5a6e507",
-   "titulo": "Leia a íntegra do voto de Fux em resposta às críticas de Gilmar no STF",
-   "resumo": "Ministro critica proposta do decano e defende que mudanças nas regras sobre decisões monocráticas sejam feitas por emenda regimental",
-   "link": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-voto-de-fux-em-resposta-as-criticas-de-gilmar-no-stf/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-21T23:32:43-03:00"
-  },
-  {
-   "id": "751f6f04abe7",
-   "titulo": "Fux sobe o tom contra Gilmar em caso sobre guerra de liminares: “com o indevido respeito”",
-   "resumo": "Ministro afirmou que gentileza e respeito \"escapam ao cotidiano\" do decano e cobrou postura conciliatória. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/fux-sobe-o-tom-contra-gilmar-em-caso-sobre-guerra-de-liminares-com-o-indevido-respeito/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/21232606/Fux-sobe-o-tom-contra-Gilmar-em-caso-sobre-guerra-de-liminares_-_com-o-indevido-respeito_-960x540.jpg",
-   "data": "2026-12-21T23:27:48-03:00"
-  },
-  {
-   "id": "c3779c9ee5d7",
-   "titulo": "Fux contra-ataca e diz que Gilmar critica só agora o que já fez",
-   "resumo": "Apesar de concordar com a norma de ministro não interferir em processo de outro ministro, Fux sustenta que regra deve ser por emenda regimental e não via questão de ordem; citou casos em que Gilmar interferiu em ações alheias e que “quem ad…",
-   "link": "https://www.poder360.com.br/poder-justica/fux-contra-ataca-e-diz-que-gilmar-critica-so-agora-o-que-ja-fez/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-21T23:24:54-03:00"
-  },
-  {
-   "id": "ba24634d15ad",
-   "titulo": "Filho do presidente da Caixa nega ter favorecido o Master em negociações com a estatal",
-   "resumo": "Carlos Vieira Filho disse que não recebeu honorários do Master e negou ter discutido negócios com o pai ou com servidores da Caixa.",
-   "link": "https://www.gazetadopovo.com.br/republica/filho-do-presidente-da-caixa-nega-ter-favorecido-o-master-em-negociacoes-com-a-estatal/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/07/10000941/banco-master-depoimentos-pf-1-1-960x540.jpg",
-   "data": "2026-12-21T23:24:06-03:00"
-  },
-  {
-   "id": "f4d19b0c7aff",
-   "titulo": "PT divulga “cartilha do viajante” para posse de Lula",
-   "resumo": "Partido afirma que são esperadas 500 mil pessoas e dá orientações sobre o que não fazer ou levar ao evento",
-   "link": "https://www.poder360.com.br/poder-governo/pt-divulga-cartilha-do-viajante-para-posse-de-lula/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-21T23:07:18-03:00"
-  },
-  {
-   "id": "d4ba4f202288",
-   "titulo": "Palco do show da posse de Lula é montado na Esplanada",
-   "resumo": "Festival do Brasil vai contar com mais de 70 artistas, como Pabllo Vittar, Nando Reis e Zeca Pagodinho",
-   "link": "https://www.poder360.com.br/poder-governo/palco-do-show-da-posse-de-lula-e-montado-na-esplanada/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/palco-posse-lula-show-2.jpg",
-   "data": "2026-12-21T22:28:26-03:00"
   },
   {
    "id": "558e68c43d8c",
@@ -193,105 +544,6 @@
    "data": "2026-12-21T22:10:00-03:00"
   },
   {
-   "id": "6c6f85afbb85",
-   "titulo": "Senado aprova criação de 48 cargos de desembargador federal",
-   "resumo": "Na última sessão antes do começo oficial do recesso legislativo, o Senado aprovou a criação de 48 cargos de desembargador nos Tribunais Regionais Federais (TRFs). A votação ocorreu nesta segunda-feira, 21, horas depois da análise na Câmara.…",
-   "link": "https://revistaoeste.com/politica/senado-aprova-criacao-de-48-cargos-de-desembargador-federal/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/08/senado-foto.jpg",
-   "data": "2026-12-21T21:57:25-03:00"
-  },
-  {
-   "id": "4f7bd45e4907",
-   "titulo": "Mendonça autoriza inquérito da PF contra Hugo Motta no caso Master",
-   "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal (STF) , autorizou a abertura de um inquérito contra o presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), no âmbito das investigações sobre o Banco Master . A Polícia Fede…",
-   "link": "https://revistaoeste.com/politica/mendonca-autoriza-inquerito-da-pf-contra-hugo-motta-no-caso-master/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/05/Hugo-Motta-1.jpg",
-   "data": "2026-12-21T21:55:28-03:00"
-  },
-  {
-   "id": "e68967be21de",
-   "titulo": "Dino leva reforma tributária a julgamento presencial; adiamento de Toffoli segue em vigor",
-   "resumo": "Ministro votou anteriormente para considerar válido o cronograma original, divergindo de Fux. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/dino-leva-reforma-tributaria-ao-plenario-fisico-do-supremo-adiamento-de-toffoli-segue-em-vigor/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/21214653/Dino-leva-reforma-tributaria-a-julgamento-presencial-adiamento-de-Toffoli-segue-em-vigor-960x540.jpg",
-   "data": "2026-12-21T21:47:23-03:00"
-  },
-  {
-   "id": "2ece06620192",
-   "titulo": "Dino pede destaque e leva adiamento da reforma tributária ao plenário físico",
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), pediu destaque no julgamento da decisão do ministro Dias Toffoli que adiou para 1 de março o início da cobrança dos novos tributos da Reforma Tributária. Com isso, a análise será re…",
-   "link": "https://oantagonista.com.br/brasil/dino-pede-destaque-e-leva-adiamento-da-reforma-tributaria-ao-plenario-fisico/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55710621959_6e6d789915_k.jpg",
-   "data": "2026-12-21T21:23:57-03:00"
-  },
-  {
-   "id": "6a325a37536a",
-   "titulo": "Nova força da direita amplia pressão sobre grupo de Costa Neto dentro do PL",
-   "resumo": "Nova força da direita no PL amplia pressão sobre Valdemar Costa Neto e expõe divergências internas sobre alianças e estratégias no Congresso.",
-   "link": "https://www.gazetadopovo.com.br/republica/nova-forca-da-direita-amplia-pressao-sobre-grupo-de-costa-neto-dentro-do-pl/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/02163524/nikolas-valdemar-pl-960x540.jpg",
-   "data": "2026-12-21T21:16:41-03:00"
-  },
-  {
-   "id": "d76678a6baa5",
-   "titulo": "Senado aprova criação de 48 cargos de desembargador federal e mais de 1.500 cargos técnicos",
-   "resumo": "Na versão inicial do projeto aprovado pelo Senado, a estimativa inicial de impacto financeiro era de R$ 325,46 milhões.",
-   "link": "https://www.gazetadopovo.com.br/republica/senado-aprova-criacao-de-48-cargos-de-desembargador-federal-e-mais-de-1-500-cargos-tecnicos/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/21205552/Design-sem-nome-20-960x540.jpg",
-   "data": "2026-12-21T21:08:27-03:00"
-  },
-  {
-   "id": "5a0591108f04",
-   "titulo": "Dallagnol: ‘Moraes não me quer no Senado porque sou a favor de seu impeachment’",
-   "resumo": "O ex-procurador Deltan Dallagnol (Novo), eleito senador pelo Paraná com quase 3 milhões de votos, afirmou que o ministro Alexandre de Moraes, do Supremo Tribunal Federal ( STF ), não quer vê-lo no Senado por ser favorável ao seu impeachment…",
-   "link": "https://revistaoeste.com/politica/dallagnol-moraes-nao-me-quer-no-senado-porque-sou-a-favor-de-seu-emimpeachment-em/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Dallagnol-2.jpg",
-   "data": "2026-12-21T21:05:50-03:00"
-  },
-  {
-   "id": "e6d78d4e5952",
-   "titulo": "Mendonça autoriza PF a investigar Motta no caso Master, diz jornal",
-   "resumo": "Ministro analisou pedido de outubro que lida com suposto envolvimento com Vorcaro. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/mendonca-autoriza-pf-a-investigar-motta-no-caso-master/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/21191647/Mendonca-autoriza-PF-a-investigar-Motta-no-caso-Master-960x540.jpg",
-   "data": "2026-12-21T21:01:10-03:00"
-  },
-  {
-   "id": "5b9541a70e1d",
-   "titulo": "Motta diz que inquérito demonstrará sua “conduta pautada na correção”",
-   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou nesta segunda-feira, 21, que a decisão do ministro André Mendonça, do STF, de abrir um inquérito contra ele no âmbito do caso Master servirá para “demonstrar” que s…",
-   "link": "https://oantagonista.com.br/brasil/motta-diz-que-inquerito-demonstrara-sua-conduta-pautada-na-correcao/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/55339529408_6fe4468ad9_k.jpg",
-   "data": "2026-12-21T20:47:53-03:00"
-  },
-  {
-   "id": "14a1f6bff02d",
-   "titulo": "Moraes reduz pena de homem que destruiu relógio de Dom João VI",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu de 17 anos de prisão para 11 anos e seis meses, a pena de Antônio Cláudio Alves Ferreira, condenado por vandalizar o relógio histórico de Dom João VI nos ataques de …",
-   "link": "https://oantagonista.com.br/brasil/moraes-reduz-pena-de-homem-que-destruiu-relogio-de-dom-joao-vi/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Alexandre-de-Moraes-e1797007476385.jpg",
-   "data": "2026-12-21T20:37:11-03:00"
-  },
-  {
-   "id": "8e7544d7b512",
-   "titulo": "Mendonça autoriza abertura de inquérito para investigar Hugo Motta, presidente da Câmara, no caso Master",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-para-investigar-hugo-motta-presidente-da-camara-e-vorcaro.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/VDxcRrhfFZ0R-BJnQbh7JWaGnMU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/n/DW29MdTVA4AdrxsnJXcQ/img20260428154256091.jpg",
-   "data": "2026-12-21T20:25:16-03:00"
-  },
-  {
    "id": "77575840765d",
    "titulo": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr…",
@@ -299,105 +551,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-21T20:18:00-03:00"
-  },
-  {
-   "id": "bf9786a8895f",
-   "titulo": "Câmara aprova divisão de emendas de bancada entre municípios na assistência social",
-   "resumo": "A Câmara dos Deputados aprovou nesta segunda-feira, 21, por 385 votos a 6 e uma abstenção, o projeto que permite a deputados e senadores de um mesmo Estado dividir uma emenda de bancada entre os fundos de assistência social de várias cidade…",
-   "link": "https://revistaoeste.com/politica/camara-aprova-divisao-de-emendas-de-bancada-entre-municipios-na-assistencia-social/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/10/camara-dos-deputados-confira-a-quantidade-de-cadeiras-por-estado.jpg",
-   "data": "2026-12-21T19:51:51-03:00"
-  },
-  {
-   "id": "b12f481e6241",
-   "titulo": "Fux acompanha Toffoli e vota para adiar início da reforma tributária",
-   "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), acompanhou o relator Dias Toffoli e votou nesta segunda-feira, 21, pela homologação do acordo firmado pelo Ministério da Fazenda para adiar em dois meses a implementação da reforma tri…",
-   "link": "https://oantagonista.com.br/brasil/fux-acompanha-toffoli-e-vota-para-adiar-inicio-da-reforma-tributaria/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55630791026_2a47b99d1f_k.jpg",
-   "data": "2026-12-21T19:49:02-03:00"
-  },
-  {
-   "id": "e0af050fe286",
-   "titulo": "Presidente do TST considera desnecessária nova lei sobre a escala 5×2",
-   "resumo": "O presidente do Tribunal Superior do Trabalho (TST), ministro Luiz Philippe Vieira de Mello Filho, afirmou que o país não precisa de uma nova lei para regulamentar a escala 5×2. Em entrevista ao jornal Folha de S.Paulo publicada nesta segun…",
-   "link": "https://revistaoeste.com/politica/presidente-do-tst-considera-desnecessaria-nova-lei-sobre-a-escala-5x2/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/ministro-TST.jpg",
-   "data": "2026-12-21T18:57:55-03:00"
-  },
-  {
-   "id": "74a38b3e3b05",
-   "titulo": "Mendonça autoriza abertura de inquérito contra Motta no caso Master",
-   "resumo": "O ministro do Supremo Tribunal Federal (STF), André Mendonça, autorizou a abertura de um inquérito contra o presidente da Câmara, Hugo Motta (Republicanos, foto), no âmbito do caso Master. A Polícia Federal (PF) fez o pedido em outubro, e o…",
-   "link": "https://oantagonista.com.br/brasil/mendonca-autoriza-abertura-inquerito-contra-motta-no-caso-master/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/55339529228_afec113888_k.jpg",
-   "data": "2026-12-21T18:53:08-03:00"
-  },
-  {
-   "id": "703c65115f8e",
-   "titulo": "Janones nega que Lula tenha associado mpox à população LGBT",
-   "resumo": "O deputado federal André Janones (Avante-MG) rebateu nesta segunda, 21, que o presidente Lula (PT) teria associado o risco de contrair mpox à comunidade LGBTQIA+ durante uma live realizada no fim de semana. Janones classificou as críticas c…",
-   "link": "https://oantagonista.com.br/brasil/janones-nega-que-lula-tenha-associado-mpox-a-populacao-lgbt/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Janja-Janones-e-Lula.png",
-   "data": "2026-12-21T18:45:21-03:00"
-  },
-  {
-   "id": "3ceca065a5e6",
-   "titulo": "Renan Calheiros pede cassação de Arthur Lira por suposta fraude racial",
-   "resumo": "Renan Calheiros acusa Arthur Lira de usar uma falsa autodeclaração racial para receber R$ 3,8 milhões do fundo eleitoral.",
-   "link": "https://www.gazetadopovo.com.br/republica/renan-calheiros-pede-cassacao-de-arthur-lira-por-suposta-fraude-racial/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/21182851/Design-sem-nome-16-960x540.jpg",
-   "data": "2026-12-21T18:44:25-03:00"
-  },
-  {
-   "id": "adb92cfb2cdc",
-   "titulo": "‘Não me arrependo’, diz Van Hattem sobre discurso alvo de denúncia no STF",
-   "resumo": "O deputado Marcel Van Hattem (Novo-RS) usou seu último discurso no plenário da Câmara, nesta segunda-feira, 21, para defender o pronunciamento em que acusou de abuso o delegado Fábio Alvarez Shor, da Polícia Federal. “Fiz aquele discurso, n…",
-   "link": "https://revistaoeste.com/politica/nao-me-arrependo-diz-van-hattem-sobre-discurso-alvo-de-denuncia-no-stf/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/img20261221133149526.jpg",
-   "data": "2026-12-21T18:40:44-03:00"
-  },
-  {
-   "id": "24c764344dee",
-   "titulo": "Moraes nega suspensão da diplomação de Marina JHC e se afasta da guerra de liminares",
-   "resumo": "Ministro não viu urgência em impedir a diplomação de Marina JHC e manteve decisão do TRE-AL. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-rejeita-pedido-contra-rival-de-calheiros-e-se-afasta-da-guerra-de-liminares/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/21183732/Moraes-rejeita-pedido-contra-rival-de-Calheiros-e-se-afasta-da-guerra-de-liminares-960x540.jpg",
-   "data": "2026-12-21T18:38:20-03:00"
-  },
-  {
-   "id": "120bf3c4ac0e",
-   "titulo": "Fim da reeleição, regras para IA, misoginia e maioridade penal: Congresso adia para 2027 votação de projetos polêmicos",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/21/fim-da-reeleicao-regras-para-ia-misoginia-e-maioridade-penal-congresso-adia-para-2027-votacao-de-projetos-polemicos.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/DHePY4cSaBIre8Ds9TrNp_zNzA4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/C/LJjgzASN6GAT7qv0yVdQ/globo-canal-4-20261117-2000-frame-88954.jpeg",
-   "data": "2026-12-21T17:59:20-03:00"
-  },
-  {
-   "id": "4ec14dc8b313",
-   "titulo": "Nikolas Ferreira é atendido após passar mal na Câmara",
-   "resumo": "O deputado federal Nikolas Ferreira (PL-MG) passou mal nesta segunda-feira, 21, durante o último dia de sessões deliberativas da Câmara dos Deputados. O parlamentar publicou um vídeo nas redes sociais em que aparece deitado em uma maca na e…",
-   "link": "https://oantagonista.com.br/brasil/nikolas-ferreira-e-atendido-apos-passar-mal-na-camara/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Captura-de-Tela-2026-10-05-as-08.24.09.png",
-   "data": "2026-12-21T17:58:45-03:00"
-  },
-  {
-   "id": "00140629d2dc",
-   "titulo": "Girão diz para Fachin deixar ‘o Senado em paz’ sobre o caso Dallagnol",
-   "resumo": "O senador Eduardo Girão (Novo-CE) pediu ao presidente do Supremo Tribunal Federal (STF), Edson Fachin , que “deixe o Senado em paz”. Em discurso no plenário nesta segunda-feira, 21, o parlamentar criticou o apelo do ministro para que o Trib…",
-   "link": "https://revistaoeste.com/politica/girao-diz-para-fachin-deixar-o-senado-em-paz-sobre-o-caso-dallagnol/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/55721502674_cf32d4a743_b.jpg",
-   "data": "2026-12-21T17:52:11-03:00"
   },
   {
    "id": "86d614df940b",
@@ -418,69 +571,6 @@
    "data": "2026-12-21T17:31:00-03:00"
   },
   {
-   "id": "1eaf1c21cee3",
-   "titulo": "Crusoé: Pedro Rousseff ataca “esquerda cirandeira” por “defender bandido”",
-   "resumo": "O deputado federal eleito Pedro Rousseff (PT-MG) criticou a “esquerda cirandeira” por “continuar defendendo bandido”. Durante participação em um podcast, o sobrinho da ex-presidente Dilma Rousseff afirmou que integrantes desse grupo estão m…",
-   "link": "https://oantagonista.com.br/brasil/crusoe-pedro-rousseff-ataca-esquerda-cirandeira-por-defender-bandido/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-tela-2026-12-21-164222-1.png",
-   "data": "2026-12-21T17:07:05-03:00"
-  },
-  {
-   "id": "216e51648c10",
-   "titulo": "Fachin arquiva ação que pedia prisão de Eduardo Bolsonaro",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, arquivou no último sábado, 19, uma ação que pedia a prisão preventiva do ex-deputado Eduardo Bolsonaro, após a Procuradoria-Geral da República apontar que os fatos já foram julga…",
-   "link": "https://oantagonista.com.br/brasil/fachin-arquiva-acao-que-pedia-prisao-de-eduardo-bolsonaro/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/55661632892_fa835e13a8_4k-scaled-e1795184285164.jpg",
-   "data": "2026-12-21T16:34:17-03:00"
-  },
-  {
-   "id": "a562f0e5badf",
-   "titulo": "Governo amarga derrota ao ter votação do PL da Misoginia adiada para 2027",
-   "resumo": "A direita conseguiu adiar a votação do projeto que inclui a misoginia na Lei do Racismo. Depois de uma mobilização das bancadas evangélica e católica, o presidente da Câmara, Hugo Motta (Republicanos-PB), anunciou o acordo para que a propos…",
-   "link": "https://revistaoeste.com/politica/governo-amarga-derrota-ao-ter-votacao-do-pl-da-misoginia-adiada-para-2027/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/06/img20260616170331273.jpeg",
-   "data": "2026-12-21T16:32:14-03:00"
-  },
-  {
-   "id": "b6b9ce7dcc1c",
-   "titulo": "Padilha acusa deputada do PL de espalhar fake news sobre vacina em crianças",
-   "resumo": "O ministro da Saúde, Alexandre Padilha, retrucou nesta segunda-feira, 21, uma crítica da deputada federal Júlia Zanatta (PL-SC) sobre a inclusão da vacina contra a Covid-19 no calendário de vacinação infantil do governo Lula. Em postagem no…",
-   "link": "https://oantagonista.com.br/brasil/padilha-acusa-deputada-do-pl-de-espalhar-fake-news-sobre-vacina-em-criancas/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55714360785_8074cac8e2_6k-scaled.jpg",
-   "data": "2026-12-21T16:15:52-03:00"
-  },
-  {
-   "id": "9c31da34d13e",
-   "titulo": "Câmara aprova regras para combater prática que reduz a vida útil de aparelhos eletrônicos",
-   "resumo": "",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/camara-aprova-regras-para-combater-pratica-que-reduz-a-vida-util-de-aparelhos-eletronicos.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/QuRcKolSciiyVkU_udgB15WOyAY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/U/tC9BvHTVOsv8QzFwjPKg/banco.jpg",
-   "data": "2026-12-21T16:11:24-03:00"
-  },
-  {
-   "id": "5cb55477cde1",
-   "titulo": "Crusoé: Capital do Nordeste tem a prefeita mais aprovada do país",
-   "resumo": "A prefeita de São Luís (MA), Esmênia Miranda, lidera o ranking de aprovação dos prefeitos das capitais, com 77% , segundo levantamento da AtlasIntel. Ela assumiu o cargo após a saída de Eduardo Braide, de quem era vice-prefeita, para disput…",
-   "link": "https://oantagonista.com.br/brasil/crusoe-capital-do-nordeste-tem-a-prefeita-mais-aprovada-do-pais/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/d5356a33422fa33d4330c922b4acc347-2.jpeg",
-   "data": "2026-12-21T15:51:36-03:00"
-  },
-  {
-   "id": "86a852698dc5",
-   "titulo": "MDB confirma três ministérios no Lula 4",
-   "resumo": "O presidente do MDB, Baleia Rossi, confirmou nesta segunda-feira, 21, após reunião com o presidente Lula (PT), que a sigla terá três ministérios no governo Lula 4. As pastas serão comandadas por Renan Filho (Transportes), Jader Filho (Comun…",
-   "link": "https://oantagonista.com.br/brasil/mdb-confirma-tres-ministerios-no-lula-4/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2024/05/img20231220174330514.jpg",
-   "data": "2026-12-21T15:24:42-03:00"
-  },
-  {
    "id": "28a298a30b8b",
    "titulo": "Regulamentação da Inteligência Artificial fica para fevereiro",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0…",
@@ -488,51 +578,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-21T14:35:00-03:00"
-  },
-  {
-   "id": "b58b99600ad2",
-   "titulo": "Regulamentação da IA: votação na Câmara é adiada para fevereiro de 2027",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/21/regulamentacao-da-ia-votacao-na-camara-e-adiada-para-fevereiro-de-2027.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/S2OormqJpa5Q9VWl7OstbpQp5Iw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/5/sfyyh5RKivDGA0sHorFg/55714704803-6a8233e4c3-k.jpg",
-   "data": "2026-12-21T13:35:49-03:00"
-  },
-  {
-   "id": "44aeb393ead5",
-   "titulo": "Gilmar Mendes vota para proibir que ministros suspendam decisões de colegas no STF",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-restringir-decisoes-conflitantes-de-ministros-no-stf.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/y1D6O-SnDgFEzVIz9o71tKOGRhM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/o/lYfJSlQ5GgvJolfsLGDw/55604225138-5263c876bf-k.jpg",
-   "data": "2026-12-21T12:25:33-03:00"
-  },
-  {
-   "id": "1d9bd10c6c92",
-   "titulo": "Lula 4: veja os ministros anunciados e os nomes cotados para o próximo governo",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/21/lula-4-veja-os-ministros-anunciados-e-os-nomes-cotados-para-o-proximo-governo.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/TSAAprImGhchDFWiv6Z414EpnMc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/t/6B1bDkSziL6XVtUOvueQ/55704760799-6aaaf3ba4b-c.jpg",
-   "data": "2026-12-21T12:19:08-03:00"
-  },
-  {
-   "id": "df08d5935ff9",
-   "titulo": "Dosimetria: Moraes assinou redução de pena de 134 condenados por atos golpistas",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/21/dosimetria-moraes-assinou-reducao-de-pena-de-134-condenados-por-atos-golpistas.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/c8ZsUyqizkASItUb_3tuj9mlRmE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/H/AQRe33QGuJBzJrb7sOVg/55708675436-80cbce0380-k.jpg",
-   "data": "2026-12-21T11:54:05-03:00"
-  },
-  {
-   "id": "e23c62e60b93",
-   "titulo": "78% dos brasileiros esperam que 2027 seja melhor do que 2026",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/21/ipsos-otimismo-2027.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/wPwh0PmhSoIUaFJ0pqkIEniyiDc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/K/pAewnnTOmjJBdA1XTWAQ/48-retro-2023-onda-de-calor-em-sao-paulo.jpg",
-   "data": "2026-12-21T11:49:59-03:00"
   },
   {
    "id": "e833bb8be6c4",
@@ -544,24 +589,6 @@
    "data": "2026-12-21T11:36:00-03:00"
   },
   {
-   "id": "5ac0d275b32e",
-   "titulo": "Guerra de liminares: STF começa a discutir nesta segunda regras que evitem decisões individuais conflitantes",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/21/guerra-de-liminares-stf-comeca-a-discutir-nesta-segunda-regras-que-evitem-decisoes-individuais-conflitantes.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/-8ANXD4ES412Fkv40CZjr5HP3SI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/T/ruvnLDSdmAlWA49NHfXg/55712511878-bd22687478-k.jpg",
-   "data": "2026-12-21T09:44:48-03:00"
-  },
-  {
-   "id": "0923a864bdbe",
-   "titulo": "Reforma tributária: adiamento pode ter impacto de até R$11,3 bilhões, diz o governo",
-   "resumo": "",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/mo0M_-WwaQ91yn8z4_0NECXmGR8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/A/0mbHYPTbeZB8DbJJlKzw/55707997983-6735dcdd57-o.jpg",
-   "data": "2026-12-21T07:00:00-03:00"
-  },
-  {
    "id": "f81a164e62b5",
    "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
    "resumo": "<p>Os cantores Seu Jorge, Pabllo Vittar, Ney Matogrosso, Alceu Valença, Gloria Groove e Tati Quebra Barraco fazem parte da nova lista de artistas que se apresentarão em shows no Festival do Brasil, programação cultural que marcará a cerimôn…",
@@ -569,33 +596,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-20T18:02:00-03:00"
-  },
-  {
-   "id": "af9ad7e4ba20",
-   "titulo": "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-eb…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-20T17:35:00-03:00"
-  },
-  {
-   "id": "b851e244e3ac",
-   "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-20T17:19:00-03:00"
-  },
-  {
-   "id": "577158d24770",
-   "titulo": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-20T15:12:00-03:00"
   }
  ]
 }
