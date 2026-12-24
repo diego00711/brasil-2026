@@ -1,8 +1,323 @@
 {
- "atualizado": "2026-12-23T19:50:03.632298-03:00",
+ "atualizado": "2026-12-24T00:10:47.432127-03:00",
  "total": 66,
  "fontes_com_falha": [],
  "noticias": [
+  {
+   "id": "2f3ef3318c19",
+   "titulo": "Rio de Janeiro vai cobrar até R$ 20 por dia de turistas",
+   "resumo": "O prefeito do Rio de Janeiro, Eduardo Cavaliere (PSD), sancionou nesta quarta-feira, 23, a Lei nº 9.817, que cria uma taxa de até R$ 20 por dia para turistas que visitam a capital fluminense. A cobrança começará em 23 de março de 2027 e ati…",
+   "link": "https://revistaoeste.com/politica/rio-de-janeiro-vai-cobrar-ate-r-20-por-dia-de-turistas/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2022/03/mg-7755.jpg",
+   "data": "2026-12-24T00:08:03-03:00"
+  },
+  {
+   "id": "aab537b52fc6",
+   "titulo": "PT divulga vídeo de fim de ano e convoca para posse de Lula",
+   "resumo": "Peça digital reúne nomes ligados à trajetória do presidente; cerimônia será em 5 de janeiro",
+   "link": "https://www.poder360.com.br/poder-partidos-politicos/pt-divulga-video-de-fim-de-ano-e-convoca-para-posse-de-lula/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/ellewerXT4g/hqdefault.jpg",
+   "data": "2026-12-24T00:04:39-03:00"
+  },
+  {
+   "id": "de69e50b9bb9",
+   "titulo": "Futuro ministro quer reformular comunicação do Itamaraty e dar declarações periódicas sobre temas relevantes",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/24/futuro-ministro-quer-reformular-comunicacao-do-itamaraty-e-dar-declaracoes-periodicas-sobre-temas-relevantes.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/SXog8_LaZxnMjREjv4qYg5iOaho=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/v/Fs0gkgQ1mBUErZZZaBiA/audo-faleiro.jpg",
+   "data": "2026-12-24T00:00:00-03:00"
+  },
+  {
+   "id": "cf0e298d9ad3",
+   "titulo": "Lula já anunciou 18 ministros do próximo governo; veja nomes confirmados pelo presidente",
+   "resumo": "Agora no g1 A 12 dias de iniciar seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) já anunciou 18 nomes que vão compor o primeiro escalão do governo federal no próximo mandato, a partir de 5 de janeiro. Até esta quinta-feira (…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/24/lula-ja-anunciou-18-ministros-do-proximo-governo-veja-nomes-confirmados-pelo-presidente.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "",
+   "data": "2026-12-24T00:00:00-03:00"
+  },
+  {
+   "id": "68ccbf0b166d",
+   "titulo": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governadores",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/24/reajuste-salarios-governadores.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/t25TBplA2ISG_QDp-Cy2bpuIw7w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/H/qEpobySvu8sPD4rDtpAQ/fotos-1-.png",
+   "data": "2026-12-24T00:00:00-03:00"
+  },
+  {
+   "id": "8b7272cd996e",
+   "titulo": "Hugo Motta mantém apoio do Centrão para presidência da Câmara após investigação",
+   "resumo": "Apesar de investigação no caso Banco Master, Hugo Motta mantém apoio de 15 partidos para a reeleição na Câmara. Veja os detalhes da articulação do Centrão.",
+   "link": "https://www.gazetadopovo.com.br/republica/hugo-motta-mantem-apoio-do-centrao-para-presidencia-da-camara-apos-investigacao/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/23235838/hugo-motta-caso-master-1-960x540.jpg",
+   "data": "2026-12-23T23:58:31-03:00"
+  },
+  {
+   "id": "e446be57d223",
+   "titulo": "Calor extremo: Inmet põe 16 Estados e DF em alerta vermelho",
+   "resumo": "Temperaturas devem superar em mais de 5 °C a média histórica para o período em algumas localidades",
+   "link": "https://www.poder360.com.br/poder-brasil/calor-extremo-inmet-poe-16-estados-e-df-em-alerta-vermelho/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-23T23:58:02-03:00"
+  },
+  {
+   "id": "cd1663629b6a",
+   "titulo": "Gilmar Mendes vincula operação contra ataques em Brasília aos atos de janeiro",
+   "resumo": "O ministro Gilmar Mendes vinculou a operação Ante Impetum aos atos de 8 de janeiro. Entenda os argumentos sobre a erosão democrática no Brasil.",
+   "link": "https://www.gazetadopovo.com.br/republica/gilmar-mendes-vincula-operacao-contra-ataques-em-brasilia-aos-atos-de-janeiro/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/23234445/Gilmar-associa-suposto-plano-de-atentados-as-vesperas-da-posse-de-Lula-ao-8-de-janeiro-1-960x540.jpg",
+   "data": "2026-12-23T23:44:40-03:00"
+  },
+  {
+   "id": "9689c9069852",
+   "titulo": "Morre Luis Paulo Rosenberg, economista e ex-vice do Corinthians",
+   "resumo": "Aos 82 anos, ex-assessor de Sarney e Delfim Netto estava internado em São Paulo para tratar de pneumonia; no alvinegro, foi idealizador do Fiel Torcedor",
+   "link": "https://www.poder360.com.br/poder-sportsmkt/morre-luis-paulo-rosenberg-economista-e-ex-vice-do-corinthians/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-23T23:43:37-03:00"
+  },
+  {
+   "id": "29674125e097",
+   "titulo": "TSE admite ação de Flávio que pede a cassação de Lula e Alckmin",
+   "resumo": "O corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, admitiu uma ação do senador Flávio Bolsonaro (PL-RJ) que pede a cassação dos diplomas do presidente Luiz Inácio Lula da Silva e do vice-presidente Geraldo Alckmin …",
+   "link": "https://revistaoeste.com/politica/tse-admite-acao-de-flavio-que-pede-a-cassacao-de-lula-e-alckmin/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/08/lula-alckmin-convencao-pt.jpeg",
+   "data": "2026-12-23T23:41:02-03:00"
+  },
+  {
+   "id": "86aa0676d84e",
+   "titulo": "Governo Lula sai em defesa da ditadura cubana e condena pressão dos EUA",
+   "resumo": "O governo de Luiz Inácio Lula da Silva saiu em defesa da ditadura cubana nesta quarta-feira, 23, ao condenar a pressão militar dos Estados Unidos sobre o regime de Havana. Em nota, o Itamaraty repudiou declarações de autoridades norte-ameri…",
+   "link": "https://revistaoeste.com/politica/governo-lula-sai-em-defesa-da-ditadura-cubana-e-condena-pressao-dos-eua/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/10/lula-cuba.jpg",
+   "data": "2026-12-23T23:32:39-03:00"
+  },
+  {
+   "id": "4ff2158c4591",
+   "titulo": "Quem é Camilo Santana, ex-governador do Ceará que comandará a Casa Civil de Lula",
+   "resumo": "Ex-governador do Ceará e ex-ministro da Educação, Camilo Santana enfrentou crises na segurança pública e no Enem.",
+   "link": "https://www.gazetadopovo.com.br/republica/quem-e-camilo-santana-ex-governador-do-ceara-que-comandara-a-casa-civil-de-lula/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/10/23145321/camilo-santana-com-lula-foto-valter-campanato-agencia-brasil-960x540.jpg",
+   "data": "2026-12-23T23:11:29-03:00"
+  },
+  {
+   "id": "93cc3a6b39f9",
+   "titulo": "Lula regulamenta licença-paternidade de 10 dias a partir de 2027",
+   "resumo": "Decreto amplia o afastamento remunerado para 15 dias em 2028 e 20 dias em 2029; medida regulamenta o pagamento do salário-paternidade",
+   "link": "https://www.poder360.com.br/poder-governo/lula-regulamenta-licenca-paternidade-de-10-dias-a-partir-de-2027/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-23T23:03:13-03:00"
+  },
+  {
+   "id": "5b3d063c2147",
+   "titulo": "Nunes escolhe José Vicente para comandar Secretaria de Cultura de São Paulo",
+   "resumo": "O prefeito de São Paulo , Ricardo Nunes (MDB), escolheu o advogado e sociólogo José Vicente para comandar a Secretaria Municipal de Cultura e Economia Criativa. A decisão foi tomada nesta quarta-feira, 23, depois de uma reunião entre os doi…",
+   "link": "https://revistaoeste.com/politica/nunes-escolhe-jose-vicente-para-comandar-secretaria-de-cultura-de-sao-paulo/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Nunes-1.jpg",
+   "data": "2026-12-23T23:02:03-03:00"
+  },
+  {
+   "id": "de5590288ab2",
+   "titulo": "Gonet é contra liberação de R$ 2,2 bi bloqueados de Henrique Vorcaro ao BRB",
+   "resumo": "Parecer da PGR argumenta que condição de vítima não dá a estatal direito de preferência sobre outros credores. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/gonet-e-contra-liberacao-de-2-2-bi-bloqueados-de-henrique-vorcaro-ao-brb/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/23224015/Gonet-e-contra-liberacao-de-R-22-bi-bloqueados-de-Henrique-Vorcaro-ao-BRB-960x540.jpg",
+   "data": "2026-12-23T22:42:54-03:00"
+  },
+  {
+   "id": "1241a725da55",
+   "titulo": "Escolhida por Trabuco, economista defendeu restringir isenção de IR para pacientes com câncer",
+   "resumo": "A economista Laura Carvalho, escolhida pelo futuro ministro da Fazenda, Luiz Carlos Trabuco, para comandar a Secretaria de Reformas Econômicas, já defendeu restringir a isenção do Imposto de Renda para aposentados e pensionistas com doenças…",
+   "link": "https://revistaoeste.com/politica/escolhida-trabuco-economista-propos-cancer/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Laura-Carvalho-Destaque.jpg",
+   "data": "2026-12-23T22:14:45-03:00"
+  },
+  {
+   "id": "1402ee0a733d",
+   "titulo": "Dallagnol chama Gilmar Mendes de ‘Grinch do Supremo’",
+   "resumo": "O senador eleito Deltan Dallagnol (Novo-PR) rebateu, nesta quarta-feira, 23, as críticas do ministro Gilmar Mendes , do Supremo Tribunal Federal (STF), à sua atuação na Operação Lava Jato. O ex-procurador comparou o magistrado ao Grinch, pe…",
+   "link": "https://revistaoeste.com/politica/dallagnol-chama-gilmar-mendes-de-grinch-do-supremo/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Deltan.jpg",
+   "data": "2026-12-23T22:04:09-03:00"
+  },
+  {
+   "id": "2f56154c3484",
+   "titulo": "Porto de Santos: entidades cobram rapidez no certame do Tecon-10",
+   "resumo": "Um grupo de associações ligadas às exportações e importações cobra agilidade do ministro de Portos e Aeroportos , Tomé Franca, na definição das regras do leilão do Tecon-10, futuro terminal de contêineres do Porto de Santos. Em ofício envia…",
+   "link": "https://revistaoeste.com/politica/porto-de-santos-entidades-cobram-rapidez-no-certame-do-tecon-10/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Porto-de-Santos.jpg",
+   "data": "2026-12-23T21:55:19-03:00"
+  },
+  {
+   "id": "d3bed7854ffb",
+   "titulo": "Coaf: Nunes Marques usa decisão de Moraes para anular prova que o próprio ministro havia validado",
+   "resumo": "Supremo avalia se MP pode pedir relatórios ao órgão antes da investigação e sem autorização judicial. Entenda na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/coaf-nunes-marques-usa-decisao-de-moraes-para-anular-prova-que-o-proprio-ministro-havia-validado/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/23215202/Coaf_-Nunes-Marques-usa-decisao-de-Moraes-para-anular-prova-que-o-proprio-ministro-havia-validado-960x540.jpg",
+   "data": "2026-12-23T21:52:42-03:00"
+  },
+  {
+   "id": "a5a22ec1d23c",
+   "titulo": "Lula escolhe advogado de Lulinha para comandar Ministério da Justiça",
+   "resumo": "O advogado Marco Aurélio de Carvalho coordena o grupo Prerrogativas e enfrentou resistência de ministros do STF.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-escolhe-advogado-de-lulinha-para-comandar-ministerio-da-justica/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/23214223/Design-sem-nome-26-960x540.jpg",
+   "data": "2026-12-23T21:44:28-03:00"
+  },
+  {
+   "id": "ce6503070f1f",
+   "titulo": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-23T21:38:00-03:00"
+  },
+  {
+   "id": "c8db9895eb73",
+   "titulo": "Grupo suspeito de planejar ataques em Brasília tinha “banco de talentos”",
+   "resumo": "Mensagens interceptadas pela polícia indicam que, além de atacar prédios públicos, os investigados mencionavam o desejo de matar autoridades, especialmente do Poder Judiciário",
+   "link": "https://www.poder360.com.br/poder-seguranca-publica/grupo-suspeito-de-planejar-ataques-em-brasilia-tinha-banco-de-talentos/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-23T21:22:02-03:00"
+  },
+  {
+   "id": "a1d9ae81b07a",
+   "titulo": "O bairro de 430 hectares que liga Hugo Motta ao Banco Master",
+   "resumo": "Casas, condomínios, apartamentos e estabelecimentos comerciais deveriam ocupar os 430 hectares da antiga fábrica de cimento Cimepar, em João Pessoa. Batizado de Nova Paraíba, o empreendimento imobiliário está entre os negócios que levaram a…",
+   "link": "https://revistaoeste.com/politica/nova-paraiba-bairro-hugo-motta-banco-master/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Motta_hora-do-boleto.jpeg",
+   "data": "2026-12-23T21:20:14-03:00"
+  },
+  {
+   "id": "f122b8f74882",
+   "titulo": "Ataque de Flávio Dino à Lava Jato gera reação de políticos",
+   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF) , voltou a criticar, nesta terça-feira, 22, a Operação Lava Jato e os métodos utilizados por procuradores e magistrados que atuaram nas investigações. Em manifestação nas redes socia…",
+   "link": "https://revistaoeste.com/politica/ataque-de-flavio-dino-a-lava-jato-gera-reacao-de-politicos/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Lava-Jato_Gilmar.jpeg",
+   "data": "2026-12-23T21:15:26-03:00"
+  },
+  {
+   "id": "38c02d189c1f",
+   "titulo": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-23T21:09:00-03:00"
+  },
+  {
+   "id": "b36766edbe01",
+   "titulo": "Janones transfere administração de suas redes sociais para agência",
+   "resumo": "O deputado federal André Janones (Rede-MG) anunciou, na terça-feira, 22, que seus perfis nas redes sociais passarão a ser administrados por uma agência especializada em comunicação digital. O parlamentar, um dos principais articuladores da …",
+   "link": "https://revistaoeste.com/politica/janones-transfere-administracao-de-suas-redes-sociais-para-agencia/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2024/06/janones-1.jpg",
+   "data": "2026-12-23T21:05:40-03:00"
+  },
+  {
+   "id": "eeef86a7d082",
+   "titulo": "Robinho deixa a prisão pela 1ª vez para saída de fim de ano",
+   "resumo": "Ex-jogador condenado a 9 anos por estupro na Itália cumpre benefício até 3 de janeiro e deve seguir regras da Justiça",
+   "link": "https://www.poder360.com.br/poder-gente/robinho-deixa-a-prisao-pela-1a-vez-para-saida-de-fim-de-ano/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-23T21:03:03-03:00"
+  },
+  {
+   "id": "471e243d0a70",
+   "titulo": "Congresso promulga norma que dificulta aborto a vítimas de estupro",
+   "resumo": "Decreto foi originado do PDL (Projeto de Decreto Legislativo) 3 de 2025, de autoria da deputada Chris Tonietto (PL-RJ)",
+   "link": "https://www.poder360.com.br/poder-congresso/congresso-promulga-norma-que-dificulta-aborto-a-vitimas-de-estupro/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-23T20:54:35-03:00"
+  },
+  {
+   "id": "aa38371e61d2",
+   "titulo": "Crusoé: Advogado de Lulinha será ministro da Justiça de Lula?",
+   "resumo": "O presidente Lula (PT) escolheu o advogado Marco Aurélio de Carvalho, coordenador do grupo Prerrogativas e responsável pela defesa do empresário Fábio Luís Lula da Silva, o Lulinha, para comandar o Ministério da Justiça em seu quarto mandat…",
+   "link": "https://oantagonista.com.br/brasil/crusoe-advogado-de-lulinha-sera-ministro-da-justica-de-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Lula_e_Marco_Aurelio_de_Carvalho_16x9.jpg",
+   "data": "2026-12-23T20:50:30-03:00"
+  },
+  {
+   "id": "28974a319553",
+   "titulo": "Conta de luz terá bandeira verde pelo 4º mês seguido em janeiro",
+   "resumo": "Aneel mantém tarifa sem cobrança adicional em janeiro; decisão indica condições hidrológicas favoráveis à geração de energia",
+   "link": "https://www.poder360.com.br/poder-energia/conta-de-luz-tera-bandeira-verde-pelo-4o-mes-seguido-em-janeiro/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/2026/03/image14-23.png",
+   "data": "2026-12-23T20:48:07-03:00"
+  },
+  {
+   "id": "276ae9bab007",
+   "titulo": "New York Cosmos, ex-time de Pelé, suspende atividades nos EUA",
+   "resumo": "Clube deixa a 3ª divisão dos EUA depois de uma temporada por causa de atrasos salariais e falta de recursos",
+   "link": "https://www.poder360.com.br/poder-sportsmkt/new-york-cosmos-ex-time-de-pele-suspende-atividades-nos-eua/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/E05D4B98-AF40-4726-A9DD-7BC4B98C21FD.png",
+   "data": "2026-12-23T20:21:44-03:00"
+  },
+  {
+   "id": "64dc57d27be4",
+   "titulo": "Chiquini herda gabinete de petista: “Entrar benzendo”",
+   "resumo": "O deputado federal eleito Jeffrey Chiquini (Novo-PR) afirmou na terça-feira, 22, ter herdado o gabinete de um petista na Câmara dos Deputados. “Bandeira do PT, foto do Lula… Se eu não tivesse acompanhado ao vivo o sorteio, eu ia falar que i…",
+   "link": "https://oantagonista.com.br/brasil/chiquini-herda-gabinete-de-petista-entrar-benzendo/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/imagem-editorial-2133x1200-1.jpg",
+   "data": "2026-12-23T20:18:56-03:00"
+  },
+  {
+   "id": "77821adfaf21",
+   "titulo": "Entenda o que é o alerta de nível 5 de calor emitido pelo Rio",
+   "resumo": "Prefeitura define o nível 5 quando os índices de calor superam 44 °C por pelo menos duas horas ao dia e com previsão de seguir",
+   "link": "https://www.poder360.com.br/poder-brasil/entenda-o-que-e-o-alerta-de-nivel-5-de-calor-emitido-pelo-rio/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-23T20:17:15-03:00"
+  },
+  {
+   "id": "4e38facc7dba",
+   "titulo": "Brasil diz que exercícios militares dos EUA perto de Cuba são 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/23/brasil-diz-que-exercicios-militares-dos-eua-perto-de-cuba-e-ameaca-a-paz-e-que-acao-militar-agravaria-tragedia-humanitaria.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/Rrn5HHr2sSNCT5BKc8WFqsiwX24=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/U/kMYKLAR6qJ6y9MfZHeWA/globo-canal-4-20261222-2000-frame-100288.jpeg",
+   "data": "2026-12-23T20:08:47-03:00"
+  },
+  {
+   "id": "c1b87b377c7f",
+   "titulo": "Motta articula com o Centrão para manter comando da Câmara após investigação",
+   "resumo": "Investigação contra Hugo Motta no caso Banco Master não abala aliança que busca manter o Centrão no comando da Câmara e conter o PL",
+   "link": "https://www.gazetadopovo.com.br/republica/motta-articula-com-o-centrao-para-manter-comando-da-camara-apos-investigacao/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/22161622/hugo-motta-caso-master-960x540.jpg",
+   "data": "2026-12-23T19:57:36-03:00"
+  },
   {
    "id": "35af64b29e36",
    "titulo": "Wellington Dias deixará ministério para ser líder do governo no Senado",
@@ -40,24 +355,6 @@
    "data": "2026-12-23T19:41:04-03:00"
   },
   {
-   "id": "9c30e9767ef4",
-   "titulo": "Ricardo Nunes exonera secretário de Cultura em meio a crises com decorações",
-   "resumo": "O prefeito de São Paulo, Ricardo Nunes (MDB) , decidiu exonerar o secretário municipal de Cultura e Economia Criativa, José Antonio Silva Parente, conhecido como Totó Parente. A saída foi anunciada pelo próprio secretário em uma mensagem en…",
-   "link": "https://revistaoeste.com/politica/ricardo-nunes-exonera-secretario-de-cultura-em-meio-a-crises-com-decoracoes/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/sp-decoracao.jpg",
-   "data": "2026-12-23T19:32:54-03:00"
-  },
-  {
-   "id": "9410941792a7",
-   "titulo": "Adiamento da reforma vale mesmo com destaque de Dino, diz governo",
-   "resumo": "Fazenda e Fisco detalham regras para transição da reforma tributária; regime atual seguirá até 28 de fevereiro e fase de testes não terá multas",
-   "link": "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-vale-mesmo-com-destaque-de-dino-diz-governo/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-23T19:18:11-03:00"
-  },
-  {
    "id": "dcf12b30842a",
    "titulo": "Rio atinge o nível de calor 5, o mais alto da escala",
    "resumo": "A cidade do Rio de Janeiro atingiu nesta quarta-feira, 23, às 17h35, o nível de calor 5, o mais alto da escala usada pela prefeitura carioca. Essa é a primeira vez que o protocolo crítico de calor extremo foi acionado. “A cidade do Rio de J…",
@@ -65,42 +362,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/12/0g0a3387-scaled.jpg",
    "data": "2026-12-23T19:07:37-03:00"
-  },
-  {
-   "id": "320eb91e8d8c",
-   "titulo": "De forma interina, Catherine Pollard será 1ª mulher a liderar a ONU",
-   "resumo": "Nomeação da diplimata da Guiana seguiu indicação do Conselho de Segurança da ONU, depois da falta de consenso do órgão sobre quem sucederá António Guterres em 2027",
-   "link": "https://www.poder360.com.br/poder-internacional/de-forma-interina-catherine-pollard-sera-1a-mulher-a-liderar-a-onu/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-23T18:57:13-03:00"
-  },
-  {
-   "id": "52fd53efc202",
-   "titulo": "Dino usa operação policial para defender atuação do STF",
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF) , aproveitou a operação policial realizada nesta quarta-feira, 23, contra suspeitos de planejar atentados em Brasília para defender a atuação da Corte. Em publicação nas redes sociai…",
-   "link": "https://revistaoeste.com/politica/dino-usa-operacao-policial-para-defender-atuacao-do-stf/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Dino_Operacao-policial.jpeg",
-   "data": "2026-12-23T18:56:17-03:00"
-  },
-  {
-   "id": "634297f8c6e5",
-   "titulo": "Gilmar exalta operação contra suspeitos de planejar ataques em Brasília",
-   "resumo": "Ministro relaciona o caso ao 8 de Janeiro, às depredações no dia da diplomação de Lula, em 2022, e ao homem-bomba de 2024; operação desta 4ª feira teve como alvo 15 suspeitos de articular ações violentas",
-   "link": "https://www.poder360.com.br/poder-justica/gilmar-exalta-operacao-contra-suspeitos-de-planejar-ataques-em-brasilia/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/gilmar-violencia-politica-x-23dez2026.png",
-   "data": "2026-12-23T18:49:06-03:00"
-  },
-  {
-   "id": "a782037a3635",
-   "titulo": "Saiba quem é Jack Rocha, nova ministra da Igualdade Racial",
-   "resumo": "Reeleita deputada federal com 142 mil votos pelo Espírito Santo, petista será a 3ª titular da pasta criada por Lula em 2023",
-   "link": "https://www.poder360.com.br/poder-governo/saiba-quem-e-jack-rocha-nova-ministra-da-igualdade-racial/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-23T18:44:10-03:00"
   },
   {
    "id": "b614db1556cf",
@@ -112,15 +373,6 @@
    "data": "2026-12-23T18:40:42-03:00"
   },
   {
-   "id": "527d11800e98",
-   "titulo": "Rio registra nível 5 de calor pela 1ª vez e emite alerta",
-   "resumo": "Patamar mais alto da escala indica índices acima de 44 °C; município orienta interromper atividades de risco",
-   "link": "https://www.poder360.com.br/poder-brasil/rio-registra-nivel-5-de-calor-pela-1a-vez-e-emite-alerta/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/mapa-calor-estados-semana-natal-23dez2026.png",
-   "data": "2026-12-23T18:35:37-03:00"
-  },
-  {
    "id": "9971d4dbad2d",
    "titulo": "Lula não larga a mão de Jorge Messias",
    "resumo": "O Palácio do Planalto anunciou nesta quarta-feira, 23, que o presidente Lula (PT) decidiu reconduzir Jorge Messias ao cargo de advogado-geral da União. “Expresso meu agradecimento ao presidente da República, Luiz Inácio Lula da Silva, por r…",
@@ -130,15 +382,6 @@
    "data": "2026-12-23T18:34:26-03:00"
   },
   {
-   "id": "eb79a2c551ba",
-   "titulo": "Reginaldo Lopes vai comandar a comunicação do Lula 4",
-   "resumo": "Deputado mineiro foi escolhido para assumir a Secom; sob críticas, o atual ministro, Sidônio Palmeira, comunicou ao presidente que não pretende continuar no governo",
-   "link": "https://www.poder360.com.br/poder-governo/reginaldo-lopes-vai-comandar-a-comunicacao-do-lula-4/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-23T18:01:33-03:00"
-  },
-  {
    "id": "f9e8eb8ef15a",
    "titulo": "“Investidas contra a democracia ocorreram de forma explícita, à luz do dia”, diz Gilmar",
    "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal, afirmou nesta quarta-feira, 23, que, no Brasil, as investidas contra a democracia ocorreram “de forma explícita, à luz do dia, sem cerimônia nem pudor”. O decano se manifestou no X sobr…",
@@ -146,42 +389,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55715788838_32091f2cb0_6k-scaled-e1798059020156.jpg",
    "data": "2026-12-23T18:00:02-03:00"
-  },
-  {
-   "id": "174287545134",
-   "titulo": "Menores de 18 anos são 69,5% dos autores de ataques a escolas",
-   "resumo": "Estudo do Ministério da Justiça mostra que a idade média dos responsáveis caiu de 18,6 para 16,6 anos",
-   "link": "https://www.poder360.com.br/poder-educacao/menores-de-18-anos-sao-695-dos-autores-de-ataques-a-escolas/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-23T17:54:56-03:00"
-  },
-  {
-   "id": "ed0e07a0a9cc",
-   "titulo": "Saiba quais são todos os ministros já confirmados para o Lula 4",
-   "resumo": "Presidente anunciou mais 10 nomes nesta 4ª feira (23.dez) e chegou a 18 confirmados para o próximo governo",
-   "link": "https://www.poder360.com.br/poder-governo/saiba-quais-sao-todos-os-ministros-ja-confirmados-para-o-lula-4/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/infografico-ministros-lula-4-23dez2026.png",
-   "data": "2026-12-23T17:53:36-03:00"
-  },
-  {
-   "id": "ebc01dcb2e87",
-   "titulo": "Senadores acionam PGR por suspeita de interferência da indústria farmacêutica na Anvisa",
-   "resumo": "Os senadores Magno Malta (PL-ES), Eduardo Girão (Novo-CE) e Jorge Seif (PL-SC) pediram à Procuradoria-Geral da República (PGR) que investigue se interesses da indústria farmacêutica influenciaram a decisão da Anvisa de suspender, por 270 di…",
-   "link": "https://revistaoeste.com/politica/senadores-acionam-pgr-por-suspeita-de-interferencia-da-industria-farmaceutica-na-anvisa/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Anvisa.jpg",
-   "data": "2026-12-23T17:53:02-03:00"
-  },
-  {
-   "id": "61495ed9e47a",
-   "titulo": "Lula anuncia Gleisi Hoffmann para comandar pasta do Bolsa Família",
-   "resumo": "Ex-presidente do PT substituirá Wellington Dias no Desenvolvimento e Assistência Social, Família e Combate à Fome",
-   "link": "https://www.poder360.com.br/poder-governo/lula-anuncia-gleisi-hoffmann-para-comandar-pasta-do-bolsa-familia/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-23T17:49:52-03:00"
   },
   {
    "id": "1d1e0d2718f3",
@@ -211,24 +418,6 @@
    "data": "2026-12-23T17:37:41-03:00"
   },
   {
-   "id": "5141d64c5091",
-   "titulo": "Lula encerra 3° mandato abaixo das expectativas de 56% dos brasileiros",
-   "resumo": "Para 39% dos brasileiros, Luiz Inácio Lula da Silva termina o terceiro mandato com o país pior do que recebeu de Jair Bolsonaro, em 2023. É o que mostra pesquisa Datafolha divulgada nesta quarta-feira, 23. Outros 36% dizem que o Brasil melh…",
-   "link": "https://revistaoeste.com/politica/lula-encerra-terceiro-mandato-abaixo-das-expectativas-de-56-dos-brasileiros/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/datafolha-lula.jpg",
-   "data": "2026-12-23T17:37:28-03:00"
-  },
-  {
-   "id": "80a039b3012a",
-   "titulo": "Mendonça manda soltar ex-diretor do INSS e dirigente da Conafer",
-   "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal (STF) , determinou a soltura do ex-diretor de Benefícios do INSS André Fidelis e do dirigente da Confederação Nacional dos Agricultores Familiares e Empreendedores Familiares Rurais (Co…",
-   "link": "https://revistaoeste.com/politica/mendonca-manda-soltar-ex-diretor-do-inss-e-dirigente-da-conafer/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Mendonca_Deltan_STF.jpeg",
-   "data": "2026-12-23T17:31:46-03:00"
-  },
-  {
    "id": "a08af0f06b1e",
    "titulo": "Flávio elogia Nikolas, defende Eduardo e pede união da direita",
    "resumo": "Flávio afirmou que Nikolas Ferreira tem os mesmos valores da direita, mas que estará ao lado de Eduardo se tiver de escolher entre os dois.",
@@ -236,24 +425,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/10/18155849/IMG_5593.JPG-960x540.jpeg",
    "data": "2026-12-23T17:30:40-03:00"
-  },
-  {
-   "id": "8c2ee0258f0e",
-   "titulo": "Lula mantém Boulos, Jorge Messias e Vinicius Carvalho no 4º mandato",
-   "resumo": "Titulares da Secretaria-Geral da Presidência, da AGU e da CGU estão entre os 10 nomes anunciados pelo Planalto",
-   "link": "https://www.poder360.com.br/poder-governo/lula-mantem-boulos-jorge-messias-e-vinicius-carvalho-no-4o-mandato/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/agu-messias-ministro-lula-4-x.png",
-   "data": "2026-12-23T17:28:21-03:00"
-  },
-  {
-   "id": "dbf28345b782",
-   "titulo": "Lula exclui condenados pelo 8 de janeiro do indulto de Natal pelo 4º ano seguido",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) excluiu, pelo quarto ano consecutivo, os condenados pelos atos do 8 de janeiro de 2023 do indulto de Natal. O Decreto nº 13.218 , publicado nesta quarta-feira, 23, em edição extra do Diário Oficia…",
-   "link": "https://revistaoeste.com/politica/indulto-natal-2026-lula-bolsonaro-8-de-janeiro/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/10/lula-1.jpg",
-   "data": "2026-12-23T17:27:16-03:00"
   },
   {
    "id": "d212696efdc7",
@@ -274,15 +445,6 @@
    "data": "2026-12-23T17:19:00-03:00"
   },
   {
-   "id": "019497b30687",
-   "titulo": "Lula anuncia dez novos ministros para o quarto mandato; lista inclui Gleisi, Boulos e Camilo Santana",
-   "resumo": "Camilo Santana vai para a Casa Civil de Lula, Gleisi Hoffmann para o Desenvolvimento Social e Boulos ficará na Secretaria-Geral.",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-anuncia-dez-novos-ministros-para-o-quarto-mandato-lista-inclui-gleisi-boulos-e-camilo-santana/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/17145534/Design-sem-nome-9-960x540.jpg",
-   "data": "2026-12-23T16:52:27-03:00"
-  },
-  {
    "id": "9003754b0813",
    "titulo": "Lula confirma Camilo Santana, Gleisi e Benedita em ministérios",
    "resumo": "O governo Lula confirmou nesta quarta-feira, 23, a escolha de Camilo Santana (PT-CE), Gleisi Hoffmann (PT-PR) e Benedita da Silva (PT-RJ), entre outros, como novos ministros do governo Lula 4. Os novos ministros anunciados são: Camilo Santa…",
@@ -299,15 +461,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/CDvop1BHOlB0uXYFIZVyhmRWFg8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/I/4/Lh6klqTaaqgY0FT1KzjQ/gleisi.jpg",
    "data": "2026-12-23T16:40:29-03:00"
-  },
-  {
-   "id": "7b86503de91f",
-   "titulo": "Psol: número de vereadores do partido em São Paulo cai para 3",
-   "resumo": "O Psol perdeu três de seus seis vereadores na Câmara Municipal de São Paulo em quatro dias. Toninho Vespoli oficializou sua filiação ao PCdoB na segunda-feira 21, enquanto Celso Gianazzi e Amanda Paschoal ingressaram no PT na sexta-feira 18…",
-   "link": "https://revistaoeste.com/politica/psol-numero-de-vereadores-do-partido-em-sao-paulo-cai-para-3/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Psol.jpg",
-   "data": "2026-12-23T16:32:45-03:00"
   },
   {
    "id": "bd9a764cba5c",
@@ -373,42 +526,6 @@
    "data": "2026-12-23T16:21:55-03:00"
   },
   {
-   "id": "9b36a1fa9b99",
-   "titulo": "Nikolas Ferreira amplia influência e confronta herdeiros de Bolsonaro no PL",
-   "resumo": "Entenda como Nikolas Ferreira amplia seu poder no PL e enfrenta resistência de Eduardo Bolsonaro em meio à disputa pelo controle financeiro e ideológico.",
-   "link": "https://www.gazetadopovo.com.br/republica/nikolas-ferreira-amplia-influencia-e-confronta-herdeiros-de-bolsonaro-no-pl/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/23161612/nikolas-flavio-bolsobaro-1-960x540.jpg",
-   "data": "2026-12-23T16:16:06-03:00"
-  },
-  {
-   "id": "f3b18f3559fb",
-   "titulo": "Novo líder do PT propôs prisão para quem constranger autoridades",
-   "resumo": "Escolhido para liderar o PT na Câmara dos Deputados em 2027, o deputado federal Rubens Pereira Jr. (PT-MA) é autor de um projeto de lei que prevê até 12 anos de prisão para quem constranger autoridades públicas em determinadas circunstância…",
-   "link": "https://revistaoeste.com/politica/novo-lider-do-pt-propos-prisao-para-quem-constranger-autoridades/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Rubens-Pereira-Jr.jpg",
-   "data": "2026-12-23T15:59:14-03:00"
-  },
-  {
-   "id": "3465cb7636a7",
-   "titulo": "Tanure tenta afastar suspeitas sobre negócios bilionários com Vorcaro",
-   "resumo": "O empresário Nelson Tanure recorreu a pareceres técnicos da Comissão de Valores Mobiliários (CVM) para contestar a suspeita de que teria sido sócio oculto do Banco Master. Em carta aberta publicada nesta terça-feira, 22, no LinkedIn, o inve…",
-   "link": "https://revistaoeste.com/politica/tanure-pareceres-cvm-caso-banco-master/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Tanure-Destaque.jpg",
-   "data": "2026-12-23T15:44:07-03:00"
-  },
-  {
-   "id": "81f28cc7f1d6",
-   "titulo": "Lula cede ao PT da Bahia e confirma Rui Costa em Minas e Energia no quarto mandato",
-   "resumo": "Ex-ministro da Casa Civil substituirá Alexandre Silveira em janeiro; indicação atende à pressão do PT baiano por espaço no governo. Leia na Gazeta do Povo",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-cede-pt-bahia-confirma-rui-costa-minas-e-energia-quarto-mandato/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/23145321/lula-com-rui-costa-e-alexandre-silveira-foto-ricardo-stucker-secom-960x540.jpg",
-   "data": "2026-12-23T15:44:06-03:00"
-  },
-  {
    "id": "9120175e542c",
    "titulo": "Lula deixa condenados pelo atos de 8/1 de fora do indulto de Natal",
    "resumo": "O presidente Lula (PT) deixou de fora do indulto de Natal de 2026 os condenados pelos atos de 8 de janeiro de 2023. O decreto, que concede perdão de pena a pessoas presas que cumpram critérios específicos, foi publicado nesta quarta-feira, …",
@@ -416,24 +533,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/04/8-de-janeiro.png",
    "data": "2026-12-23T15:43:40-03:00"
-  },
-  {
-   "id": "db1bf604b659",
-   "titulo": "Lula equipara condenados pelo 8 de janeiro a líderes de facções ao negar indulto de Natal",
-   "resumo": "Lula manteve a restrição aos crimes contra o Estado Democrático de Direito e incorporou as vedações da Lei Antifacção.",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-equipara-condenados-pelo-8-de-janeiro-a-lideres-de-faccoes-ao-negar-indulto-de-natal/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/17145534/Design-sem-nome-9-960x540.jpg",
-   "data": "2026-12-23T15:43:37-03:00"
-  },
-  {
-   "id": "0b435c845663",
-   "titulo": "Trabuco confirma nomes para a Fazenda sob olhar crítico do PT",
-   "resumo": "Escolhas incluem economistas de diferentes correntes e provocam cobrança petista por compromisso com o programa de Lula. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/trabuco-confirma-nomes-fazenda-sob-olhar-critico-pt/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/03010101/lula-trabuco-960x540.jpg",
-   "data": "2026-12-23T15:42:56-03:00"
   },
   {
    "id": "b19dff5c7260",
@@ -445,24 +544,6 @@
    "data": "2026-12-23T15:36:00-03:00"
   },
   {
-   "id": "c9fd7eba81ab",
-   "titulo": "Salles escolhe amigo e ex-ouvidor como número 2 na Secretaria da Justiça de SP",
-   "resumo": "O deputado federal Ricardo Salles (Novo-SP), futuro secretário da Justiça e Cidadania de São Paulo, escolheu o advogado Roberto Germanos para ocupar o segundo posto na hierarquia da pasta. Amigo de Salles, Germanos assumirá o cargo de secre…",
-   "link": "https://revistaoeste.com/politica/numero-2-de-salles-na-secretaria-da-justica-de-sp-sera-roberto-germanos/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/salles-escolhe-braco-direito.jpg",
-   "data": "2026-12-23T15:17:47-03:00"
-  },
-  {
-   "id": "41d60ee88901",
-   "titulo": "Lula deixa de fora de indulto natalino condenados por crimes organizado, financeiro e por atos golpistas",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/23/lula-concede-indulto-e-deixa-de-fora-lideres-de-faccoes-e-condenados-por-atos-golpistas.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/cr7-8Q8wDeBVHFPqWob3upUXTKs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/7/R9R2B0TmCQ1yvBQKgrjA/fotojet-28-.jpg",
-   "data": "2026-12-23T14:42:36-03:00"
-  },
-  {
    "id": "010f27dcb91d",
    "titulo": "Fachin diz que ameaças ao STF afrontam a ordem democrática",
    "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, se manifestou, em nota divulgada nesta quarta-feira, 23, sobre a Operação Ante Impetum, deflagrada pela Polícia Civil do Distrito Federal (PCDF). A ação desarticulou um plano de …",
@@ -470,33 +551,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/10/55603645624_41b8552a60_k.jpg",
    "data": "2026-12-23T14:02:58-03:00"
-  },
-  {
-   "id": "671ff4328577",
-   "titulo": "Lula anuncia Rui Costa como ministro de Minas e Energia no próximo mandato",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/23/planalto-anuncia-rui-costa-como-futuro-ministro-de-minas-e-energia.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/jW_oi4tdmOw5WK7b1GZDH7IR-v4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/9/MzbUuuR1OQbhSC8xVCow/ec964c4c-aa31-4476-b8ae-bbb7c059dfbd.jpeg",
-   "data": "2026-12-23T14:02:42-03:00"
-  },
-  {
-   "id": "d0e45795fb88",
-   "titulo": "Wellington Dias vai assumir liderança do governo no Senado a convite de Lula",
-   "resumo": "",
-   "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/wellington-dias-lideranca-governo-senado-convite-lula.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/gXh95ACXJdlwJHPeH_kH3znrzgk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/S/tuvrVLQTSxZhZAr5YxhQ/copia-de-edicao-imagens-g1-4-.jpg",
-   "data": "2026-12-23T13:53:44-03:00"
-  },
-  {
-   "id": "86380ed6ce2b",
-   "titulo": "Dosimetria: Moraes já recalculou pena de 280 condenados por atos golpistas",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/23/dosimetria-moraes-ja-recalculou-pena-de-280-condenados-por-atos-golpistas.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/ypVNwoDs_Fkl5P_9Z2g8JWlbYIY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/u/p/BwJl7YRSqXfwYMCXgVmQ/supremo-tribunal-federal250620213563.png",
-   "data": "2026-12-23T13:50:42-03:00"
   },
   {
    "id": "f6c6fdf91a09",
@@ -515,42 +569,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-23T12:56:00-03:00"
-  },
-  {
-   "id": "9271361f7bca",
-   "titulo": "Flávio Dino usa operação contra suspeitos de atentados para defender atuação do STF",
-   "resumo": "Ministro afirmou que críticas ao Supremo decorrem de sua atuação contra envolvidos em supostos atos golpistas. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/dino-operacao-contra-suspeitos-atentados-defender-atuacao-stf/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/23125153/flavio-dino-foto-gustavo-moreno-stf-960x540.jpg",
-   "data": "2026-12-23T12:52:09-03:00"
-  },
-  {
-   "id": "aa7fc0bda287",
-   "titulo": "Sessão do STF sobre caso Master foi ‘gatilho’ para radicalização de extremistas, diz Abin",
-   "resumo": "A sessão do Supremo Tribunal Federal (STF) sobre o caso Master, em 15 de setembro, “funcionou como gatilho e acelerou a radicalização” dos extremistas alvos da Operação Ante Impetum, afirma a Intelis, entidade que representa os servidores d…",
-   "link": "https://oantagonista.com.br/brasil/sessao-do-stf-sobre-caso-master-foi-gatilho-para-radicalizacao-de-extremistas-diz-abin/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55675370603_e298c1d878_4k-scaled-e1796295634733.jpg",
-   "data": "2026-12-23T12:30:45-03:00"
-  },
-  {
-   "id": "4d6bc7f90290",
-   "titulo": "Peso eleitoral de Nikolas desafia domínio da família Bolsonaro sobre o PL",
-   "resumo": "Com Jair Bolsonaro preso e os filhos fora do país, a força eleitoral de Nikolas e a influência de outras lideranças expõem a disputa no PL",
-   "link": "https://www.gazetadopovo.com.br/republica/peso-eleitoral-de-nikolas-desafia-dominio-da-familia-bolsonaro-sobre-o-pl/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/18180710/nikolas-flavio-bolsobaro-960x540.jpg",
-   "data": "2026-12-23T12:15:17-03:00"
-  },
-  {
-   "id": "602685b8e19d",
-   "titulo": "Jorginho Mello de bem com o eleitorado",
-   "resumo": "Duas pesquisas nacionais divulgadas nesta semana apontam 70% de aprovação do governador Jorginho Mello. Nos levantamentos da AtlasIntel e da Genial/Quaest, ele aparece entre os cinco governadores mais bem avaliados do país. Na pesquisa Atla…",
-   "link": "https://oantagonista.com.br/brasil/jorginho-mello-de-bem-com-o-eleitorado/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2023/10/Jorginho-Mello.jpg",
-   "data": "2026-12-23T12:14:31-03:00"
   },
   {
    "id": "97ff02a2d6d3",
@@ -578,24 +596,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-22T11:39:00-03:00"
-  },
-  {
-   "id": "558e68c43d8c",
-   "titulo": "Motta diz que inquérito no caso Master comprovará correção de conduta",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-e…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-21T22:10:00-03:00"
-  },
-  {
-   "id": "77575840765d",
-   "titulo": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-21T20:18:00-03:00"
   }
  ]
 }
