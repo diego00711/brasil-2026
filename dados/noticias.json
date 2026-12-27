@@ -1,8 +1,206 @@
 {
- "atualizado": "2026-12-27T13:01:57.804329-03:00",
+ "atualizado": "2026-12-27T17:36:07.383608-03:00",
  "total": 59,
  "fontes_com_falha": [],
  "noticias": [
+  {
+   "id": "a331b81d4fea",
+   "titulo": "“Vingadores: Doutor Destino” chega a US$ 1,54 bilhão em bilheteria",
+   "resumo": "Produção tem 3ª maior arrecadação de 2026 e soma US$ 118 milhões no fim de semana de Natal nos EUA e no Canadá",
+   "link": "https://www.poder360.com.br/poder-cultura/vingadores-doutor-destino-chega-a-us-154-bilhao-em-bilheteria/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T17:34:02-03:00"
+  },
+  {
+   "id": "b31cbfa47a12",
+   "titulo": "Norte-americanos acompanham menos as notícias do que há 10 anos",
+   "resumo": "Pesquisa do Pew Research Center mostra queda de 20 pontos percentuais na parcela que se informa com frequência",
+   "link": "https://www.poder360.com.br/poder-midia/norte-americanos-acompanham-menos-as-noticias-do-que-ha-10-anos/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T17:26:08-03:00"
+  },
+  {
+   "id": "9efc1b572c57",
+   "titulo": "Dona do Claude tem 7 dos 10 bilionários que mais enriqueceram em 2026",
+   "resumo": "Musk lidera lista da Forbes pelo 4º ano; integrantes do ranking somam US$ 572 bilhões em ganhos de patrimônio",
+   "link": "https://www.poder360.com.br/poder-economia/dona-do-claude-tem-7-dos-10-bilionarios-que-mais-enriquecem-em-2026/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T17:20:45-03:00"
+  },
+  {
+   "id": "48b1a27f10f8",
+   "titulo": "Justiça rejeita pedido do Novo para barrar verba pública na posse de Lula",
+   "resumo": "A Justiça Federal no Distrito Federal negou o pedido do partido Novo para suspender o uso de recursos públicos na organização da festa de posse do quarto mandato de Lula, em 5 de janeiro, em Brasília. O juiz federal Alaôr Piacini não identi…",
+   "link": "https://oantagonista.com.br/brasil/justica-rejeita-pedido-do-novo-para-barrar-verba-publica-na-posse-de-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55646508248_5e85dc74c3_4k-scaled-e1796307469415.jpg",
+   "data": "2026-12-27T17:10:18-03:00"
+  },
+  {
+   "id": "82e9c5816dbb",
+   "titulo": "Custo de proteção contra calote de empresas de IA bate recorde",
+   "resumo": "Emissão de dívidas ligadas à inteligência artificial deve crescer cerca de 45% e alcançar US$ 940 bilhões em 2027, estima Morgan Stanley",
+   "link": "https://www.poder360.com.br/poder-tech/custo-de-protecao-contra-calote-de-empresas-de-ia-bate-recorde/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T17:04:29-03:00"
+  },
+  {
+   "id": "1bedc34e7242",
+   "titulo": "Custo de infecção respiratória depende de UTI, diz estudo",
+   "resumo": "Pesquisa da USP acompanhou 747 crianças; casos intensivos custam de duas a 6 vezes mais que enfermarias comuns",
+   "link": "https://www.poder360.com.br/poder-saude/custo-de-infeccao-respiratoria-depende-de-uti-diz-estudo/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T17:02:03-03:00"
+  },
+  {
+   "id": "35ce7a264968",
+   "titulo": "Jogadora brasileira volta ao país após mais de 1 ano presa na Rússia",
+   "resumo": "Letícia Villar chega a Brasília com outros 5 brasileiros; governo também informa extradição de cidadão russo",
+   "link": "https://www.poder360.com.br/poder-internacional/jogadora-brasileira-volta-ao-pais-apos-mais-de-1-ano-presa-na-russia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T16:39:29-03:00"
+  },
+  {
+   "id": "493a4d16e067",
+   "titulo": "Psiquiatra condenada pela morte de Maradona diz que sentença é injusta",
+   "resumo": "Agustina Cosachov recebeu pena de 9 anos de prisão e afirmou que espera reverter a decisão na Justiça",
+   "link": "https://www.poder360.com.br/poder-internacional/psiquiatra-condenada-pela-morte-de-maradona-diz-que-sentenca-e-injusta/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/post-psiquiatra.png",
+   "data": "2026-12-27T16:37:06-03:00"
+  },
+  {
+   "id": "1c40f5ef0f90",
+   "titulo": "Trump diz que proibirá envio de dinheiro dos EUA para a Somália",
+   "resumo": "Republicano afirma que valores chegam frequentemente a “criminosos, terroristas e jihadistas radicais”",
+   "link": "https://www.poder360.com.br/poder-internacional/trump-diz-que-proibira-envio-de-dinheiro-dos-eua-para-a-somalia/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/trump-somalia-27dez26.png",
+   "data": "2026-12-27T16:20:09-03:00"
+  },
+  {
+   "id": "5539d65a257c",
+   "titulo": "Brasil extradita espião russo e traz jogadora de volta ao país",
+   "resumo": "A jogadora de futebol de areia Letícia Villar, conhecida como Lelê, voltou ao Brasil neste domingo, 27, após passar mais de um ano presa na Rússia. A chegada da atleta a Brasília ocorreu no mesmo dia em que o governo brasileiro entregou às …",
+   "link": "https://oantagonista.com.br/brasil/brasil-extradita-espiao-russo-e-traz-jogadora-de-volta-ao-pais/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/espiao-russo.png",
+   "data": "2026-12-27T16:20:05-03:00"
+  },
+  {
+   "id": "0ae061159bdc",
+   "titulo": "Temporada 2027 do futebol começa em 9 de janeiro com estaduais",
+   "resumo": "Competição paulista terá intervalo maior de 18 minutos; no Rio, Flamengo dividirá foco com a Supercopa em Brasília",
+   "link": "https://www.poder360.com.br/poder-sportsmkt/temporada-2027-do-futebol-comeca-em-9-de-janeiro-com-estaduais/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T16:09:55-03:00"
+  },
+  {
+   "id": "7bc645b5ca40",
+   "titulo": "BB anuncia pacote de apoio a atingidos pelas chuvas em MS",
+   "resumo": "Medidas incluem condições especiais de crédito, prorrogação de financiamentos e R$ 100 mil em assistência humanitária",
+   "link": "https://www.poder360.com.br/poder-agro/bb-anuncia-pacote-de-apoio-a-atingidos-pelas-chuvas-em-ms/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T16:06:27-03:00"
+  },
+  {
+   "id": "888c435156f0",
+   "titulo": "Lula terá 41 ministérios no quarto mandato e vai bater recorde de Dilma",
+   "resumo": "Além dos atuais 38 ministérios, Lula criará mais três pastas no quarto mandato: Pessoa Idosa, Soberania e Segurança Pública.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-tera-41-ministerios-no-quarto-mandato-e-vai-bater-recorde-de-dilma/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/18080537/luca.exilio.lula_-960x540.jpg",
+   "data": "2026-12-27T16:02:25-03:00"
+  },
+  {
+   "id": "244cd8da2feb",
+   "titulo": "A simetria de fachada do Comissário",
+   "resumo": "Na véspera de Natal, quando o país se ocupa da ceia e não do Diário Oficial , a Procuradoria-Geral da República pediu a Edson Fachin que assuma imediatamente a relatoria do caso Banco Master, afastando André Mendonça sob o pretexto de prese…",
+   "link": "https://revistaoeste.com/politica/simetria-de-fachada-comissario-pgr-mendonca-fachin-banco-master/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/02/edson-fachin.jpg",
+   "data": "2026-12-27T15:37:51-03:00"
+  },
+  {
+   "id": "d2d4b3dfcab4",
+   "titulo": "Quem é Letícia Villar, atleta que voltou ao Brasil depois de ser presa na Rússia",
+   "resumo": "",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/27/quem-e-leticia-villar.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/z00KsgR8VljEPKCMG8wqfw2ZlGM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/D/42oGsXR7Kql7PX9gsPAQ/fotojet-2026-11-27t123642.877.jpg",
+   "data": "2026-12-27T15:27:08-03:00"
+  },
+  {
+   "id": "8e7b81851cfd",
+   "titulo": "Governo Lula entrega espião russo em troca de brasileira presa por porte de drogas",
+   "resumo": "O governo Luiz Inácio Lula da Silva concluiu, neste domingo, 27, a entrega do espião russo Sergey Vladimirovich Cherkasov às autoridades de Moscou. Em contrapartida, retornaram a Brasília a jogadora de futebol de areia Letícia Villar, conde…",
+   "link": "https://revistaoeste.com/politica/governo-lula-entrega-espiao-russo-em-troca-de-brasileira-presa-por-porte-de-drogas/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Brasileira-x-Russo.jpg",
+   "data": "2026-12-27T15:13:30-03:00"
+  },
+  {
+   "id": "03379f1b2df9",
+   "titulo": "Atleta brasileira presa na Rússia retorna ao Brasil após acordo que extraditou cidadão russo",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/27/atleta-brasileira-presa-na-russia-retorna-ao-brasil-apos-acordo-com-autoridades-russas.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/vX-EBOXp9NWnfclf00zOkuL_tSA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/P/kkdWj6QiGqDk2yByEXpg/thumb-videos-g1-2026-11-27t161344.959.jpg",
+   "data": "2026-12-27T14:48:01-03:00"
+  },
+  {
+   "id": "b8653eaa8a53",
+   "titulo": "Nikolas ironiza Jair Renan com meme",
+   "resumo": "O deputado federal Nikolas Ferreira (PL-MG) respondeu com um “sai fora” ao recado de Jair Renan Bolsonaro (PL-SC), que cobrou lealdade do parlamentar mineiro ao pai. A reação foi publicada neste domingo, 27, em uma postagem com um meme do p…",
+   "link": "https://oantagonista.com.br/brasil/nikolas-ironiza-jair-renan-com-meme/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Captura-de-Tela-2026-10-05-as-08.24.09.png",
+   "data": "2026-12-27T14:45:53-03:00"
+  },
+  {
+   "id": "cdfd7a9c3387",
+   "titulo": "EBC diz não ser responsável pela transmissão do show de Roger Waters",
+   "resumo": "A Empresa Brasil de Comunicação (EBC) afirmou em nota divulgada neste domingo, 27, que não será responsável pela geração do sinal dos shows do festival organizado para a posse de Lula, em Brasília. A estatal ficará encarregada apenas da tra…",
+   "link": "https://oantagonista.com.br/brasil/ebc-diz-nao-ser-responsavel-pela-transmissao-do-show-de-roger-waters/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/roger-waters.jpg",
+   "data": "2026-12-27T14:34:13-03:00"
+  },
+  {
+   "id": "d7e446963b12",
+   "titulo": "Escolas cívico-militares enfrentam ofensiva da esquerda no STF",
+   "resumo": "A expansão das escolas cívico-militares no Brasil convive com uma ofensiva judicial contra o modelo. No Supremo Tribunal Federal (STF) , os partidos de esquerda PT e Psol questionam a lei que criou o programa em São Paulo. O julgamento foi …",
+   "link": "https://revistaoeste.com/politica/escolas-civico-militares-enfrentam-ofensiva-da-esquerda-no-stf/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2023/07/mcmgo_abr_110220193071df-scaled.jpg",
+   "data": "2026-12-27T13:58:36-03:00"
+  },
+  {
+   "id": "f88f64e67c1b",
+   "titulo": "CVM tem só 2 servidores em núcleo de prevenção à lavagem de dinheiro",
+   "resumo": "A Comissão de Valores Mobiliários (CVM), que fiscaliza o mercado de capitais no Brasil, tem apenas dois servidores integralmente dedicados ao núcleo responsável por articular ações de prevenção à lavagem de dinheiro e ao financiamento do te…",
+   "link": "https://revistaoeste.com/politica/cvm-tem-so-2-servidores-em-nucleo-de-prevencao-a-lavagem-de-dinheiro/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/05/cvm_foto_portal_gov.br_.jpg",
+   "data": "2026-12-27T13:21:23-03:00"
+  },
+  {
+   "id": "60ed336531d5",
+   "titulo": "Carluxo e Silas Malafaia trocam farpas",
+   "resumo": "Carlos Bolsonaro e o pastor Silas Malafaia trocaram farpas nas redes sociais neste fim de semana após divergirem sobre quem autoriza as visitas ao ex-presidente Jair Bolsonaro, que está em prisão domiciliar. O senador eleito afirmou que os …",
+   "link": "https://oantagonista.com.br/brasil/carluxo-e-silas-malafaia-trocam-farpas/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/enhance_upscale_image_04.png",
+   "data": "2026-12-27T13:12:43-03:00"
+  },
   {
    "id": "044686ad6b4c",
    "titulo": "Ação de Zeca Dirceu abriu atalho para 4 candidatos no STF",
@@ -11,15 +209,6 @@
    "fonte": "Revista Oeste",
    "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Gilmar-Mendes-.jpg",
    "data": "2026-12-27T12:29:00-03:00"
-  },
-  {
-   "id": "4b94fbdd0d6d",
-   "titulo": "Invasão hacker com IA desvia milhões de yuans na China, diz jornal",
-   "resumo": "Mais de 50 instituições de pagamento foram alvo de ciberataques; onda mais recente foi registrada em 24 de dezembro, segundo o \"Caixin\"",
-   "link": "https://www.poder360.com.br/poder-china/invasao-hacker-com-ia-desvia-milhoes-de-yuans-na-china-diz-jornal/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T12:26:47-03:00"
   },
   {
    "id": "0e1288c8983b",
@@ -49,15 +238,6 @@
    "data": "2026-12-27T11:52:12-03:00"
   },
   {
-   "id": "38566b500daa",
-   "titulo": "Presidente do Paraguai agradece ajuda humanitária de Lula",
-   "resumo": "Governo brasileiro mobilizou 38 bombeiros militares, além de veículos, botes, drones, equipamentos e cães de busca",
-   "link": "https://www.poder360.com.br/poder-internacional/presidente-do-paraguai-agradece-ajuda-humanitaria-de-lula/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T11:47:51-03:00"
-  },
-  {
    "id": "e6e02cb884e1",
    "titulo": "Distrito Federal afasta servidor depois de queixa do PT por vídeo contra Lula",
    "resumo": "A governadora do Distrito Federal (DF), Celina Leão (PP), determinou a abertura de um processo administrativo disciplinar (PAD) contra o servidor Matheus Diniz Sathler Garcia. O governo distrital anunciou a medida na noite deste sábado, 26,…",
@@ -76,49 +256,13 @@
    "data": "2026-12-27T11:33:08-03:00"
   },
   {
-   "id": "23f634e383cb",
-   "titulo": "Em vídeo, Lula e Padilha orientam sobre calor extremo no país",
-   "resumo": "Ministro da Saúde destacou idosos como prioridade e alerta para riscos de desidratação e parto prematuro",
-   "link": "https://www.poder360.com.br/poder-saude/em-video-lula-e-padilha-orientam-sobre-calor-extremo-no-pais/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/8je1ttg2ba4/hqdefault.jpg",
-   "data": "2026-12-27T11:30:10-03:00"
-  },
-  {
-   "id": "2ef9f7b587d6",
-   "titulo": "Coreia do Norte inaugura resort de esqui para atrair turistas",
-   "resumo": "Kim Jong-un visitou o complexo com a filha Ju Ae; estação perto da China busca atrair visitantes chineses e russos",
-   "link": "https://www.poder360.com.br/poder-internacional/coreia-do-norte-inaugura-resort-de-esqui-para-atrair-turistas/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/2019/03/Logo-DW-1.png",
-   "data": "2026-12-27T11:22:02-03:00"
-  },
-  {
-   "id": "fa58d4ecee0b",
-   "titulo": "Fachin nega “acordão” entre Supremo e Congresso",
-   "resumo": "Em entrevista, presidente do STF diz que problemas estão dentro da própria Corte, que precisa enfrentá-los",
-   "link": "https://www.poder360.com.br/poder-justica/fachin-nega-acordao-entre-supremo-e-congresso/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T11:07:58-03:00"
-  },
-  {
    "id": "b4c308a23d5d",
    "titulo": "Cotado para a Agricultura tem assessores com jornadas incompatíveis na Câmara",
    "resumo": "Três servidores comissionados do gabinete de Domingos Neto (PSD-CE) acumulam funções externas incompatíveis com a jornada de 40 horas semanais exigida pela Câmara dos Deputados, relata a Folha de S. Paulo . Entre janeiro e novembro deste an…",
    "link": "https://revistaoeste.com/politica/cotado-para-a-agricultura-tem-assessores-com-jornadas-incompativeis-na-camara/",
    "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Domingos.jpg",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Domingos1.jpg",
    "data": "2026-12-27T11:06:53-03:00"
-  },
-  {
-   "id": "6631586aaf71",
-   "titulo": "Satisfação em viver no Brasil é a pior desde 2018, diz Datafolha",
-   "resumo": "Pesquisa mostra que 52% dos entrevistados consideram o país como um lugar ótimo ou bom para se viver",
-   "link": "https://www.poder360.com.br/poder-pesquisas/satisfacao-em-viver-no-brasil-e-a-pior-desde-2018-diz-datafolha/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T11:06:07-03:00"
   },
   {
    "id": "56fb3eb97532",
@@ -139,51 +283,6 @@
    "data": "2026-12-27T11:00:33-03:00"
   },
   {
-   "id": "edbfe094c633",
-   "titulo": "Alex Pipkin: ‘A porta que Janja não abriu’",
-   "resumo": "Sou judeu. Li essa história na Revista Oeste e meu estômago embrulhou. Uma sobrevivente do Holocausto pediu escuta. O poder de Pindorama lhe deu as costas. Rolande Fichberg nasceu na Bélgica, passou seis anos escondida para escapar do nazis…",
-   "link": "https://revistaoeste.com/politica/a-porta-que-janja-nao-abriu-rolande-fichberg-roger-waters/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Roger-Waters-e-Lula.jpg",
-   "data": "2026-12-27T11:00:00-03:00"
-  },
-  {
-   "id": "2299732c0abb",
-   "titulo": "Cirurgias para tratar câncer de pele sobem 61,8% em 3 anos",
-   "resumo": "Instituto de Assistência Médica ao Servidor Público Estadual de São Paulo alerta sobre feridas na pele que não cicatrizam e pintas com formatos irregulares",
-   "link": "https://www.poder360.com.br/poder-saude/cirurgias-para-tratar-cancer-de-pele-sobem-618-em-3-anos/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T10:46:21-03:00"
-  },
-  {
-   "id": "6b7cc42e98cc",
-   "titulo": "Inmet amplia alerta de onda de calor a 10 Estados",
-   "resumo": "Aviso de grande perigo foi emitido para 1.940 municípios; altas temperaturas podem trazer riscos à saúde",
-   "link": "https://www.poder360.com.br/poder-brasil/inmet-amplia-alerta-de-onda-de-calor-a-10-estados/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T10:42:01-03:00"
-  },
-  {
-   "id": "d92ac0f766bc",
-   "titulo": "Presidente da Abrasel diz que “comer vai ficar mais caro” em 2027",
-   "resumo": "Entidade que representa bares e restaurantes alerta para “tempestade perfeita” com fim da 6 X 1, reforma tributária e juros",
-   "link": "https://www.poder360.com.br/poder-economia/presidente-da-abrasel-diz-que-comer-vai-ficar-mais-caro-em-2027/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T10:31:16-03:00"
-  },
-  {
-   "id": "f8612e38c603",
-   "titulo": "Dublador Rogério Márcico, de “Os Flintstones”, morre aos 96 anos",
-   "resumo": "O ator e dublador ficou conhecido por dublar o personagem Barney Rubble, de “Os Flinstones”",
-   "link": "https://www.poder360.com.br/poder-gente/morre-aos-96-anos-o-dublador-rogerio-marcico-de-os-flintstones/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T10:24:31-03:00"
-  },
-  {
    "id": "8c6d5eb642b8",
    "titulo": "Milton Leite está internado na UTI sob custódia policial",
    "resumo": "O ex-presidente da Câmara Municipal de São Paulo Milton Leite (União Brasil), de 70 anos, está internado na Unidade de Terapia Intensiva (UTI) do Hospital Vila Nova Star, na zona sul da capital paulista. Segundo a defesa, ele está em estado…",
@@ -202,15 +301,6 @@
    "data": "2026-12-27T10:12:02-03:00"
   },
   {
-   "id": "7cd70ff91ba4",
-   "titulo": "Mangabeira Unger explica apoio a Flávio: ‘Veículo político transitório’",
-   "resumo": "O filósofo e ex-ministro Roberto Mangabeira Unger explicou por que declarou apoio a Flávio Bolsonaro na eleição presidencial de 2026. Em entrevista ao jornal Folha de S.Paulo , publicada neste sábado, 26, ele afirmou que não escolheu o sena…",
-   "link": "https://revistaoeste.com/politica/mangabeira-unger-explica-apoio-a-flavio-veiculo-politico-transitorio/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/05/mangabeira-unger.jpg",
-   "data": "2026-12-27T10:02:44-03:00"
-  },
-  {
    "id": "ad8edc6ced9c",
    "titulo": "Janones obtém liminar contra jornalista da Band e cita indenização de R$ 50 mil",
    "resumo": "Deputado afirma que decisão judicial determina a retirada de conteúdo publicado por Luiz Megale e cita pedido de indenização de R$ 50 mil.",
@@ -220,15 +310,6 @@
    "data": "2026-12-27T09:54:42-03:00"
   },
   {
-   "id": "657390010008",
-   "titulo": "Fachin rejeita ‘acordão’ com Congresso para contornar crise no Supremo",
-   "resumo": "Em entrevista ao jornal O Globo , publicada neste domingo, 27, o presidente do Supremo Tribunal Federal (STF) , Edson Fachin, descartou a possibilidade de um acordo com o Congresso para contornar a crise provocada pelo escândalo do Master. …",
-   "link": "https://revistaoeste.com/politica/fachin-rejeita-acordao-com-congresso-para-contornar-crise-no-supremo/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/02/FTA20260202278.jpg",
-   "data": "2026-12-27T09:54:19-03:00"
-  },
-  {
    "id": "37585cb18790",
    "titulo": "Flávio e advogado investigado pela PF curtiram Roland Garros",
    "resumo": "O senador Flávio Bolsonaro (PL-RJ) e o advogado Willer Tomaz viajaram juntos à Europa em maio de 2025, com passagem por Paris e Mônaco, publica O Globo. A viagem, que incluiu uma ida a jogos de Roland Garros, integra o conjunto de deslocame…",
@@ -236,15 +317,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Opera-Instantaneo_2026-10-20_202922_oglobo.globo_.com-1.png",
    "data": "2026-12-27T09:44:20-03:00"
-  },
-  {
-   "id": "a4bdaa1e6196",
-   "titulo": "Suspeita sobre Mendonça no Master não se confirmou até agora, diz Fachin",
-   "resumo": "Em entrevista ao jornal O Globo , publicada neste domingo, 27, o presidente do Supremo Tribunal Federal (STF) , Edson Fachin, disse que as suspeitas em torno da atuação do ministro André Mendonça no caso do Master não se confirmaram por ora…",
-   "link": "https://revistaoeste.com/politica/suspeita-sobre-mendonca-nao-se-confirmou-ate-agora-diz-fachin-sobre-o-master/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/10/mendonca-cobra-fachin-sobre-destino-dos-casos-master-e-inss.jpg",
-   "data": "2026-12-27T09:39:52-03:00"
   },
   {
    "id": "f607a56e3d98",
@@ -263,24 +335,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Janones-convoca-e1795286900992.png",
    "data": "2026-12-27T08:35:53-03:00"
-  },
-  {
-   "id": "982dd44ab963",
-   "titulo": "Clarita Maia na Crusoé: Os coletivos “pela democracia”",
-   "resumo": "Se o ano de 2026 coubesse numa assinatura de rede social, ele terminaria com três palavras: “pela democracia“. O ano viu florescer, em perfis, manifestos e grupos de mensagens, uma curiosa taxonomia cívica: advogados pela democracia, magist…",
-   "link": "https://oantagonista.com.br/brasil/clarita-maia-na-crusoe-os-coletivos-pela-democracia/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/coletivos-novo.jpg",
-   "data": "2026-12-27T07:45:00-03:00"
-  },
-  {
-   "id": "373595473f2f",
-   "titulo": "Fachin: “De modo algum acordão”",
-   "resumo": "O presidente do Supremo Tribunal Federal, Edson Fachin (foto), afirmou que caberá ao plenário da Corte definir se ministros eventualmente investigados no caso Banco Master poderão continuar exercendo suas funções. Segundo ele, os próprios i…",
-   "link": "https://oantagonista.com.br/brasil/fachin-de-modo-algum-acordao/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55688610145_6c44ee5171_4k-scaled-e1796324671971.jpg",
-   "data": "2026-12-27T07:18:27-03:00"
   },
   {
    "id": "10fee9de352c",
@@ -319,24 +373,6 @@
    "data": "2026-12-26T19:47:11-03:00"
   },
   {
-   "id": "842d91fc8fb9",
-   "titulo": "José Sarney já caminha e conversa normalmente, diz médico",
-   "resumo": "O ex-presidente José Sarney, de 96 anos, apresentou melhora clínica e laboratorial, mas continua internado na UTI do Hospital Sírio-Libanês, em São Paulo. Apesar da evolução, ainda não há previsão de alta. Segundo o infectologista David Uip…",
-   "link": "https://oantagonista.com.br/brasil/jose-sarney-ja-caminha-e-conversa-normalmente-diz-medico/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/jose-sarne-1.jpg",
-   "data": "2026-12-26T19:25:30-03:00"
-  },
-  {
-   "id": "8b333419db0a",
-   "titulo": "Governo Lula defende show de Roger Waters na posse",
-   "resumo": "Em manifestação enviada à Justiça Federal de São Paulo, o governo Lula defendeu a liberdade de expressão artística e argumentou que a Constituição proíbe a censura prévia. A posição foi apresentada no processo que questiona o uso de estrutu…",
-   "link": "https://oantagonista.com.br/brasil/governo-lula-defende-show-de-roger-waters-na-posse/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/53280960178_956a9661f4_k.jpg",
-   "data": "2026-12-26T19:17:09-03:00"
-  },
-  {
    "id": "251b9f77eb04",
    "titulo": "Lula condiciona cargo de ministros à fidelidade do Centrão ao governo nas votações",
    "resumo": "No governo Lula, partidos com ministros terão de votar com o Planalto no Congresso ou perderão cargos na Esplanada. Leia na Gazeta do Povo.",
@@ -344,15 +380,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/20150630/Design-sem-nome-15-960x540.jpg",
    "data": "2026-12-26T18:35:03-03:00"
-  },
-  {
-   "id": "ae4e759b2bb3",
-   "titulo": "Lula volta a atacar Demétrio Magnoli: “É um imbecil”",
-   "resumo": "O presidente Lula voltou a atacar neste sábado, 26, o jornalista Demétrio Magnoli, que classificou como “milícia digital” o canal de WhatsApp “Exército do Lula”, comandado pelo deputado André Janones (Rede-MG). Em transmissão ao vivo com o …",
-   "link": "https://oantagonista.com.br/brasil/lula-volta-a-atacar-demetrio-magnoli-e-um-imbecil/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Lula-em-live.png",
-   "data": "2026-12-26T18:27:03-03:00"
   },
   {
    "id": "e3b7c76ddde5",
@@ -472,15 +499,6 @@
    "data": "2026-12-25T19:41:52-03:00"
   },
   {
-   "id": "bfd7207c55be",
-   "titulo": "Paulo Gonet evita base legal ao pedir saída de André Mendonça de inquérito",
-   "resumo": "O procurador-geral Paulo Gonet defende que Edson Fachin assuma o caso Master no lugar de André Mendonça, citando riscos de anulação e precedentes da Lava Jato.",
-   "link": "https://www.gazetadopovo.com.br/republica/paulo-gonet-evita-base-legal-ao-pedir-saida-de-andre-mendonca-de-inquerito/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/25185013/Gonet-nao-cita-lei-ou-Constituicao-para-justificar-a-saida-de-Mendonca-do-caso-Master-1-960x540.jpg",
-   "data": "2026-12-25T18:50:10-03:00"
-  },
-  {
    "id": "d382dcc36b3b",
    "titulo": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
    "resumo": "",
@@ -508,15 +526,6 @@
    "data": "2026-12-25T12:01:00-03:00"
   },
   {
-   "id": "c5476732a68c",
-   "titulo": "Criação de bancada cristã na Câmara pode mudar propósito de instrumento criado para ampliar representação de minorias",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/25/criacao-de-bancada-crista-na-camara-pode-mudar-proposito-de-instrumento-criado-para-ampliar-representacao-de-minorias.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/F5kLWZW57wQ5PypB5c1b-TKzFJs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/A/LDKotmSA2jdLrNxE6g3A/plenario-camara-deputados.jpg",
-   "data": "2026-12-25T02:00:01-03:00"
-  },
-  {
    "id": "55572a086711",
    "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0…",
@@ -524,15 +533,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-24T21:25:00-03:00"
-  },
-  {
-   "id": "5551a6a72678",
-   "titulo": "Em pronunciamento de Natal, Lula fala em enfrentar facções, fila de espera do SUS e 'custo de vida ainda alto'",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-fala-em-enfrentar-faccoes-fila-de-espera-do-sus-e-custo-de-vida-ainda-alto.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/klr1W46MzDx_CYYSQ45qWpykLh4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/T/t5PL1hSAKHFg3ze2e1eg/presidente-lula-faz-pronunciamento-de-natal-nesta-quinta-24-.png",
-   "data": "2026-12-24T20:30:56-03:00"
   }
  ]
 }
