@@ -1,34 +1,223 @@
 {
- "atualizado": "2026-12-27T17:36:07.383608-03:00",
- "total": 59,
+ "atualizado": "2026-12-27T21:56:56.386061-03:00",
+ "total": 58,
  "fontes_com_falha": [],
  "noticias": [
   {
-   "id": "a331b81d4fea",
-   "titulo": "“Vingadores: Doutor Destino” chega a US$ 1,54 bilhão em bilheteria",
-   "resumo": "Produção tem 3ª maior arrecadação de 2026 e soma US$ 118 milhões no fim de semana de Natal nos EUA e no Canadá",
-   "link": "https://www.poder360.com.br/poder-cultura/vingadores-doutor-destino-chega-a-us-154-bilhao-em-bilheteria/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T17:34:02-03:00"
+   "id": "a3672180a5b7",
+   "titulo": "Inquérito das fake news acaba, mas deixa legado de Moraes em mais de 100 procedimentos para 2027",
+   "resumo": "Arquivamento da investigação conhecida como “inquérito do fim do mundo”, encerra procedimento original, mas não elimina desdobramentos.",
+   "link": "https://www.gazetadopovo.com.br/republica/inquerito-das-fake-news-acaba-mas-deixa-legado-de-moraes-em-mais-de-100-procedimentos-para-2027/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/13122304/sigilo-inquerito-fake-news-blinda-abusos-moraes-960x540.jpg",
+   "data": "2026-12-27T21:27:19-03:00"
   },
   {
-   "id": "b31cbfa47a12",
-   "titulo": "Norte-americanos acompanham menos as notícias do que há 10 anos",
-   "resumo": "Pesquisa do Pew Research Center mostra queda de 20 pontos percentuais na parcela que se informa com frequência",
-   "link": "https://www.poder360.com.br/poder-midia/norte-americanos-acompanham-menos-as-noticias-do-que-ha-10-anos/",
+   "id": "7b36b7a44499",
+   "titulo": "Trump deixará virarem lei restrições à exportação de chips à China",
+   "resumo": "Republicano diz que medida é desnecessária e prejudica as relações com Pequim; texto entrará em vigor sem assinatura presidencial",
+   "link": "https://www.poder360.com.br/poder-internacional/trump-deixara-restricoes-a-exportacao-de-chips-a-china-virarem-lei/",
    "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T17:26:08-03:00"
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/Trump-volta-atras-sobre-chips-de-IA-27-dez-2026.png",
+   "data": "2026-12-27T21:12:49-03:00"
   },
   {
-   "id": "9efc1b572c57",
-   "titulo": "Dona do Claude tem 7 dos 10 bilionários que mais enriqueceram em 2026",
-   "resumo": "Musk lidera lista da Forbes pelo 4º ano; integrantes do ranking somam US$ 572 bilhões em ganhos de patrimônio",
-   "link": "https://www.poder360.com.br/poder-economia/dona-do-claude-tem-7-dos-10-bilionarios-que-mais-enriquecem-em-2026/",
+   "id": "0012258eec38",
+   "titulo": "Bloco do Caribe propõe mediação entre Estados Unidos e Cuba",
+   "resumo": "Proposta depende do aval dos 2 governos; líderes manifestam preocupação com os efeitos de uma eventual ofensiva militar",
+   "link": "https://www.poder360.com.br/poder-internacional/bloco-do-caribe-propoe-mediacao-entre-estados-unidos-e-cuba/",
    "fonte": "Poder360",
    "imagem": "",
-   "data": "2026-12-27T17:20:45-03:00"
+   "data": "2026-12-27T20:54:58-03:00"
+  },
+  {
+   "id": "977a801db399",
+   "titulo": "Justiça nega pedido do Novo para barrar uso de verba pública nos shows da posse de Lula",
+   "resumo": "A Justiça Federal do Distrito Federal negou o pedido do Novo para suspender o uso de recursos públicos para a realização dos shows da posse do presidente Luiz Inácio Lula da Silva . O evento deve ocorrer em 5 de janeiro de 2027, na Esplanad…",
+   "link": "https://revistaoeste.com/politica/justica-nega-pedido-do-novo-para-barrar-uso-de-verba-publica-nos-shows-da-posse-de-lula/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/deficit-Lula.jpg",
+   "data": "2026-12-27T20:52:56-03:00"
+  },
+  {
+   "id": "0f60e37d4d91",
+   "titulo": "Edinho vê “hostilidade política” contra Lula em editorial da “Folha”",
+   "resumo": "Presidente do PT defende política econômica do governo, cita o peso dos juros nas contas públicas e cobra revisão de benefícios fiscais",
+   "link": "https://www.poder360.com.br/poder-midia/edinho-ve-hostilidade-politica-contra-lula-em-editorial-da-folha/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T20:50:00-03:00"
+  },
+  {
+   "id": "17ca8767d895",
+   "titulo": "Radomir Saičić é eleito presidente da Sérvia",
+   "resumo": "Candidato teve apoio do movimento estudantil que, em outubro, conquistou a maioria das cadeiras no Parlamento sérvio",
+   "link": "https://www.poder360.com.br/poder-internacional/radomir-saicic-e-eleito-presidente-da-servia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T20:42:05-03:00"
+  },
+  {
+   "id": "c685e0d74c2e",
+   "titulo": "Quem é Sergei Cherkasov, russo extraditado pelo Brasil",
+   "resumo": "Homem condenado por usar documentos falsos estudou nos EUA e tentou estagiar no Tribunal Penal Internacional",
+   "link": "https://www.poder360.com.br/poder-internacional/quem-e-sergei-cherkasov-russo-extraditado-pelo-brasil/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T20:30:19-03:00"
+  },
+  {
+   "id": "964e4587d219",
+   "titulo": "Santa Catarina tem 2º tsunami meteorológico em 3 dias",
+   "resumo": "Água atinge banhistas e pertences na Praia do Cardoso, em Laguna, no início da tarde de sábado (26.dez)",
+   "link": "https://www.poder360.com.br/poder-brasil/santa-catarina-tem-2o-tsunami-meteorologico-em-3-dias/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T20:11:42-03:00"
+  },
+  {
+   "id": "04197c2c6e54",
+   "titulo": "Fachin vê risco de “turbulência institucional” com impeachment no STF",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin (foto), afirmou que a abertura de processos de impeachment contra ministros da Corte pode provocar uma crise institucional grave no país. Em entrevista a O Globo, ele disse que o …",
+   "link": "https://oantagonista.com.br/brasil/fachin-ve-risco-de-turbulencia-institucional-com-impeachment-no-stf/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55530105173_e31ecd10b8_6k-scaled.jpg",
+   "data": "2026-12-27T20:07:31-03:00"
+  },
+  {
+   "id": "c8d807f34170",
+   "titulo": "André Janones diz que “Band” e jornalista “acabaram de se fuder”",
+   "resumo": "Congressista afirmou ter obtido uma liminar para retirar do ar um vídeo em que o apresentador Luiz Megale o chama de “agressor de mulheres”",
+   "link": "https://www.poder360.com.br/poder-congresso/janones-diz-ter-liminar-para-retirar-video-de-jornalista-da-band/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/Andre-Janones-tweet-sobre-Luiz-Megale.png",
+   "data": "2026-12-27T19:53:38-03:00"
+  },
+  {
+   "id": "ff0c8481135c",
+   "titulo": "Adiamento da reforma prorroga CNPJ técnico para março",
+   "resumo": "Mudança beneficia autônomos de alta renda; nanoempreendedores, produtores rurais e caminhoneiros ficam para 2029",
+   "link": "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-prorroga-cnpj-tecnico-para-marco/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T19:43:23-03:00"
+  },
+  {
+   "id": "a91478d61c18",
+   "titulo": "O balanço da saidinha de fim de ano em SP",
+   "resumo": "A Polícia Militar de São Paulo registrou 420 descumprimentos das condições da saída temporária de fim de ano, a chamada saidinha, e prendeu em flagrante outros 12 detentos suspeitos de cometer crimes. Os números constam de balanço parcial d…",
+   "link": "https://oantagonista.com.br/brasil/o-balanco-da-saidinha-de-fim-de-ano-em-sp/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2025/12/54997491677_489438c27a_k.jpg",
+   "data": "2026-12-27T19:39:36-03:00"
+  },
+  {
+   "id": "81c86c6e5169",
+   "titulo": "Entenda por que a jogadora Letícia Villar foi presa na Rússia",
+   "resumo": "Campeã de futebol de areia foi condenada a 5 anos e 2 meses de prisão depois de entrar no país com pouco mais de 6 gramas de haxixe",
+   "link": "https://www.poder360.com.br/poder-internacional/entenda-por-que-a-jogadora-leticia-villar-foi-presa-na-russia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T19:34:02-03:00"
+  },
+  {
+   "id": "a6db1e375d57",
+   "titulo": "Funk tem 5 dos 10 artistas mais ouvidos no Spotify no Brasil em 2026",
+   "resumo": "MC Ryan SP lidera lista, seguido por Henrique & Juliano e Panda; Bad Bunny fica em 1º lugar no mundo",
+   "link": "https://www.poder360.com.br/poder-cultura/funk-tem-5-dos-10-artistas-mais-ouvidos-no-spotify-no-brasil-em-2026/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T19:17:01-03:00"
+  },
+  {
+   "id": "40d7dba66547",
+   "titulo": "Jogadora Lelê Villar volta ao Brasil e diz ter se livrado de “pesadelo” na Rússia",
+   "resumo": "A jogadora de futebol de areia Letícia Villar, conhecida como Lelê Villar, voltou ao Brasil neste domingo, 27, depois de passar quase um ano e meio presa na Rússia. Ao desembarcar em Brasília, a atleta agradeceu a quem ajudou em seu retorno…",
+   "link": "https://oantagonista.com.br/brasil/jogadora-lele-villar-volta-ao-brasil-e-diz-ter-se-livrado-de-pesadelo-na-russia/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/lele-villar.png",
+   "data": "2026-12-27T19:09:23-03:00"
+  },
+  {
+   "id": "c88309dcbae2",
+   "titulo": "A cunhada do estamento",
+   "resumo": "Raymundo Faoro ensinou que o Brasil nunca foi governado por classes, mas por um estamento, uma camada de homens que se apropria do Estado e o administra como patrimônio de família. Família, no caso, não é metáfora. Segundo mensagens extraíd…",
+   "link": "https://revistaoeste.com/politica/hugo-motta-banco-master-cunhada-do-estamento/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Motta-e-Vorcaro.jpg",
+   "data": "2026-12-27T19:00:00-03:00"
+  },
+  {
+   "id": "efa1698aecae",
+   "titulo": "O desafio dos Correios",
+   "resumo": "Os Correios terminam mais um ano com prejuízo bilionário. Neste 3º mandato do presidente Luiz Inácio Lula da Silva , a estatal enfrenta também vários conflitos internos. A empresa tenta reduzir despesas e reorganizar a distribuição de funci…",
+   "link": "https://revistaoeste.com/politica/o-desafio-dos-correios/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Correios.webp",
+   "data": "2026-12-27T18:49:45-03:00"
+  },
+  {
+   "id": "ec5588c356e4",
+   "titulo": "Carlos fica de fora da ceia de Natal na casa de Bolsonaro e se queixa nas redes",
+   "resumo": "Carlos Bolsonaro postou que pedidos de visita nem sempre passam por Jair Bolsonaro e Renan contou que convites partiram de Michelle.",
+   "link": "https://www.gazetadopovo.com.br/republica/carlos-fica-de-fora-da-ceia-de-natal-na-casa-de-bolsonaro-e-se-queixa-nas-redes/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/10/10200314/carlos-bolsonaro-960x540.jpg",
+   "data": "2026-12-27T18:33:26-03:00"
+  },
+  {
+   "id": "12982238bf7c",
+   "titulo": "Janones exalta regime cubano em meio à pressão dos EUA",
+   "resumo": "O deputado federal André Janones (Rede-MG) publicou neste domingo, 27, uma mensagem de apoio a Cuba acompanhada de uma selfie em frente ao mural com o rosto de Che Guevara, na Praça da Revolução, em Havana. Na foto, o parlamentar aparece fa…",
+   "link": "https://oantagonista.com.br/brasil/janones-exalta-regime-cubano-em-meio-a-pressao-dos-eua/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Janones-em-Cuba.png",
+   "data": "2026-12-27T18:25:35-03:00"
+  },
+  {
+   "id": "9c2f133609ee",
+   "titulo": "Justiça nega isenção de IPVA a mãe de criança autista",
+   "resumo": "A 6ª Turma Cível do Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT) negou o pedido de uma mãe de criança autista para obter isenção do IPVA e restituição dos valores pagos entre 2021 e 2026. A mulher recorreu à Justiça ale…",
+   "link": "https://revistaoeste.com/politica/justica-nega-isencao-de-ipva-a-mae-de-crianca-autista/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Justica_Autista.jpeg",
+   "data": "2026-12-27T18:04:58-03:00"
+  },
+  {
+   "id": "e70063bb1ffe",
+   "titulo": "Servidor do DF é preso por ameaças de atentado na posse de Lula",
+   "resumo": "A Polícia Federal prendeu neste sábado, 26, em Minas Gerais, o advogado e servidor público do Distrito Federal Matheus Diniz Sathler Garcia, investigado por convocar seguidores para impedir a posse de Lula, marcada para 5 de janeiro, em Bra…",
+   "link": "https://oantagonista.com.br/brasil/servidor-do-df-e-preso-por-ameacas-de-atentado-na-posse-de-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Matheus-Diniz-Sathler-Garcia.png",
+   "data": "2026-12-27T18:04:57-03:00"
+  },
+  {
+   "id": "d9634bca8625",
+   "titulo": "José Sarney apresenta melhora, mas segue na UTI em São Paulo",
+   "resumo": "O ex-presidente José Sarney , de 96 anos, apresentou melhora no seu quadro de saúde, porém, permanece internado na unidade de terapia intensiva (UTI) do Hospital Sírio-Libanês, em São Paulo. Sarney está hospitalizado para tratar um quadro d…",
+   "link": "https://revistaoeste.com/politica/jose-sarney-apresenta-melhora-mas-segue-na-uti-em-sao-paulo/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2023/05/jose-sarney-tribuna-do-senado-marcos-oliveira-agencia-senado.jpg",
+   "data": "2026-12-27T17:55:17-03:00"
+  },
+  {
+   "id": "dc3e6fcc0b79",
+   "titulo": "Jogadora Letícia Villar, libertada após troca de presos com a Rússia, chega ao ES e deixa aeroporto escondida",
+   "resumo": "",
+   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-reencontra-familia-apos-acordo-de-troca-de-presos-jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-que-estava-presa-na-russia-e-foi-libertada-apos-troca-de-presos-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-presa-na-russia-e-libertada-apos-troca-de-presos-chega-ao-es-e-deixa-aeroporto-escondida.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/vX-EBOXp9NWnfclf00zOkuL_tSA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/P/kkdWj6QiGqDk2yByEXpg/thumb-videos-g1-2026-11-27t161344.959.jpg",
+   "data": "2026-12-27T17:53:49-03:00"
+  },
+  {
+   "id": "7f98881d77d9",
+   "titulo": "Rússia liberta jogadora e mais 5 brasileiros em troca de espião preso no Brasil",
+   "resumo": "Letícia Villar, a Lelê, chegou ao Brasil com mais cinco brasileiros em avião russo que levou de volta o espião Sergey Cherkasov.",
+   "link": "https://www.gazetadopovo.com.br/republica/russia-liberta-jogadora-e-mais-5-brasileiros-em-troca-de-espiao-preso-no-brasil/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/27174930/Serguei-Cherkasov-960x540.jpg",
+   "data": "2026-12-27T17:50:13-03:00"
   },
   {
    "id": "48b1a27f10f8",
@@ -40,51 +229,6 @@
    "data": "2026-12-27T17:10:18-03:00"
   },
   {
-   "id": "82e9c5816dbb",
-   "titulo": "Custo de proteção contra calote de empresas de IA bate recorde",
-   "resumo": "Emissão de dívidas ligadas à inteligência artificial deve crescer cerca de 45% e alcançar US$ 940 bilhões em 2027, estima Morgan Stanley",
-   "link": "https://www.poder360.com.br/poder-tech/custo-de-protecao-contra-calote-de-empresas-de-ia-bate-recorde/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T17:04:29-03:00"
-  },
-  {
-   "id": "1bedc34e7242",
-   "titulo": "Custo de infecção respiratória depende de UTI, diz estudo",
-   "resumo": "Pesquisa da USP acompanhou 747 crianças; casos intensivos custam de duas a 6 vezes mais que enfermarias comuns",
-   "link": "https://www.poder360.com.br/poder-saude/custo-de-infeccao-respiratoria-depende-de-uti-diz-estudo/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T17:02:03-03:00"
-  },
-  {
-   "id": "35ce7a264968",
-   "titulo": "Jogadora brasileira volta ao país após mais de 1 ano presa na Rússia",
-   "resumo": "Letícia Villar chega a Brasília com outros 5 brasileiros; governo também informa extradição de cidadão russo",
-   "link": "https://www.poder360.com.br/poder-internacional/jogadora-brasileira-volta-ao-pais-apos-mais-de-1-ano-presa-na-russia/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T16:39:29-03:00"
-  },
-  {
-   "id": "493a4d16e067",
-   "titulo": "Psiquiatra condenada pela morte de Maradona diz que sentença é injusta",
-   "resumo": "Agustina Cosachov recebeu pena de 9 anos de prisão e afirmou que espera reverter a decisão na Justiça",
-   "link": "https://www.poder360.com.br/poder-internacional/psiquiatra-condenada-pela-morte-de-maradona-diz-que-sentenca-e-injusta/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/post-psiquiatra.png",
-   "data": "2026-12-27T16:37:06-03:00"
-  },
-  {
-   "id": "1c40f5ef0f90",
-   "titulo": "Trump diz que proibirá envio de dinheiro dos EUA para a Somália",
-   "resumo": "Republicano afirma que valores chegam frequentemente a “criminosos, terroristas e jihadistas radicais”",
-   "link": "https://www.poder360.com.br/poder-internacional/trump-diz-que-proibira-envio-de-dinheiro-dos-eua-para-a-somalia/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/trump-somalia-27dez26.png",
-   "data": "2026-12-27T16:20:09-03:00"
-  },
-  {
    "id": "5539d65a257c",
    "titulo": "Brasil extradita espião russo e traz jogadora de volta ao país",
    "resumo": "A jogadora de futebol de areia Letícia Villar, conhecida como Lelê, voltou ao Brasil neste domingo, 27, após passar mais de um ano presa na Rússia. A chegada da atleta a Brasília ocorreu no mesmo dia em que o governo brasileiro entregou às …",
@@ -92,24 +236,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/12/espiao-russo.png",
    "data": "2026-12-27T16:20:05-03:00"
-  },
-  {
-   "id": "0ae061159bdc",
-   "titulo": "Temporada 2027 do futebol começa em 9 de janeiro com estaduais",
-   "resumo": "Competição paulista terá intervalo maior de 18 minutos; no Rio, Flamengo dividirá foco com a Supercopa em Brasília",
-   "link": "https://www.poder360.com.br/poder-sportsmkt/temporada-2027-do-futebol-comeca-em-9-de-janeiro-com-estaduais/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T16:09:55-03:00"
-  },
-  {
-   "id": "7bc645b5ca40",
-   "titulo": "BB anuncia pacote de apoio a atingidos pelas chuvas em MS",
-   "resumo": "Medidas incluem condições especiais de crédito, prorrogação de financiamentos e R$ 100 mil em assistência humanitária",
-   "link": "https://www.poder360.com.br/poder-agro/bb-anuncia-pacote-de-apoio-a-atingidos-pelas-chuvas-em-ms/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T16:06:27-03:00"
   },
   {
    "id": "888c435156f0",
@@ -153,7 +279,7 @@
    "resumo": "",
    "link": "https://g1.globo.com/politica/noticia/2026/12/27/atleta-brasileira-presa-na-russia-retorna-ao-brasil-apos-acordo-com-autoridades-russas.ghtml",
    "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/vX-EBOXp9NWnfclf00zOkuL_tSA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/P/kkdWj6QiGqDk2yByEXpg/thumb-videos-g1-2026-11-27t161344.959.jpg",
+   "imagem": "https://s2-g1.glbimg.com/K-HFYAqv7bVdrupeSo9ZlU9YopM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/c/NFBUvOTIWupMYALbeAXw/11d9c2e9-e342-4869-9348-4f20d1d2061b.jpg",
    "data": "2026-12-27T14:48:01-03:00"
   },
   {
@@ -220,33 +346,6 @@
    "data": "2026-12-27T12:15:24-03:00"
   },
   {
-   "id": "02d9af181dc8",
-   "titulo": "4 em cada 5 decisões do STF em 2026 foram individuais",
-   "resumo": "Quatro em cada cinco decisões do Supremo Tribunal Federal (STF) em 2026 foram tomadas por um único ministro. Das mais de 120 mil decisões registradas pela Corte até a última sexta-feira, 25, cerca de 95 mil foram monocráticas (individuais).…",
-   "link": "https://revistaoeste.com/politica/4-em-cada-5-decisoes-do-stf-em-2026-foram-individuais/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/10/justica.jpg",
-   "data": "2026-12-27T11:59:21-03:00"
-  },
-  {
-   "id": "b621408f0af6",
-   "titulo": "MPF vê divergência entre Caixa e AGU sobre corte na Mega da Virada",
-   "resumo": "A Caixa Econômica Federal e a Advocacia-Geral da União ( AGU ) avaliam de forma diferente a medida provisória editada pelo presidente Luiz Inácio Lula da Silva que mudou a distribuição do dinheiro da Mega da Virada. A divergência, concentra…",
-   "link": "https://revistaoeste.com/politica/mpf-ve-divergencia-entre-caixa-e-agu-sobre-corte-na-mega-da-virada/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/mega-da-virada.jpg",
-   "data": "2026-12-27T11:52:12-03:00"
-  },
-  {
-   "id": "e6e02cb884e1",
-   "titulo": "Distrito Federal afasta servidor depois de queixa do PT por vídeo contra Lula",
-   "resumo": "A governadora do Distrito Federal (DF), Celina Leão (PP), determinou a abertura de um processo administrativo disciplinar (PAD) contra o servidor Matheus Diniz Sathler Garcia. O governo distrital anunciou a medida na noite deste sábado, 26,…",
-   "link": "https://revistaoeste.com/politica/df-afasta-servidor-matheus-sathler-video-lula/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Celina-PAD.jpg",
-   "data": "2026-12-27T11:47:08-03:00"
-  },
-  {
    "id": "bde1d0d80d18",
    "titulo": "Inmet estende alerta de calor extremo até terça-feira",
    "resumo": "O Instituto Nacional de Meteorologia (Inmet) estendeu até as 23h59 de terça-feira o alerta vermelho de onda de calor, que agora abrange 1.940 municípios de dez estados e do Distrito Federal. Cerca de 98,2 milhões de pessoas estão sob risco …",
@@ -254,42 +353,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/12/praia-do-pero-cabo-frio-1.jpg",
    "data": "2026-12-27T11:33:08-03:00"
-  },
-  {
-   "id": "b4c308a23d5d",
-   "titulo": "Cotado para a Agricultura tem assessores com jornadas incompatíveis na Câmara",
-   "resumo": "Três servidores comissionados do gabinete de Domingos Neto (PSD-CE) acumulam funções externas incompatíveis com a jornada de 40 horas semanais exigida pela Câmara dos Deputados, relata a Folha de S. Paulo . Entre janeiro e novembro deste an…",
-   "link": "https://revistaoeste.com/politica/cotado-para-a-agricultura-tem-assessores-com-jornadas-incompativeis-na-camara/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Domingos1.jpg",
-   "data": "2026-12-27T11:06:53-03:00"
-  },
-  {
-   "id": "56fb3eb97532",
-   "titulo": "Alckmin diz não haver decisão sobre levar o Coaf para a Segurança Pública",
-   "resumo": "O vice- presidente e próximo ministro da Segurança Pública, Geraldo Alckmin, afirmou neste sábado, 26, que, na maior parte dos países, as unidades de inteligência financeira \"normalmente\" ficam na Fazenda ou no Banco Central. A fala entra n…",
-   "link": "https://revistaoeste.com/politica/alckmin-diz-nao-haver-decisao-sobre-levar-o-coaf-para-a-seguranca-publica/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/03/Alckmin-Dirceu-1.webp",
-   "data": "2026-12-27T11:05:05-03:00"
-  },
-  {
-   "id": "6566a99e5cde",
-   "titulo": "Datafolha: satisfação em viver no Brasil tem pior marca desde 2018",
-   "resumo": "Apenas 52% dos brasileiros consideram o país um lugar ótimo ou bom para viver, segundo pesquisa Datafolha. O índice é o menor desde abril de 2018, quando chegou a 48%, e representa uma queda de 22 pontos percentuais em relação ao pico de 80…",
-   "link": "https://oantagonista.com.br/brasil/datafolha-satisfacao-em-viver-no-brasil-tem-pior-marca-desde-2018/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-Tela-2026-12-27-as-10.59.02.png",
-   "data": "2026-12-27T11:00:33-03:00"
-  },
-  {
-   "id": "8c6d5eb642b8",
-   "titulo": "Milton Leite está internado na UTI sob custódia policial",
-   "resumo": "O ex-presidente da Câmara Municipal de São Paulo Milton Leite (União Brasil), de 70 anos, está internado na Unidade de Terapia Intensiva (UTI) do Hospital Vila Nova Star, na zona sul da capital paulista. Segundo a defesa, ele está em estado…",
-   "link": "https://oantagonista.com.br/brasil/milton-leite-esta-internado-na-uti-sob-custodia-policial/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/Milton-Leite-maior.png",
-   "data": "2026-12-27T10:15:06-03:00"
   },
   {
    "id": "4bfa5be376c1",
@@ -308,33 +371,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/27092929/Janones-960x540.jpeg",
    "data": "2026-12-27T09:54:42-03:00"
-  },
-  {
-   "id": "37585cb18790",
-   "titulo": "Flávio e advogado investigado pela PF curtiram Roland Garros",
-   "resumo": "O senador Flávio Bolsonaro (PL-RJ) e o advogado Willer Tomaz viajaram juntos à Europa em maio de 2025, com passagem por Paris e Mônaco, publica O Globo. A viagem, que incluiu uma ida a jogos de Roland Garros, integra o conjunto de deslocame…",
-   "link": "https://oantagonista.com.br/brasil/flavio-e-advogado-investigado-pela-pf-curtiram-roland-garros/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Opera-Instantaneo_2026-10-20_202922_oglobo.globo_.com-1.png",
-   "data": "2026-12-27T09:44:20-03:00"
-  },
-  {
-   "id": "f607a56e3d98",
-   "titulo": "MST convoca mobilização em apoio ao regime de Cuba",
-   "resumo": "O Movimento dos Trabalhadores Rurais Sem Terra (MST) convocou organizações populares a promover uma campanha internacional em defesa de Cuba, diante das ameaças americanas de invadir a ilha. A iniciativa, anunciada neste domingo, 27, nas re…",
-   "link": "https://oantagonista.com.br/brasil/mst-convoca-mobilizacao-em-apoio-ao-regime-de-cuba/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/07/mst-plantccca7acc83o-cristianomariz-1.jpg",
-   "data": "2026-12-27T08:58:46-03:00"
-  },
-  {
-   "id": "0f39f8bf101f",
-   "titulo": "Janones celebra decisão contra jornalista e ameaça novos processos",
-   "resumo": "O deputado federal André Janones (Rede-MG) comemorou neste sábado, 26, uma decisão liminar contra o jornalista Luiz Megale e a TV Bandeirantes. A medida, segundo o parlamentar, determinou a retirada de um vídeo em que Megale o chamou de “ag…",
-   "link": "https://oantagonista.com.br/brasil/janones-celebra-decisao-contra-jornalista-e-ameaca-novos-processos/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Janones-convoca-e1795286900992.png",
-   "data": "2026-12-27T08:35:53-03:00"
   },
   {
    "id": "10fee9de352c",
@@ -454,15 +490,6 @@
    "data": "2026-12-26T11:06:27-03:00"
   },
   {
-   "id": "a358bd804640",
-   "titulo": "Governo Lula encomenda pesquisa sobre saída de governador do Piauí para assumir MEC",
-   "resumo": "Pesquisas do governo Lula e de aliados de Rafael Fonteles apresentam resultados divergentes sobre possível renúncia para assumir MEC.",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-pesquisa-saida-governador-piaui-para-assumir-mec/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/26103548/lula-pesquisa-saida-governador-piaui-para-assumir-mec-960x540.jpg",
-   "data": "2026-12-26T10:44:01-03:00"
-  },
-  {
    "id": "d7278cb5560e",
    "titulo": "Datafolha: 40% consideram ruim ou péssimo o trabalho dos ministros do STF",
    "resumo": "",
@@ -481,24 +508,6 @@
    "data": "2026-12-26T00:00:00-03:00"
   },
   {
-   "id": "92b05860f49e",
-   "titulo": "Pedido de Gonet para tirar Mendonça do Master provoca reação na opinião pública",
-   "resumo": "Pedido de Gonet para afastar Mendonça da relatoria do Master provoca críticas de parlamentares e analistas.",
-   "link": "https://www.gazetadopovo.com.br/republica/pedido-de-gonet-para-tirar-mendonca-do-master-provoca-reacao-nas-redes/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/25185013/Gonet-nao-cita-lei-ou-Constituicao-para-justificar-a-saida-de-Mendonca-do-caso-Master-1-960x540.jpg",
-   "data": "2026-12-25T21:41:57-03:00"
-  },
-  {
-   "id": "73d380db8f92",
-   "titulo": "Fachin analisa pedido de Paulo Gonet para assumir relatoria do caso Master",
-   "resumo": "Presidente do STF, Edson Fachin analisa pedido de Paulo Gonet para assumir relatoria do caso Master no lugar de André Mendonça. Entenda o impacto no tribunal.",
-   "link": "https://www.gazetadopovo.com.br/republica/fachin-analisa-pedido-de-paulo-gonet-para-assumir-relatoria-do-caso-master/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/25194158/Fachin-volta-a-falar-em-serenidade-ao-abordar-pedido-de-Gonet-para-assumir-o-caso-Master-1-960x540.jpg",
-   "data": "2026-12-25T19:41:52-03:00"
-  },
-  {
    "id": "d382dcc36b3b",
    "titulo": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
    "resumo": "",
@@ -508,15 +517,6 @@
    "data": "2026-12-25T13:51:47-03:00"
   },
   {
-   "id": "ddb5055d1909",
-   "titulo": "Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico'",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/ko03RrOBvEwUR9wXhkWazq6SYeY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/A/4763TTTmWMndwHwBxNHA/55712386851-6c4aae2937-k.jpg",
-   "data": "2026-12-25T12:29:44-03:00"
-  },
-  {
    "id": "a033a4001fd2",
    "titulo": "GDF cria estatal para administrar reestruturação do BRB",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/a…",
@@ -524,15 +524,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-25T12:01:00-03:00"
-  },
-  {
-   "id": "55572a086711",
-   "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0…",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
-   "fonte": "Agência Brasil",
-   "imagem": "",
-   "data": "2026-12-24T21:25:00-03:00"
   }
  ]
 }
