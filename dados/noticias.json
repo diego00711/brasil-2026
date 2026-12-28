@@ -1,8 +1,62 @@
 {
- "atualizado": "2026-12-27T21:56:56.386061-03:00",
+ "atualizado": "2026-12-28T04:58:44.482634-03:00",
  "total": 58,
  "fontes_com_falha": [],
  "noticias": [
+  {
+   "id": "60c8a7288813",
+   "titulo": "Trump anuncia ataque dos EUA a Cuba",
+   "resumo": "Presidente norte-americano afirma que ofensiva militar visa a eliminar \"programa ofensivo de drones e mísseis\" cubano",
+   "link": "https://www.poder360.com.br/poder-internacional/trump-anuncia-ataque-dos-eua-a-cuba/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/trump-cuba-ataque-x.png",
+   "data": "2026-12-28T04:54:19-03:00"
+  },
+  {
+   "id": "e2efba219a37",
+   "titulo": "Ministro Fachin encerra inquérito das fake news mas mantém investigações abertas",
+   "resumo": "Ministro Edson Fachin arquiva o inquérito das fake news, mas legado de Moraes segue em 104 desdobramentos que serão analisados individualmente pelo STF.",
+   "link": "https://www.gazetadopovo.com.br/republica/ministro-fachin-encerra-inquerito-das-fake-news-mas-mantem-investigacoes-abertas/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/28012802/sigilo-inquerito-fake-news-blinda-abusos-moraes-960x540.jpg",
+   "data": "2026-12-28T01:27:57-03:00"
+  },
+  {
+   "id": "2c58e3359b67",
+   "titulo": "Trump diz que limitar chips à China pode levar à 3ª Guerra Mundial",
+   "resumo": "Em mensagem a congressistas, republicano vê ofensiva contra Taiwan como “inevitável” e pede reunião de emergência",
+   "link": "https://www.poder360.com.br/poder-internacional/trump-diz-que-limitar-chips-a-china-pode-levar-a-3a-guerra-mundial/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T23:35:47-03:00"
+  },
+  {
+   "id": "335f46dc2e27",
+   "titulo": "Trump violará lei se atacar Cuba sem aval, dizem congressistas dos EUA",
+   "resumo": "Democratas e republicanos dizem nas redes sociais temer que um ataque à ilha arraste o país para outra guerra de alto custo",
+   "link": "https://www.poder360.com.br/poder-internacional/trump-violara-lei-se-atacar-cuba-sem-aval-dizem-congressistas-dos-eua/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/post-jeffreis.png",
+   "data": "2026-12-27T22:54:02-03:00"
+  },
+  {
+   "id": "fdad1f9d8a25",
+   "titulo": "Astronautas instalam bomba reserva na Estação Espacial Internacional",
+   "resumo": "Anil Menon e Joshua Kutryk concluíram etapa em 6 horas e 9 minutos; conserto do sistema de refrigeração exige nova saída",
+   "link": "https://www.poder360.com.br/poder-internacional/astronautas-instalam-bomba-reserva-na-estacao-espacial-internacional/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-27T22:46:24-03:00"
+  },
+  {
+   "id": "b4c9229b041b",
+   "titulo": "Flávio critica projeto de petista para tirar notas de R$ 50 a R$ 200",
+   "resumo": "Senador vê tentativa de controlar finanças da população; proposta de Paulo Teixeira mantém cédulas de até R$ 20",
+   "link": "https://www.poder360.com.br/poder-congresso/flavio-critica-projeto-de-petista-para-tirar-notas-de-r-50-a-r-200/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/niLDkdgS9dE/hqdefault.jpg",
+   "data": "2026-12-27T21:57:03-03:00"
+  },
   {
    "id": "a3672180a5b7",
    "titulo": "Inquérito das fake news acaba, mas deixa legado de Moraes em mais de 100 procedimentos para 2027",
@@ -67,15 +121,6 @@
    "data": "2026-12-27T20:30:19-03:00"
   },
   {
-   "id": "964e4587d219",
-   "titulo": "Santa Catarina tem 2º tsunami meteorológico em 3 dias",
-   "resumo": "Água atinge banhistas e pertences na Praia do Cardoso, em Laguna, no início da tarde de sábado (26.dez)",
-   "link": "https://www.poder360.com.br/poder-brasil/santa-catarina-tem-2o-tsunami-meteorologico-em-3-dias/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T20:11:42-03:00"
-  },
-  {
    "id": "04197c2c6e54",
    "titulo": "Fachin vê risco de “turbulência institucional” com impeachment no STF",
    "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin (foto), afirmou que a abertura de processos de impeachment contra ministros da Corte pode provocar uma crise institucional grave no país. Em entrevista a O Globo, ele disse que o …",
@@ -85,24 +130,6 @@
    "data": "2026-12-27T20:07:31-03:00"
   },
   {
-   "id": "c8d807f34170",
-   "titulo": "André Janones diz que “Band” e jornalista “acabaram de se fuder”",
-   "resumo": "Congressista afirmou ter obtido uma liminar para retirar do ar um vídeo em que o apresentador Luiz Megale o chama de “agressor de mulheres”",
-   "link": "https://www.poder360.com.br/poder-congresso/janones-diz-ter-liminar-para-retirar-video-de-jornalista-da-band/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/Andre-Janones-tweet-sobre-Luiz-Megale.png",
-   "data": "2026-12-27T19:53:38-03:00"
-  },
-  {
-   "id": "ff0c8481135c",
-   "titulo": "Adiamento da reforma prorroga CNPJ técnico para março",
-   "resumo": "Mudança beneficia autônomos de alta renda; nanoempreendedores, produtores rurais e caminhoneiros ficam para 2029",
-   "link": "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-prorroga-cnpj-tecnico-para-marco/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T19:43:23-03:00"
-  },
-  {
    "id": "a91478d61c18",
    "titulo": "O balanço da saidinha de fim de ano em SP",
    "resumo": "A Polícia Militar de São Paulo registrou 420 descumprimentos das condições da saída temporária de fim de ano, a chamada saidinha, e prendeu em flagrante outros 12 detentos suspeitos de cometer crimes. Os números constam de balanço parcial d…",
@@ -110,24 +137,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2025/12/54997491677_489438c27a_k.jpg",
    "data": "2026-12-27T19:39:36-03:00"
-  },
-  {
-   "id": "81c86c6e5169",
-   "titulo": "Entenda por que a jogadora Letícia Villar foi presa na Rússia",
-   "resumo": "Campeã de futebol de areia foi condenada a 5 anos e 2 meses de prisão depois de entrar no país com pouco mais de 6 gramas de haxixe",
-   "link": "https://www.poder360.com.br/poder-internacional/entenda-por-que-a-jogadora-leticia-villar-foi-presa-na-russia/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T19:34:02-03:00"
-  },
-  {
-   "id": "a6db1e375d57",
-   "titulo": "Funk tem 5 dos 10 artistas mais ouvidos no Spotify no Brasil em 2026",
-   "resumo": "MC Ryan SP lidera lista, seguido por Henrique & Juliano e Panda; Bad Bunny fica em 1º lugar no mundo",
-   "link": "https://www.poder360.com.br/poder-cultura/funk-tem-5-dos-10-artistas-mais-ouvidos-no-spotify-no-brasil-em-2026/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-27T19:17:01-03:00"
   },
   {
    "id": "40d7dba66547",
@@ -443,15 +452,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2021/09/07230235/96456b46-7355-11e9-bfb2-00505697492c-wp-960x540.jpg",
    "data": "2026-12-26T14:29:06-03:00"
-  },
-  {
-   "id": "0210f858eda6",
-   "titulo": "Fachin pede que Mendonça se manifeste sobre pedido da PGR para afastá-lo do caso Master",
-   "resumo": "PGR pede afastamento de André Mendonça do caso Master, mas Fachin decide ouvir o ministro antes de analisar a solicitação de Paulo Gonet.",
-   "link": "https://www.gazetadopovo.com.br/republica/fachin-pede-mendonca-manifeste-pedido-pgr-afasta-master/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/26122942/fachin-pede-mendonca-manifeste-pedido-pgr-afasta-master-960x540.jpg",
-   "data": "2026-12-26T14:20:39-03:00"
   },
   {
    "id": "ea646dbe4658",
