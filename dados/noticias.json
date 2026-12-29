@@ -1,88 +1,430 @@
 {
- "atualizado": "2026-12-28T15:54:49.467286-03:00",
+ "atualizado": "2026-12-28T23:19:44.853908-03:00",
  "total": 57,
  "fontes_com_falha": [],
  "noticias": [
   {
+   "id": "27ef667b8117",
+   "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil",
+   "resumo": "Cargos exigem ensino médio ou graduação em qualquer área; inscrições vão de 4 de janeiro a 4 de fevereiro de 2027",
+   "link": "https://www.poder360.com.br/poder-brasil/banco-central-abre-concurso-com-150-vagas-e-salarios-de-ate-r-20-mil/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-28T23:17:37-03:00"
+  },
+  {
+   "id": "60297ef48510",
+   "titulo": "Moraes proíbe Malafaia de visitar Bolsonaro na prisão domiciliar",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF) , negou, nesta segunda-feira, 28, um pedido de autorização para que o pastor Silas Malafaia visite o ex-presidente Jair Bolsonaro , que cumpre prisão domiciliar. O magistrado…",
+   "link": "https://revistaoeste.com/politica/moraes-proibe-malafaia-de-visitar-bolsonaro-na-prisao-domiciliar/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/08/09092025-pzzb1332.jpg",
+   "data": "2026-12-28T23:15:36-03:00"
+  },
+  {
+   "id": "844c24c9d644",
+   "titulo": "Nenhuma CPI foi instalada na Câmara durante a gestão de Hugo Motta",
+   "resumo": "Durante a gestão de Hugo Motta (Republicanos-PB) à frente da presidência da Câmara dos Deputados , desde fevereiro de 2025, não foi aberta nenhuma Comissão Parlamentar de Inquérito (CPI). A opção por não instalar comissões de investigação e…",
+   "link": "https://revistaoeste.com/politica/nenhuma-cpi-foi-instalada-na-camara-durante-a-gestao-de-hugo-motta/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/10/motta_discurso.jpeg",
+   "data": "2026-12-28T23:13:14-03:00"
+  },
+  {
+   "id": "bf87c6dde4d6",
+   "titulo": "41.774 clientes da Light estão sem luz no Rio de Janeiro",
+   "resumo": "Capital concentra 36.738 unidades sem energia; Copacabana e Ipanema reúnem cerca de 21.000, segundo a concessionária",
+   "link": "https://www.poder360.com.br/poder-energia/41-774-clientes-da-light-estao-sem-luz-no-estado-do-rio/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-28T22:41:43-03:00"
+  },
+  {
+   "id": "1abae73858d6",
+   "titulo": "Alcolumbre autoriza Senado a bancar viagem de Marcos Pontes à Noruega no Carnaval",
+   "resumo": "O presidente do Senado, Davi Alcolumbre (União-AP), autorizou o uso de recursos da Casa para custear uma viagem do senador Astronauta Marcos Pontes (PL-SP) à Noruega durante o Carnaval de 2027. A autorização, assinada no dia 23 de dezembro,…",
+   "link": "https://oantagonista.com.br/brasil/alcolumbre-autoriza-senado-a-bancar-viagem-de-marcos-pontes-a-noruega-no-carnaval/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/marcos-pontes-e-alcolumbre-1.jpg",
+   "data": "2026-12-28T22:40:40-03:00"
+  },
+  {
+   "id": "286d65b6a625",
+   "titulo": "Sarney está estável e pode deixar a UTI, diz assessoria",
+   "resumo": "Ex-presidente, de 96 anos, está no Sírio-Libanês, em São Paulo, para tratar broncopneumonia e infecção urinária",
+   "link": "https://www.poder360.com.br/poder-gente/sarney-esta-estavel-e-pode-deixar-a-uti-diz-assessoria/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-28T22:32:44-03:00"
+  },
+  {
+   "id": "66cbec50c563",
+   "titulo": "Lula sai em defesa de Cuba e classifica ações dos EUA como ‘inaceitáveis’",
+   "resumo": "O presidente Luiz Inácio Lula da Silva classificou como \"inaceitáveis\" os ataques militares dos Estados Unidos contra Cuba, em carta encaminhada aos membros do Conselho de Segurança da Organização das Nações Unidas (ONU) nesta segunda-feira…",
+   "link": "https://revistaoeste.com/politica/lula-sai-em-defesa-de-cuba-e-classifica-acoes-dos-eua-como-inaceitaveis/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/04/lula-cuba-alemanha.jpg",
+   "data": "2026-12-28T22:30:21-03:00"
+  },
+  {
+   "id": "035435345f30",
+   "titulo": "Brasil, Canadá e México pedem que EUA evitem novas ofensivas em Cuba",
+   "resumo": "Governos defendem soberania da ilha, proteção de civis e acesso à ajuda humanitária; oferecem apoio ao diálogo",
+   "link": "https://www.poder360.com.br/poder-internacional/brasil-canada-e-mexico-pedem-que-eua-evitem-novas-ofensivas-em-cuba/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-28T22:27:04-03:00"
+  },
+  {
+   "id": "b03549cdc95e",
+   "titulo": "Brasil, Canadá e México criticam ataque dos EUA a Cuba, mas não mencionam ditadura",
+   "resumo": "Os governos do Brasil, do Canadá e do México divulgaram, nesta segunda-feira, 28, uma declaração conjunta na qual manifestaram “profunda preocupação” com os ataques militares dos Estados Unidos a Cuba. O documento defende a soberania da ilh…",
+   "link": "https://revistaoeste.com/politica/brasil-canada-e-mexico-criticam-ataque-dos-eua-a-cuba-mas-nao-mencionam-ditadura/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/07/image-2026-07-20-121204.jpg",
+   "data": "2026-12-28T22:23:11-03:00"
+  },
+  {
+   "id": "47662a923ddd",
+   "titulo": "“Deputado príncipe” acusa governos do PT de legitimar ditadura cubana",
+   "resumo": "O presidente da Comissão de Relações Exteriores e de Defesa Nacional (Credn) da Câmara dos Deputados, Luiz Philippe de Orleans e Bragança (PL-SP), divulgou nesta segunda-feira, 28, uma nota em que repudia a postura do governo Lula (PT) dian…",
+   "link": "https://oantagonista.com.br/brasil/deputado-principe-acusa-governos-do-pt-de-legitimar-ditadura-cubana/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/luiz-philipe-1.jpg",
+   "data": "2026-12-28T22:19:30-03:00"
+  },
+  {
+   "id": "48d19b936bb3",
+   "titulo": "Leia a íntegra da carta de Lula sobre o ataque dos EUA a Cuba",
+   "resumo": "No texto, Lula classificou a ação como “inaceitável” e disse que Trump “afronta” paz na América Latina e Caribe",
+   "link": "https://www.poder360.com.br/poder-governo/leia-a-integra-da-carta-de-lula-sobre-o-ataque-dos-eua-a-cuba/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-28T22:18:34-03:00"
+  },
+  {
+   "id": "c7252cbad665",
+   "titulo": "Embaixador de Cuba no Brasil chama EUA de “Estado delinquente” e promete resistência",
+   "resumo": "Embaixador Víctor Manuel Cairo afirmou que Cuba é “amante da paz”, mas “não renunciará ao seu direito soberano de se defender”.",
+   "link": "https://www.gazetadopovo.com.br/republica/embaixador-de-cuba-no-brasil-chama-eua-de-estado-delinquente-e-promete-resistencia/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/28220110/embaixador-de-cuba-no-brasil-960x540.jpg",
+   "data": "2026-12-28T22:17:29-03:00"
+  },
+  {
+   "id": "3eb6b57e8b27",
+   "titulo": "Com Cuba, Trump soma operações militares em 8 países no 2º mandato",
+   "resumo": "Lista inclui captura de Maduro na Venezuela, bombardeio de instalações nucleares no Irã e ações contra grupos armados",
+   "link": "https://www.poder360.com.br/poder-internacional/com-cuba-trump-soma-operacoes-militares-em-8-paises-no-2o-mandato/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/Trump-atacou-8-paises-desde-2025-scaled.png",
+   "data": "2026-12-28T22:13:11-03:00"
+  },
+  {
+   "id": "3c9896b1aaa1",
+   "titulo": "Lula terá “tranquilidade maior para governar”, diz Kassab",
+   "resumo": "Futuro ministro das Cidades cita convite a Trabuco e aproximação com o PSD como sinais de uma gestão mais ampla",
+   "link": "https://www.poder360.com.br/poder-governo/lula-tera-tranquilidade-maior-para-governar-diz-kassab/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-28T21:47:48-03:00"
+  },
+  {
+   "id": "790ed040e3db",
+   "titulo": "Kassab vê Motta perto da reeleição e Alcolumbre favorito no Senado",
+   "resumo": "Futuro ministro das Cidades diz que Tereza Cristina pode ganhar força se Rogério Marinho não demonstrar ter 41 votos",
+   "link": "https://www.poder360.com.br/poder-congresso/kassab-ve-motta-perto-da-reeleicao-e-alcolumbre-favorito-no-senado/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-28T21:44:46-03:00"
+  },
+  {
+   "id": "16342530ac2c",
+   "titulo": "Lula critica ofensiva dos EUA contra Cuba para pautar defesa da soberania",
+   "resumo": "Lula utiliza o ataque dos EUA a Cuba para criticar a ingerência americana e reforçar a narrativa de defesa da soberania regional na América Latina.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-critica-ofensiva-dos-eua-contra-cuba-para-pautar-defesa-da-soberania/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/28213117/lula-com-celso-amorim-foto-fabio-rodrigues-pozzebom-agencia-brasil-960x540.jpg",
+   "data": "2026-12-28T21:31:14-03:00"
+  },
+  {
+   "id": "e92f8b98aef7",
+   "titulo": "Como são os gabinetes mais disputados do Congresso por deputados e senadores",
+   "resumo": "Saiba como são os gabinetes mais disputados do Congresso e por que as salas viram moeda de troca em Brasília. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/como-sao-os-gabinetes-mais-disputados-do-congresso-por-deputados-e-senadores/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04171033/Imagens-Senado-06-1-960x540.jpg",
+   "data": "2026-12-28T21:29:00-03:00"
+  },
+  {
+   "id": "acf0f0175886",
+   "titulo": "Casas Bahia acumula prejuízo de R$ 16,2 bilhões até outubro",
+   "resumo": "Em recuperação judicial, varejista registra perda de R$ 661,2 milhões no mês, 63,6% menor que em setembro",
+   "link": "https://www.poder360.com.br/poder-economia/casas-bahia-acumula-prejuizo-de-r-162-bilhoes-ate-outubro/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-28T21:27:25-03:00"
+  },
+  {
+   "id": "5e738274fd8b",
+   "titulo": "Cuba já vive uma guerra, diz embaixador cubano sobre embargo dos EUA",
+   "resumo": "País foi atacado pelos Estados Unidos na madrugada desta 2ª feira (28.dez); medidas econômicas foram impostas há 64 anos",
+   "link": "https://www.poder360.com.br/poder-internacional/cuba-ja-vive-uma-guerra-diz-embaixador-cubano-sobre-embargo-dos-eua/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/trump-cuba-ataque-x.png",
+   "data": "2026-12-28T21:24:26-03:00"
+  },
+  {
+   "id": "db793c14d4f0",
+   "titulo": "Lula sobe o tom e cobra reação urgente da ONU sobre ataque dos EUA contra Cuba",
+   "resumo": "Em carta ao Conselho de Segurança da ONU, Lula classifica como \"inaceitável\" a operação militar dos EUA contra Cuba.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-sobe-o-tom-e-cobra-reacao-urgente-da-onu-sobre-ataque-dos-eua-contra-cuba/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/28203408/lula-onu-cuba-960x540.jpg",
+   "data": "2026-12-28T21:00:14-03:00"
+  },
+  {
+   "id": "c067f7e2560f",
+   "titulo": "Governo federal gastou mais de R$ 2 bilhões com viagens em 2026",
+   "resumo": "Neste ano, o governo federal gastou R$ 2,03 bilhões em viagens de servidores e comissionados, de acordo com dados do Portal de Transparência. Foram 714,2 mil viagens, sendo 88% do valor pago com viagens nacionais e 12% internacionais. Leia …",
+   "link": "https://revistaoeste.com/politica/governo-federal-gastou-mais-de-r-2-bilhoes-com-viagens-em-2026/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Airbus_A319_VC-01_FAB2101.jpg",
+   "data": "2026-12-28T20:59:45-03:00"
+  },
+  {
+   "id": "30a9ec3bc6b8",
+   "titulo": "Itamaraty apoia pedido de Cuba à ONU e condena ofensiva de Trump",
+   "resumo": "O governo do presidente Luiz Inácio Lula da Silva manifestou nesta segunda-feira, 28, apoio ao pedido de Cuba para a realização de uma reunião de emergência do Conselho de Segurança da Organização das Nações Unidas (ONU) . A solicitação oco…",
+   "link": "https://revistaoeste.com/politica/itamaraty-apoia-pedido-de-cuba-a-onu-e-condena-ofensiva-de-trump/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/01/IMAGE-2026-01-10-182846.jpg",
+   "data": "2026-12-28T20:54:28-03:00"
+  },
+  {
+   "id": "02b067660763",
+   "titulo": "Moraes nega redução da pena de Daniel Silveira com base na Lei da Dosimetria",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), negou nesta segunda-feira, 28, um pedido da defesa do ex-deputado federal Daniel Silveira para reduzir sua pena de 8 anos e 9 meses para 5 anos e 3 meses de prisão com base …",
+   "link": "https://oantagonista.com.br/brasil/moraes-nega-reducao-da-pena-de-daniel-silveira-com-base-na-lei-da-dosimetria/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2024/04/Daniel-Silveira.jpg",
+   "data": "2026-12-28T20:45:47-03:00"
+  },
+  {
+   "id": "7425bbdd2100",
+   "titulo": "O dinheiro que governos do PT repassaram a Cuba",
+   "resumo": "Nesta segunda-feira, 28, os Estados Unidos atacaram um estaleiro no Porto de Havana . Mesmo com o discurso de destruir base de mísseis e drones que poderiam ser usados contra o território norte-americano, o governo do presidente Luiz Inácio…",
+   "link": "https://revistaoeste.com/politica/o-dinheiro-que-governos-do-pt-repassaram-a-cuba/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/01/Cuba.jpg",
+   "data": "2026-12-28T20:17:52-03:00"
+  },
+  {
+   "id": "afdf64df7355",
+   "titulo": "Moraes nega pedido de Daniel Silveira para reduzir pena com base na Lei da Dosimetria",
+   "resumo": "Moraes rejeita redução de pena de Daniel Silveira por entender que crimes não se enquadram na Lei da Dosimetria.",
+   "link": "https://www.gazetadopovo.com.br/republica/moraes-nega-pedido-de-daniel-silveira-para-reduzir-pena-com-base-na-lei-da-dosimetria/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/17165425/daniel-silveira-960x540.jpg",
+   "data": "2026-12-28T20:10:06-03:00"
+  },
+  {
+   "id": "b9b142b523bd",
+   "titulo": "Em comunicado, Brasil, Canadá e México defendem a soberania e a integridade territorial de Cuba",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/28/em-comunicado-brasil-canada-e-mexico-defendem-a-soberania-e-a-integridade-territorial-de-cuba.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/zfwJxOXL3XLlHQxcs0nGiiTTYlk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/T/JrxJAKQ8WkGQo3NP0qMw/captura-de-tela-2026-12-28-204710.png",
+   "data": "2026-12-28T20:08:42-03:00"
+  },
+  {
+   "id": "e9c2dbe82b50",
+   "titulo": "Em carta, Lula cobra reunião do Conselho de Segurança da ONU após ataque a Cuba",
+   "resumo": "O presidente Lula (PT) defendeu nesta segunda-feira, 28, em carta aberta aos países membros permanentes do Conselho de Segurança das Nações Unidas (ONU), a realização urgente de uma reunião do órgão após a ofensiva militar dos Estados Unido…",
+   "link": "https://oantagonista.com.br/brasil/em-carta-lula-cobra-reuniao-do-conselho-de-seguranca-da-onu-apos-ataque-a-cuba/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Lula-em-live.png",
+   "data": "2026-12-28T19:51:41-03:00"
+  },
+  {
+   "id": "43b18e6d47d7",
+   "titulo": "Em carta ao Conselho de Segurança da ONU, Lula diz que ataques dos EUA contra Cuba são 'inaceitáveis'",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/28/lula-carta-onu-ataques-eua-cuba.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/Pvi8uYld2FDKo61-lvWI83S9roo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/b/diyRwHRaGDp9OzXleeRQ/2026-12-15t235519z-216226588-rc2n8payb77l-rtrmadp-3-g20-summit.jpg",
+   "data": "2026-12-28T19:48:23-03:00"
+  },
+  {
+   "id": "e049b7dd7b1a",
+   "titulo": "Moraes reduz em mais 15 dias pena de Garnier por trabalho na prisão",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), homologou a remição de mais 15 dias da pena do ex-comandante da Marinha Almir Garnier Santos, em razão de atividades laborais realizadas entre setembro e novembro deste ano.…",
+   "link": "https://oantagonista.com.br/brasil/moraes-reduz-em-mais-15-dias-pena-de-garnier-por-trabalho-na-prisao/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2025/06/Captura-de-Tela-2025-06-10-as-09.26.35.png",
+   "data": "2026-12-28T19:42:49-03:00"
+  },
+  {
+   "id": "46ea4f787dc8",
+   "titulo": "“Hoje é Cuba, amanhã quem pode ser?”, diz embaixador cubano",
+   "resumo": "O embaixador de Cuba no Brasil, Víctor Cairo, questionou quais países poderão ser alvo de futuras ações dos Estados Unidos após a ofensiva militar contra a ilha. Durante uma coletiva de imprensa nesta segunda-feira, 28, na Embaixada de Cuba…",
+   "link": "https://oantagonista.com.br/brasil/hoje-e-cuba-amanha-quem-pode-ser-diz-embaixador-cubano/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/foto-canva-2026-12-28T193055.366.png",
+   "data": "2026-12-28T19:32:42-03:00"
+  },
+  {
+   "id": "8c39cc8f457d",
+   "titulo": "Brasil enviará ajuda humanitária a Cuba se solicitado, diz Padilha",
+   "resumo": "O ministro da Saúde, Alexandre Padilha, afirmou nesta segunda-feira, 28, que o governo Lula (PT) enviará ajuda humanitária a Cuba, após a ofensiva militar dos Estados Unidos contra a ilha, caso seja acionado pela Organização Pan-Americana d…",
+   "link": "https://oantagonista.com.br/brasil/brasil-enviara-ajuda-humanitaria-a-cuba-se-solicitado-diz-padilha/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/Alexandre-Padilha.png",
+   "data": "2026-12-28T19:28:06-03:00"
+  },
+  {
+   "id": "ec0647fbf0ad",
+   "titulo": "De “irmão” a aliado diplomático: a relação entre Lula e o ditador de Cuba",
+   "resumo": "Lula retormou laços diplomáticos com Cuba em seu terceiro mandato e reforçou críticas contra sanções dos EUA à ilha.",
+   "link": "https://www.gazetadopovo.com.br/republica/de-irmao-a-aliado-diplomatico-a-relacao-entre-lula-e-o-ditador-de-cuba/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/28191735/lula-diaz-canel-cuba-960x540.jpg",
+   "data": "2026-12-28T19:21:17-03:00"
+  },
+  {
+   "id": "b07b22596424",
+   "titulo": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi 'violação injustificada' e fala em 'tentativa de assassinato de uma nação'",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/28/embaixador-de-cuba-no-brasil-diz-que-ataque-dos-eua-foi-violacao-injustificada-e-fala-em-tentativa-de-assassinato-de-uma-nacao.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/lSNOXJhQgmGsEl2YdLw8xGu2zSQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/p/JZkJRiS2KrdUNAzCBYaw/d1752-lu-embaixada-cuba-jn-28122026-frame-70742.jpeg",
+   "data": "2026-12-28T18:21:22-03:00"
+  },
+  {
+   "id": "1488a0436018",
+   "titulo": "Sanderson diz que cubanos serão libertados após ataque dos EUA",
+   "resumo": "O deputado federal Sanderson (PL-RS) comemorou os ataques militares dos Estados Unidos contra Cuba e afirmou que a ofensiva pode abrir caminho para a libertação da população cubana do atual regime político. Em publicação nas redes sociais n…",
+   "link": "https://oantagonista.com.br/brasil/sanderson-diz-que-cubanos-serao-libertados-apos-ataque-dos-eua/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/sanderson-1.jpg",
+   "data": "2026-12-28T18:20:46-03:00"
+  },
+  {
+   "id": "953f28aeb979",
+   "titulo": "Foro de São Paulo articula reunião extraordinária sobre Cuba e PT vai enviar comitiva a Havana",
+   "resumo": "Foro de São Paulo prepara reunião de apoio a Cuba, enquanto comitiva do PT mantém viagem a Havana em janeiro.",
+   "link": "https://www.gazetadopovo.com.br/republica/foro-de-sao-paulo-articula-reuniao-extraordinaria-sobre-cuba-e-pt-vai-enviar-comitiva-a-havana/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/28175936/15333b0ba09cae6a2a5c2dff0b6c2bd15ce1d638-960x540.jpg",
+   "data": "2026-12-28T18:02:30-03:00"
+  },
+  {
+   "id": "56cd9da48e1f",
+   "titulo": "Os desafios de Fachin no comando do STF em 2027",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, começa 2027 com nove meses para tentar conter os conflitos entre ministros, estabelecer regras de conduta para os magistrados e conduzir os desdobramentos do caso Banco Master. O…",
+   "link": "https://revistaoeste.com/politica/os-desafios-de-fachin-no-comando-do-stf-em-2027/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/10/fachin_stf_pf.jpeg",
+   "data": "2026-12-28T17:45:30-03:00"
+  },
+  {
+   "id": "7f003a26aff1",
+   "titulo": "Lula usa ataque dos EUA a Cuba para reforçar discurso de defesa contra “inimigo externo”",
+   "resumo": "O governo Lula condenou o ataque americano a Cuba nesta segunda-feira e reforçou o discurso de soberania contra o inimigo externo.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-usa-ataque-dos-eua-a-cuba-para-reforcar-discurso-de-defesa-contra-inimigo-externo/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/25170717/lula-com-celso-amorim-foto-fabio-rodrigues-pozzebom-agencia-brasil-960x540.jpg",
+   "data": "2026-12-28T17:29:56-03:00"
+  },
+  {
+   "id": "ce1623e69700",
+   "titulo": "Veja quais são as prioridades do governo Lula no Congresso em 2027",
+   "resumo": "Os trabalhos no Congresso Nacional serão retomados em 1º de fevereiro de 2027, com a posse de novos eleitos e a eleição das presidências da Câmara e do Senado. Todavia, o ritmo efetivo das votações só deve ser retomado a partir do dia 15, d…",
+   "link": "https://revistaoeste.com/politica/veja-quais-sao-as-prioridades-do-governo-lula-no-congresso-em-2027/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/mandado-de-injuncao-a61-3.webp",
+   "data": "2026-12-28T17:26:47-03:00"
+  },
+  {
+   "id": "4cb2af484e28",
+   "titulo": "Novo repudia “hipocrisia” de quem condena ataque dos EUA a Cuba",
+   "resumo": "A bancada do Novo no Congresso Nacional divulgou nesta segunda-feira, 28, uma nota em que repudia a ditadura cubana e acusa de “hipocrisia” aqueles que invocam o direito internacional para condenar a ofensiva militar dos Estados Unidos cont…",
+   "link": "https://oantagonista.com.br/brasil/novo-repudia-hipocrisia-de-quem-condena-ataque-dos-eua-a-cuba/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Gilson_Marques-scaled.jpg",
+   "data": "2026-12-28T17:07:48-03:00"
+  },
+  {
+   "id": "fbc112e192ac",
+   "titulo": "MST convoca “atos de solidariedade” a Cuba",
+   "resumo": "O Movimento dos Trabalhadores Rurais Sem Terra (MST) convocou nesta segunda-feira, 28, sua militância a participar de manifestações em apoio a Cuba, após a ofensiva militar dos Estados Unidos contra a ilha. Um dos líderes do movimento, João…",
+   "link": "https://oantagonista.com.br/brasil/mst-convoca-atos-de-solidariedade-a-cuba/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-tela-2026-12-28-170413.png",
+   "data": "2026-12-28T16:52:19-03:00"
+  },
+  {
+   "id": "42b4d95ce55e",
+   "titulo": "Luiz Philippe: operação em Cuba ‘expõe a falência da política externa de Lula’",
+   "resumo": "O deputado federal Luiz Philippe de Orleans e Bragança (PL-SP), presidente da Comissão de Relações Exteriores e de Defesa Nacional da Câmara, afirmou nesta segunda-feira, 28, que a operação militar dos Estados Unidos contra Cuba expõe a fal…",
+   "link": "https://revistaoeste.com/politica/luiz-philippe-operacao-em-cuba-expoe-a-falencia-da-politica-externa-de-lula/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/12/lula-miguel-diaz-stuckert-16-set-2023-848x477-1.jpeg",
+   "data": "2026-12-28T16:40:38-03:00"
+  },
+  {
+   "id": "b39b71900ef7",
+   "titulo": "Fachin propõe proibir que ministros do STF derrubem decisões de colegas",
+   "resumo": "Segundo Fachin, medidas cautelares concedidas por ministros terão de entrar em pauta em até cinco dias corridos para análise do colegiado.",
+   "link": "https://www.gazetadopovo.com.br/republica/fachin-propoe-proibir-que-ministros-do-stf-derrubem-decisoes-de-colegas/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/16171448/fachin-stf-960x540.jpg",
+   "data": "2026-12-28T16:36:15-03:00"
+  },
+  {
+   "id": "6577453dd194",
+   "titulo": "Direita brasileira celebra ataque dos EUA à ditadura cubana e critica reação do governo Lula",
+   "resumo": "Sóstenes Cavalcante defendeu a ajuda externa para libertar Cuba, enquanto outros parlamentares criticaram Lula por condenar o ataque dos EUA.",
+   "link": "https://www.gazetadopovo.com.br/republica/direita-brasileira-celebra-ataque-dos-eua-a-ditadura-cubana-e-critica-reacao-do-governo-lula/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/22183019/01MAFSNHGCZN0Q6639Z8HKF8AC-960x540.jpg",
+   "data": "2026-12-28T16:16:17-03:00"
+  },
+  {
+   "id": "e50323ada73a",
+   "titulo": "Crusoé: Janones explica por que “Exército do Lula” não vai a Cuba",
+   "resumo": "O deputado federal André Janones (Rede-MG) afirmou nesta segunda-feira, 28, que o “Exército do Lula”, canal criado por ele no WhatsApp em defesa do petista, é um “exército de paz”. A declaração foi dada em resposta a questionamentos sobre u…",
+   "link": "https://oantagonista.com.br/brasil/crusoe-janones-explica-por-que-exercito-do-lula-nao-vai-a-cuba/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Janones.jpg",
+   "data": "2026-12-28T16:02:17-03:00"
+  },
+  {
+   "id": "4ccec3bc84cf",
+   "titulo": "Audo Faleiro assume Itamaraty para manter diretrizes ideológicas de Lula",
+   "resumo": "Audo Faleiro assume o Itamaraty para manter a política externa de Lula. Saiba como o novo chanceler lidará com Trump, Brics e as crises com Israel e Ucrânia.",
+   "link": "https://www.gazetadopovo.com.br/republica/audo-faleiro-assume-itamaraty-para-manter-diretrizes-ideologicas-de-lula/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/28155919/image-1-10-1-960x540.jpg",
+   "data": "2026-12-28T15:59:12-03:00"
+  },
+  {
+   "id": "e3cccc7a2254",
+   "titulo": "Amorim diz que Lula cobrará reação da ONU a ataque dos EUA contra Cuba",
+   "resumo": "Celso Amorim afirmou que a ofensiva dos EUA contra Cuba representa uma ameaça a toda a América Latina. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/amorim-diz-que-lula-cobrara-reacao-da-onu-a-ataque-dos-eua-contra-cuba/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/28155642/celso-amorim-lula-960x540.jpg",
+   "data": "2026-12-28T15:57:27-03:00"
+  },
+  {
    "id": "85a2ba495e15",
    "titulo": "Lula prepara carta ao Conselho de Segurança da ONU após ataque a Cuba, diz Amorim",
-   "resumo": "O assessor especial da Presidência da República para assuntos internacionais, Celso Amorim, afirmou nesta segunda-feira, 28, que o presidente Lula (PT) pretende enviar uma carta aberta aos integrantes do Conselho de Segurança da Organização…",
+   "resumo": "O assessor especial da Presidência da República para assuntos internacionais, Celso Amorim, afirmou nesta segunda-feira, 28, que o presidente Lula (PT) pretende divulgar uma carta aberta aos integrantes do Conselho de Segurança da Organizaç…",
    "link": "https://oantagonista.com.br/brasil/lula-prepara-carta-ao-conselho-de-seguranca-da-onu-apos-ataque-a-cuba-diz-amorim/",
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Lula-e-Janones2-1.png",
    "data": "2026-12-28T15:37:05-03:00"
-  },
-  {
-   "id": "8eca03f72266",
-   "titulo": "Moraes na mira da CIDH: Comissão pede resposta ao Brasil sobre afastamento de defesa de Tagliaferro",
-   "resumo": "Este episódio do Podcast 15 Minutos analisa o processo em andamento na CIDH a respeito das denúncias envolvendo o ministro Alexandre de Moraes.",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-na-mira-da-cidh-comissao-pede-resposta-ao-brasil-sobre-afastamento-de-defesa-de-tagliaferro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/28095522/THUMB-3-960x540.jpg",
-   "data": "2026-12-28T15:31:00-03:00"
-  },
-  {
-   "id": "5e1252f4bacc",
-   "titulo": "Moraes nega visita de Malafaia a Bolsonaro, mas libera a de padre",
-   "resumo": "Ministro entendeu que encontro teria finalidade política e considerou que o ex-presidente está com direitos políticos suspensos",
-   "link": "https://www.poder360.com.br/poder-justica/moraes-nega-visita-de-malafaia-a-bolsonaro-mas-libera-a-de-padre/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-28T15:30:14-03:00"
-  },
-  {
-   "id": "4f58bfc6c3ba",
-   "titulo": "PT, PCdoB e PV condenam ataque dos EUA a Cuba",
-   "resumo": "A bancada da federação Brasil da Esperança (PT, PCdoB e PV) na Câmara dos Deputados divulgou nesta segunda-feira, 28, uma nota de condenação à ofensiva militar dos Estados Unidos contra Cuba, anunciada pelo presidente americano, Donald Trum…",
-   "link": "https://oantagonista.com.br/brasil/pt-pcdob-e-pv-condenam-ataque-dos-eua-a-cuba/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/pedro-uczai-2-2.jpg",
-   "data": "2026-12-28T15:26:12-03:00"
-  },
-  {
-   "id": "e1f14c7d48ed",
-   "titulo": "Moraes veta visita de Malafaia a Bolsonaro e aponta “finalidade política” no encontro",
-   "resumo": "Moraes citou a suspensão dos direitos políticos de Bolsonaro e autorizou a visita de um padre ao ex-presidente na residência onde cumpre pena",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-veta-visita-de-malafaia-a-bolsonaro-e-aponta-finalidade-politica-no-encontro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/18151057/Moraes-arquiva-inquerito-sobre-suposta-interferencia-de-Bolsonaro-na-PF-960x540.jpg",
-   "data": "2026-12-28T15:15:19-03:00"
-  },
-  {
-   "id": "49c7aa72b7d9",
-   "titulo": "Fachin apresenta proposta para barrar “guerra de liminares” no STF",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, encaminhou nesta segunda-feira, 28, aos demais ministros da Corte uma proposta de alteração do Regimento Interno para impedir que decisões monocráticas proferidas em processos di…",
-   "link": "https://oantagonista.com.br/brasil/fachin-apresenta-proposta-para-barrar-guerra-de-liminares-no-stf/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55715788678_f0192281fa_k.jpg",
-   "data": "2026-12-28T15:11:32-03:00"
-  },
-  {
-   "id": "52ee8f06b8c7",
-   "titulo": "Julia Zanatta cobra Lula por silêncio sobre miséria em Cuba",
-   "resumo": "A deputada federal Julia Zanatta (PL-SC) questionou a manifestação do governo do presidente Lula sobre a situação humanitária em Cuba em meio aos ataques dos Estados Unidos contra a ilha. Em publicação nas redes sociais, a parlamentar pergu…",
-   "link": "https://oantagonista.com.br/brasil/julia-zanatta-cobra-lula-por-silencio-sobre-miseria-em-cuba/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/05/img20260428213441812.jpg",
-   "data": "2026-12-28T15:02:57-03:00"
-  },
-  {
-   "id": "171806d82421",
-   "titulo": "Cuba pede reunião urgente na ONU depois de ataque dos EUA",
-   "resumo": "Chanceler quer reunir Conselho de Segurança e Assembleia Geral; Havana rompeu relações diplomáticas com Washington",
-   "link": "https://www.poder360.com.br/poder-internacional/cuba-pede-reuniao-urgente-na-onu-depois-de-ataque-dos-eua/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-28T15:02:00-03:00"
-  },
-  {
-   "id": "419a5a80db5b",
-   "titulo": "Motta defende soberania da ditadura cubana após ofensiva dos EUA",
-   "resumo": "O presidente da Câmara, Hugo Motta, classificou os ataques dos EUA como “injustificados e condenáveis” e defendeu a diplomacia brasileira.",
-   "link": "https://www.gazetadopovo.com.br/republica/motta-defende-soberania-da-ditadura-cubana-apos-ofensiva-dos-eua/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/23090923/hugo-motta-e-lula-960x540.jpg",
-   "data": "2026-12-28T14:50:34-03:00"
   },
   {
    "id": "a69bf6f97cff",
@@ -92,33 +434,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/kGux8JVIwWaWutKkOyNVDu7BJ1A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/A/kfda24RwujFNRfW3B3Sw/55416366639-8db2bc0344-k.jpg",
    "data": "2026-12-28T14:24:55-03:00"
-  },
-  {
-   "id": "11c832d56e8f",
-   "titulo": "Hugo Motta critica ação militar americana em Cuba",
-   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), condenou os ataques militares dos Estados Unidos contra Cuba e defendeu o respeito à soberania das nações. Em nota, o parlamentar afirmou que as ações contrariam tratados i…",
-   "link": "https://oantagonista.com.br/brasil/hugo-motta-critica-acao-militar-americana-em-cuba/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/55339380036_045b33a371_k.jpg",
-   "data": "2026-12-28T14:23:44-03:00"
-  },
-  {
-   "id": "dfcddcbc4927",
-   "titulo": "Brasil quer reunião da ONU sobre ataque dos EUA a Cuba",
-   "resumo": "Governo apoia pedido de Havana, mas não fará requerimento próprio; Lula também enviará uma carta ao colegiado sobre o ataque",
-   "link": "https://www.poder360.com.br/poder-governo/brasil-quer-reuniao-da-onu-sobre-ataque-dos-eua-a-cuba/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-28T14:10:31-03:00"
-  },
-  {
-   "id": "7ebc868d9774",
-   "titulo": "Amorim diz que Lula enviará carta à ONU após ataque a Cuba",
-   "resumo": "Assessor de Lula chamou ofensiva do governo norte-americano à ilha de “afronta sem desculpa” e contra “toda a América Latina”",
-   "link": "https://www.poder360.com.br/poder-governo/amorim-diz-que-lula-enviara-carta-a-onu-apos-ataque-a-cuba/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-28T14:09:35-03:00"
   },
   {
    "id": "8722b7232cc1",
@@ -139,96 +454,6 @@
    "data": "2026-12-28T13:52:22-03:00"
   },
   {
-   "id": "b290aa4660be",
-   "titulo": "Ministro de Lula diz que ataque a Cuba ameaça a paz da América Latina",
-   "resumo": "José Guimarães classificou a intervenção militar como uma violação da soberania cubana",
-   "link": "https://www.poder360.com.br/poder-governo/ministro-de-lula-diz-que-ataque-a-cuba-ameaca-a-paz-da-america-latina/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/5012853586584603932.jpg",
-   "data": "2026-12-28T13:47:47-03:00"
-  },
-  {
-   "id": "b1d1b01d168a",
-   "titulo": "Moraes vê tentativa de articulação política em visita de Malafaia a Bolsonaro",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), negou autorização para que o pastor Silas Malafaia visite o ex-presidente Jair Bolsonaro (PL), que cumpre prisão domiciliar. Na avaliação do magistrado, o encontro teria fin…",
-   "link": "https://oantagonista.com.br/brasil/moraes-ve-tentativa-de-articulacao-politica-em-visita-de-malafaia-a-bolsonaro/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/silas-malafaia-tvpop-625x353-1.jpg",
-   "data": "2026-12-28T13:42:10-03:00"
-  },
-  {
-   "id": "4bfc8d222ff0",
-   "titulo": "Trump não apresenta prova de plano cubano para atacar os EUA",
-   "resumo": "Presidente citou arsenal sofisticado e ameaça potencial, sem detalhar origem, capacidade ou intenção do uso das armas por Cuba",
-   "link": "https://www.poder360.com.br/poder-internacional/trump-nao-apresenta-prova-de-plano-cubano-para-atacar-os-eua/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-28T13:35:32-03:00"
-  },
-  {
-   "id": "c99dc5c649ef",
-   "titulo": "Ato pró-Cuba tem bandeira dos EUA queimada em frente a embaixada",
-   "resumo": "Governo de Donald Trump realizou um ataque aéreo à ilha caribenha durante a madrugada desta 2ª feira (28.dez)",
-   "link": "https://www.poder360.com.br/poder-internacional/ato-pro-cuba-tem-bandeira-dos-eua-queimada-em-frente-a-embaixada/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/tWtDqxRMNAQ/hqdefault.jpg",
-   "data": "2026-12-28T13:35:04-03:00"
-  },
-  {
-   "id": "90513d22c183",
-   "titulo": "Comunistas brasileiros bloqueiam parte de rua em protesto contra os EUA",
-   "resumo": "Uma das faixas da Rua Henri Dunant, no bairro Chácara Santo Antônio, na região de Santo Amaro, zona sul da capital paulista, foi bloqueada para o tráfego de veículos na manhã desta segunda-feira, 28, por causa de militantes do Partido Comun…",
-   "link": "https://revistaoeste.com/politica/comunistas-brasileiros-bloqueiam-parte-de-rua-em-protesto-contra-os-eua/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/protestos-de-comunistas-brasileiros-contra-os-eua.jpg",
-   "data": "2026-12-28T13:24:25-03:00"
-  },
-  {
-   "id": "61c0a9e1f8a4",
-   "titulo": "Ministro diz que Brasil aguarda solicitação da Opas para ajudar Cuba",
-   "resumo": "Declaração foi feita em entrevista sobre crise climática e calor extremo no Brasil; Padilha afirmou que população é a principal vítima de bloqueios e conflitos",
-   "link": "https://www.poder360.com.br/poder-governo/ministro-diz-que-brasil-aguarda-solicitacao-da-opas-para-ajudar-cuba/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-28T13:18:37-03:00"
-  },
-  {
-   "id": "32c59143b8f5",
-   "titulo": "Leia a íntegra da declaração de Cuba em resposta ao ataque dos EUA",
-   "resumo": "Governo cubano disse que os Estados Unidos fizeram uma ofensiva \"sorrateira\" e \"covarde\"; texto encerra com a chamada \"pátria ou morte\"",
-   "link": "https://www.poder360.com.br/poder-internacional/leia-a-integra-da-declaracao-de-cuba-em-resposta-ao-ataque-dos-eua/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-28T13:15:09-03:00"
-  },
-  {
-   "id": "01630e5d4e41",
-   "titulo": "Moraes reduz pena de mais 47 condenados pelo 8 de Janeiro",
-   "resumo": "Moraes tem aplicado o menor benefício possível aos condenados pelo 8 de Janeiro, embora a Lei da Dosimetria permita reduções maiores.",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-reduz-pena-de-mais-47-condenados-pelo-8-de-janeiro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/10150546/Ministro-lidera-lista-de-beneficiarios-de-viagens-autorizadas-pelo-ministro-da-Defesa.-67-960x540.jpg",
-   "data": "2026-12-28T13:07:56-03:00"
-  },
-  {
-   "id": "9558493b2963",
-   "titulo": "Trump ameaça Cuba com ataque “devastador” se houver reação",
-   "resumo": "Presidente invoca segurança nacional, drones e presença de potências rivais no Caribe para defender sua operação militar",
-   "link": "https://www.poder360.com.br/poder-internacional/trump-ameaca-cuba-com-ataque-devastador-se-houver-reacao/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-28T12:24:57-03:00"
-  },
-  {
-   "id": "3c3899241bdc",
-   "titulo": "Um em cada três brasileiros espera que Lula 4 será pior que o atual",
-   "resumo": "A expectativa de parte dos brasileiros em relação ao quarto mandato do presidente Lula (PT) é de piora em comparação com a atual gestão. Segundo pesquisa divulgada pela Nexus nesta segunda-feira, 28, 33% dos entrevistados acreditam que o pr…",
-   "link": "https://oantagonista.com.br/brasil/um-em-cada-tres-brasileiros-espera-que-lula-4-sera-pior-que-o-atual/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55689637992_8bab4918eb_b.jpg",
-   "data": "2026-12-28T12:23:55-03:00"
-  },
-  {
    "id": "6ed9eeb37cc3",
    "titulo": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais",
    "resumo": "",
@@ -245,24 +470,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/5xCnEBjey_qM0SHnS8p8OdKJnww=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/y/HR53O3QgObwDvG2x3PwA/2026-12-28t103651z-367753317-rc2xgpa8b6h7-rtrmadp-3-cuba-crisis-usa-reactions.jpg",
    "data": "2026-12-28T12:06:42-03:00"
-  },
-  {
-   "id": "ed5bcea1d2cd",
-   "titulo": "Deputados do PL defendem ofensiva dos EUA contra Cuba",
-   "resumo": "Deputados do PL saíram em defesa da ofensiva militar dos Estados Unidos contra Cuba, anunciada pelo presidente Donald Trump nesta segunda-feira, 28. Nas redes sociais, Nikolas Ferreira (PL-MG), Carlos Jordy (PL-RJ) e Sóstenes Cavalcante (PL…",
-   "link": "https://oantagonista.com.br/brasil/deputados-do-pl-defendem-ofensiva-dos-eua-contra-cuba/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/sostenes-e-deputados-1.jpg",
-   "data": "2026-12-28T12:02:06-03:00"
-  },
-  {
-   "id": "bcc21720aea6",
-   "titulo": "Chanceler Faleiro dará continuidade à política ideológica do Itamaraty",
-   "resumo": "Próximo de Celso Amorim, Audo Faleiro deve preservar canais com Cuba, Venezuela e Irã enquanto tenta ampliar comércio com Donald Trump.",
-   "link": "https://www.gazetadopovo.com.br/republica/chanceler-faleiro-dara-continuidade-a-politica-ideologica-do-itamaraty/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/23164206/image-1-10-960x540.jpg",
-   "data": "2026-12-28T11:58:21-03:00"
   },
   {
    "id": "ac7ea6ca6729",
@@ -283,42 +490,6 @@
    "data": "2026-12-28T11:32:06-03:00"
   },
   {
-   "id": "5a0dce4df24b",
-   "titulo": "Presidente do PT cobra reação internacional contra ataque dos EUA a Cuba",
-   "resumo": "O presidente do PT acusou Trump de violar o direito internacional e criticou o embargo econômico imposto pelos EUA a Cuba.",
-   "link": "https://www.gazetadopovo.com.br/republica/presidente-do-pt-cobra-reacao-internacional-contra-ataque-dos-eua-a-cuba/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/10/07110731/edinho-silva-foto-reproducao-canal-gov-1-960x540.jpg",
-   "data": "2026-12-28T11:26:39-03:00"
-  },
-  {
-   "id": "16c89b8aea4f",
-   "titulo": "Líder petista diz que América Latina precisa reagir à ofensiva contra Cuba",
-   "resumo": "O líder do PT na Câmara dos Deputados, Pedro Uczai (SC), condenou o ataque militar dos Estados Unidos contra Cuba e defendeu que os países latino-americanos rejeitem intervenções estrangeiras. Em publicação no X nesta segunda-feira, 28, o d…",
-   "link": "https://oantagonista.com.br/brasil/lider-petista-diz-que-america-latina-precisa-reagir-a-ofensiva-contra-cuba/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/foto-canva-2026-10-20T155416.295.png",
-   "data": "2026-12-28T11:03:53-03:00"
-  },
-  {
-   "id": "ec192e0ee7f7",
-   "titulo": "André Naves: ‘As trevas não venceram a Luz’",
-   "resumo": "Hoje vou contar da minha ceia, do meu Natal ... Em Jacareí refugio-me para minhas raízes. Para meus rochedos primordiais. Sabe como dizem, né? Os barcos estão mais seguros no porto. Acontece que ficar parado no porto não é função de barco n…",
-   "link": "https://revistaoeste.com/politica/dignidade-humana-kant-hannah-arendt-elie-wiesel-andre-naves/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Natal-Destaque-1.jpg",
-   "data": "2026-12-28T11:00:00-03:00"
-  },
-  {
-   "id": "084a3fff5585",
-   "titulo": "Pimenta acusa EUA de buscar saque de riquezas com ataque a Cuba",
-   "resumo": "O líder do governo na Câmara dos Deputados, Paulo Pimenta (PT-RS), classificou como “ato criminoso do imperialismo norte-americano” o ataque dos Estados Unidos contra Cuba. Em publicação no X nesta segunda-feira, 28, o parlamentar acusou o …",
-   "link": "https://oantagonista.com.br/brasil/pimenta-acusa-eua-de-buscar-saque-de-riquezas-com-ataque-a-cuba/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/0d9a8554-2-scaled-1.jpg",
-   "data": "2026-12-28T10:14:26-03:00"
-  },
-  {
    "id": "41702a354647",
    "titulo": "Guerra de liminares no STF: Fachin propõe regra para impedir que ministros derrubem ou suspendam decisões de colegas",
    "resumo": "",
@@ -328,24 +499,6 @@
    "data": "2026-12-28T10:12:28-03:00"
   },
   {
-   "id": "d49e1909a5ca",
-   "titulo": "PT chama ataque dos EUA a Cuba de ‘criminoso’ e se solidariza com ditadura",
-   "resumo": "O Partido dos Trabalhadores (PT), legenda do presidente Luiz Inácio Lula da Silva , se solidarizou com a ditadura de Cuba e repudiou o ataque militar dos Estados Unidos contra alvos do regime nesta segunda-feira, 28 . A ação militar norte-a…",
-   "link": "https://revistaoeste.com/politica/pt-chama-ataque-dos-eua-a-cuba-de-criminoso-e-se-solidariza-com-ditadura/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/09/pt_edinho-silva.jpeg",
-   "data": "2026-12-28T10:11:54-03:00"
-  },
-  {
-   "id": "4418e60c99e2",
-   "titulo": "Guimarães diz que ataque a Cuba ameaça soberania da América Latina",
-   "resumo": "O ataque dos Estados Unidos a Cuba representa uma ameaça à soberania de toda a América Latina, na avaliação de José Guimarães. Em manifestação publicada nesta segunda-feira, 28, no X, o ministro das Relações Institucionais condenou a ofensi…",
-   "link": "https://oantagonista.com.br/brasil/guimaraes-diz-que-ataque-a-cuba-ameaca-soberania-da-america-latina/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/55207699884_3fd2411d7f_k.jpg",
-   "data": "2026-12-28T10:03:31-03:00"
-  },
-  {
    "id": "2a231bebafae",
    "titulo": "Brasil espera forte reação mundial a ataque dos EUA a Cuba para frear Trump",
    "resumo": "",
@@ -353,159 +506,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/f5SeejDGvS9amJuObKNS-rP1Zek=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/e/8L4z0VRMq4Zen194JyOA/2026-12-28t122441z-420504813-rc20hpa7i4zf-rtrmadp-3-cuba-crisis-usa-1-.jpg",
    "data": "2026-12-28T10:03:16-03:00"
-  },
-  {
-   "id": "c20e6decb264",
-   "titulo": "Inadimplência e endividamento batem recorde; uso do cartão de crédito rotativo chega a inéditos R$ 425 bilhões na parcial do ano",
-   "resumo": "",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/pDb-0HNWxhVIPCFr0d7mH-rwW-k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/A/1/4DUxL5Q6mRNZNGBnTOVw/globo-canal-5-20240701-1800-frame-308247.jpeg",
-   "data": "2026-12-28T08:55:20-03:00"
-  },
-  {
-   "id": "f7385e0d2edf",
-   "titulo": "Governo Lula condena ataques dos EUA a Cuba e cobra fim do bloqueio econômico",
-   "resumo": "O Itamaraty classificou a ofensiva americana contra Cuba como uma violação do direito internacional e pediu a cessação das hostilidades.",
-   "link": "https://www.gazetadopovo.com.br/republica/governo-lula-condena-ataques-dos-eua-a-cuba-e-cobra-fim-do-bloqueio-economico/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/17091839/cuba.exilio.lula_-960x540.jpg",
-   "data": "2026-12-28T08:46:09-03:00"
-  },
-  {
-   "id": "aeddd093bd2f",
-   "titulo": "Brasil condena ataque dos EUA a Cuba e manifesta preocupação com consequências humanitárias da ofensiva de Trump",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/28/nota-itamaraty-ataque-dos-eua-a-cuba.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/vdXhgJuNH-bn-qj6Fj_gwM7Bxgo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/2/16D3ahQvqtETlVUPdiAA/afp-20261228-e3h88ke-v3-highres-topshotcubauspoliticsattack-1-1-.jpg",
-   "data": "2026-12-28T08:07:11-03:00"
-  },
-  {
-   "id": "3c43fb73b4b3",
-   "titulo": "André Terçarolli: ‘O presidente pode criticar a imprensa. Não pode tratá-la como milícia’",
-   "resumo": "Não foi um deslize de sábado. Foi um método, repetido em transmissões ao vivo entre o fim de novembro e dezembro de 2026, com plateia, roteiro e aliado ao lado. Em 28 de novembro, em live com o deputado André Janones e o ministro da Educaçã…",
-   "link": "https://revistaoeste.com/politica/lula-demetrio-magnoli-janones-limite-critica-imprensa/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Janones-e-Lula.jpg",
-   "data": "2026-12-28T08:00:00-03:00"
-  },
-  {
-   "id": "a23355078020",
-   "titulo": "Ministro de Lula condena ataque dos EUA a instalações militares em Cuba",
-   "resumo": "José Guimarães afirmou que o ataque dos EUA a Cuba ameaça a estabilidade da América Latina e defendeu a soberania da ilha.",
-   "link": "https://www.gazetadopovo.com.br/republica/ministro-de-lula-condena-ataque-dos-eua-a-instalacoes-militares-em-cuba/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/10/09165816/jose-guimaraes-foto-myke-sena-camara-960x540.jpg",
-   "data": "2026-12-28T07:44:46-03:00"
-  },
-  {
-   "id": "b40b86a776a9",
-   "titulo": "Amorim diz que ataque militar dos EUA a Cuba viola direito internacional e pode gerar 'consequências graves'",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/28/amorim-diz-que-ataque-militar-dos-eua-a-cuba-viola-direito-internacional-e-pode-gerar-consequencias-graves.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/kGux8JVIwWaWutKkOyNVDu7BJ1A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/A/kfda24RwujFNRfW3B3Sw/55416366639-8db2bc0344-k.jpg",
-   "data": "2026-12-28T07:13:18-03:00"
-  },
-  {
-   "id": "e2efba219a37",
-   "titulo": "Ministro Fachin encerra inquérito das fake news mas mantém investigações abertas",
-   "resumo": "Ministro Edson Fachin arquiva o inquérito das fake news, mas legado de Moraes segue em 104 desdobramentos que serão analisados individualmente pelo STF.",
-   "link": "https://www.gazetadopovo.com.br/republica/ministro-fachin-encerra-inquerito-das-fake-news-mas-mantem-investigacoes-abertas/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/28012802/sigilo-inquerito-fake-news-blinda-abusos-moraes-960x540.jpg",
-   "data": "2026-12-28T01:27:57-03:00"
-  },
-  {
-   "id": "a3672180a5b7",
-   "titulo": "Inquérito das fake news acaba, mas deixa legado de Moraes em mais de 100 procedimentos para 2027",
-   "resumo": "Arquivamento da investigação conhecida como “inquérito do fim do mundo”, encerra procedimento original, mas não elimina desdobramentos.",
-   "link": "https://www.gazetadopovo.com.br/republica/inquerito-das-fake-news-acaba-mas-deixa-legado-de-moraes-em-mais-de-100-procedimentos-para-2027/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/13122304/sigilo-inquerito-fake-news-blinda-abusos-moraes-960x540.jpg",
-   "data": "2026-12-27T21:27:19-03:00"
-  },
-  {
-   "id": "977a801db399",
-   "titulo": "Justiça nega pedido do Novo para barrar uso de verba pública nos shows da posse de Lula",
-   "resumo": "A Justiça Federal do Distrito Federal negou o pedido do Novo para suspender o uso de recursos públicos para a realização dos shows da posse do presidente Luiz Inácio Lula da Silva . O evento deve ocorrer em 5 de janeiro de 2027, na Esplanad…",
-   "link": "https://revistaoeste.com/politica/justica-nega-pedido-do-novo-para-barrar-uso-de-verba-publica-nos-shows-da-posse-de-lula/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/deficit-Lula.jpg",
-   "data": "2026-12-27T20:52:56-03:00"
-  },
-  {
-   "id": "04197c2c6e54",
-   "titulo": "Fachin vê risco de “turbulência institucional” com impeachment no STF",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin (foto), afirmou que a abertura de processos de impeachment contra ministros da Corte pode provocar uma crise institucional grave no país. Em entrevista a O Globo, ele disse que o …",
-   "link": "https://oantagonista.com.br/brasil/fachin-ve-risco-de-turbulencia-institucional-com-impeachment-no-stf/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55530105173_e31ecd10b8_6k-scaled.jpg",
-   "data": "2026-12-27T20:07:31-03:00"
-  },
-  {
-   "id": "c88309dcbae2",
-   "titulo": "A cunhada do estamento",
-   "resumo": "Raymundo Faoro ensinou que o Brasil nunca foi governado por classes, mas por um estamento, uma camada de homens que se apropria do Estado e o administra como patrimônio de família. Família, no caso, não é metáfora. Segundo mensagens extraíd…",
-   "link": "https://revistaoeste.com/politica/hugo-motta-banco-master-cunhada-do-estamento/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Motta-e-Vorcaro.jpg",
-   "data": "2026-12-27T19:00:00-03:00"
-  },
-  {
-   "id": "efa1698aecae",
-   "titulo": "O desafio dos Correios",
-   "resumo": "Os Correios terminam mais um ano com prejuízo bilionário. Neste 3º mandato do presidente Luiz Inácio Lula da Silva , a estatal enfrenta também vários conflitos internos. A empresa tenta reduzir despesas e reorganizar a distribuição de funci…",
-   "link": "https://revistaoeste.com/politica/o-desafio-dos-correios/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Correios.webp",
-   "data": "2026-12-27T18:49:45-03:00"
-  },
-  {
-   "id": "ec5588c356e4",
-   "titulo": "Carlos fica de fora da ceia de Natal na casa de Bolsonaro e se queixa nas redes",
-   "resumo": "Carlos Bolsonaro postou que pedidos de visita nem sempre passam por Jair Bolsonaro e Renan contou que convites partiram de Michelle.",
-   "link": "https://www.gazetadopovo.com.br/republica/carlos-fica-de-fora-da-ceia-de-natal-na-casa-de-bolsonaro-e-se-queixa-nas-redes/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/10/10200314/carlos-bolsonaro-960x540.jpg",
-   "data": "2026-12-27T18:33:26-03:00"
-  },
-  {
-   "id": "9c2f133609ee",
-   "titulo": "Justiça nega isenção de IPVA a mãe de criança autista",
-   "resumo": "A 6ª Turma Cível do Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT) negou o pedido de uma mãe de criança autista para obter isenção do IPVA e restituição dos valores pagos entre 2021 e 2026. A mulher recorreu à Justiça ale…",
-   "link": "https://revistaoeste.com/politica/justica-nega-isencao-de-ipva-a-mae-de-crianca-autista/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Justica_Autista.jpeg",
-   "data": "2026-12-27T18:04:58-03:00"
-  },
-  {
-   "id": "d9634bca8625",
-   "titulo": "José Sarney apresenta melhora, mas segue na UTI em São Paulo",
-   "resumo": "O ex-presidente José Sarney , de 96 anos, apresentou melhora no seu quadro de saúde, porém, permanece internado na unidade de terapia intensiva (UTI) do Hospital Sírio-Libanês, em São Paulo. Sarney está hospitalizado para tratar um quadro d…",
-   "link": "https://revistaoeste.com/politica/jose-sarney-apresenta-melhora-mas-segue-na-uti-em-sao-paulo/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2023/05/jose-sarney-tribuna-do-senado-marcos-oliveira-agencia-senado.jpg",
-   "data": "2026-12-27T17:55:17-03:00"
-  },
-  {
-   "id": "7f98881d77d9",
-   "titulo": "Rússia liberta jogadora e mais 5 brasileiros em troca de espião preso no Brasil",
-   "resumo": "Letícia Villar, a Lelê, chegou ao Brasil com mais cinco brasileiros em avião russo que levou de volta o espião Sergey Cherkasov.",
-   "link": "https://www.gazetadopovo.com.br/republica/russia-liberta-jogadora-e-mais-5-brasileiros-em-troca-de-espiao-preso-no-brasil/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/27174930/Serguei-Cherkasov-960x540.jpg",
-   "data": "2026-12-27T17:50:13-03:00"
-  },
-  {
-   "id": "244cd8da2feb",
-   "titulo": "A simetria de fachada do Comissário",
-   "resumo": "Na véspera de Natal, quando o país se ocupa da ceia e não do Diário Oficial , a Procuradoria-Geral da República pediu a Edson Fachin que assuma imediatamente a relatoria do caso Banco Master, afastando André Mendonça sob o pretexto de prese…",
-   "link": "https://revistaoeste.com/politica/simetria-de-fachada-comissario-pgr-mendonca-fachin-banco-master/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/02/edson-fachin.jpg",
-   "data": "2026-12-27T15:37:51-03:00"
   },
   {
    "id": "b28b2f006b87",
