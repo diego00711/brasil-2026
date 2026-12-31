@@ -1,8 +1,422 @@
 {
- "atualizado": "2026-12-30T18:59:30.280329-03:00",
- "total": 59,
+ "atualizado": "2026-12-30T23:31:00.544953-03:00",
+ "total": 61,
  "fontes_com_falha": [],
  "noticias": [
+  {
+   "id": "28af6f6b527b",
+   "titulo": "Bolsonaro pede a Moraes para receber irmãos de Michelle na virada do ano",
+   "resumo": "A defesa do ex-presidente Jair Bolsonaro pediu ao ministro Alexandre de Moraes, do Supremo Tribunal Federal, autorização para receber três irmãos de Michelle Bolsonaro na virada do ano. A solicitação ocorreu nesta quarta-feira, 30. Os advog…",
+   "link": "https://revistaoeste.com/politica/bolsonaro-pede-a-moraes-para-receber-irmaos-de-michelle-na-virada-do-ano/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/09/bolsonaro_prisao_moraes.jpeg",
+   "data": "2026-12-30T23:05:13-03:00"
+  },
+  {
+   "id": "b8ade971b303",
+   "titulo": "Estatais acumulam rombo de R$ 14,2 bilhões até novembro",
+   "resumo": "Só no 11º mês de 2026, o deficit primário somou R$ 2,4 bilhões, segundo o Banco Central",
+   "link": "https://www.poder360.com.br/poder-economia/estatais-acumulam-rombo-de-r-142-bilhoes-ate-novembro/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-30T22:55:47-03:00"
+  },
+  {
+   "id": "6ff4a27225b7",
+   "titulo": "Dosimetria: Moraes nega redução de pena de generais e ex-ministros de Bolsonaro",
+   "resumo": "Moraes negou a redução de penas de Augusto Heleno, Almir Garnier, Paulo Sérgio Nogueira, Alexandre Ramagem e Anderson Torres.",
+   "link": "https://www.gazetadopovo.com.br/republica/dosimetria-moraes-nega-reducao-de-pena-de-generais-e-ex-ministros-de-bolsonaro/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/30170409/heleno-bolsonaro-960x540.jpg",
+   "data": "2026-12-30T22:47:17-03:00"
+  },
+  {
+   "id": "5f6b5f75206e",
+   "titulo": "Moraes nega redução de pena a Bolsonaro com base na Lei da Dosimetria",
+   "resumo": "Moraes manteve a pena de Bolsonaro, mas determinou recálculo para progressão de regime. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/moraes-nega-reducao-de-pena-a-bolsonaro-com-base-na-lei-da-dosimetria/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/30151131/jair-bolsonaro-1-960x540.jpg",
+   "data": "2026-12-30T22:46:59-03:00"
+  },
+  {
+   "id": "a45f22a837e4",
+   "titulo": "As empresas que vão patrocinar o ‘Possepalooza’",
+   "resumo": "Dez empresas e associações vão patrocinar o Festival do Brasil, o \"Possepalooza\", sequência de shows no dia da posse do presidente Luiz Inácio Lula da Silva. A J&F, holding dos irmãos Joesley e Wesley Batista e controladora da JBS, ficou co…",
+   "link": "https://revistaoeste.com/politica/as-empresas-que-vao-patrocinar-o-possepalooza/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/12/Joesley-o-intermediario-de-Lula.jpeg",
+   "data": "2026-12-30T22:30:24-03:00"
+  },
+  {
+   "id": "f0e03fe51de5",
+   "titulo": "Moraes nega aplicação da Lei da Dosimetria a Filipe Martins; defesa diz que não solicitou benefício",
+   "resumo": "Moraes rejeitou a redução da pena de Filipe Martins, mas determinou a atualização dos cálculos para avaliar a progressão de regime.",
+   "link": "https://www.gazetadopovo.com.br/republica/moraes-nega-beneficios-da-lei-da-dosimetria-a-filipe-martins/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/25141157/Design-sem-nome-47-1-960x540.jpg",
+   "data": "2026-12-30T22:12:33-03:00"
+  },
+  {
+   "id": "988a9c6005b8",
+   "titulo": "Chefe de IA da Meta se desculpa por chamar humanos de “retardados”",
+   "resumo": "Alexandr Wang disse que a tecnologia superará os humanos na capacidade de ganhar dinheiro e criar empresas",
+   "link": "https://www.poder360.com.br/poder-gente/chefe-de-ia-da-meta-se-desculpa-por-chamar-humanos-de-retardados/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/post-chefe-de-IA-da-Meta-pede-desculpas-30dez2026.png",
+   "data": "2026-12-30T22:08:58-03:00"
+  },
+  {
+   "id": "827d1f683b71",
+   "titulo": "Marinho chama de “bobagem” atribuir demissões ao fim da 6 X 1",
+   "resumo": "Ministro atribui saldo negativo de 12.751 empregos formais em novembro à desaceleração da economia e aos juros elevados",
+   "link": "https://www.poder360.com.br/poder-economia/marinho-chama-de-bobagem-atribuir-demissoes-ao-fim-da-6-x-1/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-30T21:58:32-03:00"
+  },
+  {
+   "id": "c0e89cd95f4d",
+   "titulo": "Lula amplia Esplanada, mas reduz número de ministras no 4º mandato",
+   "resumo": "Mulheres comandarão 10 dos 41 órgãos, ante 11 das 37 no início do 3º mandato do petista",
+   "link": "https://www.poder360.com.br/poder-governo/lula-amplia-esplanada-mas-reduz-numero-de-ministras-no-4o-mandato/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-30T21:56:55-03:00"
+  },
+  {
+   "id": "7efe58d7f3a4",
+   "titulo": "Moro recua de indicação ao saber de condenação de ex-prefeito",
+   "resumo": "O governador eleito do Paraná, Sergio Moro, desistiu de nomear Richard Golba para a presidência do Instituto de Desenvolvimento Rural do Estado. O recuo ocorreu nesta terça-feira, 29, mesmo dia do anúncio. Em nota divulgada pelo jornal O Gl…",
+   "link": "https://revistaoeste.com/politica/moro-recua-de-indicacao-ao-saber-de-condenacao-de-ex-prefeito/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2024/04/sergio-moro-tre-pr-fabio-rodrigues-pozzebom-agencia-brasil.jpg",
+   "data": "2026-12-30T21:55:08-03:00"
+  },
+  {
+   "id": "b691116ecda0",
+   "titulo": "Lula diz que tentará encontrar função internacional para Marina Silva",
+   "resumo": "O presidente Lula (PT) afirmou nesta quarta-feira, 30, que tentará encontrar uma função na área ambiental, em âmbito internacional, para que a ex-ministra do Meio Ambiente Marina Silva (Rede-SP) possa representar o Brasil. A declaração foi …",
+   "link": "https://oantagonista.com.br/brasil/lula-diz-que-tentara-encontrar-funcao-internacional-para-marina-silva/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2025/09/54457258182_26474a942d_k.jpg",
+   "data": "2026-12-30T21:47:10-03:00"
+  },
+  {
+   "id": "0d6f908d896f",
+   "titulo": "Lula diz que buscará posto para Marina Silva a nível internacional",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-30T21:45:00-03:00"
+  },
+  {
+   "id": "6e1fa902a00a",
+   "titulo": "Lula pede chope no fim de live para celebrar",
+   "resumo": "Janja serviu a bebida ao presidente e ao deputado André Janones, que participou da transmissão nesta 4ª feira",
+   "link": "https://www.poder360.com.br/poder-governo/lula-pede-chope-no-fim-de-live-para-celebrar/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/vkvCGAAF_hU/hqdefault.jpg",
+   "data": "2026-12-30T21:37:20-03:00"
+  },
+  {
+   "id": "a8cff67b1dec",
+   "titulo": "Dívida bruta do Brasil atinge 83,6% do PIB, maior nível desde 2021",
+   "resumo": "Endividamento chegou a R$ 11,4 trilhões em novembro e subiu 11,9 pontos percentuais do PIB no 3º mandato de Lula",
+   "link": "https://www.poder360.com.br/poder-economia/divida-bruta-do-brasil-atinge-836-do-pib-maior-nivel-desde-2021/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/divida-bruta-PIB-nov2026-scaled.png",
+   "data": "2026-12-30T21:36:17-03:00"
+  },
+  {
+   "id": "a707abfd3272",
+   "titulo": "Lula diz que Trump sofreria impeachment se fosse brasileiro",
+   "resumo": "Petista criticou as atitudes do presidente norte-americano e afirmou que ele já teria sido cassado no Brasil",
+   "link": "https://www.poder360.com.br/poder-governo/lula-diz-que-trump-sofreria-impeachment-se-fosse-brasileiro/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/kPodO3nJAys/hqdefault.jpg",
+   "data": "2026-12-30T21:27:04-03:00"
+  },
+  {
+   "id": "258ef6b4f037",
+   "titulo": "16 dos 41 ministros do novo governo Lula 4 são nordestinos",
+   "resumo": "Bahia, Ceará e Pernambuco terão 3 representantes cada um; Sergipe é o único Estado da região sem ministros",
+   "link": "https://www.poder360.com.br/poder-governo/16-dos-41-ministros-do-novo-governo-lula-4-sao-nordestinos/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-30T21:25:57-03:00"
+  },
+  {
+   "id": "5fbbc5569032",
+   "titulo": "Aliados de Lula ficam de fora da Esplanada dos Ministérios",
+   "resumo": "Nesta quarta-feira, 30, o presidente Luiz Inácio Lula da Silva anunciou, em uma live com o deputado federal André Janones (Rede-MG), mais 21 ministros para o seu quarto mandato e concluiu a montagem de seu governo. Leia também: \"Governo div…",
+   "link": "https://revistaoeste.com/politica/aliados-de-lula-ficam-de-fora-da-esplanada-dos-ministerios/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Lula-5.jpg",
+   "data": "2026-12-30T21:21:10-03:00"
+  },
+  {
+   "id": "2a6b858615d3",
+   "titulo": "Cleitinho aciona TCU contra aumento de 90% no auxílio-moradia de senadores",
+   "resumo": "O governador eleito de Minas Gerais, senador Cleitinho Azevedo (Republicanos), acionou o Tribunal de Contas da União (TCU) para barrar o reajuste de cerca de 90% no auxílio-moradia dos senadores . O teto mensal do benefício poderá passar de…",
+   "link": "https://revistaoeste.com/politica/cleitinho-aciona-tcu-contra-aumento-de-90-no-auxilio-moradia-de-senadores/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/09/o-senador-cleitinho-lidera-as-pesquisas-ao-governo-de-minas-com-xx.jpg",
+   "data": "2026-12-30T21:14:29-03:00"
+  },
+  {
+   "id": "5d0c5489ac3b",
+   "titulo": "Flávio pede votos para Marinho após Moraes manter pena de Bolsonaro",
+   "resumo": "Senador critica Alcolumbre e defende a eleição do colega de partido à presidência do Senado",
+   "link": "https://www.poder360.com.br/poder-congresso/flavio-pede-votos-para-marinho-apos-moraes-manter-pena-de-bolsonaro/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/Flavio-pede-votos-para-Marinho-30-dez-2026.png",
+   "data": "2026-12-30T21:09:28-03:00"
+  },
+  {
+   "id": "6a8900586a84",
+   "titulo": "Janja anuncia 170 delegações na posse de Lula, incluindo a dos EUA",
+   "resumo": "A primeira-dama Janja da Silva afirmou nesta quarta-feira, 30, que 170 delegações confirmaram presença na cerimônia de posse do presidente Lula (PT) para seu quarto mandato, entre elas a dos Estados Unidos. O anúncio foi feito durante uma t…",
+   "link": "https://oantagonista.com.br/brasil/janja-anuncia-170-delegacoes-na-posse-de-lula-incluindo-a-dos-eua/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55646508248_5e85dc74c3_4k-scaled-e1796307469415.jpg",
+   "data": "2026-12-30T21:01:04-03:00"
+  },
+  {
+   "id": "b39998679d9e",
+   "titulo": "Governo reduz juros do Minha Casa, Minha Vida para beneficiários",
+   "resumo": "Medida beneficia famílias com renda mensal de R$ 5.000,01 a R$ 7.600; taxas caem 0,66 ponto percentual ao ano",
+   "link": "https://www.poder360.com.br/poder-economia/governo-reduz-juros-do-minha-casa-minha-vida-para-beneficiarios/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-30T20:59:32-03:00"
+  },
+  {
+   "id": "25963e32e5e4",
+   "titulo": "“É impressionante a capacidade dos EUA de inventar histórias”, diz Lula",
+   "resumo": "O presidente Lula (PT) classificou nesta quarta-feira, 30, como “impressionante” a capacidade dos Estados Unidos de “inventar história” para tentar enganar o mundo, ao comentar a ofensiva militar americana contra Cuba. A declaração foi dada…",
+   "link": "https://oantagonista.com.br/brasil/e-impressionante-a-capacidade-dos-eua-de-inventar-historias-diz-lula/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55716027704_914df348c5_5k-scaled.jpg",
+   "data": "2026-12-30T20:59:00-03:00"
+  },
+  {
+   "id": "123822bdd783",
+   "titulo": "Lula reduz em 18% a presença de mulheres no ministério de seu novo mandato",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-reduz-em-18percent-a-presenca-de-mulheres-no-novo-mandato.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/OZyOe7oh6DSfiae9ugHCx1ZJ2lI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/O/4rhYz0Q4OsiD8MenyA1w/55729235879-0a62bd3a3f-k.jpg",
+   "data": "2026-12-30T20:58:58-03:00"
+  },
+  {
+   "id": "57d31c552b03",
+   "titulo": "Lula deixa Marina Silva de fora do governo, diz que não conversou com ex-ministra e volta a falar em criar Autoridade Climática",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-deixa-marina-silva-de-fora-do-governo-diz-que-nao-conversou-com-ex-ministra-e-volta-a-falar-em-criar-autoridade-climatica.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/vkxs6SJU9__GBXovMSUCyfI6D2c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/P/1v8ywxTVS4LMhQKOMBpA/52624226603-ec769890dc-k.jpg",
+   "data": "2026-12-30T20:51:17-03:00"
+  },
+  {
+   "id": "242403c8a031",
+   "titulo": "Lula conclui escolha de ministros e dá ultimato a partidos por votos no Congresso; veja lista",
+   "resumo": "Após semanas de negociações, Lula concluiu a escolha dos 41 integrantes do primeiro escalão do governo. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-fecha-lista-de-ministros-para-quarto-mandato-veja-nomes/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/30195439/lula-3-960x540.jpg",
+   "data": "2026-12-30T20:33:03-03:00"
+  },
+  {
+   "id": "5aad44df843b",
+   "titulo": "STJ rejeita pedido de Zema para enviar caso envolvendo Gilmar à 1ª instância",
+   "resumo": "O Superior Tribunal de Justiça (STJ) rejeitou, por unanimidade, um pedido do ex-governador de Minas Gerais Romeu Zema (Novo) para remeter à primeira instância a denúncia por calúnia contra o ministro Gilmar Mendes, do Supremo Tribunal Feder…",
+   "link": "https://oantagonista.com.br/brasil/stj-rejeita-pedido-de-zema-para-enviar-caso-envolvendo-gilmar-a-1a-instancia/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/08/Romeu-Zema.jpg",
+   "data": "2026-12-30T20:25:15-03:00"
+  },
+  {
+   "id": "f142880cf6c8",
+   "titulo": "Com 41 pastas, Lula bate recorde de ministérios desde a redemocratização",
+   "resumo": "O presidente Lula (PT) iniciará seu quarto mandato com a maior estrutura ministerial desde a redemocratização do Brasil. A lista completa dos integrantes do primeiro escalão, divulgada nesta quarta-feira, 30, pelo Palácio do Planalto, conte…",
+   "link": "https://oantagonista.com.br/brasil/com-41-pastas-lula-bate-recorde-de-ministerios-desde-a-redemocratizacao/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2021/09/Esplanada-dos-Ministerios-Brasilia.jpg",
+   "data": "2026-12-30T20:13:35-03:00"
+  },
+  {
+   "id": "8259a999b1a8",
+   "titulo": "Governo adia para 14 de janeiro resposta sobre custos da posse de Lula",
+   "resumo": "A resposta a um pedido feito com base na Lei de Acesso à Informação (LAI) sobre os custos da posse presidencial de Luiz Inácio Lula da Silva foi adiada para 14 de janeiro pelo governo federal. A solicitação foi formulada pelo deputado feder…",
+   "link": "https://revistaoeste.com/politica/governo-adia-para-14-de-janeiro-resposta-sobre-custos-da-posse-de-lula/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Presidente-Lula-e-Janones-falam-com-o-Exercito-7-5.jpg",
+   "data": "2026-12-30T20:01:25-03:00"
+  },
+  {
+   "id": "f078a038e02f",
+   "titulo": "Decisão de Moraes dribla Lei da Dosimetria e expõe contradições no caso de Bolsonaro",
+   "resumo": "Especialistas contestam a interpretação de Alexandre de Moraes sobre a Lei da Dosimetria, que poderia reduzir a pena de 27 anos de Bolsonaro.",
+   "link": "https://www.gazetadopovo.com.br/republica/decisao-de-moraes-dribla-lei-da-dosimetria-e-expoe-contradicoes-no-caso-de-bolsonaro/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/11/24164053/Alexandre-de-Moraes-STF-EFE-Andre-Borges-1-1-960x540.jpg",
+   "data": "2026-12-30T19:59:21-03:00"
+  },
+  {
+   "id": "3bcb41883986",
+   "titulo": "Escolhido para a Previdência, Pimenta promete combater fraudes no INSS",
+   "resumo": "Escolhido pelo presidente Lula (PT) para comandar o Ministério da Previdência Social, o deputado federal Paulo Pimenta (PT-RS) afirmou nesta quarta-feira, 30, que trabalhará para combater fraudes, reduzir filas e ampliar direitos previdenci…",
+   "link": "https://oantagonista.com.br/brasil/escolhido-para-a-previdencia-pimenta-promete-combater-fraudes-no-inss/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/03/paulo-pimenta-1.jpeg",
+   "data": "2026-12-30T19:57:22-03:00"
+  },
+  {
+   "id": "e41931a27f40",
+   "titulo": "Janja diz que 170 delegações estrangeiras confirmaram presença na posse de Lula",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/30/janja-diz-que-170-delegacoes-estrangeiras-confirmaram-presenca-na-posse-de-lula.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/W0jN2jDKlL1kkfqNwWKlX7tHTco=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/A/NFZzAcRXAzwptU32hPbw/whatsapp-image-2026-12-30-at-19.54.22-1-.jpeg",
+   "data": "2026-12-30T19:54:55-03:00"
+  },
+  {
+   "id": "d74a428374f2",
+   "titulo": "Moraes reduz penas de policiais militares condenados pelo 8 de Janeiro",
+   "resumo": "O ministro Alexandre de Moraes , do Supremo Tribunal Federal (STF) , reduziu de 16 para 14 anos as penas de cinco oficiais da Polícia Militar do Distrito Federal (PMDF) condenados por omissão durante os atos de 8 de janeiro de 2023 . As dec…",
+   "link": "https://revistaoeste.com/politica/moraes-reduz-penas-de-policiais-militares-condenados-pelo-8-de-janeiro/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/09/julgamento-trama-golpista-mc_abr_11092025-8.webp",
+   "data": "2026-12-30T19:54:31-03:00"
+  },
+  {
+   "id": "64ab67127dc3",
+   "titulo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
+   "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-e…",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
+   "fonte": "Agência Brasil",
+   "imagem": "",
+   "data": "2026-12-30T19:51:00-03:00"
+  },
+  {
+   "id": "b098ef9c55ec",
+   "titulo": "MST convoca militância para “Exército de Fidel”",
+   "resumo": "O Movimento dos Trabalhadores Rurais Sem Terra (MST) convocou nesta quarta-feira, 30, sua militância a seguir e divulgar o canal “Exército de Fidel” no WhatsApp, criado após a ofensiva militar dos Estados Unidos contra Cuba. Em publicação n…",
+   "link": "https://oantagonista.com.br/brasil/mst-convoca-militancia-para-exercito-de-fidel/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/903813-mst-4505-1.jpg",
+   "data": "2026-12-30T19:46:46-03:00"
+  },
+  {
+   "id": "4786b38fce4e",
+   "titulo": "'É impressionante a capacidade de inventar história que os Estados Unidos têm', diz Lula",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/30/e-impressionante-a-capacidade-de-inventar-historia-que-os-estados-unidos-tem-diz-lula.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/Pvi8uYld2FDKo61-lvWI83S9roo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/b/diyRwHRaGDp9OzXleeRQ/2026-12-15t235519z-216226588-rc2n8payb77l-rtrmadp-3-g20-summit.jpg",
+   "data": "2026-12-30T19:24:24-03:00"
+  },
+  {
+   "id": "757edb221135",
+   "titulo": "Governo divulga nomes dos 41 ministros e confirma advogado de Lulinha na Justiça",
+   "resumo": "O presidente Luiz Inácio Lula da Silva anunciou, nesta quarta-feira, 30, os nomes dos ministros que vão compor o seu quarto mandato. Os novos nomes foram divulgados durante uma live com o deputado federal André Janones (Rede-MG). Leia també…",
+   "link": "https://revistaoeste.com/politica/governo-divulga-nomes-dos-41-ministros-e-confirma-advogado-de-lulinha-na-justica/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/deficit-Lula.jpg",
+   "data": "2026-12-30T19:18:07-03:00"
+  },
+  {
+   "id": "a9fe34630cf1",
+   "titulo": "Gilmar: STF seguirá se debruçando sobre “causas que importam para futuro do país”",
+   "resumo": "O ministro Gilmar Mendes, decano do Supremo Tribunal Federal (STF), afirmou nesta quarta-feira, 30, que a Corte continuará se debruçando, em 2027, sobre causas que considera importantes para o futuro do país. Em publicação no X, o magistrad…",
+   "link": "https://oantagonista.com.br/brasil/gilmar-stf-seguira-se-debrucando-sobre-causas-que-importam-para-futuro-do-pais/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Gilmar-Mendes.jpg",
+   "data": "2026-12-30T19:17:01-03:00"
+  },
+  {
+   "id": "cf8bd25c7c01",
+   "titulo": "Lula anuncia que Marcelo Freixo será o próximo ministro dos Direitos Humanos",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-que-marcelo-freixo-sera-o-proximo-ministro-dos-direitos-humanos.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/EDSqpz7ATNfuI-8F-oor6guMjcY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/p/o/FRvnPeQWaCZsoMMepD2Q/20230404-152706.jpg",
+   "data": "2026-12-30T19:10:56-03:00"
+  },
+  {
+   "id": "2ddd2626b0f2",
+   "titulo": "Lula fecha lista de ministros com Fonteles na Educação e Campos na Ciência",
+   "resumo": "O presidente Lula (PT) concluiu nesta quarta-feira, 30, a montagem da equipe ministerial de seu quarto mandato, com a escolha do governador do Piauí, Rafael Fonteles (PT), para o Ministério da Educação e do presidente nacional do PSB, João …",
+   "link": "https://oantagonista.com.br/brasil/lula-fecha-lista-de-ministros-com-fonteles-na-educacao-e-campos-na-ciencia/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Lula-e-Janones2-1.png",
+   "data": "2026-12-30T19:10:51-03:00"
+  },
+  {
+   "id": "750bba284570",
+   "titulo": "Governo anuncia que Bruno Moretti permanece ministro do Planejamento no próximo mandato",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/30/governo-anuncia-que-bruno-moretti-permanece-ministro-do-planejamento-no-proximo-mandato.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/Zc4cDeSELs4ZRa_r8HtrymChFDE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/p/sqfJGLSsCRW9ttvZGmXg/55696056133-dc5a0bbcf3-k.jpg",
+   "data": "2026-12-30T19:09:23-03:00"
+  },
+  {
+   "id": "9691e577bde2",
+   "titulo": "Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 17 futuros ministros; veja lista",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-rafael-fonteles-jorge-viana-freixo-e-mais-16-futuros-ministros-veja-lista.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/OZyOe7oh6DSfiae9ugHCx1ZJ2lI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/O/4rhYz0Q4OsiD8MenyA1w/55729235879-0a62bd3a3f-k.jpg",
+   "data": "2026-12-30T19:04:53-03:00"
+  },
+  {
+   "id": "4435c6ef93e8",
+   "titulo": "Lula escolhe Jorge Viana como futuro ministro do Meio Ambiente; saiba quem é",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-escolhe-jorge-viana-como-futuro-ministro-do-meio-ambiente-saiba-quem-e.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/HYxHEaqes3AS4W-MxOBvS7bvV8Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/M/ZhEAlDTjm9NmMAiFhWPA/55106353239-2910406c64-k.jpg",
+   "data": "2026-12-30T19:04:35-03:00"
+  },
+  {
+   "id": "23c0b4ac0266",
+   "titulo": "Lula anuncia deputado Paulo Pimenta como futuro ministro da Previdência Social",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-deputado-paulo-pimenta-como-futuro-ministro-da-previdencia-social.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/7bovtKA94PVa85dOBGKrHDbo0ro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/T/d/sxdAYJSP6wZOaXhnIK4w/tn220240510049.jpg",
+   "data": "2026-12-30T19:03:58-03:00"
+  },
+  {
+   "id": "0ae42c772084",
+   "titulo": "Lula anuncia João Campos como futuro ministro da Ciência e Tecnologia",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-como-futuro-ministro-da-ciencia-e-tecnologia.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/7n5dQg2TxAflQRNKRUsFVaahzc4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/3/g/JlRt8bSf2oPQNocIA5KQ/captura-de-tela-2025-06-01-132601.png",
+   "data": "2026-12-30T19:03:34-03:00"
+  },
+  {
+   "id": "42903ef76adf",
+   "titulo": "Lula anuncia governador do Piauí Rafael Fonteles como futuro ministro da Educação",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-governador-do-piaui-rafael-fonteles-como-futuro-ministro-da-educacao.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/HxrVT2JuLgqlPytUZDZYZ9o9QRQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/P/KWYB2tR4ajmzMj6EX5fQ/ricardo-stuckert-pr.jpg",
+   "data": "2026-12-30T19:03:29-03:00"
+  },
+  {
+   "id": "eb06a936d1de",
+   "titulo": "Veja quem são os 41 ministros anunciados por Lula",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/30/veja-quem-sao-os-41-ministros-anunciados-por-lula.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/aSWmTw-PIQCqCzKx9hWmzOEqN38=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/g/N/TbABOMQJanYPEnezk51w/img20230705213912488.jpg",
+   "data": "2026-12-30T19:02:46-03:00"
+  },
   {
    "id": "44c03b74d428",
    "titulo": "Moraes mantém pena de 21 anos de Filipe Martins após Lei da Dosimetria",
@@ -11,15 +425,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/03/Captura-de-tela-2026-03-17-133851.png",
    "data": "2026-12-30T18:58:58-03:00"
-  },
-  {
-   "id": "133653316835",
-   "titulo": "Presidente do Panamá rebate Trump após ironia sobre acordo do canal",
-   "resumo": "Republicano afirmou que os EUA venderam o controle da infraestrutura por US$ 1 ao país da América Central e ironizou os termos do acordo",
-   "link": "https://www.poder360.com.br/poder-internacional/presidente-do-panama-rebate-trump-apos-ironia-sobre-acordo-do-canal/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/Y0-N8Z-preU/hqdefault.jpg",
-   "data": "2026-12-30T18:50:33-03:00"
   },
   {
    "id": "6f578eed5549",
@@ -31,24 +436,6 @@
    "data": "2026-12-30T18:49:38-03:00"
   },
   {
-   "id": "f0e03fe51de5",
-   "titulo": "Moraes nega benefícios da Lei da Dosimetria a Filipe Martins, mas manda rever progressão",
-   "resumo": "Moraes rejeitou a redução da pena de Filipe Martins, mas determinou a atualização dos cálculos para avaliar a progressão de regime.",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-nega-beneficios-da-lei-da-dosimetria-a-filipe-martins/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/25141157/Design-sem-nome-47-1-960x540.jpg",
-   "data": "2026-12-30T18:49:29-03:00"
-  },
-  {
-   "id": "6ff4a27225b7",
-   "titulo": "Dosimetria: Moraes nega redução de pena de generais e ex-ministros de Bolsonaro",
-   "resumo": "Moraes negou a redução de penas de Augusto Heleno, Almir Garnier, Paulo Sérgio Nogueira, Alexandre Ramagem e Anderson Torres.",
-   "link": "https://www.gazetadopovo.com.br/republica/dosimetria-moraes-nega-reducao-de-pena-de-generais-e-ex-ministros-de-bolsonaro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/30170409/heleno-bolsonaro-960x540.jpg",
-   "data": "2026-12-30T18:48:51-03:00"
-  },
-  {
    "id": "60de300adfa7",
    "titulo": "Governistas celebram decisão de Moraes sobre Bolsonaro: “Grande dia”",
    "resumo": "Deputados federais do PT e do Psol celebraram nesta quarta-feira, 30, a decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), de negar a redução da pena do ex-presidente Jair Bolsonaro (PL) com base na Lei da Dosimetri…",
@@ -56,24 +443,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/03/pedro-uczai-1.jpg",
    "data": "2026-12-30T18:46:00-03:00"
-  },
-  {
-   "id": "7aa9a380524f",
-   "titulo": "Federal Reserve estima novas altas de juros nos EUA em 2027",
-   "resumo": "Ata mostra que inflação deixou de se aproximar da meta de 2%; demanda aquecida e investimentos em IA pressionam preços",
-   "link": "https://www.poder360.com.br/poder-internacional/federal-reserve-estima-novas-altas-de-juros-nos-eua-em-2027/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/fed-juros-eua-9-dez-2026-2-scaled.png",
-   "data": "2026-12-30T18:45:30-03:00"
-  },
-  {
-   "id": "5f6b5f75206e",
-   "titulo": "Moraes nega redução de pena a Bolsonaro com base na Lei da Dosimetria",
-   "resumo": "Moraes manteve a pena de Bolsonaro, mas determinou recálculo para progressão de regime. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/republica/moraes-nega-reducao-de-pena-a-bolsonaro-com-base-na-lei-da-dosimetria/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/30151131/jair-bolsonaro-1-960x540.jpg",
-   "data": "2026-12-30T18:44:19-03:00"
   },
   {
    "id": "ca2917808cae",
@@ -94,42 +463,6 @@
    "data": "2026-12-30T18:42:29-03:00"
   },
   {
-   "id": "c17d4b4b05c2",
-   "titulo": "Bares cortam vagas e sobem preços após fim da escala 6 X 1",
-   "resumo": "Pesquisa da Abrasel indica que 8% reduziram equipes e 25% contrataram; 70% elevaram ou decidiram elevar preços",
-   "link": "https://www.poder360.com.br/poder-economia/bares-cortam-vagas-e-sobem-precos-apos-fim-da-escala-6-x-1/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-30T18:35:24-03:00"
-  },
-  {
-   "id": "6cd0e1d7016d",
-   "titulo": "STJ nega pedido de Zema para denúncia por calúnia contra Gilmar ser julgada na primeira instância",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/30/stj-nega-pedido-de-zema-para-denuncia-por-calunia-contra-gilmar-ser-julgada-na-primeira-instancia.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/_d5BDhq9K7JbWtgWZG7Ex1-Dk8E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/A/qcST3JQ2ujjKP7r3I1Hw/sem-nome-1000-x-563-px-.png",
-   "data": "2026-12-30T18:33:12-03:00"
-  },
-  {
-   "id": "db1fe45b1407",
-   "titulo": "Marinho culpa juros altos e tarifaço de Trump por perda de empregos",
-   "resumo": "Ministro do Trabalho critica política monetária do BC e diz que abertura de novos mercados evitou uma “catástrofe” no Brasil",
-   "link": "https://www.poder360.com.br/poder-economia/marinho-culpa-juros-altos-e-tarifaco-de-trump-por-perda-de-empregos/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-30T18:32:00-03:00"
-  },
-  {
-   "id": "e2cffa94f39e",
-   "titulo": "STJ mantém prisão de denunciado como operador do PCC",
-   "resumo": "Danillo Rosário responde por organização criminosa e lavagem de dinheiro; habeas corpus ainda será julgado",
-   "link": "https://www.poder360.com.br/poder-justica/stj-mantem-prisao-de-denunciado-como-operador-do-pcc/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-30T18:31:26-03:00"
-  },
-  {
    "id": "3fdf4722edcf",
    "titulo": "Aliados de Bolsonaro criticam Moraes e voltam a defender anistia após negativa de redução de pena",
    "resumo": "Aliados de Bolsonaro criticam negativa de Moraes à redução da pena do ex-presidente com base na Dosimetria e cobram reação do Senado.",
@@ -139,60 +472,6 @@
    "data": "2026-12-30T18:13:16-03:00"
   },
   {
-   "id": "70d7fd482de0",
-   "titulo": "Cleitinho aciona TCU contra reajuste no auxílio-moradia do Senado",
-   "resumo": "Governador eleito de Minas Gerais também questiona pagamento de auxílio-mudança a congressistas reeleitos",
-   "link": "https://www.poder360.com.br/poder-congresso/cleitinho-aciona-tcu-contra-reajuste-no-auxilio-moradia-do-senado/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/4DuKIGH6LpU/hqdefault.jpg",
-   "data": "2026-12-30T18:10:27-03:00"
-  },
-  {
-   "id": "a31bc5e6cb17",
-   "titulo": "Brasil fecha 71.227 vagas para trabalhadores de 30 anos ou mais",
-   "resumo": "Saldo negativo contrasta com a abertura de 65.986 postos de trabalho para jovens de até 24 anos em novembro",
-   "link": "https://www.poder360.com.br/poder-economia/brasil-fecha-71-227-vagas-para-trabalhadores-de-30-anos-ou-mais/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-30T18:06:29-03:00"
-  },
-  {
-   "id": "8b76e4f54cf2",
-   "titulo": "Justiça manda governo explicar transmissão do show de Roger Waters",
-   "resumo": "A Justiça Federal em São Paulo deu prazo de 48 horas à União para esclarecer quem vai captar, transmitir e gravar o show de Roger Waters na posse do presidente Luiz Inácio Lula da Silva, em 5 de janeiro de 2027, em Brasília. O Ministério Pú…",
-   "link": "https://revistaoeste.com/politica/justica-manda-governo-explicar-transmissao-do-show-de-roger-waters/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Roger-Waters.jpg",
-   "data": "2026-12-30T18:00:08-03:00"
-  },
-  {
-   "id": "b1124a75f409",
-   "titulo": "Tarcísio lamenta morte de Diógenes, goleiro do Santos",
-   "resumo": "Acidente em Búzios matou também a mãe do atleta, o filho de 11 meses e a babá; governador se solidarizou com a família",
-   "link": "https://www.poder360.com.br/poder-brasil/tarcisio-lamenta-morte-de-diogenes-goleiro-do-santos/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/post-tarcisio-solidariedade-goleiro-santos.png",
-   "data": "2026-12-30T17:59:50-03:00"
-  },
-  {
-   "id": "90b1c0695005",
-   "titulo": "Malafaia diz que Gonet quer “livrar a cara” de Moraes no Master",
-   "resumo": "Pastor critica pedido para retirar Mendonça da relatoria; procurador-geral cita risco de anulação das investigações",
-   "link": "https://www.poder360.com.br/poder-justica/malafaia-diz-que-gonet-quer-livrar-a-cara-de-moraes-no-master/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/5ltWP5bihDQ/hqdefault.jpg",
-   "data": "2026-12-30T17:52:17-03:00"
-  },
-  {
-   "id": "0ce209335789",
-   "titulo": "Ao vivo: Lula realiza live com Janones",
-   "resumo": "Presidente deve anunciar novos integrantes da Esplanada dos Ministérios para 2027",
-   "link": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-realiza-live-com-janones/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/mAxBjIH2nns/hqdefault.jpg",
-   "data": "2026-12-30T17:50:47-03:00"
-  },
-  {
    "id": "3543e2f45ddf",
    "titulo": "Defesa de Bolsonaro reage com indignação à decisão de Moraes e promete recorrer",
    "resumo": "Defesa afirma que Bolsonaro preenchia os requisitos para reduzir a pena e criticam decisão de Moraes recebida “ao apagar das luzes do ano”.",
@@ -200,105 +479,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/30172436/bolsonaro-defesa-stf-960x540.jpg",
    "data": "2026-12-30T17:25:39-03:00"
-  },
-  {
-   "id": "6b72fc08e5d0",
-   "titulo": "Moraes reduz em dois anos penas de ex-integrantes da cúpula da PMDF",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta quarta-feira, 30, de 16 para 14 anos de prisão as penas dos cinco ex-integrantes da cúpula da Polícia Militar do Distrito Federal (PMDF) condenados por omissão…",
-   "link": "https://oantagonista.com.br/brasil/moraes-reduz-em-dois-anos-penas-de-ex-integrantes-da-cupula-da-pmdf/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55700101434_3e05fc72a3_4k-scaled-e1797252927741.jpg",
-   "data": "2026-12-30T17:23:31-03:00"
-  },
-  {
-   "id": "7df8f010094b",
-   "titulo": "Oposição na Câmara acusa Moraes de “arbítrio” e cobra reforma do Judiciário",
-   "resumo": "A Liderança da Oposição na Câmara dos Deputados acusou nesta quarta-feira, 30, o ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), de abuso de poder e defendeu uma reforma do Judiciário na próxima legislatura. Em nota, a lide…",
-   "link": "https://oantagonista.com.br/brasil/oposicao-na-camara-acusa-moraes-de-arbitrio-e-cobra-reforma-do-judiciario/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/03/gilberto-silva-2.jpg",
-   "data": "2026-12-30T17:10:57-03:00"
-  },
-  {
-   "id": "247b4b726c41",
-   "titulo": "“Moraes deixou de ser juiz há muito tempo”, diz Flávio Bolsonaro",
-   "resumo": "O senador Flávio Bolsonaro (PL-RJ) afirmou nesta quarta-feira, 30, que Alexandre de Moraes “deixou de ser juiz há muito tempo” e disse esperar que o magistrado deixe em breve o cargo de ministro do Supremo Tribunal Federal (STF). A declaraç…",
-   "link": "https://oantagonista.com.br/brasil/moraes-deixou-de-ser-juiz-ha-muito-tempo-diz-flavio-bolsonaro/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Captura-de-Tela-2026-12-18-as-07.44.56.png",
-   "data": "2026-12-30T16:55:13-03:00"
-  },
-  {
-   "id": "c94fe219e950",
-   "titulo": "Fux vai analisar pedido para desbloquear contas da filha de Oswaldo Eustáquio",
-   "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), é o relator de um habeas corpus que pede a revogação das medidas cautelares impostas pelo ministro Alexandre de Moraes contra Mariana Eustáquio, filha do jornalista Oswaldo Eustáquio. …",
-   "link": "https://revistaoeste.com/politica/mariana-eustaquio-fux-desbloqueio-contas/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/08/oswaldo-eustaquio-pgr.jpeg",
-   "data": "2026-12-30T16:48:02-03:00"
-  },
-  {
-   "id": "a36a780afae6",
-   "titulo": "Crusoé: Bolsonaro pede autorização para receber irmãos de Michelle no Réveillon",
-   "resumo": "A defesa do ex-presidente Jair Bolsonaro (PL) pediu nesta quarta-feira, 30, ao ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), autorização para que três irmãos da ex-primeira-dama Michelle Bolsonaro passem o Réveillon na re…",
-   "link": "https://oantagonista.com.br/brasil/crusoe-bolsonaro-pede-autorizacao-para-receber-irmaos-de-michelle-no-reveillon/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2024/04/53028723445_9d483f2cee_k.jpg",
-   "data": "2026-12-30T16:40:47-03:00"
-  },
-  {
-   "id": "b7bb9573b5ca",
-   "titulo": "Marinho acusa Moraes de autoritarismo após decisão sobre Bolsonaro",
-   "resumo": "O líder da oposição no Senado, Rogério Marinho (PL-RN), acusou o ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), de autoritarismo após a decisão de rejeitar a aplicação da Lei da Dosimetria ao ex-presidente Jair Bolsonaro, …",
-   "link": "https://oantagonista.com.br/brasil/marinho-acusa-moraes-de-autoritarismo-apos-decisao-sobre-bolsonaro/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/55618708305_06f7984cfc_4k-scaled.jpg",
-   "data": "2026-12-30T16:38:02-03:00"
-  },
-  {
-   "id": "e2a8716098bf",
-   "titulo": "Pesquisa da Nexus mostra brasileiros mais preocupados com o bolso",
-   "resumo": "Às vésperas de 2027, os brasileiros querem mudar de vida, mas começam o novo ano com uma preocupação que pode dificultar a realização dos planos: o custo de vida. Pesquisa da Nexus mostra que 88% da população pretende fazer alguma mudança p…",
-   "link": "https://oantagonista.com.br/brasil/pesquisa-da-nexus-mostra-brasileiros-mais-preocupados-com-o-bolso/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/oa26-k34a.jpg",
-   "data": "2026-12-30T16:33:00-03:00"
-  },
-  {
-   "id": "89b7624b929a",
-   "titulo": "Crusoé: Defesa de Bolsonaro anuncia recurso e acusa Moraes de ignorar lei",
-   "resumo": "A defesa do ex-presidente Jair Bolsonaro (PL) anunciou nesta quarta-feira, 30, que recorrerá da decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), que negou a redução da pena do ex-presidente com base na Lei da Dosi…",
-   "link": "https://oantagonista.com.br/brasil/crusoe-defesa-de-bolsonaro-anuncia-recurso-e-acusa-moraes-de-ignorar-lei/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/54580497286_f6ca906124_k.jpg",
-   "data": "2026-12-30T16:30:22-03:00"
-  },
-  {
-   "id": "91a19885be96",
-   "titulo": "Crusoé: Governo Lula cassa aposentadoria de Silvinei Vasques",
-   "resumo": "O governo Lula (PT) cassou a aposentadoria do ex-diretor-geral da Polícia Rodoviária Federal (PRF) Silvinei Vasques, condenado a 24 anos e 6 meses de prisão no julgamento do núcleo 2 da trama golpista. A portaria que formaliza a cassação do…",
-   "link": "https://oantagonista.com.br/brasil/crusoe-governo-lula-cassa-aposentadoria-de-silvinei-vasques/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2023/10/Silvinei-Vasques-depoimento.jpg",
-   "data": "2026-12-30T16:22:24-03:00"
-  },
-  {
-   "id": "40c71f6db0f1",
-   "titulo": "Presidente do STJ mantém prisão de operador do 'banco do crime' do PCC",
-   "resumo": "O presidente do Superior Tribunal de Justiça (STJ), ministro Luis Felipe Salomão, manteve nesta quarta-feira (30) a prisão de Danillo Vinícius da Silva Rosário, que é apontado como suposto operador do chamado \"banco do crime\", uma estrutura…",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/30/presidente-do-stj-mantem-prisao-de-operador-do-banco-do-crime-do-pcc.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "",
-   "data": "2026-12-30T16:20:04-03:00"
-  },
-  {
-   "id": "512769b15865",
-   "titulo": "Moraes mantém penas de outros condenados da trama golpista",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), manteve nesta quarta-feira, 30, as penas de outros condenados no julgamento do núcleo principal da trama golpista, após afastar a aplicação de dois dispositivos da Lei da Do…",
-   "link": "https://oantagonista.com.br/brasil/moraes-mantem-penas-de-outros-condenados-da-trama-golpista/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Captura-de-Tela-2026-11-13-as-18.11.26-e1794604484436.png",
-   "data": "2026-12-30T15:51:40-03:00"
   },
   {
    "id": "add60fcf0180",
@@ -328,15 +508,6 @@
    "data": "2026-12-30T15:30:00-03:00"
   },
   {
-   "id": "10f98f3dc3e6",
-   "titulo": "Moraes rejeita aplicação integral da Lei da Dosimetria a Bolsonaro e mantém pena de 27 anos",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), rejeitou, nesta quarta-feira, 30, o pedido da defesa do ex-presidente Jair Bolsonaro (PL) para reduzir sua pena com base na Lei da Dosimetria. A informação foi confirmada po…",
-   "link": "https://revistaoeste.com/politica/moraes-rejeita-aplicacao-integral-da-lei-da-dosimetria-a-bolsonaro-e-mantem-pena-de-27-anos/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/08/imprensa-moraes.webp",
-   "data": "2026-12-30T15:26:40-03:00"
-  },
-  {
    "id": "f82e50ff598d",
    "titulo": "O que se sabe sobre o acidente que vitimou o goleiro Diógenes Vinícius, do Santos",
    "resumo": "O goleiro do Santos desapareceu após acidente em Búzios; Neymar cedeu helicóptero para auxiliar nas buscas pelo amigo.",
@@ -344,33 +515,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/30144023/Design-sem-nome-1-2-960x540.jpg",
    "data": "2026-12-30T15:03:14-03:00"
-  },
-  {
-   "id": "cb4f6ac36e1d",
-   "titulo": "Dosimetria: Moraes nega pedido de Bolsonaro e mantém pena de 27 anos e 3 meses por trama golpista",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/30/dosimetria-moraes-nega-pedido-de-bolsonaro-e-mantem-pena-de-27-anos-e-3-meses-por-trama-golpista.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/W_vXhUpZrG4jUC2o6G66-49dflQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/O/I/ddfgXtQRSTsgftPfPVCg/afp-20250903-73by6b4-v1-midres-brazilpoliticsjusticetrial.jpg",
-   "data": "2026-12-30T14:57:55-03:00"
-  },
-  {
-   "id": "7ae6377184e7",
-   "titulo": "Vorcaro realiza exames e segue sem previsão de alta",
-   "resumo": "O ex-dono do Banco Master, Daniel Vorcaro, permanece internado no Hospital DF Star, em Brasília, sem previsão de alta. A informação consta em boletim médico divulgado pela unidade de saúde nesta quarta-feira, 30. De acordo com o documento, …",
-   "link": "https://revistaoeste.com/politica/daniel-vorcaro-exames-sem-previsao-de-alta/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/03/daniel-vorcaro-preso-acordo.jpg",
-   "data": "2026-12-30T14:45:37-03:00"
-  },
-  {
-   "id": "1b0d4783b635",
-   "titulo": "Lei da Dosimetria: Moraes decide manter penas de Bolsonaro e mais 25 condenados da trama golpista",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lei-da-dosimetria-moraes-decide-manter-penas-de-condenados-da-trama-golpista.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/c8ZsUyqizkASItUb_3tuj9mlRmE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/H/AQRe33QGuJBzJrb7sOVg/55708675436-80cbce0380-k.jpg",
-   "data": "2026-12-30T14:44:35-03:00"
   },
   {
    "id": "63b4d3a88161",
@@ -382,15 +526,6 @@
    "data": "2026-12-30T14:26:00-03:00"
   },
   {
-   "id": "75a8c0a4afad",
-   "titulo": "Babá pulou no mar para tentar salvar filho de goleiro do Santos após acidente com lancha, relatam testemunhas à polícia",
-   "resumo": "Babá pulou no mar para tentar salvar filho de goleiro do Santos, relatam testemunhas à polícia Testemunhas do acidente com uma lancha que matou o goleiro do Santos Diógenes Vinicius da Silva, de 25 anos, e outras três pessoas em Armação dos…",
-   "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/30/baba-pulou-no-mar-para-tentar-salvar-filho-de-goleiro-do-santos-apos-acidente-com-lancha-relatam-testemunhas-a-policia.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "",
-   "data": "2026-12-30T14:17:58-03:00"
-  },
-  {
    "id": "bdbf8f3de4cf",
    "titulo": "Ministro de Lula diz que fim da taxa das blusinhas foi “erro” e culpa medida por demissões",
    "resumo": "O ministro Luiz Marinho atribuiu parte das demissões em novembro ao fim da taxa das blusinhas e criticou a política de juros do Banco Central",
@@ -398,123 +533,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/11/24110544/luiz-marinho-foto-fabio-rodrigues-pozzebom-agencia-brasil-960x540.jpg",
    "data": "2026-12-30T13:44:23-03:00"
-  },
-  {
-   "id": "fd6ff5121e02",
-   "titulo": "Governo Lula cassa aposentadoria de Silvinei Vasques",
-   "resumo": "O governo do presidente Luiz Inácio Lula da Silva cassou a aposentadoria de Silvinei Vasques, ex-diretor-geral da Polícia Rodoviária Federal (PRF). O Poder Executivo publicou a decisão na edição desta quarta-feira, 30, do Diário Oficial da …",
-   "link": "https://revistaoeste.com/politica/governo-lula-cassa-aposentadoria-de-silvinei-vasques/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2024/02/Silvinei-1-scaled.jpg",
-   "data": "2026-12-30T13:37:07-03:00"
-  },
-  {
-   "id": "f88705938986",
-   "titulo": "Governo Lula cassa aposentadoria de Silvinei Vasques, ex-diretor da PRF",
-   "resumo": "Ex-diretor da PRF, Silvinei Vasques recebia R$ 23 mil por mês. Alexandre de Moraes determinou a cassação do benefício em agosto.",
-   "link": "https://www.gazetadopovo.com.br/republica/governo-lula-cassa-aposentadoria-de-silvinei-vasques-ex-diretor-da-prf/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2022/10/31180525/silvinei-vasques-prf-crop-20221031210512-960x540.jpg",
-   "data": "2026-12-30T13:20:26-03:00"
-  },
-  {
-   "id": "62256255482a",
-   "titulo": "Trump escolhe responsável pela América Latina para representar os EUA na posse de Lula",
-   "resumo": "O presidente dos Estados Unidos, Donald Trump, enviará Juan Pablo Segura, secretário-adjunto de Estado para Assuntos do Hemisfério Ocidental, à cerimônia de posse de Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro, em Brasília. A …",
-   "link": "https://revistaoeste.com/politica/posse-de-lula-representante-trump/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-12.52.21.jpeg",
-   "data": "2026-12-30T13:03:30-03:00"
-  },
-  {
-   "id": "994cc851d6e7",
-   "titulo": "Trump decide enviar representante para posse de Lula",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/trump-decide-enviar-representante-para-posse-de-lula.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/agYP1Z5cLSJW1SSJ839vw5CssuE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/f/I9FGA2S2APYCH0DJYAuA/whatsapp-image-2026-08-17-at-21.40.07.jpeg",
-   "data": "2026-12-30T12:51:17-03:00"
-  },
-  {
-   "id": "351aae033e57",
-   "titulo": "Lula sanciona lei que regulamenta e tributa plataformas de streaming",
-   "resumo": "O presidente Luiz Inácio Lula da Silva sancionou, nesta terça-feira, 29, a lei que regulamenta e tributa as plataformas de streaming . O Congresso concluiu a votação da proposta em 9 de dezembro. Lula vetou os dispositivos que estabeleciam …",
-   "link": "https://revistaoeste.com/politica/lula-sanciona-lei-que-regulamenta-e-tributa-plataformas-de-istreaming-i/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Lula5.jpg",
-   "data": "2026-12-30T12:46:51-03:00"
-  },
-  {
-   "id": "c25617d4b09b",
-   "titulo": "Lula, Janja e Boulos concentram 94% das interações da cúpula do governo nas redes",
-   "resumo": "Boulos lidera entre os ministros, enquanto Janja supera Lula na média de interações por publicação. Leia na Gazeta do Povo",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-janja-e-boulos-concentram-94-das-interacoes-da-cupula-do-governo-nas-redes/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/30122101/Design-sem-nome-5-960x540.jpg",
-   "data": "2026-12-30T12:23:42-03:00"
-  },
-  {
-   "id": "a9cb194f5453",
-   "titulo": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma",
-   "resumo": "",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/30/anunciado-para-a-equipe-da-fazenda-braulio-borges-desiste-do-cargo-samuel-pessoa-critica-gestao-de-dilma-na-economia-em-artigo.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/9GhKe4GRprHaN8SXuWxpMjAPYv0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/3/LDRdTPQSeA6viHAFUDBQ/montagem-horizontal-1280x720px-53-.jpg",
-   "data": "2026-12-30T12:20:55-03:00"
-  },
-  {
-   "id": "a1a766a06629",
-   "titulo": "PT vai avaliar abertura de processo disciplinar contra deputado acusado de transfobia após defesa de J.K. Rowling",
-   "resumo": "",
-   "link": "https://g1.globo.com/pr/parana/noticia/2026/12/30/pt-parana-thiago-foltran-jk-rowling.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/d9t7YcnHIBAVnUP1RJUGACMRQBQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/3/FU1vkqTB2xWjsBgbEl7A/montagem-horizontal-1280x720px-48-.jpg",
-   "data": "2026-12-30T12:15:10-03:00"
-  },
-  {
-   "id": "d31390a9ff88",
-   "titulo": "STF derruba auxílio escolar pago a servidores da Alerj",
-   "resumo": "O Supremo Tribunal Federal (STF) julgou inconstitucional o auxílio-reforço escolar da Assembleia Legislativa do Estado do Rio de Janeiro (Alerj). A decisão ocorreu em sessão virtual encerrada em 18 de dezembro, divulgada pela Corte nesta te…",
-   "link": "https://revistaoeste.com/politica/stf-derruba-auxilio-escolar-pago-a-servidores-da-alerj/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/03/PL-Rio-de-Janeiro-TJRJ.jpeg",
-   "data": "2026-12-30T12:14:41-03:00"
-  },
-  {
-   "id": "5e4a47ed2c33",
-   "titulo": "Lula sanciona lei que cria alerta no celular para ajudar a localizar pessoas desaparecidas",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-sanciona-lei-que-cria-alerta-no-celular-para-ajudar-a-localizar-pessoas-desaparecidas.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/XADCWlqXO8RjL0dIhzJyu94fpMU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/k/I/WN0fjbQDG5HBW8SBQBhg/programa-de-alerta-para-prevencao-ao-cancer-de-mama.jpeg",
-   "data": "2026-12-30T11:36:26-03:00"
-  },
-  {
-   "id": "20a4c08b3349",
-   "titulo": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
-   "resumo": "",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/SXweUQh9NTS1e9VJx023w1Zfqgo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/r/Y5FlrbSceHP4RI1Vu8nw/carteira-4.jpg",
-   "data": "2026-12-30T10:37:23-03:00"
-  },
-  {
-   "id": "962dabc96a7d",
-   "titulo": "Governo cassa aposentadoria de R$ 23 mil de Silvinei Vasques, ex-diretor da PRF condenado pelo STF",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/30/governo-cassa-aposentadoria-de-r-23-mil-de-silvinei-vasques-ex-diretor-da-prf-condenado-pelo-stf.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/JnKnl6FRvVRhgapGXpIvHVeNGPg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/F/d/L2mRhyQ82itBMIUzZOgQ/onecms-3d091b1f44944cd2ba19ef03b359febe.141301.jpg",
-   "data": "2026-12-30T10:33:22-03:00"
-  },
-  {
-   "id": "4b3383056530",
-   "titulo": "Lula oficializa nesta quarta convite para novos comandantes das Forças Armadas",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/lula-oficializa-nesta-quarta-convite-para-novos-comandantes-das-forcas-armadas.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/S1nRk4yxcxzW8Cm5bulnxDi9qtU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/2/B/88thKDSZKw4ATQSX9zAQ/lula-comandantes.jpg",
-   "data": "2026-12-30T09:43:44-03:00"
   },
   {
    "id": "19dfb17b10f3",
