@@ -1,8 +1,323 @@
 {
- "atualizado": "2026-12-31T15:37:11.300982-03:00",
+ "atualizado": "2026-12-31T21:19:13.084376-03:00",
  "total": 61,
  "fontes_com_falha": [],
  "noticias": [
+  {
+   "id": "308f6c2cdc21",
+   "titulo": "Governo Lula quer Lewandowski à frente de comissão para reformar o Judiciário",
+   "resumo": "O ministro aposentado do Supremo Tribunal Federal (STF) e ex-ministro da Justiça Ricardo Lewandowski será convidado para presidir uma comissão especial destinada a discutir a reforma do Judiciário, segundo o portal g1. A iniciativa é do adv…",
+   "link": "https://revistaoeste.com/politica/governo-lula-quer-lewandowski-a-frente-de-comissao-para-reformar-o-judiciario/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/09/lula0421.jpg",
+   "data": "2026-12-31T21:11:33-03:00"
+  },
+  {
+   "id": "d20e68472ae1",
+   "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/dDeKSqoY-b3NxI5y_09aIRB4W7k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/X/D/v0NsCoTLalHcj73jFASg/54778222734-15fd164701-k.jpg",
+   "data": "2026-12-31T21:05:37-03:00"
+  },
+  {
+   "id": "49cb65eb9e34",
+   "titulo": "Vorcaro tem alta e passará virada do ano na Papudinha",
+   "resumo": "Daniel Vorcaro, ex-dono do Banco Master, recebeu alta hospitalar nesta quinta-feira, 31, e passará a virada do ano na Papudinha, em Brasília, onde está preso desde março. Na terça-feira 29, o ex-banqueiro foi transferido para o Hospital DF …",
+   "link": "https://revistaoeste.com/politica/vorcaro-tem-alta-e-passara-virada-do-ano-na-papudinha/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/06/Vorc.jpg",
+   "data": "2026-12-31T20:38:50-03:00"
+  },
+  {
+   "id": "45c3bf5c6702",
+   "titulo": "Site e app da Caixa têm instabilidade nas apostas da Mega da Virada",
+   "resumo": "Fila virtual indicava espera superior a 54 minutos às 19h30; prêmio é estimado em R$ 1 bilhão",
+   "link": "https://www.poder360.com.br/poder-brasil/site-e-app-da-caixa-tem-instabilidade-nas-apostas-da-mega-da-virada/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/Caixa-tem-fila-de-espera-31-dez-2026.png",
+   "data": "2026-12-31T20:24:39-03:00"
+  },
+  {
+   "id": "0f20a14cbec5",
+   "titulo": "Cachês do réveillon da Paulista custarão R$ 4,7 milhões à Prefeitura",
+   "resumo": "A Prefeitura de São Paulo desembolsará R$ 4,7 milhões em cachês para custear as atrações do réveillon na Avenida Paulista. Ao todo, serão contratadas dez atrações musicais, de acordo com contratos publicados no Diário Oficial pela Secretari…",
+   "link": "https://revistaoeste.com/politica/caches-do-ireveillon-i-da-paulista-custarao-r-47-milhoes-a-prefeitura/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/reveillon-paulista_elj-0943.jpg",
+   "data": "2026-12-31T20:13:16-03:00"
+  },
+  {
+   "id": "d71912d3d9e9",
+   "titulo": "Olavo Noleto será secretário-executivo da Secom",
+   "resumo": "Presidente da ABDI voltará ao cargo que ocupou durante governo da ex-presidente Dilma Rousseff; ministério será comandado por Reginaldo Lopes",
+   "link": "https://www.poder360.com.br/poder-governo/olavo-noleto-sera-secretario-executivo-da-secom/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-31T20:00:46-03:00"
+  },
+  {
+   "id": "32fda98f0af6",
+   "titulo": "DF terá transporte gratuito para posse de Lula",
+   "resumo": "Gratuidade vale para ônibus e metrô no DF; decreto assinado por Celina Leão estende programa Vai de Graça a 5 de janeiro",
+   "link": "https://www.poder360.com.br/poder-brasil/df-tera-transporte-gratuito-para-posse-de-lula/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-31T19:58:48-03:00"
+  },
+  {
+   "id": "b696180efe13",
+   "titulo": "10 figurões derrotados que não farão parte do Senado em 2027",
+   "resumo": "Dos 40 senadores que vão estrear no Senado, 16 são do PL e farão oposição ao presidente Lula. As outras 24 vagas estão pulverizadas entre 12 partidos. Elegeram três senadores cada o Novo, que também será oposição ao petista, o PP, o União B…",
+   "link": "https://www.gazetadopovo.com.br/republica/10-figuroes-derrotados-que-nao-farao-parte-do-senado-em-2027/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/09173000/senado-plenario-foto-edilson-rodrigues-agencia-senado-960x540.jpg",
+   "data": "2026-12-31T19:53:27-03:00"
+  },
+  {
+   "id": "6f26ffc710ef",
+   "titulo": "Anistia, mudanças no STF e maioridade penal: os desafios da direita no Congresso",
+   "resumo": "Anistia aos condenados pelo 8 de janeiro, mudanças no STF e redução da maioridade penal estão entre as prioridades da direita no Congresso",
+   "link": "https://www.gazetadopovo.com.br/republica/anistia-mudancas-no-stf-e-maioridade-penal-os-desafios-da-direita-no-congresso/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/04193601/direita-congresso-2027-960x540.jpg",
+   "data": "2026-12-31T19:52:39-03:00"
+  },
+  {
+   "id": "1292163f8160",
+   "titulo": "Em áudio, Lula diz que continuará “cuidando” de Wolney Queiroz",
+   "resumo": "Ministro não será reconduzido à Previdência Social; ministério será assumido por Paulo Pimenta",
+   "link": "https://www.poder360.com.br/poder-governo/em-audio-lula-diz-que-continuara-cuidando-de-wolney-queiroz/",
+   "fonte": "Poder360",
+   "imagem": "https://i.ytimg.com/vi/pUKsvyliCg0/hqdefault.jpg",
+   "data": "2026-12-31T19:42:27-03:00"
+  },
+  {
+   "id": "4f9d32f45a0a",
+   "titulo": "Bolsas dos EUA têm perdas de até 2,76% na última semana do ano",
+   "resumo": "Nasdaq registra o pior desempenho entre 11 índices analisados; bolsa alemã lidera os ganhos, com alta de 1,06%, e Ibovespa sobe 0,67%",
+   "link": "https://www.poder360.com.br/poder-economia/bolsas-dos-eua-tem-perdas-de-ate-276-na-ultima-semana-do-ano/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/bolsas-mercado-semana-31.dez_.2026-4-scaled.png",
+   "data": "2026-12-31T19:42:24-03:00"
+  },
+  {
+   "id": "2dcb50101b43",
+   "titulo": "Alckmin escolhe ex-delegado da PF como número 2 da Segurança Pública",
+   "resumo": "O vice-presidente da República, Geraldo Alckmin, convidou o ex-delegado da Polícia Federal (PF) Álvaro Rogério Duboc Fajardo para a Secretaria-Executiva do Ministério da Segurança Pública. A Secretaria de Comunicação Social da Presidência d…",
+   "link": "https://revistaoeste.com/politica/alckmin-escolhe-ex-delegado-da-pf-como-numero-2-da-seguranca-publica/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/duboc.jpg",
+   "data": "2026-12-31T19:35:08-03:00"
+  },
+  {
+   "id": "83d36dd149c7",
+   "titulo": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
+   "resumo": "Tesouro IPCA+ 2029 avançou 15,38%, CDI rendeu 13,92% e bitcoin recuou 42,17%; prévia da inflação acumulou alta de 5,08%",
+   "link": "https://www.poder360.com.br/poder-economia/renda-fixa-lidera-investimentos-em-2026-e-bitcoin-fica-em-ultimo/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/copia-de-indicadores-do-mercado-31-dez-2026-1-scaled.png",
+   "data": "2026-12-31T19:11:44-03:00"
+  },
+  {
+   "id": "da618c9bf47a",
+   "titulo": "Sarney deixa UTI do Sírio-Libanês",
+   "resumo": "O ex-presidente da República José Sarney, de 96 anos, teve alta da Unidade de Terapia Intensiva (UTI) do Hospital Sírio-Libanês nesta quinta-feira, 31. Ele foi para um leito de semi-intensiva, está bem e a pneumonia e infecção urinária estã…",
+   "link": "https://revistaoeste.com/politica/sarney-deixa-uti-do-sirio-libanes/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2023/05/jose-sarney-tribuna-do-senado-marcos-oliveira-agencia-senado.jpg",
+   "data": "2026-12-31T18:58:04-03:00"
+  },
+  {
+   "id": "85e6941aa5c6",
+   "titulo": "Daniel Vorcaro recebe alta e retorna à Papudinha",
+   "resumo": "Empresário estava internado desde 2ª feira (28.dez); resultado da biópsia abdominal ainda não foi divulgado",
+   "link": "https://www.poder360.com.br/poder-saude/daniel-vorcaro-recebe-alta-e-retorna-a-papudinha/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-31T18:56:25-03:00"
+  },
+  {
+   "id": "1b88c66543d8",
+   "titulo": "Governo de SP sanciona orçamento de R$ 411,2 bi para 2027",
+   "resumo": "O governo de São Paulo promulgou na quarta-feira, 30, o orçamento do Estado para 2027. A lei foi assinada pelo vice-governador Felício Ramuth (MDB), que está em exercício do cargo de governador no lugar de Tarcísio de Freitas (Republicanos)…",
+   "link": "https://revistaoeste.com/politica/governo-de-sp-sanciona-orcamento-de-r-4112-bi-para-2027/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2024/04/palacio-dos-bandeirantes-sede-do-governo-de-sp-1470915848556_1920x1080.jpg",
+   "data": "2026-12-31T18:41:41-03:00"
+  },
+  {
+   "id": "91cf2fbacd8a",
+   "titulo": "José Guimarães tem doador 100% compatível para tratar anemia",
+   "resumo": "Ministro está em São Paulo para exames pré-operatórios e deve passar por cirurgia no início de janeiro",
+   "link": "https://www.poder360.com.br/poder-saude/jose-guimaraes-tem-doador-100-compativel-para-tratar-anemia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-31T18:37:22-03:00"
+  },
+  {
+   "id": "08e51e7369b3",
+   "titulo": "Lula nomeia advogado do próprio filho para chefiar o Ministério da Justiça",
+   "resumo": "O presidente Lula nomeou o advogado de seu filho para o Ministério da Justiça. Saiba como a escolha repercute na oposição e no STF em 2026.",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-nomeia-advogado-do-proprio-filho-para-chefiar-o-ministerio-da-justica/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/31183548/Design-sem-nome-26-1-960x540.jpg",
+   "data": "2026-12-31T18:35:42-03:00"
+  },
+  {
+   "id": "db678d8b6a72",
+   "titulo": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
+   "resumo": "Ex-ministra contestou afirmação do presidente de que estaria cansada; Jorge Viana assumirá o Meio Ambiente no 4º mandato",
+   "link": "https://www.poder360.com.br/poder-governo/marina-silva-e-alvo-de-criticas-nas-redes-apos-resposta-a-lula/",
+   "fonte": "Poder360",
+   "imagem": "https://static.poder360.com.br/uploads/2026/12/Captura-de-Tela-2026-12-31-as-17.45.21.png",
+   "data": "2026-12-31T18:30:26-03:00"
+  },
+  {
+   "id": "1113ab82d1d6",
+   "titulo": "Vorcaro recebe alta hospitalar e retorna à Papudinha",
+   "resumo": "Daniel Vorcaro recebeu alta hospitalar nesta quinta (31) e retorna à prisão, onde aguardará o resultado de uma biópsia.",
+   "link": "https://www.gazetadopovo.com.br/republica/vorcaro-recebe-alta-hospitalar-e-retorna-a-papudinha/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/02013728/daniel-vorcaro-mugshot-foto-SAP-SP-EFE-1-960x540.jpg",
+   "data": "2026-12-31T18:15:26-03:00"
+  },
+  {
+   "id": "85cff3f36449",
+   "titulo": "Fernanda Machiavelli comemora permanência no governo Lula",
+   "resumo": "Reconduzida ao Desenvolvimento Agrário no governo Lula 4, ministra celebra ao som de “Anunciação” e agradece confiança do presidente",
+   "link": "https://www.poder360.com.br/poder-gente/fernanda-machiavelli-comemora-permanencia-no-governo-lula/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2026-12-31T18:11:46-03:00"
+  },
+  {
+   "id": "4b7fdb650ff0",
+   "titulo": "Vorcaro recebe alta hospitalar e retorna à Papudinha",
+   "resumo": "Daniel Vorcaro, ex-dono do Banco Master, recebeu alta hospitalar nesta quinta-feira, 31, e retornou ao Núcleo de Custódia da Polícia Militar (NCPM), conhecido como Papudinha, no Distrito Federal. A informação foi confirmada a O Antagonista …",
+   "link": "https://oantagonista.com.br/brasil/vorcaro-recebe-alta-hospitalar-e-retorna-a-papudinha/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/image-1-1-1.jpg",
+   "data": "2026-12-31T18:07:34-03:00"
+  },
+  {
+   "id": "f0c57ee6e896",
+   "titulo": "Lindbergh chama economista de Lula de “anti-Lula” antes da posse",
+   "resumo": "O futuro secretário de Política Econômica do governo Lula, Samuel Pessôa, já enfrenta resistência dentro do próprio PT antes mesmo de assumir o cargo. O deputado federal Lindbergh Farias (PT-RJ) criticou o economista e classificou suas idei…",
+   "link": "https://oantagonista.com.br/brasil/lindbergh-chama-economista-de-lula-de-anti-lula-antes-da-posse/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/55180827725_5ad12b37f9_k.jpg",
+   "data": "2026-12-31T18:00:01-03:00"
+  },
+  {
+   "id": "85a74651d6e6",
+   "titulo": "Damares nega aproximação com Lula e diz que oposição é inegociável",
+   "resumo": "A senadora Damares Alves (Republicanos-DF) afirmou nesta quinta-feira, 31, que continua na oposição ao presidente Lula, apesar de ter acompanhado a orientação do governo em 78,3% das votações em que houve posicionamento comparável em 2026. …",
+   "link": "https://oantagonista.com.br/brasil/damares-nega-aproximacao-com-lula-e-diz-que-oposicao-e-inegociavel/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/damares-alves-3-1.jpg",
+   "data": "2026-12-31T17:54:35-03:00"
+  },
+  {
+   "id": "eaecefd1960f",
+   "titulo": "Governo do Pará desmente Lula sobre férias de bombeiros em meio a incêndios",
+   "resumo": "O governo do Pará desmentiu nesta quinta-feira, 31, a informação divulgada pelo presidente Lula (PT) de que bombeiros que atuavam no combate aos incêndios florestais no estado haviam sido colocados de férias. Em transmissão ao vivo com o de…",
+   "link": "https://oantagonista.com.br/brasil/governo-do-para-desmente-lula-sobre-ferias-de-bombeiros-em-meio-a-incendios/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Lula4.png",
+   "data": "2026-12-31T17:40:56-03:00"
+  },
+  {
+   "id": "5cc34c12c31e",
+   "titulo": "Em mensagem de fim de ano, Fachin defende “choque republicano” e limites à atuação dos Poderes",
+   "resumo": "Em mensagem de fim de ano, Fachin defende respeito aos limites constitucionais dos Poderes e fortalecimento da colegialidade no STF.",
+   "link": "https://www.gazetadopovo.com.br/republica/em-mensagem-de-fim-de-ano-fachin-defende-choque-republicano-e-limites-a-atuacao-dos-poderes/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/12/24165551/edson-fachin-foto-gustavo-moreno-stf-1-1-960x540.jpg",
+   "data": "2026-12-31T17:21:46-03:00"
+  },
+  {
+   "id": "4ef5ce3c869d",
+   "titulo": "Gleisi Hoffmann revela retirada de tumor do intestino",
+   "resumo": "Nesta quinta-feira, 31, a deputada federal Gleisi Hoffmann (PT-PR) revelou que passou por uma cirurgia de emergência para a retirada de um tumor do intestino, além de ter concluído um tratamento com quimioterapia. A petista disse, em um víd…",
+   "link": "https://revistaoeste.com/politica/gleisi-hoffmann-revela-retirada-de-tumor-no-intestino/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/07/Gleisi.jpg",
+   "data": "2026-12-31T17:15:25-03:00"
+  },
+  {
+   "id": "a21ac06b1eeb",
+   "titulo": "Site e aplicativo da Caixa saem do ar na reta final da Mega da Virada",
+   "resumo": "O site e o aplicativo de apostas das Loterias Caixa ficaram fora do ar na tarde desta quinta-feira, 31, a poucas horas do encerramento do prazo para o registro de apostas individuais na Mega da Virada, cujo prêmio está estimado em 1 bilhão …",
+   "link": "https://oantagonista.com.br/brasil/site-e-aplicativo-da-caixa-saem-do-ar-na-reta-final-da-mega-da-virada/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/foto-canva-2026-11-12T172239.851.png",
+   "data": "2026-12-31T16:55:58-03:00"
+  },
+  {
+   "id": "fb6d56ac2854",
+   "titulo": "Zanin anula decisão que liberou R$ 5,8 mi em penduricalhos em Tribunal de Contas",
+   "resumo": "O ministro Cristiano Zanin, do Supremo Tribunal Federal (STF) , cassou a sentença que validava o pagamento de R$ 5,8 milhões em benefícios retroativos a integrantes do Tribunal de Contas do Distrito Federal (TCDF) . Dez pessoas receberam os…",
+   "link": "https://revistaoeste.com/politica/zanin-anula-decisao-que-liberou-r-58-mi-em-penduricalhos-em-tribunal-de-contas/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/09/zanin-x-anatel.jpg",
+   "data": "2026-12-31T16:50:36-03:00"
+  },
+  {
+   "id": "ab1a20899388",
+   "titulo": "Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann",
+   "resumo": "",
+   "link": "https://g1.globo.com/saude/noticia/2026/12/31/por-que-alguns-pacientes-precisam-de-quimioterapia-mesmo-apos-retirar-o-tumor-do-intestino-como-gleisi-hoffmann.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/CDvop1BHOlB0uXYFIZVyhmRWFg8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/I/4/Lh6klqTaaqgY0FT1KzjQ/gleisi.jpg",
+   "data": "2026-12-31T16:37:09-03:00"
+  },
+  {
+   "id": "dbab6a7ad571",
+   "titulo": "Gleisi revela que retirou tumor do intestino e passou por quimioterapia",
+   "resumo": "Gleisi Hoffmann revelou que passou por uma cirurgia de emergência para retirar um tumor do intestino e concluiu a quimioterapia neste mês.",
+   "link": "https://www.gazetadopovo.com.br/republica/gleisi-revela-que-retirou-tumor-do-intestino-e-passou-por-quimioterapia/",
+   "fonte": "Gazeta do Povo",
+   "imagem": "https://media.gazetadopovo.com.br/2026/09/01161342/Gleisi-Hoffmann-960x540.jpg",
+   "data": "2026-12-31T16:33:07-03:00"
+  },
+  {
+   "id": "f0dfebdfea2a",
+   "titulo": "Gleisi revela cirurgia para retirar tumor intestinal e fim da quimioterapia",
+   "resumo": "A deputada federal Gleisi Hoffmann (PT-PR), escolhida pelo presidente Lula (PT) para comandar o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome revelou nesta quinta-feira, 31, ter passado por uma cirurgia de eme…",
+   "link": "https://oantagonista.com.br/brasil/gleisi-revela-cirurgia-para-retirar-tumor-intestinal-e-fim-da-quimioterapia/",
+   "fonte": "O Antagonista",
+   "imagem": "https://cdn.oantagonista.com/uploads/2026/06/img20260210132138454.jpg",
+   "data": "2026-12-31T15:50:47-03:00"
+  },
+  {
+   "id": "2088d57e5988",
+   "titulo": "Vereadores são alvo de buscas por morte de prefeito no RJ",
+   "resumo": "A Polícia Civil cumpriu, nesta quinta-feira, 31, mandados de busca e apreensão contra dois vereadores de Rio Bonito (RJ) por suspeita de envolvimento na articulação do assassinato do prefeito Marcos Abrahão. Segundo o g1, os alvos são o pre…",
+   "link": "https://revistaoeste.com/politica/vereadores-sao-alvo-de-buscas-por-morte-de-prefeito-no-rj/",
+   "fonte": "Revista Oeste",
+   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/marcos-abraao-rio-bonito.jpg",
+   "data": "2026-12-31T15:40:08-03:00"
+  },
+  {
+   "id": "e5528fda63d7",
+   "titulo": "Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com 'conselhos' de ex-ministra",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/9NJB7j-asUC23XyXH8S7S5J5A7Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/c/uA6z0bSDAdHgSghly5RA/colagem-1798743539854.jpg",
+   "data": "2026-12-31T15:39:08-03:00"
+  },
+  {
+   "id": "1d3f3d0394a8",
+   "titulo": "Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa'",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml",
+   "fonte": "G1 Política",
+   "imagem": "https://s2-g1.glbimg.com/CDvop1BHOlB0uXYFIZVyhmRWFg8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/I/4/Lh6klqTaaqgY0FT1KzjQ/gleisi.jpg",
+   "data": "2026-12-31T15:35:35-03:00"
+  },
   {
    "id": "af211541674f",
    "titulo": "Alckmin escolhe delegado aposentado da PF para número 2 da Segurança Pública",
@@ -11,15 +326,6 @@
    "fonte": "O Antagonista",
    "imagem": "https://cdn.oantagonista.com/uploads/2026/06/55366644054_e2b1f31edd_k.jpg",
    "data": "2026-12-31T15:35:13-03:00"
-  },
-  {
-   "id": "1b5936736a37",
-   "titulo": "Mega da Virada recebe apostas até as 22h desta 5ª feira",
-   "resumo": "Prêmio estimado é de R$ 1 bilhão; sorteio será realizado às 11h de 1º de janeiro de 2027, em São Paulo",
-   "link": "https://www.poder360.com.br/poder-brasil/mega-da-virada-recebe-apostas-ate-as-22h-desta-5a-feira/",
-   "fonte": "Poder360",
-   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713875&o=node",
-   "data": "2026-12-31T15:27:05-03:00"
   },
   {
    "id": "fb0811c7ed48",
@@ -31,15 +337,6 @@
    "data": "2026-12-31T15:26:18-03:00"
   },
   {
-   "id": "3b2447017923",
-   "titulo": "Nikolas Ferreira anuncia que 3º filho será menino e se chamará Apollo",
-   "resumo": "Deputado federal publicou vídeo nas redes sociais nesta 5ª feira (31.dez) para revelar o sexo do bebê",
-   "link": "https://www.poder360.com.br/poder-gente/nikolas-ferreira-anuncia-que-3o-filho-sera-menino-e-se-chamara-apollo/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-31T15:16:16-03:00"
-  },
-  {
    "id": "797be34f5da5",
    "titulo": "Após decisão de Moraes, Flávio pede votos em Rogério Marinho para a presidência do Senado",
    "resumo": "Flávio Bolsonaro defende a eleição de Rogério Marinho à presidência do Senado e critica decisão de Moraes sobre seu pai.",
@@ -47,24 +344,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/14223239/flavio-bolsonaro-1-960x540.jpg",
    "data": "2026-12-31T15:12:48-03:00"
-  },
-  {
-   "id": "46154050bb92",
-   "titulo": "Hugo Motta pede proteção policial para Anielle Franco após ameaças",
-   "resumo": "Presidente da Câmara acionou Ministério da Justiça depois de deputada eleita relatar ameaças de morte contra ela e a filha",
-   "link": "https://www.poder360.com.br/poder-brasil/hugo-motta-pede-protecao-policial-para-anielle-franco-apos-ameacas/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/bYqoUO_3FAk/hqdefault.jpg",
-   "data": "2026-12-31T15:02:24-03:00"
-  },
-  {
-   "id": "54492484759e",
-   "titulo": "BRB volta a receber Pix, mas mantém envio suspenso após ataque hacker",
-   "resumo": "Banco de Brasília afirma que nenhum cliente teve prejuízo financeiro e que os dados dos correntistas estão preservados",
-   "link": "https://www.poder360.com.br/poder-economia/brb-volta-a-receber-pix-mas-mantem-envio-suspenso-apos-ataque-hacker/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-31T14:53:45-03:00"
   },
   {
    "id": "6dda12583ed9",
@@ -112,24 +391,6 @@
    "data": "2026-12-31T14:23:48-03:00"
   },
   {
-   "id": "713c035424a5",
-   "titulo": "Petróleo sobe 6,6% após notícia de que Trump avalia ataques ao Irã",
-   "resumo": "Presidente dos EUA discute alternativas militares após impasse nas negociações com Teerã e tensão no estreito de Ormuz",
-   "link": "https://www.poder360.com.br/poder-internacional/petroleo-sobe-66-apos-noticia-de-que-trump-avalia-ataques-ao-ira/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-31T14:16:27-03:00"
-  },
-  {
-   "id": "0a4a6e32951c",
-   "titulo": "Vereadores são alvos de operação por morte de prefeito no RJ",
-   "resumo": "Polícia busca celulares e documentos para achar mandantes do crime de Marcos Abrahão, morto a tiros em 9 de dezembro",
-   "link": "https://www.poder360.com.br/poder-brasil/vereadores-sao-alvos-de-operacao-por-morte-de-prefeito-no-rj/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-31T14:00:27-03:00"
-  },
-  {
    "id": "7cec6128f76f",
    "titulo": "Malafaia diz que Gonet quer “livrar cara” de Moraes ao pedir saída de Mendonça do caso Master",
    "resumo": "Malafaia questiona Gonet sobre a atuação de Moraes no processo da \"trama golpista\" e cita mensagens da PF que mencionam o filho do PGR.",
@@ -139,15 +400,6 @@
    "data": "2026-12-31T13:55:36-03:00"
   },
   {
-   "id": "de63983b1afd",
-   "titulo": "TC-DF suspende pagamentos de R$ 1,2 mi a Léo Santana",
-   "resumo": "Tribunal aponta suspeita de sobrepreço no contrato para show do Réveillon de Brasília 2027",
-   "link": "https://www.poder360.com.br/poder-brasil/tc-df-suspende-pagamentos-de-r-12-mi-a-leo-santana/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-31T13:33:30-03:00"
-  },
-  {
    "id": "417be1cbaf8e",
    "titulo": "Novo ministro da Justiça distribui cargos a integrantes do Prerrogativas",
    "resumo": "Ex-advogado de Lulinha, Marco Aurélio de Carvalho fundou o Prerrogativas, grupo de juristas que ajudou a impor derrotas à Operação Lava Jato.",
@@ -155,42 +407,6 @@
    "fonte": "Gazeta do Povo",
    "imagem": "https://media.gazetadopovo.com.br/2026/12/23214223/Design-sem-nome-26-960x540.jpg",
    "data": "2026-12-31T13:23:49-03:00"
-  },
-  {
-   "id": "87e8438e9e16",
-   "titulo": "Alckmin formaliza escolha de Álvaro Duboc como nº 2 da Segurança",
-   "resumo": "Ex-delegado da PF foi convidado para comandar a Secretaria-Executiva do novo ministério; nome foi anunciado pelo Planalto",
-   "link": "https://www.poder360.com.br/poder-governo/alckmin-formaliza-escolha-de-alvaro-duboc-como-no-2-da-seguranca/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-31T13:18:28-03:00"
-  },
-  {
-   "id": "3a62bcb1f8ba",
-   "titulo": "Marco Aurélio escolhe Giamundo para nº 2 da Justiça de Lula",
-   "resumo": "Mestre e doutor em direito do estado pela USP, integrou o Conselhão; advogado cuidará da gestão ministerial em Brasília",
-   "link": "https://www.poder360.com.br/poder-governo/marco-aurelio-escolhe-giamundo-para-no-2-da-justica-de-lula/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2026-12-31T12:56:05-03:00"
-  },
-  {
-   "id": "32fddc944dc6",
-   "titulo": "Maioridade penal e reforma administrativa estão no radar da Câmara para 2027",
-   "resumo": "A Câmara dos Deputados começa 2027 com uma série de propostas que ficaram pendentes no atual mandato legislativo. Entre os principais temas estão a redução da maioridade penal, a reforma administrativa, a regulamentação da inteligência arti…",
-   "link": "https://revistaoeste.com/politica/camara-em-2027-principais-pautas/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/12/Motta-jornalistas.jpg",
-   "data": "2026-12-31T12:53:42-03:00"
-  },
-  {
-   "id": "83bf54704598",
-   "titulo": "Sem citar Marina, Janones diz que “ninguém deve nada a ninguém”",
-   "resumo": "Ex-ministra do Meio Ambiente ficou de fora do 4º mandato de Lula e contestou a justificativa apresentada pelo presidente",
-   "link": "https://www.poder360.com.br/poder-governo/sem-citar-marina-janones-diz-que-ninguem-deve-nada-a-ninguem/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2026/12/janones-tweet-31-dez-2026.png",
-   "data": "2026-12-31T12:47:41-03:00"
   },
   {
    "id": "270e2f2e5d01",
@@ -211,33 +427,6 @@
    "data": "2026-12-31T12:24:50-03:00"
   },
   {
-   "id": "d177488dbc22",
-   "titulo": "Judiciário: Fachin pede modernização, colegialidade e diálogo com demais Poderes",
-   "resumo": "Na condição de presidente do Supremo Tribunal Federal (STF) e do Conselho Nacional de Justiça (CNJ), o ministro Edson Fachin divulgou, no fim da manhã desta quinta-feira, 31, carta intitulada \"Mensagem de fim de ano do Poder Judiciário bras…",
-   "link": "https://revistaoeste.com/politica/judiciario-fachin-pede-modernizacao-colegialidade-e-dialogo-com-demais-poderes/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/09/edson-fachin-presidente-do-stf.jpg",
-   "data": "2026-12-31T12:18:51-03:00"
-  },
-  {
-   "id": "616021d137a4",
-   "titulo": "Crusoé: Oposição critica número recorde de ministérios",
-   "resumo": "O líder da oposição na Câmara dos Deputados, Cabo Gilberto Silva (PL-PB), criticou nesta quinta-feira, 31, o número recorde de ministérios e órgãos com status ministerial do quarto governo do presidente Lula (PT). Em publicação no X, o parl…",
-   "link": "https://oantagonista.com.br/brasil/crusoe-oposicao-critica-numero-recorde-de-ministerios/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/04/gilberto-silva-3-1.jpg",
-   "data": "2026-12-31T12:02:37-03:00"
-  },
-  {
-   "id": "24bd23aa510e",
-   "titulo": "Fachin defende “choque republicano” e colegialidade em mensagem de fim de ano",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou nesta quinta-feira, 31, que o Brasil necessita de um “choque republicano” para reafirmar as atribuições constitucionais de cada Poder e restabelecer a contenção …",
-   "link": "https://oantagonista.com.br/brasil/fachin-defende-choque-republicano-e-colegialidade-em-mensagem-de-fim-de-ano/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/09/55530340715_e51a855bca_4k-scaled.jpg",
-   "data": "2026-12-31T11:47:15-03:00"
-  },
-  {
    "id": "c9807b95cc1c",
    "titulo": "Fachin diz que confiança do povo no Judiciário depende da conduta de magistrados, defende ética e regras claras de remuneração",
    "resumo": "",
@@ -245,51 +434,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/5rrj_iFLqHsJAwKKEbibfNqFNK4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/u/Sx78uHRAayauIbpB0AJQ/55631489082-d00a059e0d-k.jpg",
    "data": "2026-12-31T11:45:45-03:00"
-  },
-  {
-   "id": "b4032d7f9eb6",
-   "titulo": "Crusoé: O recado de Janones é para Marina?",
-   "resumo": "O deputado federal André Janones (Rede-MG, à esquerda na foto) publicou um texto nesta quinta-feira, 31, para dizer que “ninguém deve nada a ninguém” e que não pediu nada em troca para ajudar na campanha de reeleição de Lula (à direita na f…",
-   "link": "https://oantagonista.com.br/brasil/crusoe-o-recado-de-janones-e-para-marina/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/12/55734879317_ff8a8d225b_4k-scaled-e1798727813460.jpg",
-   "data": "2026-12-31T11:37:19-03:00"
-  },
-  {
-   "id": "ef14af7a3712",
-   "titulo": "Crusoé: Erika Hilton e Guajajara lamentam exclusão de Marina do novo governo Lula",
-   "resumo": "As deputadas federais Erika Hilton (PT-SP) e Sônia Guajajara (Psol-SP) lamentaram a decisão do presidente Lula (PT) de não reconduzir Marina Silva (Rede-SP) ao Ministério do Meio Ambiente e Mudança do Clima em seu quarto mandato. O Palácio …",
-   "link": "https://oantagonista.com.br/brasil/crusoe-erika-hilton-e-guajajara-lamentam-exclusao-de-marina-do-novo-governo-lula/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2025/10/54845330626_7786b0c3a8_k.jpg",
-   "data": "2026-12-31T11:36:25-03:00"
-  },
-  {
-   "id": "420426e7b41a",
-   "titulo": "Moraes autoriza Bolsonaro a receber irmãos de Michelle",
-   "resumo": "O ministro Alexandre de Moraes , do Supremo Tribunal Federal ( STF ), autorizou nesta quinta-feira, 31, que três irmãos da ex-primeira-dama Michelle Bolsonaro passem a noite de réveillon na casa dela , ao lado do ex-presidente Jair Bolsonar…",
-   "link": "https://revistaoeste.com/politica/moraes-autoriza-bolsonaro-a-receber-irmaos-de-michelle/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/12/Michelle-Bolsonaro.webp",
-   "data": "2026-12-31T11:28:40-03:00"
-  },
-  {
-   "id": "9400e75476dc",
-   "titulo": "Crusoé: Moraes autoriza Bolsonaro a receber irmãos de Michelle no Réveillon",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), autorizou nesta quinta-feira, 31, o ex-presidente Jair Bolsonaro (PL) a receber três irmãos da ex-primeira-dama Michelle Bolsonaro para as comemorações de Réveillon. Os fami…",
-   "link": "https://oantagonista.com.br/brasil/crusoe-moraes-autoriza-bolsonaro-a-receber-irmaos-de-michelle-no-reveillon/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/11/Jair-e-Michelle-Bolsonaro.jpg",
-   "data": "2026-12-31T11:12:58-03:00"
-  },
-  {
-   "id": "ee112d38533a",
-   "titulo": "Flávio chama de “vagabundo” senador que apoiar Alcolumbre",
-   "resumo": "O senador Flávio Bolsonaro (PL-RJ) chamou de “vagabundo” o parlamentar que acredita em um eventual acordo com Davi Alcolumbre (União-AP) para conseguir anistia aos envolvidos nos atos de 8 de janeiro ou o fim da perseguição judicial contra …",
-   "link": "https://oantagonista.com.br/brasil/flavio-chama-de-vagabundo-senador-que-apoiar-alcolumbre/",
-   "fonte": "O Antagonista",
-   "imagem": "https://cdn.oantagonista.com/uploads/2026/10/flavio-3.jpg",
-   "data": "2026-12-31T11:06:55-03:00"
   },
   {
    "id": "cb8067bd4d74",
@@ -301,24 +445,6 @@
    "data": "2026-12-31T11:04:36-03:00"
   },
   {
-   "id": "1c4d29caa3b9",
-   "titulo": "Escolha de Lula para o MEC transforma vice em governador no Piauí",
-   "resumo": "A escolha do presidente Luiz Inácio Lula da Silva para o comando do Ministério da Educação (MEC) vai afetar diretamente a política do Piauí. Na noite desta quarta-feira, 30, o Palácio do Planalto divulgou a lista dos 41 ministros para o com…",
-   "link": "https://revistaoeste.com/politica/escolha-de-lula-para-o-mec-transforma-vice-em-governador-no-piaui/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/wasghington-bandeira-e-rafael-fonteles-lula-4-mec-governo-do-piaui.jpg",
-   "data": "2026-12-31T10:55:27-03:00"
-  },
-  {
-   "id": "4dd7ccf3f998",
-   "titulo": "Lula se irrita com divulgação antecipada de lista de ministros",
-   "resumo": "O presidente reeleito Luiz Inácio Lula da Silva criticou sua equipe nesta quarta-feira, 30, por antecipar a divulgação dos 41 ministros de seu quarto mandato. Ele pretendia anunciar os nomes durante uma transmissão ao vivo com o deputado fe…",
-   "link": "https://revistaoeste.com/politica/lula-se-irrita-com-divulgacao-antecipada-de-lista-de-ministros/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Presidente-Lula-e-Janones-falam-com-o-Exercito-7-5.jpg",
-   "data": "2026-12-31T10:54:38-03:00"
-  },
-  {
    "id": "131c679466be",
    "titulo": "Decisão de Moraes dá fôlego a candidaturas de Marinho e Tereza na disputa contra Alcolumbre no Senado",
    "resumo": "",
@@ -326,15 +452,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/IpRELZjGTUgHt_f52rhp7G1HzHc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/v/4j4NW2SXStBzllMBoA6A/colagem-1798724146713.jpg",
    "data": "2026-12-31T10:38:29-03:00"
-  },
-  {
-   "id": "bf5d59d394f3",
-   "titulo": "PF prepara operação nacional para reforçar segurança da posse de Lula",
-   "resumo": "Operação terá equipes antibombas, helicópteros e drones. Polícia Federal também reforçará o controle migratório em todo o país.",
-   "link": "https://www.gazetadopovo.com.br/republica/pf-prepara-operacao-nacional-para-reforcar-seguranca-da-posse-de-lula/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/31101355/Design-sem-nome-2-2-960x540.jpg",
-   "data": "2026-12-31T10:31:15-03:00"
   },
   {
    "id": "b8f9c45131d4",
@@ -346,33 +463,6 @@
    "data": "2026-12-31T10:16:45-03:00"
   },
   {
-   "id": "796d00cdbf61",
-   "titulo": "Fachin acolhe pedido do governo Lula e suspende R$ 1,2 bilhão em precatórios",
-   "resumo": "AGU e Funai alegam que a Justiça expediu os precatórios antes do trânsito em julgado da execução. Governo prevê economia de R$ 15 bilhões.",
-   "link": "https://www.gazetadopovo.com.br/republica/fachin-acolhe-pedido-do-governo-lula-e-suspende-r-12-bilhao-em-precatorios/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/11/30214451/fachin-stf-2-960x540.jpg",
-   "data": "2026-12-31T09:47:19-03:00"
-  },
-  {
-   "id": "57a10bad8e4f",
-   "titulo": "Lula sanciona lei que cria taxa de até 3% para serviços de streaming",
-   "resumo": "Lula vetou a isenção da cota de obras brasileiras para plataformas de streaming com menos de 200 mil usuários ou mais de 700 títulos.",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-sanciona-lei-que-cria-taxa-de-ate-3-para-servicos-de-streaming/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/31085250/55736239800_1699b7ef79_k-960x540.jpg",
-   "data": "2026-12-31T09:12:44-03:00"
-  },
-  {
-   "id": "2cf89b9d5592",
-   "titulo": "BRB suspende transações via Pix após invasão hacker",
-   "resumo": "O BRB retomou parcialmente o recebimento via Pix, mas ainda não informou quando os clientes poderão voltar a fazer pagamentos.",
-   "link": "https://www.gazetadopovo.com.br/republica/brb-suspende-transacoes-via-pix-apos-invasao-hacker/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/23033421/Celina-Leao-pede-aval-de-deputados-para-criar-estatal-que-assumira-dividas-do-BRB-1-960x540.jpg",
-   "data": "2026-12-31T08:44:14-03:00"
-  },
-  {
    "id": "ae9aff54ee94",
    "titulo": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
    "resumo": "",
@@ -380,15 +470,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/z7IHpFTqsKZ780HqS_ZKZvxYUWg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/t/2/bxTdVUT4GtB26jqpDPXA/gasolina-ma.jpg",
    "data": "2026-12-31T08:27:39-03:00"
-  },
-  {
-   "id": "5f3571163b47",
-   "titulo": "Fachin suspende pagamento de R$ 1,2 bilhão em precatórios da Funai",
-   "resumo": "O presidente do Conselho Nacional de Justiça (CNJ), ministro Edson Fachin, suspendeu nesta quarta-feira, 30, o pagamento de R$ 1,2 bilhão em precatórios da Fundação Nacional dos Povos Indígenas (Funai). A decisão atende a um pedido da União…",
-   "link": "https://revistaoeste.com/politica/fachin-suspende-pagamento-de-r-12-bilhao-em-precatorios-da-funai/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/10/fachin_stf_pf.jpeg",
-   "data": "2026-12-31T08:10:00-03:00"
   },
   {
    "id": "373ae83776fb",
@@ -400,33 +481,6 @@
    "data": "2026-12-31T07:19:44-03:00"
   },
   {
-   "id": "2194f3cb7aed",
-   "titulo": "Marina rebate Lula sobre estar ‘cansada’ de ser ministra: ‘Não posso concordar’",
-   "resumo": "Preterida na lista de 41 ministros anunciados pelo presidente Luiz Inácio Lula da Silva para seu quarto mandato no Palácio do Planalto, a ex-senadora, ex-deputada federal e ex-ministra do Meio Ambiente Marina Silva (Rede) rebateu declaraçõe…",
-   "link": "https://revistaoeste.com/politica/marina-rebate-lula-sobre-estar-cansada-de-ser-ministra-nao-posso-concordar/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2024/05/Marina-Silva-scaled.jpg",
-   "data": "2026-12-31T06:45:02-03:00"
-  },
-  {
-   "id": "9b11d68d6a3b",
-   "titulo": "Oposição critica Moraes por negar redução da pena de Bolsonaro",
-   "resumo": "Integrantes da oposição criticaram, nesta quarta-feira, 30, a decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF) , de negar a redução da pena do ex-presidente Jair Bolsonaro com base na Lei da Dosimetria . O magistra…",
-   "link": "https://revistaoeste.com/politica/oposicao-critica-moraes-por-negar-reducao-da-pena-de-bolsonaro/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/06/55339513099_de1bbef896_o-copiar.jpg",
-   "data": "2026-12-31T00:28:46-03:00"
-  },
-  {
-   "id": "76a9ca7ed5b2",
-   "titulo": "Lula diz que Marina está ‘cansada de ser ministra’",
-   "resumo": "O presidente Luiz Inácio Lula da Silva anunciou, nesta quarta-feira, 30, os nomes dos 21 ministros que faltavam para completar a composição de seu quarto mandato. Jorge Viana (PT-AC) foi o escolhido para assumir o Ministério do Meio Ambient…",
-   "link": "https://revistaoeste.com/politica/lula-diz-que-marina-esta-cansada-de-ser-ministra/",
-   "fonte": "Revista Oeste",
-   "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2026/11/Marina-Silva-fica-fora-da-comitiva-de-Lula-e-pode-nao-voltar-ao-ministerio.jpeg",
-   "data": "2026-12-31T00:03:11-03:00"
-  },
-  {
    "id": "e9b5692862dd",
    "titulo": "Lula dá maior número de ministérios ao PT no próximo governo e inclui Centrão no cálculo para garantir governabilidade",
    "resumo": "",
@@ -434,24 +488,6 @@
    "fonte": "G1 Política",
    "imagem": "https://s2-g1.glbimg.com/wzhUpv_3D2f9m3uoUQq2dx6fSMI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/o/y/29JELRQFA3z5v34XwFJw/foto-paulo-h-carvalho-1920x1280.jpg",
    "data": "2026-12-31T00:00:00-03:00"
-  },
-  {
-   "id": "77808af29179",
-   "titulo": "Ministro Alexandre de Moraes rejeita diminuição da pena de Jair Bolsonaro",
-   "resumo": "O ministro Alexandre de Moraes manteve a pena de 27 anos de Jair Bolsonaro, rejeitando benefícios da Lei da Dosimetria por considerar seu papel de liderança.",
-   "link": "https://www.gazetadopovo.com.br/republica/ministro-alexandre-de-moraes-rejeita-diminuicao-da-pena-de-jair-bolsonaro/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/31000005/Alexandre-de-Moraes-STF-EFE-Andre-Borges-1-1-960x540.jpg",
-   "data": "2026-12-30T23:59:57-03:00"
-  },
-  {
-   "id": "ee29af99254d",
-   "titulo": "Lula diz que Marina está “cansada” por “apanhar muito” no ministério; ex-ministra reage",
-   "resumo": "Lula anuncia Jorge Viana no Meio Ambiente, diz que Marina está \"cansada de ser ministra\" e ela reage: \"Não posso concordar\".",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-diz-que-marina-esta-cansada-por-apanhar-muito-no-ministerio-ex-ministra-reage/",
-   "fonte": "Gazeta do Povo",
-   "imagem": "https://media.gazetadopovo.com.br/2026/12/30233522/marina-silva-960x540.jpg",
-   "data": "2026-12-30T23:42:47-03:00"
   },
   {
    "id": "2ccc8cd53cb1",
@@ -481,24 +517,6 @@
    "data": "2026-12-30T20:58:58-03:00"
   },
   {
-   "id": "57d31c552b03",
-   "titulo": "Lula deixa Marina Silva de fora do governo, diz que não conversou com ex-ministra e volta a falar em criar Autoridade Climática",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-deixa-marina-silva-de-fora-do-governo-diz-que-nao-conversou-com-ex-ministra-e-volta-a-falar-em-criar-autoridade-climatica.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/vkxs6SJU9__GBXovMSUCyfI6D2c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/P/1v8ywxTVS4LMhQKOMBpA/52624226603-ec769890dc-k.jpg",
-   "data": "2026-12-30T20:51:17-03:00"
-  },
-  {
-   "id": "e41931a27f40",
-   "titulo": "Janja diz que 170 delegações estrangeiras confirmaram presença na posse de Lula",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/30/janja-diz-que-170-delegacoes-estrangeiras-confirmaram-presenca-na-posse-de-lula.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/W0jN2jDKlL1kkfqNwWKlX7tHTco=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/A/NFZzAcRXAzwptU32hPbw/whatsapp-image-2026-12-30-at-19.54.22-1-.jpeg",
-   "data": "2026-12-30T19:54:55-03:00"
-  },
-  {
    "id": "64ab67127dc3",
    "titulo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-e…",
@@ -506,24 +524,6 @@
    "fonte": "Agência Brasil",
    "imagem": "",
    "data": "2026-12-30T19:51:00-03:00"
-  },
-  {
-   "id": "4786b38fce4e",
-   "titulo": "'É impressionante a capacidade de inventar história que os Estados Unidos têm', diz Lula",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/30/e-impressionante-a-capacidade-de-inventar-historia-que-os-estados-unidos-tem-diz-lula.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/Pvi8uYld2FDKo61-lvWI83S9roo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/b/diyRwHRaGDp9OzXleeRQ/2026-12-15t235519z-216226588-rc2n8payb77l-rtrmadp-3-g20-summit.jpg",
-   "data": "2026-12-30T19:24:24-03:00"
-  },
-  {
-   "id": "cf8bd25c7c01",
-   "titulo": "Lula anuncia que Marcelo Freixo será o próximo ministro dos Direitos Humanos",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-que-marcelo-freixo-sera-o-proximo-ministro-dos-direitos-humanos.ghtml",
-   "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/EDSqpz7ATNfuI-8F-oor6guMjcY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/p/o/FRvnPeQWaCZsoMMepD2Q/20230404-152706.jpg",
-   "data": "2026-12-30T19:10:56-03:00"
   },
   {
    "id": "63b4d3a88161",
