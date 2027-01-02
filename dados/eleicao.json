@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T08:20:06.644921-03:00",
+ "gerado_em": "2027-01-02T15:14:44.675232-03:00",
  "fonte": "TSE — resultados.tse.jus.br",
  "presidente_br": {
   "uf": "BR",
@@ -2884,6 +2884,162 @@
     "campo": "direita"
    }
   },
+  "AM": {
+   "uf": "AM",
+   "apurado": "100,00",
+   "atualizado_tse": "10/10/2026 10:14:53",
+   "votos_validos": "2071985",
+   "candidatos": [
+    {
+     "nome": "OMAR AZIZ",
+     "numero": "55",
+     "partido": "PSD",
+     "coligacao": "REPUBLICANOS / MDB / PSD / PCDOB / PT / PV",
+     "votos": 841846,
+     "percentual": "40,63",
+     "eleito": true,
+     "campo": "direita"
+    },
+    {
+     "nome": "PROFESSORA MARIA DO CARMO",
+     "numero": "22",
+     "partido": "PL",
+     "coligacao": "PL / NOVO",
+     "votos": 507335,
+     "percentual": "24,49",
+     "eleito": true,
+     "campo": "direita"
+    },
+    {
+     "nome": "ROBERTO CIDADE",
+     "numero": "44",
+     "partido": "UNIÃO",
+     "coligacao": "PSB / PP / UNIÃO / PODE",
+     "votos": 453896,
+     "percentual": "21,91",
+     "eleito": false,
+     "campo": "direita"
+    },
+    {
+     "nome": "DAVID ALMEIDA",
+     "numero": "70",
+     "partido": "AVANTE",
+     "coligacao": "PDT / DC / AGIR / AVANTE / PRD / SOLIDARIEDADE",
+     "votos": 218490,
+     "percentual": "10,54",
+     "eleito": false,
+     "campo": "direita"
+    },
+    {
+     "nome": "CABO DACIOLO",
+     "numero": "33",
+     "partido": "MOBILIZA",
+     "coligacao": "MOBILIZA",
+     "votos": 36176,
+     "percentual": "1,75",
+     "eleito": false,
+     "campo": "direita"
+    },
+    {
+     "nome": "ISAEL MUNDURUKU",
+     "numero": "18",
+     "partido": "REDE",
+     "coligacao": "PSOL / REDE",
+     "votos": 11459,
+     "percentual": "0,55",
+     "eleito": false,
+     "campo": "esquerda"
+    },
+    {
+     "nome": "GILBERTO VASCONCELOS",
+     "numero": "16",
+     "partido": "PSTU",
+     "coligacao": "PSTU",
+     "votos": 2783,
+     "percentual": "0,13",
+     "eleito": false,
+     "campo": "esquerda"
+    }
+   ],
+   "vencedor": {
+    "nome": "OMAR AZIZ",
+    "numero": "55",
+    "partido": "PSD",
+    "coligacao": "REPUBLICANOS / MDB / PSD / PCDOB / PT / PV",
+    "votos": 841846,
+    "percentual": "40,63",
+    "eleito": true,
+    "campo": "direita"
+   }
+  },
+  "AP": {
+   "uf": "AP",
+   "apurado": "100,00",
+   "atualizado_tse": "14/12/2026 16:33:11",
+   "votos_validos": "448747",
+   "candidatos": [
+    {
+     "nome": "DR. FURLAN",
+     "numero": "55",
+     "partido": "PSD",
+     "coligacao": "NOVO / PSD / PODE / PL",
+     "votos": 281595,
+     "percentual": "62,75",
+     "eleito": true,
+     "campo": "direita"
+    },
+    {
+     "nome": "CLÉCIO",
+     "numero": "44",
+     "partido": "UNIÃO",
+     "coligacao": "REPUBLICANOS / PDT / AGIR / PP / UNIÃO / CIDADANIA / PSDB / PCDOB / PT / PV / PRD / SOLIDARIEDADE",
+     "votos": 165900,
+     "percentual": "36,97",
+     "eleito": false,
+     "campo": "direita"
+    },
+    {
+     "nome": "CARLOS CLEY",
+     "numero": "16",
+     "partido": "PSTU",
+     "coligacao": "PSTU",
+     "votos": 561,
+     "percentual": "0,13",
+     "eleito": false,
+     "campo": "esquerda"
+    },
+    {
+     "nome": "DELEGADO MARCOS",
+     "numero": "27",
+     "partido": "DC",
+     "coligacao": "DC",
+     "votos": 376,
+     "percentual": "0,08",
+     "eleito": false,
+     "campo": "direita"
+    },
+    {
+     "nome": "JAIRO PALHETA",
+     "numero": "29",
+     "partido": "PCO",
+     "coligacao": "PCO",
+     "votos": 315,
+     "percentual": "0,07",
+     "eleito": false,
+     "campo": "esquerda"
+    }
+   ],
+   "vencedor": {
+    "nome": "DR. FURLAN",
+    "numero": "55",
+    "partido": "PSD",
+    "coligacao": "NOVO / PSD / PODE / PL",
+    "votos": 281595,
+    "percentual": "62,75",
+    "eleito": true,
+    "campo": "direita"
+   }
+  },
   "BA": {
    "uf": "BA",
    "apurado": "100,00",
@@ -3398,6 +3554,104 @@
     "coligacao": "NOVO / PSD",
     "votos": 2104122,
     "percentual": "54,02",
+    "eleito": true,
+    "campo": "direita"
+   }
+  },
+  "MG": {
+   "uf": "MG",
+   "apurado": "100,00",
+   "atualizado_tse": "15/10/2026 19:11:12",
+   "votos_validos": "11411835",
+   "candidatos": [
+    {
+     "nome": "CLEITINHO AZEVEDO",
+     "numero": "10",
+     "partido": "REPUBLICANOS",
+     "coligacao": "REPUBLICANOS / PODE",
+     "votos": 6321590,
+     "percentual": "55,40",
+     "eleito": true,
+     "campo": "direita"
+    },
+    {
+     "nome": "PATRUS ANANIAS",
+     "numero": "13",
+     "partido": "PT",
+     "coligacao": "PSB / PCDOB / PT / PV / PSOL / REDE",
+     "votos": 3006088,
+     "percentual": "26,34",
+     "eleito": false,
+     "campo": "esquerda"
+    },
+    {
+     "nome": "FLÁVIO ROSCOE",
+     "numero": "22",
+     "partido": "PL",
+     "coligacao": "PL",
+     "votos": 795193,
+     "percentual": "6,97",
+     "eleito": false,
+     "campo": "direita"
+    },
+    {
+     "nome": "MATEUS SIMÕES",
+     "numero": "55",
+     "partido": "PSD",
+     "coligacao": "PSD / PP / UNIÃO / NOVO / AVANTE / PRD / SOLIDARIEDADE / MOBILIZA / DC / AGIR",
+     "votos": 530292,
+     "percentual": "4,65",
+     "eleito": false,
+     "campo": "direita"
+    },
+    {
+     "nome": "ALEXANDRE KALIL",
+     "numero": "12",
+     "partido": "PDT",
+     "coligacao": "PDT / CIDADANIA / PSDB",
+     "votos": 403466,
+     "percentual": "3,54",
+     "eleito": false,
+     "campo": "esquerda"
+    },
+    {
+     "nome": "GABRIEL",
+     "numero": "15",
+     "partido": "MDB",
+     "coligacao": "MDB",
+     "votos": 237051,
+     "percentual": "2,08",
+     "eleito": false,
+     "campo": "direita"
+    },
+    {
+     "nome": "BEN MENDES",
+     "numero": "14",
+     "partido": "MISSÃO",
+     "coligacao": "MISSÃO",
+     "votos": 80308,
+     "percentual": "0,70",
+     "eleito": false,
+     "campo": "indefinido"
+    },
+    {
+     "nome": "INDIRA XAVIER",
+     "numero": "80",
+     "partido": "UP",
+     "coligacao": "UP",
+     "votos": 20662,
+     "percentual": "0,18",
+     "eleito": false,
+     "campo": "esquerda"
+    }
+   ],
+   "vencedor": {
+    "nome": "CLEITINHO AZEVEDO",
+    "numero": "10",
+    "partido": "REPUBLICANOS",
+    "coligacao": "REPUBLICANOS / PODE",
+    "votos": 6321590,
+    "percentual": "55,40",
     "eleito": true,
     "campo": "direita"
    }
