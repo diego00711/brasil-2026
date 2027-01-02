@@ -1,11 +1,101 @@
 {
- "atualizado": "2027-01-02T00:21:03.613460-03:00",
+ "atualizado": "2027-01-02T08:20:06.573388-03:00",
  "total": 60,
  "fontes_com_falha": [],
  "noticias": [
   {
+   "id": "9032e8e4a213",
+   "titulo": "Roubos caem 69,3% em 4 anos na antiga Cracolândia",
+   "resumo": "Homicídios recuam 70,6% e não há registros de latrocínios nos primeiros 11 meses de 2026",
+   "link": "https://www.poder360.com.br/poder-seguranca-publica/roubos-caem-693-em-4-anos-na-antiga-cracolandia/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2027-01-02T08:10:58-03:00"
+  },
+  {
+   "id": "080c85452f21",
+   "titulo": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
+   "resumo": "Serviços na pista de pouso e decolagem poderão ser concluídos até 30 de abril de 2027",
+   "link": "https://www.poder360.com.br/poder-infra/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2027-01-02T08:00:07-03:00"
+  },
+  {
+   "id": "2fc6dd867496",
+   "titulo": "Casos de síndrome respiratória aguda grave por covid aumentam",
+   "resumo": "Segundo o InfoGripe, hospitalizações pelo vírus continuam altas no Mato Grosso e no Rio de Janeiro",
+   "link": "https://www.poder360.com.br/poder-saude/casos-de-sindrome-respiratoria-aguda-grave-por-covid-aumentam/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2027-01-02T07:50:11-03:00"
+  },
+  {
+   "id": "13fe7421bd4e",
+   "titulo": "EUA dizem que Cuba depende da China para desenvolver drones",
+   "resumo": "Relatório desclassificado da inteligência norte-americana sobre o programa cubano de drones foi divulgado na 6ª feira",
+   "link": "https://www.poder360.com.br/poder-internacional/eua-dizem-que-cuba-depende-da-china-para-desenvolver-drones/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2027-01-02T07:43:19-03:00"
+  },
+  {
+   "id": "92af23b99b11",
+   "titulo": "Chanceler chinês traça prioridades da política externa para 2027",
+   "resumo": "Ministro Wang Yi disse que trabalhará para garantir o sucesso da 3ª Cúpula China-Ásia Central e da Cúpula do Brics",
+   "link": "https://www.poder360.com.br/poder-china/chanceler-chines-traca-prioridades-da-politica-externa-para-2027/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2027-01-02T07:20:30-03:00"
+  },
+  {
+   "id": "6bc17cfdab7a",
+   "titulo": "Assessor do líder supremo do Irã é morto em ataque de Israel e EUA",
+   "resumo": "Saeed Jalili foi candidato à Presidência e chefiou negociações nucleares do país de 2007 a 2013",
+   "link": "https://www.poder360.com.br/poder-internacional/assessor-do-lider-supremo-do-ira-e-morto-em-ataque-de-israel-e-eua/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2027-01-02T07:09:28-03:00"
+  },
+  {
+   "id": "8e10b9ed006f",
+   "titulo": "SP terá rede para conectar startups e centros de pesquisa",
+   "resumo": "Projeto apoiado pela Fapesp pretende desenvolver e testar soluções tecnológicas para melhorar os serviços públicos da capital paulista",
+   "link": "https://www.poder360.com.br/poder-tech/sp-tera-rede-para-conectar-startups-e-centros-de-pesquisa/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2027-01-02T07:00:56-03:00"
+  },
+  {
+   "id": "bc289450a2bb",
+   "titulo": "Brasil amplia mercados para o agro na África e na América Central",
+   "resumo": "Negociações liberam exportações de feno à Argélia, malte à Namíbia, ovos férteis e pintos ao Gabão e uvas à Costa Rica",
+   "link": "https://www.poder360.com.br/poder-economia/brasil-amplia-mercados-para-o-agro-na-africa-e-na-america-central/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2027-01-02T06:45:42-03:00"
+  },
+  {
+   "id": "7eb5d05dec6b",
+   "titulo": "Mineradoras da China pedem mais proteção a projetos no exterior",
+   "resumo": "País depende de importações para suprir mais de 50% da demanda em 14 categorias de minerais críticos; empresas enfrentam custos maiores",
+   "link": "https://www.poder360.com.br/poder-china/mineradoras-da-china-pedem-mais-protecao-a-projetos-no-exterior/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2027-01-02T06:30:12-03:00"
+  },
+  {
+   "id": "cf49710ea616",
+   "titulo": "Câmara realiza leilão de móveis e eletrônicos em 28 de janeiro",
+   "resumo": "Evento terá 23 lotes; pré-lances começam em 14 de janeiro pelo site da MRL4 Leilões",
+   "link": "https://www.poder360.com.br/poder-congresso/camara-realiza-leilao-de-moveis-e-eletronicos-em-28-de-janeiro/",
+   "fonte": "Poder360",
+   "imagem": "",
+   "data": "2027-01-02T06:20:06-03:00"
+  },
+  {
    "id": "ee23fd1729d8",
-   "titulo": "Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026; valor é recorde",
+   "titulo": "Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026; valor nominal é recorde",
    "resumo": "",
    "link": "https://g1.globo.com/politica/noticia/2027/01/02/governo-paga-r-461-bilhoes-em-emendas-parlamentares-em-2026-valor-e-recorde.ghtml",
    "fonte": "G1 Política",
@@ -14,57 +104,12 @@
   },
   {
    "id": "4b8ed1e67636",
-   "titulo": "China e Rússia enviam representantes de nível mais alto que os EUA para a posse de Lula",
+   "titulo": "Posse de Lula: China e Rússia enviam representantes de nível mais alto que o dos designados pelos EUA",
    "resumo": "",
    "link": "https://g1.globo.com/politica/noticia/2027/01/02/china-e-russia-enviam-representantes-de-nivel-mais-alto-que-os-eua-para-a-posse-de-lula.ghtml",
    "fonte": "G1 Política",
-   "imagem": "https://s2-g1.glbimg.com/fn3DEdUWCf10HMZMKdDoPONAbGA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/W/N8mlMaTAy75VJtFNSHYA/55563090693-beb8645d74-b.jpg",
+   "imagem": "https://s2-g1.glbimg.com/LmfHs9QBx3KJy5dY7mE1N95rmzU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/J/r2uYrBTIeWCfjkLs3Z0g/2026-12-04t184910z-416940908-rc261paqil2u-rtrmadp-3-uruguay-brazil-lula.jpg",
    "data": "2027-01-02T00:00:00-03:00"
-  },
-  {
-   "id": "8ba4c6cd82ae",
-   "titulo": "ONU aprova orçamento de US$ 3,39 bilhões com cortes",
-   "resumo": "Verba para 2027 estabelece congelamento de salários por 2 anos e altera benefícios concedidos a funcionários internacionais",
-   "link": "https://www.poder360.com.br/poder-internacional/onu-aprova-orcamento-de-us-339-bilhoes-com-cortes/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2027-01-01T22:52:37-03:00"
-  },
-  {
-   "id": "abdd9fa42b8d",
-   "titulo": "Feminicídios na capital paulista caem 17,8% em 2026",
-   "resumo": "De janeiro a novembro, prisões por violência doméstica aumentaram 40,4% em relação ao mesmo período de 2025",
-   "link": "https://www.poder360.com.br/poder-seguranca-publica/feminicidios-na-capital-paulista-caem-178-em-2026/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2027-01-01T22:45:05-03:00"
-  },
-  {
-   "id": "4f5d73f4676e",
-   "titulo": "Chegou a hora de uma nova realidade no Oriente Médio, diz Eisenkot",
-   "resumo": "Primeiro-ministro israelense afirma que retomada das operações militares contra o Irã “pode ser um esforço prolongado”",
-   "link": "https://www.poder360.com.br/poder-internacional/chegou-a-hora-de-uma-nova-realidade-no-oriente-medio-diz-eisenkot/",
-   "fonte": "Poder360",
-   "imagem": "https://i.ytimg.com/vi/-0Nf8UK_XZI/hqdefault.jpg",
-   "data": "2027-01-01T22:34:27-03:00"
-  },
-  {
-   "id": "bf8120291f30",
-   "titulo": "Rendimento de título dos EUA tem maior fechamento anual desde 1999",
-   "resumo": "Taxa dos papéis do Tesouro norte-americano com vencimento em 10 anos encerrou 2026 em 5,2%",
-   "link": "https://www.poder360.com.br/poder-economia/rendimento-de-titulo-dos-eua-tem-maior-fechamento-anual-desde-1999/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2027-01-01T22:18:08-03:00"
-  },
-  {
-   "id": "40f5d5e055c1",
-   "titulo": "Veja fotos e vídeos da ofensiva dos EUA contra o Irã",
-   "resumo": "Ataque conjunto com Israel atingiu instalações militares e provocou explosões em diferentes cidades iranianas",
-   "link": "https://www.poder360.com.br/poder-internacional/veja-fotos-e-videos-da-ofensiva-dos-eua-contra-o-ira/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2027/01/ataque-IEUA-IRA-3-jan.png",
-   "data": "2027-01-01T22:10:03-03:00"
   },
   {
    "id": "cbce14690557",
@@ -74,51 +119,6 @@
    "fonte": "Revista Oeste",
    "imagem": "https://medias.revistaoeste.com/wp-content/uploads/2025/08/Brasil-China.jpeg",
    "data": "2027-01-01T21:32:05-03:00"
-  },
-  {
-   "id": "3e700afdad5a",
-   "titulo": "Grandes economias devem resistir ao impacto da IA no emprego em 2027",
-   "resumo": "Pesquisa do “Financial Times” indica que 55% dos economistas esperam estabilidade ou pouca variação nas vagas",
-   "link": "https://www.poder360.com.br/poder-economia/grandes-economias-devem-resistir-ao-impacto-da-ia-no-emprego-em-2027/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2027-01-01T21:18:04-03:00"
-  },
-  {
-   "id": "c4b532decd1a",
-   "titulo": "Irã reage a ataque dos EUA e lança mísseis contra Israel",
-   "resumo": "O presidente Donald Trump anunciou uma nova ofensiva contra o território iraniano; nas redes sociais, fez novas ameaças",
-   "link": "https://www.poder360.com.br/poder-internacional/ira-reage-a-ataque-dos-eua-e-lanca-misseis-contra-israel/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2027/01/post-Trump-ataque-Ira-1jan2027.png",
-   "data": "2027-01-01T21:02:42-03:00"
-  },
-  {
-   "id": "c6988d65260d",
-   "titulo": "Trump anuncia que EUA retomaram ofensiva militar contra o Irã",
-   "resumo": "Republicano ameaça destruir infraestrutura energética iraniana caso Teerã atinja instalações do setor na região",
-   "link": "https://www.poder360.com.br/poder-internacional/trump-anuncia-que-eua-retomaram-ofensiva-militar-contra-o-ira/",
-   "fonte": "Poder360",
-   "imagem": "https://static.poder360.com.br/uploads/2027/01/post-Trump-ataque-Ira-1jan2027.png",
-   "data": "2027-01-01T20:47:13-03:00"
-  },
-  {
-   "id": "95e3c2237519",
-   "titulo": "Ucrânia diz que ataques russos durante trégua deixaram 6 mortos",
-   "resumo": "Os 2 países acusam um ao outro de violações do cessar-fogo de Ano Novo; pausa de 48 horas terminou na noite de 6ª feira (1.jan.2025)",
-   "link": "https://www.poder360.com.br/poder-internacional/ucrania-diz-que-ataques-russos-durante-tregua-deixaram-6-mortos/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2027-01-01T20:41:45-03:00"
-  },
-  {
-   "id": "5490aa0923dc",
-   "titulo": "BYD vende mais de 1,8 milhão de veículos no exterior pela 1ª vez",
-   "resumo": "Montadora chinesa registrou alta de 76,5% nos mercados internacionais em 2026, mas não atingiu a meta global",
-   "link": "https://www.poder360.com.br/poder-china/byd-vende-mais-de-18-milhao-de-veiculos-no-exterior-pela-1a-vez/",
-   "fonte": "Poder360",
-   "imagem": "",
-   "data": "2027-01-01T19:38:39-03:00"
   },
   {
    "id": "98234874b545",
